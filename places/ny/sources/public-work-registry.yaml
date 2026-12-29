@@ -1,0 +1,12 @@
+id: ny-statewide-public-work-registry
+name: Public work registry
+trades:
+  - public-work
+url: https://data.ny.gov/api/v3/views/i4jv-zkey/export.csv?accessType=DOWNLOAD
+parent_url: https://data.ny.gov/d/i4jv-zkey
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: 15,501 rows in the copy we read. Name, DBA, address, phone, status, expiry, debarment, workers' comp
+enabled: false

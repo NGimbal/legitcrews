@@ -1,0 +1,16 @@
+---
+place: Saratoga Springs
+kind: city
+county: Saratoga
+status: confirmed
+researched: 2026-12-29
+reviewed: false
+rules:
+  - trades:
+      - plumbing
+    url: https://ecode360.com/6520029
+todo:
+  - Ask the office for a current license list
+---
+
+The City of Saratoga Springs licenses plumbers. We haven't found a public list, so call the building department to check a license.

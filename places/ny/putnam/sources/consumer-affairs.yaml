@@ -1,0 +1,15 @@
+id: ny-putnam-consumer-affairs
+name: Consumer Affairs
+trades:
+  - home-improvement
+  - electrical
+  - low-voltage
+  - plumbing
+  - hvac
+url: https://www.putnamcountyny.gov/consumer-affairs
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: Home improvement list dated December 7, 2026. Electrical lists dated August 11, 2026. Twelve plumbing and mechanical lists dated April 2026
+enabled: false

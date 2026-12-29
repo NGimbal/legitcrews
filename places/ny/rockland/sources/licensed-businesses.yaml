@@ -1,0 +1,12 @@
+id: ny-rockland-licensed-businesses
+name: Licensed businesses
+trades:
+  - electrical
+  - home-improvement
+url: https://www.rocklandcountyny.gov/departments/consumer-protection-weights-measures/licensed-businesses
+format: dashboard
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Refreshes nightly. Find the dashboard address and trade list in a browser. Phone (845) 364-3901
+enabled: false

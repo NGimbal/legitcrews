@@ -1,0 +1,11 @@
+id: ny-broome-registered-installers
+name: Registered installers
+trades:
+  - registered-installer
+url: https://broomecountyny.gov/sites/default/files/2024-03/Contractors%2C%20Broome%20County%20Registered.pdf
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: 80 rows. Appears to cover septic and excavation, so confirm the program
+enabled: false

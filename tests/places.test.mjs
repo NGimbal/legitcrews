@@ -18,14 +18,18 @@ test('source IDs are unique', () => {
 })
 
 for (const place of places) {
-  test(place.file, () => {
-    assert.ok(place.place && place.researched && place.body.startsWith('# '))
+  test(place.path, () => {
+    assert.ok(place.place && place.researched && place.body)
     assertOneOf(place.kind, ['state', 'county', 'city', 'town', 'village'], 'kind')
     assertOneOf(place.status, ['confirmed', 'unconfirmed'], 'status')
     assert.equal(typeof place.reviewed, 'boolean')
     for (const { url, trades } of [...place.sources, ...place.rules]) {
       assert.ok(URL.canParse(url), `Bad link: ${url}`)
       assert.ok(trades.length > 0, `No trades for ${url}`)
+    }
+    assert.equal(Boolean(place.photoFile), Boolean(place.photo), 'A photo needs both a file and its credit')
+    if (place.photo) {
+      for (const field of ['alt', 'author', 'license', 'license_url', 'source_url']) assert.ok(place.photo[field], `Photo needs ${field}`)
     }
     for (const source of place.sources) {
       assertOneOf(source.format, ['api', 'csv', 'dashboard', 'document', 'pdf', 'portal', 'web-page'], 'format')

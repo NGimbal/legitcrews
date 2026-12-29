@@ -1,0 +1,14 @@
+id: ny-niagara-niagara-falls-contractor-lists
+name: Contractor lists
+trades:
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+url: https://www.niagarafallsny.gov/government/departments/code_enforcement/building_licenses.php
+format: document
+schedule: monthly
+access: unchecked
+checked: opened
+notes: 2026 lists, except plumbers from 2025
+enabled: false

@@ -1,0 +1,11 @@
+id: ny-ulster-licensee-list
+name: Licensee list
+trades:
+  - electrical
+url: https://www.ulstercountyny.gov/Boards/Electrical-Licensing-Board/Master-Electrician-Licensee-List
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: An older copy has name, business, address, email, phone and license number
+enabled: false

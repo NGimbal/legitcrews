@@ -1,0 +1,12 @@
+id: ny-rensselaer-troy-electricians
+name: Electricians
+trades:
+  - electrical
+url: https://troyny.gov/DocumentCenter/View/2350
+parent_url: https://troyny.gov/168/Electrician-Licenses
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: 2025. Phone 518-279-7134
+enabled: false

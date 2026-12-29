@@ -1,0 +1,13 @@
+id: ny-ulster-kingston-plumbing-heating-gas
+name: Plumbing, heating, gas
+trades:
+  - plumbing
+  - hvac
+  - gas
+url: https://kingston-ny.gov/content/8399/8491/8507/default.aspx
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: Gas list from 2025. Plumber list from 2020. Phone 845-331-1217
+enabled: false

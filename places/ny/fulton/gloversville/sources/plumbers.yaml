@@ -1,0 +1,11 @@
+id: ny-fulton-gloversville-plumbers
+name: Plumbers
+trades:
+  - plumbing
+url: https://cityofgloversvilleny.gov/wp-content/uploads/2026/06/2026-Master-Plumbers.pdf
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: Uploaded June 2026
+enabled: false

@@ -1,0 +1,11 @@
+id: ny-orange-newburgh-plumbers
+name: Plumbers
+trades:
+  - plumbing
+url: https://www.cityofnewburgh-ny.gov/DocumentCenter/View/802
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: Check the date
+enabled: false

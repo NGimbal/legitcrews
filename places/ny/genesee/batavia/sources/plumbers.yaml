@@ -1,0 +1,11 @@
+id: ny-genesee-batavia-plumbers
+name: Plumbers
+trades:
+  - plumbing
+url: https://www.batavianewyork.com/sites/g/files/vyhlif286/f/uploads/2020_list_of_city_plumbers.pdf
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: Old. Ask for a current copy
+enabled: false

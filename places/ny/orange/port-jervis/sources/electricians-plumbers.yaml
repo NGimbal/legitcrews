@@ -1,0 +1,12 @@
+id: ny-orange-port-jervis-electricians-plumbers
+name: Electricians, plumbers
+trades:
+  - electrical
+  - plumbing
+url: http://www.portjervisny.org/wp-content/uploads/2018/02/2018-City-of-Port-Jervis-licensed-plumbers-electricians.pdf
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: Old. Ask for a current copy
+enabled: false

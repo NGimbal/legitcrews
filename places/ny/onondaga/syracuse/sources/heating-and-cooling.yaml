@@ -1,0 +1,11 @@
+id: ny-onondaga-syracuse-heating-and-cooling
+name: Heating and cooling
+trades:
+  - hvac
+url: https://www.syr.gov/files/sharedassets/public/v/1/departments/codes/documents/2022licensedcontractorshvac.pdf
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: March 28, 2022. Old, so ask for a current copy
+enabled: false

@@ -1,0 +1,14 @@
+id: ny-erie-buffalo-contractors
+name: Contractors
+trades:
+  - home-improvement
+  - general
+  - handyman
+  - light-commercial
+url: https://data.buffalony.gov/resource/xu7s-vsr5.json
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Updated December 29, 2026. Type, status, expiry, business name, applicant, day phone
+enabled: false

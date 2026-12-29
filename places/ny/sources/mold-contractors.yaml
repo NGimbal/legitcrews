@@ -1,0 +1,11 @@
+id: ny-statewide-mold-contractors
+name: Mold contractors
+trades:
+  - mold
+url: https://catalog.data.gov/dataset/mold-contractor-licenses-four-year-window
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: State-issued license
+enabled: false

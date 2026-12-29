@@ -1,0 +1,11 @@
+id: ny-onondaga-syracuse-electricians
+name: Electricians
+trades:
+  - electrical
+url: https://www.syr.gov/files/sharedassets/public/v/3/departments/codes/documents/electrical-contractor-list.pdf
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: No date. 176 rows with license number, address and phone
+enabled: false

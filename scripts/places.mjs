@@ -1,12 +1,17 @@
-import { globSync, readFileSync } from 'node:fs'
+import { existsSync, globSync, readFileSync } from 'node:fs'
+import { dirname } from 'node:path'
 import { parse } from 'yaml'
 
 const placesDir = new URL('../places/', import.meta.url)
+const read = file => readFileSync(new URL(file, placesDir), 'utf8')
 
 export function loadPlaces() {
-  return globSync('ny/**/*.md', { cwd: placesDir }).sort().map(file => {
-    const [, frontMatter, body] = readFileSync(new URL(file, placesDir), 'utf8').match(/^---\n([\s\S]+?)\n---\n([\s\S]+)$/) ?? []
+  return globSync('**/index.md', { cwd: placesDir }).sort().map(file => {
+    const path = dirname(file)
+    const [, frontMatter, body] = read(file).match(/^---\n([\s\S]+?)\n---\n([\s\S]+)$/) ?? []
     if (!frontMatter) throw new Error(`${file} needs front matter`)
-    return { file, ...parse(frontMatter), body: body.trim() }
+    const sources = globSync(`${path}/sources/*.yaml`, { cwd: placesDir }).sort().map(source => parse(read(source)))
+    const photo = `${path}/photo.jpg`
+    return { path, resources: [], ...parse(frontMatter), sources, photoFile: existsSync(new URL(photo, placesDir)) ? new URL(photo, placesDir) : null, body: body.trim() }
   })
 }

@@ -1,0 +1,11 @@
+id: ny-erie-cheektowaga-plumbers
+name: Plumbers
+trades:
+  - plumbing
+url: https://tocny.org/wp-content/uploads/2026/02/26-02-13_2025-Master-Plumber-List.pdf
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: File name suggests February 13, 2026
+enabled: false

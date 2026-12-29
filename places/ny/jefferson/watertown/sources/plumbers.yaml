@@ -1,0 +1,11 @@
+id: ny-jefferson-watertown-plumbers
+name: Plumbers
+trades:
+  - plumbing
+url: https://www.watertown-ny.gov/media/CodeEnforcement/Master%20Plumbers%20List/Master%20Plumbers%20List%20_%20Business%20Info.PDF
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: August 13, 2026. 19 rows with address and phone
+enabled: false

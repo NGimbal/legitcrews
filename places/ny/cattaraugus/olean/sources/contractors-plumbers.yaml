@@ -1,0 +1,11 @@
+id: ny-cattaraugus-olean-contractors-plumbers
+name: Contractors, plumbers
+trades:
+  - plumbing
+url: https://oleanlicense.portal.iworq.net/portalhome/oleanlicense
+format: portal
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Check whether the public can search it. Phone (716) 376-5683
+enabled: false

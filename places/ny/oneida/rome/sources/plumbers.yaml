@@ -1,0 +1,11 @@
+id: ny-oneida-rome-plumbers
+name: Plumbers
+trades:
+  - plumbing
+url: https://romeny.gov/code-enforcement/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: 2026 master and limited residential lists
+enabled: false

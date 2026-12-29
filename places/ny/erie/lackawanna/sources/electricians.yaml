@@ -1,0 +1,11 @@
+id: ny-erie-lackawanna-electricians
+name: Electricians
+trades:
+  - electrical
+url: http://lackawannany.gov/wp-content/uploads/2026/05/City-of-Lackawanna-NY-Master-Electrician-Information-2.pdf
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: Uploaded May 2026
+enabled: false

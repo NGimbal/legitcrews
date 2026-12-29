@@ -1,0 +1,11 @@
+id: ny-schenectady-schenectady-electricians
+name: Electricians
+trades:
+  - electrical
+url: https://www.cityofschenectady.gov/DocumentCenter/View/3641/2021-Licensed-Electricians-List
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: Old. Ask for a current copy
+enabled: false

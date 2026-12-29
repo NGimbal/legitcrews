@@ -1,0 +1,11 @@
+id: ny-orange-middletown-plumbers
+name: Plumbers
+trades:
+  - plumbing
+url: https://www.middletownny.gov/DocumentCenter/View/2926/Plumbers-List-2025
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: "2025"
+enabled: false

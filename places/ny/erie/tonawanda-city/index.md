@@ -1,0 +1,16 @@
+---
+place: Tonawanda
+kind: city
+county: Erie
+status: confirmed
+researched: 2026-12-29
+reviewed: false
+rules:
+  - trades:
+      - unknown
+    url: https://www3.erie.gov/consumerprotection/municipal-registration-contractors
+todo:
+  - Confirm which trades need a license
+---
+
+The City of Tonawanda licenses plumbers. Use the list below to check a name, and call the city office if you can't find it.

@@ -1,0 +1,11 @@
+id: ny-oneida-utica-electricians
+name: Electricians
+trades:
+  - electrical
+url: https://www.cityofutica.com/departments/codes/information/active-licensed-electricians/index
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: About 83 rows labeled 2025. The site links a separate plumber page
+enabled: false

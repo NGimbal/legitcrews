@@ -1,4 +1,4 @@
-import { globSync, readFileSync, writeFileSync } from 'node:fs'
+import { globSync, readFileSync } from 'node:fs'
 
 const publicDir = new URL('../public/', import.meta.url)
 
@@ -12,8 +12,4 @@ export function buildSitemap() {
     return [`  <url><loc>${loc}</loc>${date ? `<lastmod>${date}</lastmod>` : ''}</url>`]
   })
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`
-}
-
-if (import.meta.main ?? process.argv[1] === import.meta.filename) {
-  writeFileSync(new URL('sitemap.xml', publicDir), buildSitemap())
 }

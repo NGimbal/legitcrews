@@ -1,0 +1,11 @@
+id: ny-new-york-city-consumer-licenses
+name: Consumer licenses
+trades:
+  - home-improvement
+url: https://data.cityofnewyork.us/api/v3/views/w7w3-xahh/export.csv?accessType=DOWNLOAD
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Updated December 18, 2026. Confirm the license category name, then filter on it
+enabled: false

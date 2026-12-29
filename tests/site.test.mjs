@@ -1,7 +1,6 @@
 import assert from 'node:assert/strict'
 import { existsSync, globSync, readFileSync } from 'node:fs'
 import test from 'node:test'
-import { buildSitemap } from '../scripts/sitemap.mjs'
 
 const publicDir = new URL('../public/', import.meta.url)
 const read = file => readFileSync(new URL(file, publicDir), 'utf8')
@@ -9,8 +8,12 @@ const pages = globSync('**/*.html', { cwd: publicDir })
 const pageUrl = file => `/${file.replace(/(index)?\.html$/, '')}`
 const urls = new Set(pages.map(pageUrl))
 
-test('sitemap matches the pages', () => {
-  assert.equal(read('sitemap.xml'), buildSitemap(), 'Run npm run sitemap')
+test('sitemap leaves out hidden pages', () => {
+  const sitemap = read('sitemap.xml')
+  for (const file of pages) {
+    const isHidden = read(file).includes('content="noindex"')
+    assert.equal(sitemap.includes(`<loc>https://legitcrews.com${pageUrl(file)}</loc>`), !isHidden, file)
+  }
 })
 
 for (const file of pages) {

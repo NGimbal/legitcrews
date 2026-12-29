@@ -1,0 +1,13 @@
+id: ny-suffolk-license-lookup
+name: License lookup
+trades:
+  - home-improvement
+  - electrical
+  - plumbing
+url: https://apps2.suffolkcountyny.gov/ca/dcaportal/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Search by name, business, phone or license number. Returns complaints too. Phone (631) 853-4600
+enabled: false

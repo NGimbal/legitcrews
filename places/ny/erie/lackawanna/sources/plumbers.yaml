@@ -1,0 +1,11 @@
+id: ny-erie-lackawanna-plumbers
+name: Plumbers
+trades:
+  - plumbing
+url: http://lackawannany.gov/wp-content/uploads/2026/11/Master-Plumbers-List_-2026-Renewal-Tracking_Customer_102026.pdf
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: Uploaded November 2026
+enabled: false

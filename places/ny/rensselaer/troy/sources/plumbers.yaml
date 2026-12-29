@@ -1,0 +1,12 @@
+id: ny-rensselaer-troy-plumbers
+name: Plumbers
+trades:
+  - plumbing
+url: https://troyny.gov/DocumentCenter/View/1152
+parent_url: https://troyny.gov/173/Plumbers-Licenses
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: 2025. Phone 518-279-7134
+enabled: false

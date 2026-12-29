@@ -1,0 +1,11 @@
+id: ny-erie-orchard-park-electricians
+name: Electricians
+trades:
+  - electrical
+url: https://orchardparkny.gov/wp-content/uploads/2025/03/Electricians-3-12-25.pdf
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: March 12, 2025
+enabled: false

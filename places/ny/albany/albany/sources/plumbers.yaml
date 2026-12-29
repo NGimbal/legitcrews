@@ -1,0 +1,11 @@
+id: ny-albany-albany-plumbers
+name: Plumbers
+trades:
+  - plumbing
+url: https://albanyny.gov/DocumentCenter/View/2375
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: Check the date
+enabled: false

@@ -1,0 +1,12 @@
+id: ny-westchester-consumer-licenses
+name: Consumer licenses
+trades:
+  - home-improvement
+  - landscaping
+url: https://consumerlicenseweb.westchestercountyny.gov/ConsumerLicenseWeb/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: A blank search on "All" lists every record
+enabled: false

@@ -1,13 +1,17 @@
 # Contractor licensing by place
 
-Each state, county, city, town and village has one Markdown file. The front matter drives scraping. The body becomes the public page.
+Each place has a folder. `index.md` holds the page. The `sources` folder holds one file per portal or list, because one place can use several.
 
 ```text
-places/ny/statewide.md            State records
-places/ny/new-york-city.md        All five boroughs
-places/ny/ulster.md               A county
-places/ny/ulster/kingston.md      A locality inside the county
+places/ny/index.md                              New York State page
+places/ny/sources/public-work-registry.yaml     A state data source
+places/ny/ulster/index.md                       Ulster County page
+places/ny/ulster/sources/licensee-list.yaml     A county list
+places/ny/ulster/kingston/index.md              City of Kingston page
+places/ny/ulster/kingston/photo.jpg             Optional photo
 ```
+
+`npm run build` turns each folder into a page at the same address, such as `/ny/ulster/kingston/`. The build adds the map, lookups, nearby counties and statewide resources.
 
 ## Front matter
 
@@ -16,11 +20,14 @@ places/ny/ulster/kingston.md      A locality inside the county
 | `status` | `confirmed` or `unconfirmed`. Unconfirmed means we haven't proved who licenses contractors there |
 | `reviewed` | A person checked the facts. Publish a page to Google only when this is `true` |
 | `licensed_by` | Another place file that handles licensing here |
-| `sources` | Lists and portals to scrape. Each source becomes one row in the sources table |
 | `rules` | The law or office page that requires the license |
+| `resources` | Extra local links. Each needs a name, link and description |
+| `photo` | Credit for `photo.jpg`: `alt`, `author`, `license`, `license_url` and `source_url` |
 | `todo` | Open questions |
 
-Each source also has these fields:
+## Source files
+
+Each source becomes one row in the sources table.
 
 | Field | Meaning |
 | --- | --- |

@@ -1,0 +1,11 @@
+id: ny-erie-west-seneca-plumbers
+name: Plumbers
+trades:
+  - plumbing
+url: https://www.westseneca.gov/DocumentCenter/View/211/Licensed-Plumbers-PDF
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: Check the date
+enabled: false

@@ -1,0 +1,11 @@
+id: ny-oswego-oswego-electricians
+name: Electricians
+trades:
+  - electrical
+url: https://www.oswegony.gov/government/electrical-information-2016
+format: web-page
+schedule: monthly
+access: unchecked
+checked: seen
+notes: Old. The city also announced plumbing exams
+enabled: false

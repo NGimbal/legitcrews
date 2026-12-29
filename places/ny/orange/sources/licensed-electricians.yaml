@@ -1,0 +1,11 @@
+id: ny-orange-licensed-electricians
+name: Licensed electricians
+trades:
+  - electrical
+url: https://www.orangecountygov.com/DocumentCenter/View/321/List-of-Licensed-Electricians-as-of-September-15-2025-PDF
+format: pdf
+schedule: manual
+access: blocked
+checked: seen
+notes: Search shows a July 24, 2026 edition. The county site blocks automated access, so ask the board for the file.
+enabled: false

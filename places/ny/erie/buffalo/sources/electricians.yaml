@@ -1,0 +1,11 @@
+id: ny-erie-buffalo-electricians
+name: Electricians
+trades:
+  - electrical
+url: https://data.buffalony.gov/resource/h6v3-63kd.json
+format: api
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Updated December 29, 2026
+enabled: false

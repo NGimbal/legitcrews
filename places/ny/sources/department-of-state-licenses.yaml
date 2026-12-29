@@ -1,0 +1,11 @@
+id: ny-statewide-department-of-state-licenses
+name: Department of State licenses
+trades:
+  - state-occupations
+url: https://appext20.dos.ny.gov/lcns_public/
+format: portal
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Check which construction-related types it covers
+enabled: false

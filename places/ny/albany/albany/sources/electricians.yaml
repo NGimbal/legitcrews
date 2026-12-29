@@ -1,0 +1,11 @@
+id: ny-albany-albany-electricians
+name: Electricians
+trades:
+  - electrical
+url: https://albanyny.gov/DocumentCenter/View/2371
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: Check the date
+enabled: false

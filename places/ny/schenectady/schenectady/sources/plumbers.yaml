@@ -1,0 +1,11 @@
+id: ny-schenectady-schenectady-plumbers
+name: Plumbers
+trades:
+  - plumbing
+url: https://www.cityofschenectady.gov/DocumentCenter/View/5172/ACTIVE-MASTER-PLUMBERS-LIST-
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: Check the date
+enabled: false

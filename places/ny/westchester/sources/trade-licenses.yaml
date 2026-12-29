@@ -1,0 +1,12 @@
+id: ny-westchester-trade-licenses
+name: Trade licenses
+trades:
+  - electrical
+  - plumbing
+url: https://tradelicenses.westchestercountyny.gov/TradeLicenses/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Search by name, company, town, type or number. Shows license and insurance expiry
+enabled: false

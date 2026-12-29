@@ -1,0 +1,12 @@
+id: ny-new-york-city-construction-trade-licenses
+name: Construction trade licenses
+trades:
+  - construction-trades
+url: https://data.cityofnewyork.us/api/v3/views/t8hj-ruu2/export.csv?accessType=DOWNLOAD
+parent_url: https://data.cityofnewyork.us/d/t8hj-ruu2
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Updated December 22, 2026. Five license types hold historical data only
+enabled: false
