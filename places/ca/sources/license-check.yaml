@@ -1,0 +1,16 @@
+id: ca-license-check
+name: License check
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - landscaping
+url: https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+notes: Single license lookup by number, business or person
+enabled: false

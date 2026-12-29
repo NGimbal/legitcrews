@@ -1,0 +1,11 @@
+id: tx-plumbing-examiners
+name: Plumber licenses
+trades:
+  - plumbing
+url: https://tsbpe.texas.gov/license-lookup/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+notes: Check whether the board offers a bulk file
+enabled: false

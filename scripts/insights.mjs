@@ -26,11 +26,12 @@ function permitChart(name, permits) {
   return `<svg class="bars" viewBox="0 0 ${width} ${height}" role="img" aria-label="New homes approved each year in ${name} County, ${permits[0][0]} to ${permits.at(-1)[0]}">${bars}<line x1="0" x2="${width}" y1="${base}" y2="${base}"/></svg>`
 }
 
-export function marketInsights(name, { homesYear, counties }) {
-  const { medianYearBuilt, homes, homesBefore1940, permits } = counties[name]
+export function marketInsights(name, homesYear, { medianYearBuilt, homes, homesBefore1940, permits }) {
   const oldShare = Math.round(homesBefore1940 / homes * 100)
   const ageKnown = medianYearBuilt > 0 && homes > 0
   const age = ageKnown ? `<div class="insight"><h3>The typical home dates from ${medianYearBuilt}</h3><p>About ${oldShare}% of homes in ${name} County went up before 1940. ${oldShare >= 25 ? 'Ask contractors about their experience with old wiring, plumbing and plaster.' : 'Tell contractors the age of your home when you ask for a quote.'}</p></div>` : ''
-  const rows = permits.map(([year, units]) => `<tr><td>${year}</td><td>${format(units)}</td></tr>`).join('')
-  return `${age}<div class="insight"><h3>New homes approved each year</h3><p>${trendSentence(name, permits)}</p>${permitChart(name, permits)}<details><summary>Show the numbers</summary><table><thead><tr><th>Year</th><th>Homes approved</th></tr></thead><tbody>${rows}</tbody></table></details></div><p class="date">Source: U.S. Census Bureau, <a href="https://www.census.gov/programs-surveys/acs">American Community Survey</a> (${homesYear - 4} to ${homesYear}) and <a href="https://www.census.gov/construction/bps/">Building Permits Survey</a>.</p>`
+  if (!permits && !ageKnown) return ''
+  const rows = (permits ?? []).map(([year, units]) => `<tr><td>${year}</td><td>${format(units)}</td></tr>`).join('')
+  const building = permits ? `<div class="insight"><h3>New homes approved each year</h3><p>${trendSentence(name, permits)}</p>${permitChart(name, permits)}<details><summary>Show the numbers</summary><table><thead><tr><th>Year</th><th>Homes approved</th></tr></thead><tbody>${rows}</tbody></table></details></div>` : ''
+  return `${age}${building}<p class="date">Source: U.S. Census Bureau, <a href="https://www.census.gov/programs-surveys/acs">American Community Survey</a> (${homesYear - 4} to ${homesYear}) and <a href="https://www.census.gov/construction/bps/">Building Permits Survey</a>.</p>`
 }

@@ -1,0 +1,15 @@
+id: fl-license-search
+name: License search
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://www.myfloridalicense.com/wl11.asp
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+notes: Search by name, license number, city or county
+enabled: false

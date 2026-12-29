@@ -1,0 +1,16 @@
+id: ca-license-data
+name: License data downloads
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - landscaping
+url: https://www.cslb.ca.gov/onlineservices/dataportal/
+format: csv
+schedule: weekly
+access: unchecked
+checked: unverified
+notes: Bulk list by license class and county. Try this source before the lookup
+enabled: false

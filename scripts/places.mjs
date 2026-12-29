@@ -12,6 +12,6 @@ export function loadPlaces() {
     if (!frontMatter) throw new Error(`${file} needs front matter`)
     const sources = globSync(`${path}/sources/*.yaml`, { cwd: placesDir }).sort().map(source => parse(read(source)))
     const photo = `${path}/photo.jpg`
-    return { path, resources: [], ...parse(frontMatter), sources, photoFile: existsSync(new URL(photo, placesDir)) ? new URL(photo, placesDir) : null, body: body.trim() }
+    return { path, state: path.split('/')[0], resources: [], ...parse(frontMatter), sources, photoFile: existsSync(new URL(photo, placesDir)) ? new URL(photo, placesDir) : null, body: body.trim() }
   })
 }

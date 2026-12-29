@@ -1,0 +1,12 @@
+id: tx-licensing-and-regulation
+name: Electrician and air conditioning licenses
+trades:
+  - electrical
+  - hvac
+url: https://www.tdlr.texas.gov/LicenseSearch/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+notes: Look for the bulk license files on the same site or on data.texas.gov before scraping the search
+enabled: false

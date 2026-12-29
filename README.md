@@ -1,6 +1,6 @@
 # LegitCrews website
 
-Plain HTML pages in `public/`, served by Cloudflare Workers static assets. A small build turns the folders in `places/` into location pages in `public/ny/`. There is no Worker code.
+Plain HTML pages in `public/`, served by Cloudflare Workers static assets. A small build turns the folders in `places/` into location pages, such as `public/ny/`. There is no Worker code.
 
 ## Run it
 

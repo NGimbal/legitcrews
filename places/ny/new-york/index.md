@@ -7,7 +7,7 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: confirmed
 researched: 2026-12-29
 reviewed: false
-licensed_by: new-york-city
+licensed_by: ny/new-york-city
 rules: []
 todo: []
 ---

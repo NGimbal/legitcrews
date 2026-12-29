@@ -1,0 +1,15 @@
+id: fl-public-records
+name: License data downloads
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://www2.myfloridalicense.com/instant-public-records/
+format: csv
+schedule: weekly
+access: unchecked
+checked: unverified
+notes: Bulk files by profession. Try this source before the search
+enabled: false

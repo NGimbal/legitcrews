@@ -21,9 +21,9 @@ places/ny/ulster/kingston/photo.jpg             Optional photo
 | `wikipedia` | Wikipedia article for the place |
 | `wikimedia_search` | Wikimedia Commons image search. Use it to find `photo.jpg` |
 | `status` | `confirmed` or `unconfirmed`. Unconfirmed means we haven't proved who licenses contractors there |
-| `researched` | Date of the research |
+| `researched` | Date of the research. Empty means the text is a first draft from general knowledge |
 | `reviewed` | A person checked the facts. Publish a page to Google only when this is `true` |
-| `licensed_by` | Another place file that handles licensing here |
+| `licensed_by` | The path of the place that handles licensing here, such as `ca` or `ny/new-york-city` |
 | `rules` | The law or office page that requires the license |
 | `resources` | Extra local links. Each needs a name, link and description |
 | `photo` | Credit for `photo.jpg`: `alt`, `author`, `license`, `license_url` and `source_url` |
@@ -35,21 +35,22 @@ Git is the source registry for now. A scraper or an LLM can read these files dir
 
 | Field | Meaning |
 | --- | --- |
+| `name`, `trades`, `notes` | Label, trades covered and anything the scraper should know |
 | `id` | Permanent ID. Never change it after the first scrape |
 | `url`, `parent_url` | The list, and the page that links to it. Follow the parent page when a file address changes |
 | `format` | `api`, `csv`, `dashboard`, `document`, `pdf`, `portal` or `web-page` |
 | `schedule` | `weekly`, `monthly` or `manual` |
 | `access` | `unchecked`, `allowed` or `blocked`. Set `allowed` after you read the site's terms and robots.txt |
-| `checked` | `opened` means we read the source or its catalog page. `seen` means we only found the link |
+| `checked` | `opened` means we read the source or its catalog page. `seen` means we only found the link. `unverified` means nobody has looked yet |
 | `enabled` | The scheduler may run it. Tests refuse `true` until access is allowed and the source is opened |
 
 Keep run history, failures and last-fetched times in the database, because they change on every run. Move the source definitions there only when Git gets in the way, such as when people outside engineering add sources.
 
 ## Market data
 
-`npm run market` downloads home ages and building permits from the U.S. Census Bureau into `places/ny/market.json`. County pages show a Local market section once that file exists. Run the command once a year. Set `CENSUS_API_KEY` if the Census Bureau asks for a key.
+`npm run market` downloads home ages and building permits from the U.S. Census Bureau into `places/market.json`. County pages show a Local market section once that file exists. Run the command once a year. Set `CENSUS_API_KEY` if the Census Bureau asks for a key.
 
-## Scrape in this order
+## Scrape New York in this order
 
 1. State, New York City and Buffalo open data
 2. Westchester, Putnam, Rockland, Ulster, Dutchess, Sullivan and Greene

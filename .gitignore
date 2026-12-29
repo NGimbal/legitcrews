@@ -1,5 +1,8 @@
 node_modules/
 .wrangler/
 .dev.vars
+public/ca/
+public/fl/
 public/ny/
+public/tx/
 public/sitemap.xml
