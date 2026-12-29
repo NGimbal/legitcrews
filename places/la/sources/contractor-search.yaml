@@ -1,0 +1,13 @@
+id: la-contractor-search
+name: Contractor search
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - hvac
+url: https://lslbc.louisiana.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

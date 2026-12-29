@@ -1,0 +1,11 @@
+id: al-plumbers-and-gas-fitters
+name: Plumbers and gas fitters
+trades:
+  - plumbing
+  - gas
+url: https://pgfb.alabama.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

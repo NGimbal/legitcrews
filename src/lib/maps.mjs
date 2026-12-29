@@ -1,19 +1,41 @@
 import cities from 'all-the-cities'
-import { geoContains, geoMercator, geoPath } from 'd3-geo'
+import { geoConicEqualArea, geoContains, geoMercator, geoPath } from 'd3-geo'
 import { feature, neighbors } from 'topojson-client'
 import atlas from 'us-atlas/counties-10m.json' with { type: 'json' }
 import { states } from './states.mjs'
 
+const boroughSuffix = {
+  Juneau: 'City and Borough', Sitka: 'City and Borough', Wrangell: 'City and Borough', Yakutat: 'City and Borough',
+  'Aleutians West': 'Census Area', Bethel: 'Census Area', Dillingham: 'Census Area', 'Hoonah-Angoon': 'Census Area', Kusilvak: 'Census Area', Nome: 'Census Area', 'Prince of Wales-Hyder': 'Census Area',
+  'Southeast Fairbanks': 'Census Area', 'Valdez-Cordova': 'Census Area', 'Yukon-Koyukuk': 'Census Area',
+}
+
+function nameCounty({ id, properties: { name } }, names) {
+  const isCity = Number(id.slice(2)) >= 510 && ['24', '29', '32', '51'].includes(id.slice(0, 2))
+  if (isCity) {
+    const cityName = names.filter(other => other === name).length > 1 ? `${name} City` : name
+    return { name: cityName, label: cityName }
+  }
+  if (id.startsWith('22')) return { name, label: `${name} Parish` }
+  if (['Anchorage', 'Skagway'].includes(name)) return { name, label: `Municipality of ${name}` }
+  if (id.startsWith('02')) return { name, label: `${name} ${boroughSuffix[name] ?? 'Borough'}` }
+  return { name, label: `${name} County` }
+}
+
 const atlases = Object.fromEntries(Object.entries(states).map(([code, { fips }]) => {
   const geometries = atlas.objects.counties.geometries.filter(county => county.id.startsWith(fips))
+  const names = geometries.map(county => county.properties.name)
+  for (const county of geometries) county.properties = nameCounty(county, names)
   return [code, { counties: feature(atlas, { type: 'GeometryCollection', geometries }).features, adjacent: neighbors(geometries) }]
 }))
 const size = 640
 const boroughs = ['Bronx', 'Kings', 'New York', 'Queens', 'Richmond']
 
-export const slug = name => name.toLowerCase().replace(/[^a-z0-9]+/g, '-')
+const projectionFor = state => state === 'ak' ? geoConicEqualArea().rotate([154, 0]).center([0, 63]).parallels([55, 65]) : geoMercator()
 
-export const countyNames = state => atlases[state].counties.map(county => county.properties.name).sort()
+export const slug = name => name.normalize('NFD').replace(/[\u0300-\u036f']/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-')
+
+export const countiesIn = state => atlases[state].counties.map(county => county.properties)
 export const countyFips = ({ state, county }) => atlases[state].counties.find(shape => shape.properties.name === county).id
 
 export function nearbyCounties({ state, county }) {
@@ -31,23 +53,23 @@ function countyShapes(state, path, isSelected, currentPath) {
   return atlases[state].counties.map(county => {
     const outline = path(county)
     if (!outline) return ''
-    const { name } = county.properties
+    const { name, label } = county.properties
     const href = `/${state}/${slug(name)}/`
-    const shape = `<path class="${isSelected(name) ? 'county selected' : 'county'}" d="${outline}"><title>${name} County</title></path>`
-    return href === currentPath ? shape : `<a href="${href}" aria-label="${name} County">${shape}</a>`
+    const shape = `<path class="${isSelected(name) ? 'county selected' : 'county'}" d="${outline}"><title>${label}</title></path>`
+    return href === currentPath ? shape : `<a href="${href}" aria-label="${label}">${shape}</a>`
   }).join('')
 }
 
 export function stateMap({ state }) {
-  const path = geoPath(geoMercator().fitSize([size, size * 0.78], { type: 'FeatureCollection', features: atlases[state].counties }), null).digits(1)
-  return `<svg class="map" viewBox="0 0 ${size} ${size * 0.78}" role="group" aria-label="Map of ${states[state].name} counties">${countyShapes(state, path, () => true)}</svg>`
+  const path = geoPath(projectionFor(state).fitSize([size, size * 0.78], { type: 'FeatureCollection', features: atlases[state].counties })).digits(1)
+  return `<svg class="map" viewBox="0 0 ${size} ${size * 0.78}" role="group" aria-label="Map of ${states[state].name}">${countyShapes(state, path, () => true)}</svg>`
 }
 
 export function placeMap(place, localities) {
   const isSelected = name => place.path === 'ny/new-york-city' ? boroughs.includes(name) : name === place.county
   const selected = { type: 'FeatureCollection', features: atlases[place.state].counties.filter(county => isSelected(county.properties.name)) }
   const height = size * 0.78
-  const projection = geoMercator().fitExtent([[70, 50], [size - 70, height - 50]], selected)
+  const projection = projectionFor(place.state).fitExtent([[70, 50], [size - 70, height - 50]], selected)
   projection.clipExtent([[0, 0], [size, height]])
   const points = localities.flatMap(locality => {
     const coordinates = locate(locality)

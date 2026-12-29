@@ -1,0 +1,14 @@
+id: mi-state-license-search
+name: State license search
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+url: https://aca-prod.accela.com/LARA/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

@@ -1,0 +1,10 @@
+id: al-heating-and-cooling-contractors
+name: Heating and cooling contractors
+trades:
+  - hvac
+url: https://hacr.alabama.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

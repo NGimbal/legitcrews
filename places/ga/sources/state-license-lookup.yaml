@@ -1,0 +1,14 @@
+id: ga-state-license-lookup
+name: State license lookup
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - low-voltage
+url: https://verify.sos.ga.gov/verification/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

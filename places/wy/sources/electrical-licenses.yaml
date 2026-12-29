@@ -1,0 +1,10 @@
+id: wy-electrical-licenses
+name: Electrical licenses
+trades:
+  - electrical
+url: https://wsfm.wyo.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

@@ -12,6 +12,7 @@ const places = defineCollection({
   loader: glob({ base: './places', pattern: '**/index.md', generateId: ({ entry }) => entry.replace('/index.md', '') }),
   schema: ({ image }) => z.strictObject({
     place: z.string(),
+    // Parishes, boroughs, census areas and independent cities use county too.
     kind: z.enum(['state', 'county', 'city', 'town', 'village']),
     county: z.string().nullable(),
     wikipedia: z.url({ hostname: /^en\.wikipedia\.org$/ }),

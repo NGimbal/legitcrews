@@ -1,0 +1,12 @@
+id: ri-trade-licenses
+name: Trade licenses
+trades:
+  - electrical
+  - plumbing
+  - hvac
+url: https://dlt.ri.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

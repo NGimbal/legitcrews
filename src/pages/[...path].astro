@@ -30,7 +30,8 @@ const counties = countyLinks(place)
 const resources = [...new Set([place, licensing, getPlace(place.state)].flatMap(source => source.resources))]
 const map = isState ? stateMap(place) : placeMap(place, localitiesInCounty(place))
 const [market] = Object.values(import.meta.glob<any>('../../places/market.json', { eager: true, import: 'default' }))
-const insights = market && place.kind === 'county' ? marketInsights(place.county, market.homesYear, market.counties[marketKey(place)]) : ''
+const countyMarket = place.kind === 'county' && market?.counties[marketKey(place)]
+const insights = countyMarket ? marketInsights(place.place, market.homesYear, countyMarket) : ''
 const where = isState ? place.place : `${place.place}, ${stateName(place)}`
 ---
 
@@ -50,6 +51,6 @@ const where = isState ? place.place : `${place.place}, ${stateName(place)}`
 {localities.length > 0 && <Section title="Cities, towns and villages"><ul class="posts">{localities.map(locality => <li><h3><a href={`/${locality.path}/`}>{locality.place}</a></h3><p>{capitalize(locality.kind)}</p></li>)}</ul></Section>}
 {insights && <Section title="Local market"><Fragment set:html={insights} /></Section>}
 {resources.length > 0 && <Section title="Check before you hire"><ul class="posts">{resources.map(resource => <li><h3><a href={resource.url}>{resource.name}</a></h3><p>{resource.description}</p></li>)}</ul></Section>}
-{counties.length > 0 && <Section title={isState ? `All ${states[place.state].counties} counties` : 'Nearby counties'}><ul class="county-links">{counties.map(county => <li><a href={`/${county.path}/`}>{county.place}</a></li>)}</ul></Section>}
+{counties.length > 0 && <Section title={isState ? `All ${counties.length} ${states[place.state].divisions}` : 'Nearby'}><ul class="county-links">{counties.map(county => <li><a href={`/${county.path}/`}>{county.place}</a></li>)}</ul></Section>}
 <p class="wrap researched">{place.researched && `Researched ${longDate(place.researched)}. `}<a href={`mailto:hello@legitcrews.com?subject=${encodeURIComponent(`Correction: ${place.place}`)}`}>Tell us about a mistake</a>.</p>
 </Site>

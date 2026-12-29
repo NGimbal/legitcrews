@@ -1,0 +1,10 @@
+id: wv-electrical-licenses
+name: Electrical licenses
+trades:
+  - electrical
+url: https://firemarshal.wv.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

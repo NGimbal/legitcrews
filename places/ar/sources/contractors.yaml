@@ -1,0 +1,12 @@
+id: ar-contractors
+name: Contractors
+trades:
+  - general
+  - home-improvement
+  - roofing
+url: https://aclb.arkansas.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

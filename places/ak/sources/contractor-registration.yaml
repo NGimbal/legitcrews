@@ -1,0 +1,11 @@
+id: ak-contractor-registration
+name: Contractor registration
+trades:
+  - general
+  - home-improvement
+url: https://www.commerce.alaska.gov/cbp/main/search/professional
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

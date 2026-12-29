@@ -1,0 +1,12 @@
+id: me-state-license-search
+name: State license search
+trades:
+  - electrical
+  - plumbing
+  - hvac
+url: https://www.pfr.maine.gov/ALMSOnline/ALMSQuery/SearchIndividual.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

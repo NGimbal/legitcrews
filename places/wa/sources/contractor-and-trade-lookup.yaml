@@ -1,0 +1,12 @@
+id: wa-contractor-and-trade-lookup
+name: Contractor and trade lookup
+trades:
+  - general
+  - electrical
+  - plumbing
+url: https://secure.lni.wa.gov/verify/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

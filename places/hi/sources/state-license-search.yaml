@@ -1,0 +1,13 @@
+id: hi-state-license-search
+name: State license search
+trades:
+  - general
+  - electrical
+  - plumbing
+  - roofing
+url: https://mypvl.dcca.hawaii.gov/public-license-search/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

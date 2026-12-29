@@ -1,0 +1,11 @@
+id: ak-trade-certificates
+name: Trade certificates
+trades:
+  - electrical
+  - plumbing
+url: https://labor.alaska.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

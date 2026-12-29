@@ -1,0 +1,10 @@
+id: wa-contractor-license-data
+name: Contractor license data
+trades:
+  - general
+url: https://data.wa.gov/d/m8qx-ubtq
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+enabled: false

@@ -1,0 +1,10 @@
+id: mt-contractor-registration
+name: Contractor registration
+trades:
+  - general
+url: https://erd.dli.mt.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

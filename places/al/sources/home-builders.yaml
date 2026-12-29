@@ -1,0 +1,11 @@
+id: al-home-builders
+name: Home builders
+trades:
+  - general
+  - home-improvement
+url: https://hblb.alabama.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

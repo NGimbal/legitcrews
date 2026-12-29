@@ -1,0 +1,10 @@
+id: ne-electrical-licenses
+name: Electrical licenses
+trades:
+  - electrical
+url: https://electrical.nebraska.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

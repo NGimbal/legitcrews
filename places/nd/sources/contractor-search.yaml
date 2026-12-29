@@ -1,0 +1,10 @@
+id: nd-contractor-search
+name: Contractor search
+trades:
+  - general
+url: https://firststop.sos.nd.gov/search/contractor
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

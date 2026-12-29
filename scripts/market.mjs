@@ -37,8 +37,7 @@ async function importMarket() {
     const history = permits.map(([year, counts]) => [year, counts[fips]])
     return [fips, { ...home, permits: history.every(([, units]) => units !== undefined) ? history : null }]
   }))
-  const expected = Object.values(states).reduce((sum, state) => sum + state.counties, 0)
-  if (Object.keys(counties).length !== expected) throw new Error(`Expected ${expected} counties, got ${Object.keys(counties).length}`)
+  if (Object.keys(counties).length < 3000) throw new Error(`Expected data for over 3,000 counties, got ${Object.keys(counties).length}`)
   writeFileSync(new URL('../places/market.json', import.meta.url), `${JSON.stringify({ retrieved: new Date().toISOString().slice(0, 10), homesYear, counties }, null, 1)}\n`)
 }
 

@@ -1,0 +1,10 @@
+id: nd-plumbing-licenses
+name: Plumbing licenses
+trades:
+  - plumbing
+url: https://www.ndplumbingboard.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

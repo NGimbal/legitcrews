@@ -1,0 +1,11 @@
+id: vt-residential-contractor-registration
+name: Residential contractor registration
+trades:
+  - home-improvement
+  - roofing
+url: https://sos.vermont.gov/opr/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

@@ -1,0 +1,13 @@
+id: ct-state-license-lookup
+name: State license lookup
+trades:
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+url: https://www.elicense.ct.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

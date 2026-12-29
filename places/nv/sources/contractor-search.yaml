@@ -1,0 +1,14 @@
+id: nv-contractor-search
+name: Contractor search
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://www.nvcontractorsboard.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

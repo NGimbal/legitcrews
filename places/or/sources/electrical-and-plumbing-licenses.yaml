@@ -1,0 +1,11 @@
+id: or-electrical-and-plumbing-licenses
+name: Electrical and plumbing licenses
+trades:
+  - electrical
+  - plumbing
+url: https://www.oregon.gov/bcd/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

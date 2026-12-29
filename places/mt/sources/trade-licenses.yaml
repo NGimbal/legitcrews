@@ -1,0 +1,11 @@
+id: mt-trade-licenses
+name: Trade licenses
+trades:
+  - electrical
+  - plumbing
+url: https://boards.bsd.dli.mt.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

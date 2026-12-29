@@ -1,0 +1,10 @@
+id: pa-home-improvement-registration
+name: Home improvement registration
+trades:
+  - home-improvement
+url: https://hicsearch.attorneygeneral.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

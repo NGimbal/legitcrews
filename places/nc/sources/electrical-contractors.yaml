@@ -1,0 +1,10 @@
+id: nc-electrical-contractors
+name: Electrical contractors
+trades:
+  - electrical
+url: https://www.ncbeec.org/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

@@ -1,0 +1,10 @@
+id: nd-electrical-licenses
+name: Electrical licenses
+trades:
+  - electrical
+url: https://www.ndseb.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

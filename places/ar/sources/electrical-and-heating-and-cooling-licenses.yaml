@@ -1,0 +1,11 @@
+id: ar-electrical-and-heating-and-cooling-licenses
+name: Electrical and heating and cooling licenses
+trades:
+  - electrical
+  - hvac
+url: https://labor.arkansas.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

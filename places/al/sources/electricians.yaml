@@ -1,0 +1,10 @@
+id: al-electricians
+name: Electricians
+trades:
+  - electrical
+url: https://aecb.alabama.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

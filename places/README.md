@@ -13,11 +13,15 @@ places/ny/ulster/kingston/photo.jpg             Optional photo
 
 Astro turns each folder into a page at the same address, such as `/ny/ulster/kingston/`. The build adds the map, lookups, nearby counties and statewide resources. It checks every file against `src/content.config.ts` and names the field that needs a fix.
 
+## What we know so far
+
+New York has real research behind it. The other 49 states are first drafts from general knowledge, with an empty `researched` date. Check the state sources first, because each one covers a whole state. Keep near-identical county pages out of Google until local numbers make them different.
+
 ## Front matter
 
 | Field | Meaning |
 | --- | --- |
-| `place`, `kind`, `county` | Name, type and county. Types are `state`, `county`, `city`, `town` and `village` |
+| `place`, `kind`, `county` | Name, type and county. Types are `state`, `county`, `city`, `town` and `village`. Parishes, boroughs, census areas and independent cities use `county` too |
 | `wikipedia` | Wikipedia article for the place |
 | `wikimedia_search` | Wikimedia Commons image search. Use it to find `photo.jpg` |
 | `status` | `confirmed` or `unconfirmed`. Unconfirmed means we haven't proved who licenses contractors there |

@@ -1,0 +1,14 @@
+id: ut-state-license-search
+name: State license search
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://secure.utah.gov/llv/search/index.html
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

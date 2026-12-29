@@ -1,0 +1,17 @@
+---
+place: New Hanover County
+kind: county
+county: New Hanover
+wikipedia: https://en.wikipedia.org/wiki/New_Hanover_County,_North_Carolina
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=New%20Hanover%20County%2C%20North%20Carolina
+status: unconfirmed
+researched: null
+reviewed: false
+licensed_by: nc
+rules: []
+todo: []
+---
+
+The state licenses general contractors, electricians, plumbers and heating contractors in New Hanover County. The state rules are the same everywhere in North Carolina.
+
+The city or county building department handles permits.

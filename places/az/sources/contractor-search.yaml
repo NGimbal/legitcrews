@@ -1,0 +1,14 @@
+id: az-contractor-search
+name: Contractor search
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://roc.az.gov/contractor-search
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

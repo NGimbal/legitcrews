@@ -1,0 +1,13 @@
+id: md-state-license-search
+name: State license search
+trades:
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+url: https://www.labor.maryland.gov/pq/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

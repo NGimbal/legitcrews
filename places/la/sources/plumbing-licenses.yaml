@@ -1,0 +1,10 @@
+id: la-plumbing-licenses
+name: Plumbing licenses
+trades:
+  - plumbing
+url: https://www.spbla.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

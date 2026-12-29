@@ -1,5 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content'
-import { countyFips, nearbyCounties, slug } from './maps.mjs'
+import { countiesIn, countyFips, nearbyCounties, slug } from './maps.mjs'
 import { states } from './states.mjs'
 
 type StateCode = keyof typeof states
@@ -52,6 +52,7 @@ for (const place of places) {
   if (place.reviewed && sourcesFor(place).some(source => source.checked === 'unverified')) throw new Error(`Verify every source for ${place.path} before you mark it reviewed`)
 }
 for (const [code, state] of Object.entries(states)) {
-  const count = places.filter(place => place.state === code && place.kind === 'county').length
-  if (count !== state.counties) throw new Error(`${state.name} has ${count} county pages and needs ${state.counties}`)
+  for (const county of countiesIn(code) as { name: string, label: string }[]) {
+    if (getPlace(`${code}/${slug(county.name)}`).county !== county.name) throw new Error(`${county.label}, ${state.name} needs its own page`)
+  }
 }

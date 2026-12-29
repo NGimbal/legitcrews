@@ -1,0 +1,17 @@
+---
+place: Sioux County
+kind: county
+county: Sioux
+wikipedia: https://en.wikipedia.org/wiki/Sioux_County,_North_Dakota
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Sioux%20County%2C%20North%20Dakota
+status: unconfirmed
+researched: null
+reviewed: false
+licensed_by: nd
+rules: []
+todo: []
+---
+
+The state licenses contractors, electricians and plumbers in Sioux County. The state rules are the same everywhere in North Dakota.
+
+The city or county building department handles permits.

@@ -1,0 +1,10 @@
+id: il-roofing-licenses
+name: Roofing licenses
+trades:
+  - roofing
+url: https://online-dfpr.micropact.com/lookup/licenselookup.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

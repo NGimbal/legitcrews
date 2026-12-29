@@ -1,0 +1,10 @@
+id: mo-state-license-search
+name: State license search
+trades:
+  - electrical
+url: https://pr.mo.gov/licensee-search.asp
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

@@ -1,0 +1,12 @@
+id: ri-contractor-registration
+name: Contractor registration
+trades:
+  - general
+  - home-improvement
+  - roofing
+url: https://crb.ri.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

@@ -1,0 +1,10 @@
+id: nc-general-contractors
+name: General contractors
+trades:
+  - general
+url: https://nclbgc.org/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

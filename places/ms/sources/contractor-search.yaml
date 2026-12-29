@@ -1,0 +1,15 @@
+id: ms-contractor-search
+name: Contractor search
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://www.msboc.us/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

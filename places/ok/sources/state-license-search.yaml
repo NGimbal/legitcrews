@@ -1,0 +1,13 @@
+id: ok-state-license-search
+name: State license search
+trades:
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://cib.ok.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

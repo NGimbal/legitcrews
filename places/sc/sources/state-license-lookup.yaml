@@ -1,0 +1,15 @@
+id: sc-state-license-lookup
+name: State license lookup
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://verify.llronline.com/LicLookup/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

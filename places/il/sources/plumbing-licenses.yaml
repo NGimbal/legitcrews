@@ -1,0 +1,10 @@
+id: il-plumbing-licenses
+name: Plumbing licenses
+trades:
+  - plumbing
+url: https://dph.illinois.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

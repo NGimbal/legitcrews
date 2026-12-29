@@ -1,0 +1,13 @@
+id: or-contractor-search
+name: Contractor search
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - hvac
+url: https://search.ccb.state.or.us/search/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

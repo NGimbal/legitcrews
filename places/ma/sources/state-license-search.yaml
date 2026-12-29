@@ -1,0 +1,13 @@
+id: ma-state-license-search
+name: State license search
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://madpl.mylicense.com/Verification/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

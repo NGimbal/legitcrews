@@ -1,0 +1,10 @@
+id: ks-roofing-registration
+name: Roofing registration
+trades:
+  - roofing
+url: https://ag.ks.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

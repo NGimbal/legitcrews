@@ -1,0 +1,12 @@
+id: de-trade-licenses
+name: Trade licenses
+trades:
+  - electrical
+  - plumbing
+  - hvac
+url: https://delpros.delaware.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

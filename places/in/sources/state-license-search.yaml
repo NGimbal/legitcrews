@@ -1,0 +1,10 @@
+id: in-state-license-search
+name: State license search
+trades:
+  - plumbing
+url: https://mylicense.in.gov/everification/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

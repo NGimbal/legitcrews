@@ -1,0 +1,13 @@
+id: ia-state-licensing-department
+name: State licensing department
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://dial.iowa.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

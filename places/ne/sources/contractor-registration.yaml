@@ -1,0 +1,10 @@
+id: ne-contractor-registration
+name: Contractor registration
+trades:
+  - general
+url: https://dol.nebraska.gov/conreg
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

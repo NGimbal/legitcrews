@@ -1,0 +1,12 @@
+id: nc-plumbing-heating-and-fire-sprinkler-contractors
+name: Plumbing, heating and fire sprinkler contractors
+trades:
+  - plumbing
+  - hvac
+  - fire-protection
+url: https://nclicensing.org/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

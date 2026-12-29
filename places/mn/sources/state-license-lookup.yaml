@@ -1,0 +1,14 @@
+id: mn-state-license-lookup
+name: State license lookup
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+url: https://www.dli.mn.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

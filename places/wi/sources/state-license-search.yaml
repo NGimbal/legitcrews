@@ -1,0 +1,13 @@
+id: wi-state-license-search
+name: State license search
+trades:
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+url: https://licensesearch.wi.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

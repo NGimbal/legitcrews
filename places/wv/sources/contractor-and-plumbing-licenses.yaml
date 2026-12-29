@@ -1,0 +1,12 @@
+id: wv-contractor-and-plumbing-licenses
+name: Contractor and plumbing licenses
+trades:
+  - general
+  - plumbing
+  - hvac
+url: https://labor.wv.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

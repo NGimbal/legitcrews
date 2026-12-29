@@ -1,0 +1,12 @@
+id: ky-state-trade-licenses
+name: State trade licenses
+trades:
+  - electrical
+  - plumbing
+  - hvac
+url: https://dhbc.ky.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

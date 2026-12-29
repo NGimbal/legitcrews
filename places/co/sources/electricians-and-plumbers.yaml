@@ -1,0 +1,11 @@
+id: co-electricians-and-plumbers
+name: Electricians and plumbers
+trades:
+  - electrical
+  - plumbing
+url: https://apps2.colorado.gov/dora/licensing/lookup/licenselookup.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

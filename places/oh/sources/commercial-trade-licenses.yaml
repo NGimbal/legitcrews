@@ -1,0 +1,12 @@
+id: oh-commercial-trade-licenses
+name: Commercial trade licenses
+trades:
+  - electrical
+  - plumbing
+  - hvac
+url: https://com.ohio.gov/
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false

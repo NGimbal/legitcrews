@@ -1,0 +1,14 @@
+id: va-state-license-lookup
+name: State license lookup
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+url: https://www.dpor.virginia.gov/LicenseLookup
+format: portal
+schedule: weekly
+access: unchecked
+checked: unverified
+enabled: false
