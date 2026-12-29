@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Clark County
+    topic: permits
+    url: "https://www.clarkcountywi.gov/planning-zoning-land-information"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Clark County. The state rules are the same everywhere in Wisconsin.

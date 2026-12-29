@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+offices:
+  - name: Uinta County
+    topic: permits
+    url: "https://www.uintacountywy.gov/972/Land-Use-Building-Permits"
 ---
 
 The state licenses electricians in Uinta County. The state rules are the same everywhere in Wyoming.

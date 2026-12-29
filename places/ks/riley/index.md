@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Riley County
+    topic: permits
+    url: "https://www.rileycountyks.gov/2067/Building-Division"
 ---
 
 The state registers roofers in Riley County. The state rules are the same everywhere in Kansas.

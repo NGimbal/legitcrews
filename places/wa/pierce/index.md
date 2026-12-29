@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Bonney Lake
+    topic: permits
+    url: "https://www.bonneylake.gov/279/Building-Permits"
+  - name: Eatonville
+    topic: permits
+    url: "https://eatonville-wa.gov/building-dept/"
+  - name: Puyallup
+    topic: permits
+    url: "https://www.puyallupwa.gov/242/Building-Permit-Applications"
+  - name: Tacoma
+    topic: permits
+    url: "https://tacoma.gov/i-want-to/apply-for-a-permit/"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Pierce County. The state rules are the same everywhere in Washington.

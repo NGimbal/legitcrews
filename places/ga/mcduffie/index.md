@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: McDuffie County
+    topic: permits
+    url: "https://www.thomson-mcduffie.gov/280/Building-Permits"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in McDuffie County. The state rules are the same everywhere in Georgia.

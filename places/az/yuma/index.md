@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+offices:
+  - name: San Luis
+    topic: permits
+    url: "https://www.sanluisaz.gov/departments/development_services/building_safety/building_permits.php"
+  - name: Yuma
+    topic: permits
+    url: "https://www.yumaaz.gov/residents/building-permits"
 ---
 
 The state licenses contractors in nearly every trade in Yuma County. The state rules are the same everywhere in Arizona.

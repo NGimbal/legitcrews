@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Custer County
+    topic: permits
+    url: "https://custercounty-co.gov/departments/planning-zoning/building-permits-applications/"
 ---
 
 The state licenses electricians and plumbers in Custer County. The state rules are the same everywhere in Colorado.

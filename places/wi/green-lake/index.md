@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Green Lake County
+    topic: permits
+    url: "https://www.greenlakecountywi.gov/departments/land-use-planning-zoning/"
+  - name: Markesan
+    topic: permits
+    url: "https://www.markesanwi.gov/building-inspector"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Green Lake County. The state rules are the same everywhere in Wisconsin.

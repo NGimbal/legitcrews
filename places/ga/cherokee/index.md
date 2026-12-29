@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Cherokee County
+    topic: permits
+    url: "https://www.cherokeecountyga.gov/Building-Inspections/"
+  - name: Woodstock
+    topic: permits
+    url: "https://www.woodstockga.gov/your_government/departments/community_development/building.php"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Cherokee County. The state rules are the same everywhere in Georgia.

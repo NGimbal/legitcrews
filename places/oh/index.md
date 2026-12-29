@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [electrical, plumbing, hvac]
+    url: "https://codes.ohio.gov/ohio-revised-code/section-4740.01"
+    note: The state licenses these contractors through one board.
 todo:
   - Open every state link and look for bulk downloads
   - Find the direct lookup address

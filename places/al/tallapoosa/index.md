@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+offices:
+  - name: Alexander City
+    topic: permits
+    url: "https://www.alexandercityal.gov/building"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Tallapoosa County. The state rules are the same everywhere in Alabama.

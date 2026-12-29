@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+offices:
+  - name: Seward County
+    topic: permits
+    url: "https://sewardcountyne.gov/zoning"
+  - name: Seward
+    topic: permits
+    url: "https://cityofsewardne.gov/building-inspection/"
 ---
 
 The state registers contractors and licenses electricians in Seward County. The state rules are the same everywhere in Nebraska.

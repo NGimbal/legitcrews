@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+offices:
+  - name: Orange City
+    topic: permits
+    url: "https://www.orangecityfl.gov/departments/development-services/frequently-asked-questions/building-division/"
 ---
 
 The state licenses most construction trades in Volusia County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

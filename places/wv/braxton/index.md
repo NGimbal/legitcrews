@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+offices:
+  - name: Braxton County
+    topic: permits
+    url: "https://www.braxtoncountywv.gov/apply-for-ccw-permit"
 ---
 
 The state licenses contractors, electricians and plumbers in Braxton County. The state rules are the same everywhere in West Virginia.

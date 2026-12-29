@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Perry County
+    topic: permits
+    url: "https://perrycountyil.gov/building-permits/"
 ---
 
 The state licenses roofers and plumbers in Perry County. The state rules are the same everywhere in Illinois.

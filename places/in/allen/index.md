@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Allen County
+    topic: licenses
+    url: "https://www.allencounty.in.gov/237/Contractor-Licensing"
+  - name: Allen County
+    topic: permits
+    url: "https://www.allencounty.in.gov/234/Building-Department"
 ---
 
 The state licenses plumbers in Allen County. The state rules are the same everywhere in Indiana.

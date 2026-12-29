@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Rutherford County
+    topic: permits
+    url: "https://www.rutherfordcountync.gov/departments/building_inspections/index.php"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Rutherford County. The state rules are the same everywhere in North Carolina.

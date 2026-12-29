@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Dickinson County
+    topic: permits
+    url: "https://www.dkcoks.gov/Zoning-Permits"
 ---
 
 The state registers roofers in Dickinson County. The state rules are the same everywhere in Kansas.

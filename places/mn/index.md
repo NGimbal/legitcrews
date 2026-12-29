@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [general]
+    url: "https://www.revisor.mn.gov/statutes/cite/326B.805"
+    note: Residential building contractors and remodelers need a state license.
 todo:
   - Open every state link and look for bulk downloads
   - Find the direct lookup and bulk list addresses

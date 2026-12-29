@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Waseca County
+    topic: permits
+    url: "https://www.wasecacounty.gov/129/Planning-Zoning"
+  - name: New Richland
+    topic: permits
+    url: "https://newrichlandmn.gov/building-permits/"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Waseca County. The state rules are the same everywhere in Minnesota.

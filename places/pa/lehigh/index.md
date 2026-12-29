@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Allentown
+    topic: permits
+    url: "https://www.allentownpa.gov/en-us/Government/Departments/Community-Economic-Development/Building-Standards-and-Safety/Building-Construction"
 ---
 
 The state registers home improvement contractors in Lehigh County. The state rules are the same everywhere in Pennsylvania.

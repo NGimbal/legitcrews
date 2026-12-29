@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+offices:
+  - name: Elk Grove
+    topic: permits
+    url: "https://elkgrove.gov/building-permit-forms/commercial-building-permits"
 ---
 
 The state licenses contractors in Sacramento County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Davidson County
+    topic: permits
+    url: "https://goodlettsville.gov/238/Davidson-County-Permit-Requirements"
+  - name: Nashville
+    topic: permits
+    url: "https://www.nashville.gov/tag/programs/building-permits-codes"
 ---
 
 The state licenses contractors above a set job size in Davidson County. The state rules are the same everywhere in Tennessee.

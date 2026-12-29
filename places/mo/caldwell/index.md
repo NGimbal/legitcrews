@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Hamilton
+    topic: permits
+    url: "https://ecode360.com/46933341"
 ---
 
 The state offers a statewide license to electrical contractors in Caldwell County. The state rules are the same everywhere in Missouri.

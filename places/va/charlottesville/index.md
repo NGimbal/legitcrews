@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Charlottesville
+    topic: permits
+    url: "https://charlottesville.gov/262/Building-Codes-Inspections"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Charlottesville. The state rules are the same everywhere in Virginia.

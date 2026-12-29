@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Portage
+    topic: permits
+    url: "https://portagemi.gov/178/Permits"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Kalamazoo County. The state rules are the same everywhere in Michigan.

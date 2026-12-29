@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Lumpkin County
+    topic: permits
+    url: "https://www.lumpkincounty.gov/524/Building-Permits-Inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Lumpkin County. The state rules are the same everywhere in Georgia.

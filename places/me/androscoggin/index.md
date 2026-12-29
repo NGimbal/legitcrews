@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: me
 rules: []
 todo: []
+offices:
+  - name: Auburn
+    topic: permits
+    url: "https://www.auburnmaine.gov/departments/planning_permitting_code/index.php"
 ---
 
 The state licenses electricians, plumbers and fuel technicians in Androscoggin County. The state rules are the same everywhere in Maine.

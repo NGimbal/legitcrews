@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [general]
+    url: "https://llr.sc.gov/res/resbuilder.aspx"
+    note: The state licenses residential builders. You need a separate contractor license for regulated commercial work over $10,000.
 todo:
   - Open every state link and look for bulk downloads
 ---

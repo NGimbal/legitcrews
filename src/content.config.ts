@@ -21,7 +21,8 @@ const places = defineCollection({
     researched: z.date().nullable(),
     reviewed: z.boolean(),
     licensed_by: z.string().optional(),
-    rules: z.array(z.strictObject({ trades, url: z.url() })),
+    rules: z.array(z.strictObject({ trades, url: z.url(), note: z.string().optional() })),
+    offices: z.array(z.strictObject({ name: z.string(), topic: z.enum(['permits', 'licenses']), url: z.url() })).default([]),
     todo: z.array(z.string()),
     resources: z.array(z.strictObject({ name: z.string(), url: z.string(), description: z.string() })).default([]),
     photo: z.strictObject({ file: image(), alt: z.string(), author: z.string(), license: z.string(), license_url: z.url(), source_url: z.url() }).optional(),
@@ -33,6 +34,7 @@ const sources = defineCollection({
   schema: z.strictObject({
     id: z.string(),
     name: z.string(),
+    records: z.enum(['licenses', 'permits']).default('licenses'),
     trades,
     url: z.url(),
     parent_url: z.url().optional(),

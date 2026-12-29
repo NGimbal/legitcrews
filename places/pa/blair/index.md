@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Tyrone
+    topic: permits
+    url: "https://ecode360.com/16123702"
 ---
 
 The state registers home improvement contractors in Blair County. The state rules are the same everywhere in Pennsylvania.

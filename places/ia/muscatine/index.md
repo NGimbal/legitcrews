@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+offices:
+  - name: Muscatine County
+    topic: permits
+    url: "https://www.muscatinecountyiowa.gov/county_development/building_permit/"
+  - name: Muscatine
+    topic: permits
+    url: "https://muscatineiowa.gov/1301/Building-Construction-Permits"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Muscatine County. The state rules are the same everywhere in Iowa.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Clinton County
+    topic: permits
+    url: "https://www.clintoncountypa.gov/departments/planning-grants-zoning/request-a-zoning-building-permit"
 ---
 
 The state registers home improvement contractors in Clinton County. The state rules are the same everywhere in Pennsylvania.

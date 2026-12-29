@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Jackson
+    topic: licenses
+    url: "https://www.cityofjacksonmo.gov/197/Contractor-Licenses"
 ---
 
 The state offers a statewide license to electrical contractors in Cape Girardeau County. The state rules are the same everywhere in Missouri.

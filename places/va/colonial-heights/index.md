@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Colonial Heights
+    topic: permits
+    url: "https://www.colonialheightsva.gov/509/Building-Inspections"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Colonial Heights. The state rules are the same everywhere in Virginia.

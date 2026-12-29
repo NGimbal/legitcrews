@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Montcalm County
+    topic: permits
+    url: "https://www.montcalmcountymi.gov/161/Building-Department"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Montcalm County. The state rules are the same everywhere in Michigan.

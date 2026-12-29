@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+offices:
+  - name: Fort Smith
+    topic: permits
+    url: "https://www.fortsmithar.gov/government/permits-licenses/permits/single-family-or-duplex-building-permit"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Sebastian County. The state rules are the same everywhere in Arkansas.

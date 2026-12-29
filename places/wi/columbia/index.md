@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Portage
+    topic: permits
+    url: "https://portagewi.gov/building-permits-and-inspections"
+  - name: Poynette
+    topic: permits
+    url: "https://www.poynette-wi.gov/building"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Columbia County. The state rules are the same everywhere in Wisconsin.

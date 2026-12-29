@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+offices:
+  - name: Sevier County
+    topic: permits
+    url: "https://www.sevier.utah.gov/departments/county_departments/building___planning___zoning/obtaining_a_building_permit.php"
 ---
 
 The state licenses contractors, electricians and plumbers in Sevier County. The state rules are the same everywhere in Utah.

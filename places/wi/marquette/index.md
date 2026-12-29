@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Marquette County
+    topic: permits
+    url: "https://www.marquettecountywi.gov/zoning/"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Marquette County. The state rules are the same everywhere in Wisconsin.

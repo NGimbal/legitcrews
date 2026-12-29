@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+offices:
+  - name: Teton County
+    topic: permits
+    url: "https://www.tetoncountywy.gov/614/Building-Permit-Fees"
+  - name: Jackson
+    topic: licenses
+    url: "https://jacksonwy.gov/184"
+  - name: Jackson
+    topic: permits
+    url: "https://www.jacksonwy.gov/183/Commercial-Building-Permit-Application"
 ---
 
 The state licenses electricians in Teton County. The state rules are the same everywhere in Wyoming.

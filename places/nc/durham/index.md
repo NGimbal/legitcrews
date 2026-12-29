@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Durham County
+    topic: permits
+    url: "https://dconc.gov/PublicSite/Departments/CityCountyBuildingandSafety"
+  - name: Durham
+    topic: permits
+    url: "https://www.durhamnc.gov/293/City-County-Building-Safety"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Durham County. The state rules are the same everywhere in North Carolina.

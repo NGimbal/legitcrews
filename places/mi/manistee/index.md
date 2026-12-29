@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Manistee County
+    topic: permits
+    url: "https://www.manisteecountymi.gov/513/Permits"
+  - name: Manistee
+    topic: permits
+    url: "https://manisteemi.gov/449/building-constructionrenovation-permits"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Manistee County. The state rules are the same everywhere in Michigan.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Ashland City
+    topic: permits
+    url: "https://www.ashlandcitytn.gov/building/page/homeowner-building-permits"
 ---
 
 The state licenses contractors above a set job size in Cheatham County. The state rules are the same everywhere in Tennessee.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+offices:
+  - name: Ouachita Parish
+    topic: permits
+    url: "https://library.municode.com/la/ouachita_parish/codes/code_of_ordinances?nodeId=COOR_CH3_1-2BUST_ARTIIIBUPE"
 ---
 
 The state licenses contractors and plumbers in Ouachita Parish. The state rules are the same everywhere in Louisiana.

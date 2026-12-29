@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+offices:
+  - name: Clovis
+    topic: permits
+    url: "https://www.clovisnm.gov/221/Building-Safety"
 ---
 
 The state licenses contractors in nearly every trade in Curry County. The state rules are the same everywhere in New Mexico.

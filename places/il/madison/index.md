@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Madison County
+    topic: permits
+    url: "https://www.madisoncountyil.gov/departments/planning_and_development/building_permits.php"
 ---
 
 The state licenses roofers and plumbers in Madison County. The state rules are the same everywhere in Illinois.

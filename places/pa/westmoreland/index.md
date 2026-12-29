@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Monessen
+    topic: permits
+    url: "https://ecode360.com/13059695"
+  - name: Trafford
+    topic: permits
+    url: "https://ecode360.com/11638473"
 ---
 
 The state registers home improvement contractors in Westmoreland County. The state rules are the same everywhere in Pennsylvania.

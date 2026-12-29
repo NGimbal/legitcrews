@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Ellensburg
+    topic: permits
+    url: "https://www.ellensburgwa.gov/792/Building-Division"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Kittitas County. The state rules are the same everywhere in Washington.

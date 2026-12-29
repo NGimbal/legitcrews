@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Cayce
+    topic: permits
+    url: "https://caycesc.gov/building-services-faqs.php"
+  - name: West Columbia
+    topic: permits
+    url: "https://westcolumbiasc.gov/building-permits/"
 ---
 
 The state licenses commercial and residential contractors in Lexington County. The state rules are the same everywhere in South Carolina.

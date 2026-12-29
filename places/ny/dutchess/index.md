@@ -9,6 +9,16 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+offices:
+  - name: Pawling
+    topic: permits
+    url: "https://ecode360.com/6967687"
+  - name: Pleasant Valley
+    topic: permits
+    url: "https://ecode360.com/7088197"
+  - name: Red Hook
+    topic: permits
+    url: "https://ecode360.com/5087282"
 ---
 
 We found no countywide contractor license in Dutchess County. The cities of Poughkeepsie and Beacon license trades inside their own limits.

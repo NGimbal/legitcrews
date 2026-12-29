@@ -12,6 +12,10 @@ rules:
       - electrical
     url: https://ecode360.com/11066390
 todo: []
+offices:
+  - name: Middletown
+    topic: licenses
+    url: "https://ecode360.com/11066359"
 ---
 
 The City of Middletown licenses plumbers and electricians. Use the list below to check a name, and call the city office if you can't find it.

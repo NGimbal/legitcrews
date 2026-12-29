@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Springfield
+    topic: permits
+    url: "https://www.springfieldtn.gov/414/Building-Codes"
 ---
 
 The state licenses contractors above a set job size in Robertson County. The state rules are the same everywhere in Tennessee.

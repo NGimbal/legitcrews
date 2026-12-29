@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Grady County
+    topic: permits
+    url: "https://gradycountyga.gov/public-safety/code-enforcement/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Grady County. The state rules are the same everywhere in Georgia.

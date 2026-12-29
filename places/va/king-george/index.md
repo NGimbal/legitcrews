@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: King George County
+    topic: permits
+    url: "https://www.kinggeorgecountyva.gov/1017/Commercial-General-Building-Permit-Appli"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in King George County. The state rules are the same everywhere in Virginia.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+offices:
+  - name: Greenville
+    topic: permits
+    url: "https://www.greenvilleal.gov/153/Building-Department"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Butler County. The state rules are the same everywhere in Alabama.

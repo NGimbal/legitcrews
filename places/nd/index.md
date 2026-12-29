@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [contractor]
+    url: "https://www.omb.nd.gov/doing-business-state/procurement/vendor-registration-guidelines"
+    note: You need a state license when the job costs more than $4,000.
 todo:
   - Open every state link and look for bulk downloads
 ---

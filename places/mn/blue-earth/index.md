@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Mankato
+    topic: permits
+    url: "https://www.mankatomn.gov/residents/permit-and-license-applications/building-inspections"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Blue Earth County. The state rules are the same everywhere in Minnesota.

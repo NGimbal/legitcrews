@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Morton
+    topic: permits
+    url: "https://www.morton-il.gov/services/permits-and-licenses/"
 ---
 
 The state licenses roofers and plumbers in Tazewell County. The state rules are the same everywhere in Illinois.

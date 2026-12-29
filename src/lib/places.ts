@@ -23,6 +23,9 @@ export const stateName = (place: Place) => states[place.state].name
 export const sourcesFor = (place: Place) => sources.filter(source => source.id.startsWith(`${place.path}/sources/`)).map(source => source.data)
 export const marketKey = (place: Place): string => countyFips(place)
 export const localitiesOf = (place: Place) => place.kind === 'state' ? [] : places.filter(other => other.path.startsWith(`${place.path}/`))
+export const officesFor = (place: Place, topic: Place['offices'][number]['topic']) => [place, ...localitiesOf(place)]
+  .flatMap(source => source.offices.filter(office => office.topic === topic))
+  .sort((a, b) => Number(b.name === place.place) - Number(a.name === place.place) || a.name.localeCompare(b.name))
 export const localitiesInCounty = (place: Place) => places.filter(other => other.county && other.county === place.county && other.state === place.state && other.kind !== 'county')
 
 export function parentsOf(place: Place) {

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nj
 rules: []
 todo: []
+offices:
+  - name: Bridgewater
+    topic: permits
+    url: "https://www.bridgewaternj.gov/departments/code-enforcement"
 ---
 
 The state registers home improvement contractors and licenses electricians, plumbers and heating and cooling contractors in Somerset County. The state rules are the same everywhere in New Jersey.

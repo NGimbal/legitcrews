@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+offices:
+  - name: Harrison County
+    topic: permits
+    url: "https://harrisoncountyms.gov/how_do_i_/obtain/a_building_permit.php"
 ---
 
 The state licenses commercial and residential contractors in Harrison County. The state rules are the same everywhere in Mississippi.

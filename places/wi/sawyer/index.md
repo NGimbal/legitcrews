@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Sawyer County
+    topic: permits
+    url: "https://www.sawyercounty.gov/316/Applications-Permits"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Sawyer County. The state rules are the same everywhere in Wisconsin.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Stanly County
+    topic: permits
+    url: "https://www.stanlycountync.gov/177/Central-Permitting"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Stanly County. The state rules are the same everywhere in North Carolina.

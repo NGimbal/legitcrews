@@ -11,6 +11,31 @@ licensed_by: tx
 rules: []
 todo:
   - Check contractor registration in Houston
+offices:
+  - name: Deer Park
+    topic: permits
+    url: "https://deerparktx.gov/2140/Building-Department"
+  - name: El Lago
+    topic: permits
+    url: "https://ellago-tx.gov/building-department/"
+  - name: Galena Park
+    topic: permits
+    url: "https://www.cityofgalenapark-tx.gov/2156/Permits-Inspections"
+  - name: Houston
+    topic: permits
+    url: "https://www.houstontx.gov/business/plan/permits-inspections.html"
+  - name: Humble
+    topic: permits
+    url: "https://www.cityofhumbletx.gov/building-inspection/"
+  - name: La Porte
+    topic: permits
+    url: "https://laportetx.gov/1216/Building-Permits-and-Inspections"
+  - name: Seabrook
+    topic: permits
+    url: "https://seabrooktx.gov/152/Permits"
+  - name: South Houston
+    topic: permits
+    url: "https://www.southhoustontx.gov/163/Permits-Inspection"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Harris County. Texas doesn't license general contractors or roofers at the state level.

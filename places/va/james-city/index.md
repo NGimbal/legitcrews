@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: James City County
+    topic: permits
+    url: "https://www.jamescitycountyva.gov/406/Building-Safety-Permits-Division"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in James City County. The state rules are the same everywhere in Virginia.

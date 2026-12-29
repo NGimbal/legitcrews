@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Clear Creek County
+    topic: permits
+    url: "https://www.co.clear-creek.co.us/index.aspx?NID=95"
 ---
 
 The state licenses electricians and plumbers in Clear Creek County. The state rules are the same everywhere in Colorado.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Crosbyton
+    topic: permits
+    url: "https://ecode360.com/40580393"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Crosby County. Texas doesn't license general contractors or roofers at the state level.

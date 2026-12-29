@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Goodhue County
+    topic: permits
+    url: "https://goodhuecountymn.gov/land_use_management/building/"
+  - name: Red Wing
+    topic: permits
+    url: "https://www.redwingmn.gov/337/Building-Permit-Applications-Fees-Inspec"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Goodhue County. The state rules are the same everywhere in Minnesota.

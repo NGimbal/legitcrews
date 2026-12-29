@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Cibolo
+    topic: permits
+    url: "https://www.cibolotx.gov/business/building_permits___inspections/new_page.php"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Guadalupe County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Rockmart
+    topic: permits
+    url: "https://rockmart-ga.gov/BuildingPermits.aspx"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Polk County. The state rules are the same everywhere in Georgia.

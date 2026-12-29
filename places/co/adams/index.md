@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Adams County
+    topic: permits
+    url: "https://adamscountyco.gov/service/apply-for-a-building-permit/"
+  - name: Brighton
+    topic: licenses
+    url: "https://www.brightonco.gov/2951/ContractorLicensing"
+  - name: Thornton
+    topic: licenses
+    url: "https://www.thorntonco.gov/media/file/contractor-license-packet"
+  - name: Thornton
+    topic: permits
+    url: "https://www.thorntonco.gov/business-development/city-development/building-permits-inspections"
 ---
 
 The state licenses electricians and plumbers in Adams County. The state rules are the same everywhere in Colorado.

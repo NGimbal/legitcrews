@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Jefferson County
+    topic: permits
+    url: "https://jeffersoncountytn.gov/building-department/"
+  - name: Dandridge
+    topic: permits
+    url: "https://dandridgetn.gov/city-services/building-development/building-permits/"
 ---
 
 The state licenses contractors above a set job size in Jefferson County. The state rules are the same everywhere in Tennessee.

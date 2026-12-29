@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Baker County
+    topic: permits
+    url: "https://www.bakercountyor.gov/building/building.html"
 ---
 
 The state licenses contractors, electricians and plumbers in Baker County. The state rules are the same everywhere in Oregon.

@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Sumner County
+    topic: permits
+    url: "https://sumnercountytn.gov/departments/building-codes/"
+  - name: Gallatin
+    topic: permits
+    url: "https://gallatintn.gov/159"
+  - name: Portland
+    topic: permits
+    url: "https://www.cityofportlandtn.gov/157/Building-Codes"
 ---
 
 The state licenses contractors above a set job size in Sumner County. The state rules are the same everywhere in Tennessee.

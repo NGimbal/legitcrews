@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: de
 rules: []
 todo: []
+offices:
+  - name: New Castle County
+    topic: licenses
+    url: "https://www.newcastlede.gov/180/Contractor-Licensing"
+  - name: New Castle County
+    topic: permits
+    url: "https://www.newcastlede.gov/775/Local-Permits"
+  - name: Newark
+    topic: permits
+    url: "https://newarkde.gov/95/Building-Permits"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in New Castle County. The state rules are the same everywhere in Delaware.

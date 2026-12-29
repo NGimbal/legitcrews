@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Laredo
+    topic: permits
+    url: "https://www.cityoflaredo.com/departments/building-development-services/building-permit-resources"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Webb County. Texas doesn't license general contractors or roofers at the state level.

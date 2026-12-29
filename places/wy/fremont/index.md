@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+offices:
+  - name: Lander
+    topic: permits
+    url: "https://www.landerwy.gov/media/786"
+  - name: Riverton
+    topic: permits
+    url: "https://www.rivertonwy.gov/departments/community_dev/building_permits___inspections/index.php"
 ---
 
 The state licenses electricians in Fremont County. The state rules are the same everywhere in Wyoming.

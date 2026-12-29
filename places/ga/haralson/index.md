@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Haralson County
+    topic: permits
+    url: "https://www.haralsoncountyga.gov/planning-and-zoning.cfm"
+  - name: Tallapoosa
+    topic: permits
+    url: "https://tallapoosaga.gov/download-pages/building-permit-residential/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Haralson County. The state rules are the same everywhere in Georgia.

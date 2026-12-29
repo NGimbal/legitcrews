@@ -11,6 +11,16 @@ licensed_by: fl
 rules: []
 todo:
   - Check whether the county still issues local licenses
+offices:
+  - name: Pinellas County
+    topic: licenses
+    url: "https://pinellas.gov/check-building-permit-status-without-a-contractors-license/"
+  - name: Pinellas County
+    topic: permits
+    url: "https://pinellas.gov/expedited-residential-building-permits/"
+  - name: Dunedin
+    topic: permits
+    url: "https://www.dunedin.gov/City-Services/Business-Development/Building-Codes-Permits-Construction/Permits-Inspections"
 ---
 
 The state licenses most construction trades in Pinellas County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

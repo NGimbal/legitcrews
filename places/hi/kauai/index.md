@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: hi
 rules: []
 todo: []
+offices:
+  - name: Kauai County
+    topic: permits
+    url: "https://www.kauai.gov/Government/Departments-Agencies/Public-Works/Building-Division"
 ---
 
 The state licenses contractors, electricians and plumbers in Kauai County. The state rules are the same everywhere in Hawaii.

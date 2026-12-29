@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+offices:
+  - name: Okemah
+    topic: permits
+    url: "https://okemahok.gov/city-hall/permits-applications/city-building-permit/"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Okfuskee County. The state rules are the same everywhere in Oklahoma.

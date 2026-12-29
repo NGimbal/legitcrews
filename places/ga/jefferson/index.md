@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Jefferson County
+    topic: permits
+    url: "https://www.jeffersoncountyga.gov/183/Building-Permits-Inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Jefferson County. The state rules are the same everywhere in Georgia.

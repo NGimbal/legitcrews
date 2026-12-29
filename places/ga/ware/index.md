@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Waycross
+    topic: permits
+    url: "https://www.waycrossga.gov/267/Building-Department"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Ware County. The state rules are the same everywhere in Georgia.

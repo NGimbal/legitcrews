@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Union
+    topic: permits
+    url: "https://www.unionmissouri.gov/government/departments/engineering_building/permits.php"
 ---
 
 The state offers a statewide license to electrical contractors in Franklin County. The state rules are the same everywhere in Missouri.

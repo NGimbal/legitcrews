@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+offices:
+  - name: Barbour County
+    topic: permits
+    url: "https://barbourcountywv.gov/county-building-permits/"
 ---
 
 The state licenses contractors, electricians and plumbers in Barbour County. The state rules are the same everywhere in West Virginia.

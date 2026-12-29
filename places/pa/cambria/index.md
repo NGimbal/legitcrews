@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Johnstown
+    topic: permits
+    url: "https://johnstownpa.gov/departments/code_enforcement/index.php"
 ---
 
 The state registers home improvement contractors in Cambria County. The state rules are the same everywhere in Pennsylvania.

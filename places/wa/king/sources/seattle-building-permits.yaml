@@ -1,0 +1,12 @@
+id: wa-king-seattle-building-permits
+name: Seattle building permits
+records: permits
+trades:
+  - contractor
+url: https://data.seattle.gov/d/76t5-zqzr
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Trade permits are in c87v-5hwh and electrical permits in c4tj-daue. Lists contractors
+enabled: false

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Clallam County
+    topic: permits
+    url: "https://clallamcountywa.gov/1119/Building-Permits"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Clallam County. The state rules are the same everywhere in Washington.

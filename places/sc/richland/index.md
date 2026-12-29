@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Richland County
+    topic: permits
+    url: "https://www.richlandcountysc.gov/Property-Business/Comprehensive-Planning/Land-Development/Permits/Building-Permits"
+  - name: Columbia
+    topic: permits
+    url: "https://library.municode.com/sc/columbia/codes/code_of_ordinances?nodeId=COOR_CH5BUBURE_ARTIIIBUPE"
 ---
 
 The state licenses commercial and residential contractors in Richland County. The state rules are the same everywhere in South Carolina.

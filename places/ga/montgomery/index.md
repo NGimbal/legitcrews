@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Montgomery County
+    topic: permits
+    url: "https://www.montcoga.gov/code-enforcement"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Montgomery County. The state rules are the same everywhere in Georgia.

@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+offices:
+  - name: Doña Ana County
+    topic: permits
+    url: "https://ecode360.com/9976698"
+  - name: Doña Ana
+    topic: permits
+    url: "https://www.donaana.gov/departments/community_services/building_services/index.php"
+  - name: Las Cruces
+    topic: permits
+    url: "https://lascruces.gov/property/remodeling-and-construction/schedule-a-building-inspection/"
 ---
 
 The state licenses contractors in nearly every trade in Doña Ana County. The state rules are the same everywhere in New Mexico.

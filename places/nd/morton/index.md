@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+offices:
+  - name: Morton County
+    topic: permits
+    url: "https://www.mortonnd.gov/buildinginspector"
 ---
 
 The state licenses contractors, electricians and plumbers in Morton County. The state rules are the same everywhere in North Dakota.

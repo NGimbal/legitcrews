@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+offices:
+  - name: Garfield County
+    topic: permits
+    url: "https://www.garfield.utah.gov/Departments/Building"
 ---
 
 The state licenses contractors, electricians and plumbers in Garfield County. The state rules are the same everywhere in Utah.

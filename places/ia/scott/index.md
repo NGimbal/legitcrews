@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+offices:
+  - name: Scott County
+    topic: permits
+    url: "https://www.scottcountyiowa.gov/planning/building-permits"
+  - name: Davenport
+    topic: permits
+    url: "https://ecode360.com/35576129"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Scott County. The state rules are the same everywhere in Iowa.

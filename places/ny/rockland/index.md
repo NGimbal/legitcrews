@@ -9,6 +9,22 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+offices:
+  - name: Rockland County
+    topic: licenses
+    url: "https://ecode360.com/9666538"
+  - name: Rockland County
+    topic: permits
+    url: "https://ecode360.com/38757897"
+  - name: Haverstraw
+    topic: permits
+    url: "https://villageofhaverstraw.gov/building-department/"
+  - name: Montebello
+    topic: permits
+    url: "https://montebellony.gov/departments/building-department/"
+  - name: Suffern
+    topic: permits
+    url: "https://suffernny.gov/departments/building-department/"
 ---
 
 Rockland County's Consumer Protection office licenses contractors across the county. Its online dashboard updates every night.

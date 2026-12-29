@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Oak Ridge
+    topic: permits
+    url: "https://portal.oakridgetn.gov/Portal/Permit/EstimateFees"
 ---
 
 The state licenses contractors above a set job size in Anderson County. The state rules are the same everywhere in Tennessee.

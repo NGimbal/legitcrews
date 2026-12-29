@@ -10,6 +10,22 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Hamilton County
+    topic: permits
+    url: "https://www.hamiltoncountyohio.gov/government/departments/planning_and_development/buildings_and_inspections/building_permit_guides.php"
+  - name: Deer Park
+    topic: permits
+    url: "https://www.deerpark-oh.gov/departments/building-permits-and-inspections/building-permits-and-inspections/"
+  - name: Norwood
+    topic: permits
+    url: "https://www.norwoodohio.gov/162/Building-Department"
+  - name: Springdale
+    topic: permits
+    url: "https://springdaleohio.gov/departments/building_inspection/general_permits/index.php"
+  - name: Wyoming
+    topic: permits
+    url: "https://wyomingohio.gov/159/Permit-Information"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Hamilton County. The state rules are the same everywhere in Ohio.

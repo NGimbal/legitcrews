@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Moscow Mills
+    topic: permits
+    url: "https://ecode360.com/36186841"
 ---
 
 The state offers a statewide license to electrical contractors in Lincoln County. The state rules are the same everywhere in Missouri.

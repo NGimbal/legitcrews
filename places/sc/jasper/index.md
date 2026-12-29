@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Hardeeville
+    topic: permits
+    url: "https://www.hardeevillesc.gov/2650/Building-Permits"
 ---
 
 The state licenses commercial and residential contractors in Jasper County. The state rules are the same everywhere in South Carolina.

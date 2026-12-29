@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Burke County
+    topic: permits
+    url: "https://burkecounty-ga.gov/departments/planning_department/permits_and_inspections.php"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Burke County. The state rules are the same everywhere in Georgia.

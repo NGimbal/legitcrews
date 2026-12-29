@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+offices:
+  - name: Hamilton County
+    topic: permits
+    url: "https://hamiltoncountyne.gov/planning-zoning/"
 ---
 
 The state registers contractors and licenses electricians in Hamilton County. The state rules are the same everywhere in Nebraska.

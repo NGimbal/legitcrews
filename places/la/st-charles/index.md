@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+offices:
+  - name: St. Charles Parish
+    topic: permits
+    url: "https://www.stcharlesparish.gov/departments/planning-and-zoning/permits-and-applications"
 ---
 
 The state licenses contractors and plumbers in St. Charles Parish. The state rules are the same everywhere in Louisiana.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Whiteside County
+    topic: permits
+    url: "https://www.whitesidecountyil.gov/204/Building-Zoning"
+  - name: Sterling
+    topic: permits
+    url: "https://sterling-il.gov/347/Building-and-Construction-Permits"
 ---
 
 The state licenses roofers and plumbers in Whiteside County. The state rules are the same everywhere in Illinois.

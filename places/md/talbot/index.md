@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+offices:
+  - name: Talbot County
+    topic: licenses
+    url: "https://ecode360.com/10155284"
+  - name: Talbot County
+    topic: permits
+    url: "https://talbotcountymd.gov/permits"
+  - name: Easton
+    topic: permits
+    url: "https://eastonmd.gov/170/Building-Inspection-Division"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Talbot County. The state rules are the same everywhere in Maryland.

@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+offices:
+  - name: Washington County
+    topic: permits
+    url: "https://www.washingtoncountyne.gov/planning-zoning"
+  - name: Blair
+    topic: licenses
+    url: "https://blairne.gov/2161/Contractor-Registration"
+  - name: Blair
+    topic: permits
+    url: "https://blairne.gov/108/Building-Inspections"
 ---
 
 The state registers contractors and licenses electricians in Washington County. The state rules are the same everywhere in Nebraska.

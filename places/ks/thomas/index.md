@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Colby
+    topic: permits
+    url: "https://www.cityofcolbyks.gov/3/Building-Department"
 ---
 
 The state registers roofers in Thomas County. The state rules are the same everywhere in Kansas.

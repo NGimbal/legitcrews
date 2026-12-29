@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Haysville
+    topic: permits
+    url: "https://www.haysvilleks.gov/permits-plans"
+  - name: Valley Center
+    topic: permits
+    url: "https://www.valleycenterks.gov/departments/community_development/building_permits.php"
 ---
 
 The state registers roofers in Sedgwick County. The state rules are the same everywhere in Kansas.

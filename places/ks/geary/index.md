@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Junction City
+    topic: licenses
+    url: "http://www.junctioncity-ks.gov/405/Contractor-License"
+  - name: Junction City
+    topic: permits
+    url: "https://www.junctioncity-ks.gov/165/Building-Permits"
 ---
 
 The state registers roofers in Geary County. The state rules are the same everywhere in Kansas.

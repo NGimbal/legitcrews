@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+offices:
+  - name: Carbon County
+    topic: permits
+    url: "https://carboncountywy.gov/963/Planning-and-Development"
 ---
 
 The state licenses electricians in Carbon County. The state rules are the same everywhere in Wyoming.

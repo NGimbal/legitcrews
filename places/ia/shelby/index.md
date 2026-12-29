@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+offices:
+  - name: Shelby County
+    topic: permits
+    url: "https://shelbycounty.iowa.gov/planning_zoning/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Shelby County. The state rules are the same everywhere in Iowa.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+offices:
+  - name: Montgomery
+    topic: permits
+    url: "https://www.montgomeryal.gov/how-do-i/apply-for/building-inspections"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Montgomery County. The state rules are the same everywhere in Alabama.

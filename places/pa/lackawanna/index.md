@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Archbald
+    topic: permits
+    url: "https://ecode360.com/36618021"
+  - name: Moosic
+    topic: licenses
+    url: "https://ecode360.com/11436993"
+  - name: Scranton
+    topic: licenses
+    url: "https://scrantonpa.gov/your-government/oecd/code/construction-permits/"
 ---
 
 The state registers home improvement contractors in Lackawanna County. The state rules are the same everywhere in Pennsylvania.

@@ -7,7 +7,14 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [home-improvement]
+    url: "https://www.dllr.state.md.us/license/mhic/"
+    note: The Maryland Home Improvement Commission licenses home improvement contractors.
+  - trades: [plumbing]
+    url: "https://labor.maryland.gov/license/pl/"
+  - trades: [hvac]
+    url: "https://labor.maryland.gov/license/hvacr/"
 todo:
   - Open every state link and look for bulk downloads
   - Check county trade licenses in Montgomery, Prince George's, Baltimore and Anne Arundel

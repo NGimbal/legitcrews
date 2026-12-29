@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: Madison
+    topic: permits
+    url: "https://www.cityofmadisonsd.gov/163/Building-Permits-Inspections"
 ---
 
 The state licenses electricians and plumbers in Lake County. The state rules are the same everywhere in South Dakota.

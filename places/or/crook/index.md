@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Crook County
+    topic: permits
+    url: "https://crookcountyor.gov/1313/Building-Department"
 ---
 
 The state licenses contractors, electricians and plumbers in Crook County. The state rules are the same everywhere in Oregon.

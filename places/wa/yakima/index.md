@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Union Gap
+    topic: permits
+    url: "https://uniongapwa.gov/community-development/building-permit-application/"
+  - name: Yakima
+    topic: permits
+    url: "https://www.yakimawa.gov/services/codes/building-permit-applications/"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Yakima County. The state rules are the same everywhere in Washington.

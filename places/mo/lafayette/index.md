@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Lafayette County
+    topic: permits
+    url: "https://lafayettecountymo.gov/services/planning___economic_development/applications.php"
+  - name: Lexington
+    topic: permits
+    url: "https://lexingtonmo.gov/building"
 ---
 
 The state offers a statewide license to electrical contractors in Lafayette County. The state rules are the same everywhere in Missouri.

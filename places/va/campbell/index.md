@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Campbell County
+    topic: licenses
+    url: "https://www.campbellcountyva.gov/156/Contractor-License-Requirements"
+  - name: Campbell County
+    topic: permits
+    url: "https://www.campbellcountyva.gov/158/Building-Permits"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Campbell County. The state rules are the same everywhere in Virginia.

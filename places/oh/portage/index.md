@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Portage County
+    topic: licenses
+    url: "https://www.portagecounty-oh.gov/portage-county-building-department/files/contractor-registration-matrix"
+  - name: Kent
+    topic: licenses
+    url: "https://www.kentohio.gov/business-building-development/permits-inspections-contractor-registrations"
+  - name: Kent
+    topic: permits
+    url: "https://www.kentohio.gov/business-building-development/contractors-building-services"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Portage County. The state rules are the same everywhere in Ohio.

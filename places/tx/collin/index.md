@@ -10,6 +10,22 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Celina
+    topic: licenses
+    url: "https://www.celina-tx.gov/1985/Contractor-Registration"
+  - name: Celina
+    topic: permits
+    url: "https://www.celina-tx.gov/920"
+  - name: Frisco
+    topic: licenses
+    url: "https://www.friscotexas.gov/1521/Contractor-Registration-Information"
+  - name: Frisco
+    topic: permits
+    url: "https://www.friscotexas.gov/395/Building-Inspections"
+  - name: Plano
+    topic: permits
+    url: "https://www.plano.gov/217/Building-Inspections?contentId=9db0101d-9229-40fd-a627-99c8ee447859"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Collin County. Texas doesn't license general contractors or roofers at the state level.

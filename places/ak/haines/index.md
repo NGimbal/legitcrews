@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ak
 rules: []
 todo: []
+offices:
+  - name: Haines
+    topic: permits
+    url: "https://www.hainesalaska.gov/media/90211"
 ---
 
 The state registers contractors and certifies electricians and plumbers in Haines Borough. The state rules are the same everywhere in Alaska.

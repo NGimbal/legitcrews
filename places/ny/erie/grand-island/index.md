@@ -14,6 +14,10 @@ rules:
     url: https://www3.erie.gov/consumerprotection/municipal-registration-contractors
 todo:
   - Ask the office for a current license list
+offices:
+  - name: Grand Island
+    topic: permits
+    url: "https://ecode360.com/13590851"
 ---
 
 The Town of Grand Island licenses plumbers and electricians. We haven't found a public list, so call the building department to check a license.

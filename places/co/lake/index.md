@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Leadville
+    topic: permits
+    url: "https://www.leadville-co.gov/building-department"
 ---
 
 The state licenses electricians and plumbers in Lake County. The state rules are the same everywhere in Colorado.

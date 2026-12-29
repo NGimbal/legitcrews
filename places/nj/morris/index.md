@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: nj
 rules: []
 todo: []
+offices:
+  - name: East Hanover
+    topic: permits
+    url: "https://ecode360.com/13425786"
+  - name: Florham Park
+    topic: permits
+    url: "https://www.florhamparknj.gov/departments/building"
+  - name: Rockaway
+    topic: permits
+    url: "https://ecode360.com/6696936"
 ---
 
 The state registers home improvement contractors and licenses electricians, plumbers and heating and cooling contractors in Morris County. The state rules are the same everywhere in New Jersey.

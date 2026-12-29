@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: nj
 rules: []
 todo: []
+offices:
+  - name: Cape May
+    topic: licenses
+    url: "https://ecode360.com/6658227"
+  - name: North Wildwood
+    topic: permits
+    url: "https://ecode360.com/8051010"
 ---
 
 The state registers home improvement contractors and licenses electricians, plumbers and heating and cooling contractors in Cape May County. The state rules are the same everywhere in New Jersey.

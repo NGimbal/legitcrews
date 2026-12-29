@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Decatur County
+    topic: permits
+    url: "https://www.decaturcountyga.gov/planning-department/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Decatur County. The state rules are the same everywhere in Georgia.

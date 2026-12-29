@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Greene County
+    topic: permits
+    url: "https://greenecountync.gov/departments/planning-and-inspections/building-inspections/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Greene County. The state rules are the same everywhere in North Carolina.

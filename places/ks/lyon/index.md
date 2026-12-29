@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Lyon County
+    topic: permits
+    url: "https://www.lyoncountyks.gov/197/Planning-Zoning"
 ---
 
 The state registers roofers in Lyon County. The state rules are the same everywhere in Kansas.

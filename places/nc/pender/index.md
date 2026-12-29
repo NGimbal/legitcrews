@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Surf City
+    topic: permits
+    url: "https://www.surfcitync.gov/2151/Building-Inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Pender County. The state rules are the same everywhere in North Carolina.

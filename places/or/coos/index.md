@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Coos Bay
+    topic: permits
+    url: "https://www.coosbayor.gov/services/documents-permits/building-permits-179"
 ---
 
 The state licenses contractors, electricians and plumbers in Coos County. The state rules are the same everywhere in Oregon.

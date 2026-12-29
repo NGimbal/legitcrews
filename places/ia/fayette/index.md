@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+offices:
+  - name: Fayette County
+    topic: permits
+    url: "https://fayettecounty.iowa.gov/departments/planning-and-zoning/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Fayette County. The state rules are the same everywhere in Iowa.

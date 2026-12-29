@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+offices:
+  - name: Mohave County
+    topic: permits
+    url: "https://www.mohave.gov/departments/development-services/building-division/documents/benefits-of-building-permits"
 ---
 
 The state licenses contractors in nearly every trade in Mohave County. The state rules are the same everywhere in Arizona.

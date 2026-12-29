@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Lucas County
+    topic: permits
+    url: "https://www.co.lucas.oh.us/325/Building-Regulations"
+  - name: Whitehouse
+    topic: permits
+    url: "https://whitehouseoh.gov/departments/administration/building-zoning-department/"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Lucas County. The state rules are the same everywhere in Ohio.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Bartow County
+    topic: permits
+    url: "https://www.bartowcountyga.gov/departments/community_development/building_inspections/index.php"
+  - name: Cartersville
+    topic: permits
+    url: "https://www.cartersvillega.gov/177/Building-Department"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Bartow County. The state rules are the same everywhere in Georgia.

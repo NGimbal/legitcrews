@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Linn County
+    topic: permits
+    url: "https://www.linncountyks.gov/220"
 ---
 
 The state registers roofers in Linn County. The state rules are the same everywhere in Kansas.

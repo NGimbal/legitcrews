@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: me
 rules: []
 todo: []
+offices:
+  - name: Portland
+    topic: permits
+    url: "https://portlandmaine.gov/1726/building-permits"
+  - name: Raymond
+    topic: permits
+    url: "https://www.raymondmaine.gov/pages/building-code-requirements"
 ---
 
 The state licenses electricians, plumbers and fuel technicians in Cumberland County. The state rules are the same everywhere in Maine.

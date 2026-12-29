@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Floresville
+    topic: permits
+    url: "https://www.floresvilletx.gov/departments/buildings-permits/"
+  - name: La Vernia
+    topic: permits
+    url: "https://www.lavernia-tx.gov/page/PERMITS%20FORMS"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Wilson County. Texas doesn't license general contractors or roofers at the state level.

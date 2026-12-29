@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+offices:
+  - name: Charleston
+    topic: permits
+    url: "https://www.charlestonwv.gov/government/city-departments/building-commission/permits"
+  - name: Dunbar
+    topic: permits
+    url: "https://cityofdunbarwv.gov/buildinginspector.html"
 ---
 
 The state licenses contractors, electricians and plumbers in Kanawha County. The state rules are the same everywhere in West Virginia.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+offices:
+  - name: Sarpy County
+    topic: permits
+    url: "https://www.sarpy.gov/219/Building-Inspection"
 ---
 
 The state registers contractors and licenses electricians in Sarpy County. The state rules are the same everywhere in Nebraska.

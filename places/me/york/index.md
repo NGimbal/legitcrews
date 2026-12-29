@@ -10,6 +10,22 @@ reviewed: false
 licensed_by: me
 rules: []
 todo: []
+offices:
+  - name: Alfred
+    topic: permits
+    url: "https://www.alfredme.gov/departments/code_enforcement/index.php"
+  - name: Eliot
+    topic: permits
+    url: "https://www.eliotme.gov/158/Code-Enforcement"
+  - name: Limington
+    topic: permits
+    url: "https://limingtonmaine.gov/pages/code-enforcement"
+  - name: Saco
+    topic: permits
+    url: "https://ecode360.com/9676298"
+  - name: South Berwick
+    topic: permits
+    url: "https://ecode360.com/9682482"
 ---
 
 The state licenses electricians, plumbers and fuel technicians in York County. The state rules are the same everywhere in Maine.

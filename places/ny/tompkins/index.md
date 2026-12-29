@@ -9,6 +9,10 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+offices:
+  - name: Ithaca
+    topic: permits
+    url: "https://townithacany.gov/building-permits/"
 ---
 
 We found no countywide contractor license in Tompkins County. Local governments set their own rules, and Ithaca licenses trades.

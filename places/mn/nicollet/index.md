@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Saint Peter
+    topic: permits
+    url: "https://saintpetermn.gov/198/Permit-Applications"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Nicollet County. The state rules are the same everywhere in Minnesota.

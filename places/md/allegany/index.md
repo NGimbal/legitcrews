@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+offices:
+  - name: Lonaconing
+    topic: permits
+    url: "https://ecode360.com/28705445"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Allegany County. The state rules are the same everywhere in Maryland.

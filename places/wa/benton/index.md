@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Benton County
+    topic: permits
+    url: "https://www.bentoncountywa.gov/departments/community_development/building_division/index.php"
+  - name: Richland
+    topic: permits
+    url: "https://www.richlandwa.gov/departments/development-services/building-permitting"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Benton County. The state rules are the same everywhere in Washington.

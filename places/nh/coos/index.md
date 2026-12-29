@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nh
 rules: []
 todo: []
+offices:
+  - name: Gorham
+    topic: permits
+    url: "https://www.gorhamnh.gov/pages/building"
 ---
 
 The state licenses electricians, plumbers and fuel gas fitters in Coos County. The state rules are the same everywhere in New Hampshire.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+offices:
+  - name: Sandoval County
+    topic: permits
+    url: "https://www.sandovalcountynm.gov/departments/planning-zoning/"
+  - name: Rio Rancho
+    topic: permits
+    url: "https://ecode360.com/50563243"
 ---
 
 The state licenses contractors in nearly every trade in Sandoval County. The state rules are the same everywhere in New Mexico.

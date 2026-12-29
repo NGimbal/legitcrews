@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+offices:
+  - name: Carroll County
+    topic: permits
+    url: "https://www.carrollcountymd.gov/government/directory/public-works/permits-inspections/"
+  - name: Mount Airy
+    topic: permits
+    url: "https://www.mountairymd.gov/175/Building-Permits"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Carroll County. The state rules are the same everywhere in Maryland.

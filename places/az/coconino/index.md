@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+offices:
+  - name: Sedona
+    topic: permits
+    url: "https://www.sedonaaz.gov/your-government/departments/community-development/building-safety"
+  - name: Williams
+    topic: permits
+    url: "https://www.williamsaz.gov/departments_and_services/building_department"
 ---
 
 The state licenses contractors in nearly every trade in Coconino County. The state rules are the same everywhere in Arizona.

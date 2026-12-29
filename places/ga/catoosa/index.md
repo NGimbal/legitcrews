@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Catoosa County
+    topic: permits
+    url: "https://www.catoosacountyga.gov/departments/view-all-departments/building-inspection"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Catoosa County. The state rules are the same everywhere in Georgia.

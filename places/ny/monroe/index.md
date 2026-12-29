@@ -10,6 +10,22 @@ reviewed: false
 rules: []
 todo:
   - Check other towns
+offices:
+  - name: Monroe County
+    topic: permits
+    url: "https://cs.monroecounty.gov/mccs/spec/view/170"
+  - name: Brighton
+    topic: permits
+    url: "https://www.brightonny.gov/970/Building-Permit-Applications"
+  - name: Greece
+    topic: permits
+    url: "https://greeceny.gov/departments/building/"
+  - name: Pittsford
+    topic: permits
+    url: "https://www.townofpittsfordny.gov/dpw/code"
+  - name: Webster
+    topic: permits
+    url: "https://websterny.gov/162/Building"
 ---
 
 We found no countywide contractor license in Monroe County. Local governments set their own rules, and Henrietta, Irondequoit and Rochester license trades.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Dumas
+    topic: permits
+    url: "https://www.dumastx.gov/government/departments/building_inspections/index.php"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Moore County. Texas doesn't license general contractors or roofers at the state level.

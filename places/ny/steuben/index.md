@@ -10,6 +10,13 @@ reviewed: false
 rules: []
 todo:
   - Check Corning
+offices:
+  - name: Steuben County
+    topic: permits
+    url: "https://www.steubencountyny.gov/283/Building-Permit-Applications"
+  - name: Canisteo
+    topic: permits
+    url: "https://www.villageofcanisteo.gov/departments/codes/building_permit_application.php"
 ---
 
 We found no countywide contractor license in Steuben County. Local governments set their own rules, and Hornell licenses trades.

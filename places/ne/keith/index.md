@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+offices:
+  - name: Keith County
+    topic: permits
+    url: "https://www.keithcountyne.gov/residents/planning_and_zoning_department.php"
 ---
 
 The state registers contractors and licenses electricians in Keith County. The state rules are the same everywhere in Nebraska.

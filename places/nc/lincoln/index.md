@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Lincoln County
+    topic: permits
+    url: "http://www.lincolncountync.gov/809/Building-Permit-Data"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Lincoln County. The state rules are the same everywhere in North Carolina.

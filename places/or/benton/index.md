@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Benton County
+    topic: permits
+    url: "https://cd.bentoncountyor.gov/permits/"
+  - name: Corvallis
+    topic: permits
+    url: "https://www.corvallisoregon.gov/ds/page/structural-building-permit"
+  - name: Philomath
+    topic: permits
+    url: "https://www.philomathoregon.gov/building/page/building-permits"
 ---
 
 The state licenses contractors, electricians and plumbers in Benton County. The state rules are the same everywhere in Oregon.

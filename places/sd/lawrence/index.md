@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: Spearfish
+    topic: permits
+    url: "https://www.spearfish.gov/174/Building-Services"
 ---
 
 The state licenses electricians and plumbers in Lawrence County. The state rules are the same everywhere in South Dakota.

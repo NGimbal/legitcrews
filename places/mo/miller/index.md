@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Lake Ozark
+    topic: licenses
+    url: "https://ecode360.com/28060708"
 ---
 
 The state offers a statewide license to electrical contractors in Miller County. The state rules are the same everywhere in Missouri.

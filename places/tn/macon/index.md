@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Macon County
+    topic: permits
+    url: "https://www.maconcountytn.gov/government/county_building_codes_enforcement.php"
 ---
 
 The state licenses contractors above a set job size in Macon County. The state rules are the same everywhere in Tennessee.

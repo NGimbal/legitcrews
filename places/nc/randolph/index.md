@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Randolph County
+    topic: permits
+    url: "https://www.randolphcountync.gov/161/Building-Inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Randolph County. The state rules are the same everywhere in North Carolina.

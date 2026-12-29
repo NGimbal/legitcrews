@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Montgomery County
+    topic: permits
+    url: "https://montgomerytn.gov/building-codes"
+  - name: Clarksville
+    topic: permits
+    url: "https://www.clarksvilletn.gov/1454/Permitting"
 ---
 
 The state licenses contractors above a set job size in Montgomery County. The state rules are the same everywhere in Tennessee.

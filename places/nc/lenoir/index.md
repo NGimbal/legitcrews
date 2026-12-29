@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Lenoir County
+    topic: permits
+    url: "https://lenoircountync.gov/planning-inspections-department/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Lenoir County. The state rules are the same everywhere in North Carolina.

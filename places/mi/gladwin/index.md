@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Gladwin County
+    topic: permits
+    url: "https://gladwincounty-mi.gov/departments/construction-codes/"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Gladwin County. The state rules are the same everywhere in Michigan.

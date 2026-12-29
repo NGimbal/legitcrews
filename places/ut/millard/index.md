@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+offices:
+  - name: Millard County
+    topic: permits
+    url: "https://millardcounty.gov/your-government/county-departments/building-inspection/"
 ---
 
 The state licenses contractors, electricians and plumbers in Millard County. The state rules are the same everywhere in Utah.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Gettysburg
+    topic: permits
+    url: "https://www.gettysburgpa.gov/314/Code-Enforcement"
 ---
 
 The state registers home improvement contractors in Adams County. The state rules are the same everywhere in Pennsylvania.

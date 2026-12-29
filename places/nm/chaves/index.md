@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+offices:
+  - name: Roswell
+    topic: permits
+    url: "https://roswell-nm.gov/1279/Building-Inspection"
 ---
 
 The state licenses contractors in nearly every trade in Chaves County. The state rules are the same everywhere in New Mexico.

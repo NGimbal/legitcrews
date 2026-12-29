@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Jefferson
+    topic: permits
+    url: "https://ecode360.com/9780665"
+  - name: Watertown
+    topic: permits
+    url: "https://townofwatertownwi.gov/building-inspector/"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Jefferson County. The state rules are the same everywhere in Wisconsin.

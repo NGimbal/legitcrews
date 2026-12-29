@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Yamhill County
+    topic: permits
+    url: "https://www.yamhillcounty.gov/290/Building"
+  - name: Amity
+    topic: permits
+    url: "https://www.amityoregon.gov/building"
+  - name: McMinnville
+    topic: permits
+    url: "https://www.mcminnvilleoregon.gov/building"
+  - name: Newberg
+    topic: permits
+    url: "https://www.newbergoregon.gov/government/departments/community_development/building/index.php"
 ---
 
 The state licenses contractors, electricians and plumbers in Yamhill County. The state rules are the same everywhere in Oregon.

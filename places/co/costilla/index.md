@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Costilla County
+    topic: permits
+    url: "https://www.costillacounty.gov/planning-and-zoning/page/planning-zoning-resources"
 ---
 
 The state licenses electricians and plumbers in Costilla County. The state rules are the same everywhere in Colorado.

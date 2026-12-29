@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+offices:
+  - name: Dunn County
+    topic: permits
+    url: "https://dunncountynd.gov/permits"
 ---
 
 The state licenses contractors, electricians and plumbers in Dunn County. The state rules are the same everywhere in North Dakota.

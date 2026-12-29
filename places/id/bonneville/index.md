@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+offices:
+  - name: Bonneville County
+    topic: permits
+    url: "https://www.bonnevillecountyidaho.gov/page/building-permit"
+  - name: Idaho Falls
+    topic: licenses
+    url: "https://www.idahofallsidaho.gov/1366/Contractor-Licensing"
+  - name: Idaho Falls
+    topic: permits
+    url: "https://www.idahofallsidaho.gov/269/Building"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Bonneville County. The state rules are the same everywhere in Idaho.

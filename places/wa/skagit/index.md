@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Skagit County
+    topic: permits
+    url: "https://skagitcountywa.gov/departments/planningandpermit/dept.htm"
+  - name: Mount Vernon
+    topic: permits
+    url: "https://www.mountvernonwa.gov/1287/Building"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Skagit County. The state rules are the same everywhere in Washington.

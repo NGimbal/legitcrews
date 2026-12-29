@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ak
 rules: []
 todo: []
+offices:
+  - name: Homer
+    topic: permits
+    url: "https://www.cityofhomer-ak.gov/planning/permits"
 ---
 
 The state registers contractors and certifies electricians and plumbers in Kenai Peninsula Borough. The state rules are the same everywhere in Alaska.

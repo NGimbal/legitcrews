@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Quincy
+    topic: permits
+    url: "https://www.quincyil.gov/Government/City-Departments/Inspections/Permits/Building-Permit"
 ---
 
 The state licenses roofers and plumbers in Adams County. The state rules are the same everywhere in Illinois.

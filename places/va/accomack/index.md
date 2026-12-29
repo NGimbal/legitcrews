@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Accomack County
+    topic: permits
+    url: "https://www.accomack.gov/330/Building-Permits-Code-Inspections"
+  - name: Chincoteague
+    topic: permits
+    url: "https://chincoteague-va.gov/how-to-obtain-a-building-permit/"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Accomack County. The state rules are the same everywhere in Virginia.

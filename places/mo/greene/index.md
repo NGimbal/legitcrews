@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Greene County
+    topic: permits
+    url: "https://greenecountymo.gov/resource_management/planning_and_zoning/"
+  - name: Springfield
+    topic: permits
+    url: "https://www.springfieldmo.gov/169/Building-Permits-Codes"
 ---
 
 The state offers a statewide license to electrical contractors in Greene County. The state rules are the same everywhere in Missouri.

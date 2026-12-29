@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: Groton
+    topic: permits
+    url: "https://www.grotonsd.gov/page/building-permits"
 ---
 
 The state licenses electricians and plumbers in Brown County. The state rules are the same everywhere in South Dakota.

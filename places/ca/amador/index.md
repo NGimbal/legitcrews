@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+offices:
+  - name: Amador County
+    topic: permits
+    url: "https://www.amadorcounty.gov/departments/building/building-permit-portal"
 ---
 
 The state licenses contractors in Amador County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+offices:
+  - name: Sapulpa
+    topic: permits
+    url: "https://www.sapulpaok.gov/vnews/display.v/SEC/Departments%7CBuilding%20Inspections"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Creek County. The state rules are the same everywhere in Oklahoma.

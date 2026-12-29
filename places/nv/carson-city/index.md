@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+offices:
+  - name: Carson City
+    topic: permits
+    url: "https://www.carsoncity.gov/government/departments-a-f/community-development/building-division"
 ---
 
 The state licenses contractors in nearly every trade in Carson City. The state rules are the same everywhere in Nevada.

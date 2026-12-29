@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Carolina Beach
+    topic: permits
+    url: "https://www.carolinabeach.gov/256/Building-Zoning-Permits"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in New Hanover County. The state rules are the same everywhere in North Carolina.

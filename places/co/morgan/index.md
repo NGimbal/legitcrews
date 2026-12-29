@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Morgan County
+    topic: permits
+    url: "https://morgancounty.colorado.gov/building-permits"
 ---
 
 The state licenses electricians and plumbers in Morgan County. The state rules are the same everywhere in Colorado.

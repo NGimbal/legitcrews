@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+offices:
+  - name: Benton County
+    topic: permits
+    url: "https://bentoncountyar.gov/building-safety/"
+  - name: Bella Vista
+    topic: permits
+    url: "https://www.bellavistaar.gov/city_departments/fire___ems/building/index.php"
+  - name: Cave Springs
+    topic: permits
+    url: "https://www.cavespringsar.gov/page/building-department"
+  - name: Rogers
+    topic: licenses
+    url: "https://www.rogersar.gov/1501/Contractor-Licensing-Requirements"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Benton County. The state rules are the same everywhere in Arkansas.

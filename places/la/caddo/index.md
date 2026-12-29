@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+offices:
+  - name: Shreveport
+    topic: permits
+    url: "https://www.shreveportla.gov/817/Building-Permits"
 ---
 
 The state licenses contractors and plumbers in Caddo Parish. The state rules are the same everywhere in Louisiana.

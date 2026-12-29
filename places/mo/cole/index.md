@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Jefferson City
+    topic: licenses
+    url: "https://jeffersoncitymo.gov/government/building_regulations/electrical.php"
+  - name: Jefferson City
+    topic: permits
+    url: "https://www.jeffersoncitymo.gov/government/building_regulations/permits.php"
 ---
 
 The state offers a statewide license to electrical contractors in Cole County. The state rules are the same everywhere in Missouri.

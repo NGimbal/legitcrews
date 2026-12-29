@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+offices:
+  - name: Hancock County
+    topic: permits
+    url: "https://www.hancockcounty.ms.gov/205/Permits-Forms"
 ---
 
 The state licenses commercial and residential contractors in Hancock County. The state rules are the same everywhere in Mississippi.

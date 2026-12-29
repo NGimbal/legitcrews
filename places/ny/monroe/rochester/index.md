@@ -16,6 +16,13 @@ rules:
     url: https://www.cityofrochester.gov/departments/nbd/electrical-examining-board
 todo:
   - Ask the office for a current license list
+offices:
+  - name: Rochester
+    topic: licenses
+    url: "https://www.cityofrochester.gov/departments/neighborhood-and-business-development/examining-board-plumbers"
+  - name: Rochester
+    topic: permits
+    url: "https://www.cityofrochester.gov/departments/neighborhood-and-business-development/building-permits"
 ---
 
 The City of Rochester licenses plumbers and electricians. We haven't found a public list, so call the building department to check a license.

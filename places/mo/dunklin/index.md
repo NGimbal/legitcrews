@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Kennett
+    topic: licenses
+    url: "https://ecode360.com/29697985"
 ---
 
 The state offers a statewide license to electrical contractors in Dunklin County. The state rules are the same everywhere in Missouri.

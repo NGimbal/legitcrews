@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+offices:
+  - name: Senatobia
+    topic: permits
+    url: "https://cityofsenatobiams.gov/building-department/"
 ---
 
 The state licenses commercial and residential contractors in Tate County. The state rules are the same everywhere in Mississippi.

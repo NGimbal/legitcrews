@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [contractor]
+    url: "https://www.lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/"
+    note: The state requires registration for general contractors and 63 specialties, including roofing and painting.
 todo:
   - Open every state link and look for bulk downloads
 ---

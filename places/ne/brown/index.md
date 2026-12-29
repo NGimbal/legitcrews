@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+offices:
+  - name: Brown County
+    topic: permits
+    url: "https://browncountyne.gov/planning-and-zoning/"
 ---
 
 The state registers contractors and licenses electricians in Brown County. The state rules are the same everywhere in Nebraska.

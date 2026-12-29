@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Amherst
+    topic: permits
+    url: "https://amherstva.gov/community/building-inspectionpermits/"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Amherst County. The state rules are the same everywhere in Virginia.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Claiborne County
+    topic: permits
+    url: "https://claibornecountytn.gov/building-permits/"
 ---
 
 The state licenses contractors above a set job size in Claiborne County. The state rules are the same everywhere in Tennessee.

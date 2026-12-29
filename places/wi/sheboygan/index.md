@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Howards Grove
+    topic: permits
+    url: "https://ecode360.com/31043061"
+  - name: Oostburg
+    topic: permits
+    url: "https://www.oostburgwi.gov/permits-and-licenses.html"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Sheboygan County. The state rules are the same everywhere in Wisconsin.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: San Juan County
+    topic: permits
+    url: "https://sanjuancounty.colorado.gov/building"
 ---
 
 The state licenses electricians and plumbers in San Juan County. The state rules are the same everywhere in Colorado.

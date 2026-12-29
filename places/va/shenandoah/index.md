@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Shenandoah County
+    topic: permits
+    url: "https://ecode360.com/9739339"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Shenandoah County. The state rules are the same everywhere in Virginia.

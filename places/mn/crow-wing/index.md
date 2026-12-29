@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Crow Wing County
+    topic: permits
+    url: "https://crowwing.gov/217/Permit-Information"
+  - name: Baxter
+    topic: permits
+    url: "https://www.baxtermn.gov/government/departments/community-development/building-permits-inspections"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Crow Wing County. The state rules are the same everywhere in Minnesota.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Clark County
+    topic: permits
+    url: "https://clark.wa.gov/community-development/building-permits"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Clark County. The state rules are the same everywhere in Washington.

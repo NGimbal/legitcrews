@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: Sturgis
+    topic: permits
+    url: "https://www.sturgis-sd.gov/building-inspections"
 ---
 
 The state licenses electricians and plumbers in Meade County. The state rules are the same everywhere in South Dakota.

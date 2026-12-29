@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+offices:
+  - name: Jamestown
+    topic: permits
+    url: "https://www.jamestownnd.gov/180/Building"
 ---
 
 The state licenses contractors, electricians and plumbers in Stutsman County. The state rules are the same everywhere in North Dakota.

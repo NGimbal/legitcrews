@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+offices:
+  - name: Cabot
+    topic: permits
+    url: "https://www.cabotar.gov/167/Building-Permits"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Lonoke County. The state rules are the same everywhere in Arkansas.

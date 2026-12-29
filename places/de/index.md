@@ -7,7 +7,14 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [contractor]
+    url: "https://onestop.delaware.gov/Operate_Contractors"
+    note: Contractors register with the state.
+  - trades: [electrical]
+    url: "https://dpr.delaware.gov/boards/electrician/newlicense/"
+  - trades: [plumbing, hvac]
+    url: "https://dpr.delaware.gov/boards/plumbers/faqs/"
 todo:
   - Open every state link and look for bulk downloads
   - Check local contractor licensing in New Castle County and Wilmington

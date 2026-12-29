@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+offices:
+  - name: Selma
+    topic: permits
+    url: "https://selma-al.gov/departments/building-inspector/"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Dallas County. The state rules are the same everywhere in Alabama.

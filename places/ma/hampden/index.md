@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: ma
 rules: []
 todo: []
+offices:
+  - name: Monson
+    topic: permits
+    url: "https://monson-ma.gov/158/Building-Department-Zoning-Enforcement"
+  - name: Southwick
+    topic: permits
+    url: "https://www.southwickma.gov/187/Building-Department"
+  - name: Springfield
+    topic: permits
+    url: "https://www.springfield-ma.gov/code/"
 ---
 
 The state licenses construction supervisors, electricians and plumbers, and registers home improvement contractors in Hampden County. The state rules are the same everywhere in Massachusetts.

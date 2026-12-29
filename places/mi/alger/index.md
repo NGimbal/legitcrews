@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Alger County
+    topic: permits
+    url: "https://algercounty.gov/departments/building-codes/"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Alger County. The state rules are the same everywhere in Michigan.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: King William County
+    topic: permits
+    url: "https://www.kwc.gov/168/Building"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in King William County. The state rules are the same everywhere in Virginia.

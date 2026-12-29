@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Elbert County
+    topic: permits
+    url: "https://elbertcounty-co.gov/569/Permits"
 ---
 
 The state licenses electricians and plumbers in Elbert County. The state rules are the same everywhere in Colorado.

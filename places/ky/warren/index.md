@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+offices:
+  - name: Warren County
+    topic: permits
+    url: "https://www.warrencountyky.gov/departments/public-works/building-services/"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Warren County. The state rules are the same everywhere in Kentucky.

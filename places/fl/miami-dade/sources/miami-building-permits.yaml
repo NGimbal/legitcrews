@@ -1,0 +1,12 @@
+id: fl-miami-dade-miami-building-permits
+name: Miami building permits
+records: permits
+trades:
+  - contractor
+url: https://datahub-miamigis.opendata.arcgis.com/datasets/MiamiGIS::building-permits-since-2014
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Permits since 2014. Reloads daily. Lists contractors
+enabled: false

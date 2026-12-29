@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Aiken
+    topic: permits
+    url: "https://www.cityofaikensc.gov/offices/building-inspection-division/"
+  - name: North Augusta
+    topic: licenses
+    url: "https://www.northaugustasc.gov/government/city-departments/building-standards/contractor-licensing"
+  - name: North Augusta
+    topic: permits
+    url: "https://www.northaugustasc.gov/government/city-departments/building-standards/permits"
 ---
 
 The state licenses commercial and residential contractors in Aiken County. The state rules are the same everywhere in South Carolina.

@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Grand Rapids
+    topic: permits
+    url: "https://www.grandrapidsmi.gov/grow-and-thrive/development-center/permits/residential-building-permits/residential-remodel-or-repair-building-permit/"
+  - name: Walker
+    topic: permits
+    url: "https://www.walkermi.gov/building"
+  - name: Wyoming
+    topic: permits
+    url: "https://www.wyomingmi.gov/About-Wyoming/City-Departments/Inspections"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Kent County. The state rules are the same everywhere in Michigan.

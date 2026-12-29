@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+offices:
+  - name: Wheeling
+    topic: permits
+    url: "https://www.wheelingwv.gov/departments/buildingandplanning/building-permits"
 ---
 
 The state licenses contractors, electricians and plumbers in Ohio County. The state rules are the same everywhere in West Virginia.

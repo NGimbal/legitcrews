@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+offices:
+  - name: Leonardtown
+    topic: permits
+    url: "https://ecode360.com/9914333"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in St. Mary's County. The state rules are the same everywhere in Maryland.

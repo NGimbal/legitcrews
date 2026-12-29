@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: West Linn
+    topic: permits
+    url: "https://westlinnoregon.gov/building/building-permit"
 ---
 
 The state licenses contractors, electricians and plumbers in Clackamas County. The state rules are the same everywhere in Oregon.

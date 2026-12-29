@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+offices:
+  - name: Geneva
+    topic: permits
+    url: "https://www.genevaal.gov/building-department"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Geneva County. The state rules are the same everywhere in Alabama.

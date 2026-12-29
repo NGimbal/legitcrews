@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Perry County
+    topic: permits
+    url: "https://perrycounty.in.gov/planning-and-zoning/"
 ---
 
 The state licenses plumbers in Perry County. The state rules are the same everywhere in Indiana.

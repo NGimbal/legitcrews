@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Snohomish County
+    topic: permits
+    url: "https://www.snohomishcountywa.gov/2908/Residential"
+  - name: Edmonds
+    topic: permits
+    url: "https://www.edmondswa.gov/government/departments/development_services/building_division"
+  - name: Lynnwood
+    topic: permits
+    url: "https://www.lynnwoodwa.gov/Services/Apply-for-a-Permit"
+  - name: Monroe
+    topic: permits
+    url: "https://monroewa.gov/637/Building"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Snohomish County. The state rules are the same everywhere in Washington.

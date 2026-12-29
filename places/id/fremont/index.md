@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+offices:
+  - name: Fremont County
+    topic: permits
+    url: "https://www.fremontcountyid.gov/197/Building"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Fremont County. The state rules are the same everywhere in Idaho.

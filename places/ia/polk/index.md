@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+offices:
+  - name: Polk County
+    topic: permits
+    url: "https://www.polkcountyiowa.gov/public-works/planning-development/building-services/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Polk County. The state rules are the same everywhere in Iowa.

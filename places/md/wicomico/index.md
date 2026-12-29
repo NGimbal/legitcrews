@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+offices:
+  - name: Wicomico County
+    topic: permits
+    url: "https://ecode360.com/10168213"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Wicomico County. The state rules are the same everywhere in Maryland.

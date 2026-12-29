@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Seneca County
+    topic: permits
+    url: "https://senecacountyohio.gov/building-department-forms/"
+  - name: Tiffin
+    topic: licenses
+    url: "https://www.tiffinohio.gov/departments/city-administrator/general-contractor-license"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Seneca County. The state rules are the same everywhere in Ohio.

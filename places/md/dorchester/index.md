@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+offices:
+  - name: Dorchester County
+    topic: licenses
+    url: "https://ecode360.com/10454717"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Dorchester County. The state rules are the same everywhere in Maryland.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Portland
+    topic: permits
+    url: "https://www.portlandtx.gov/612/Permits"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in San Patricio County. Texas doesn't license general contractors or roofers at the state level.

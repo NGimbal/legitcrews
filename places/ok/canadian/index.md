@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+offices:
+  - name: Yukon
+    topic: permits
+    url: "https://yukonok.gov/300/Residential-Building-Permits"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Canadian County. The state rules are the same everywhere in Oklahoma.

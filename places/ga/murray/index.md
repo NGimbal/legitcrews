@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Chatsworth
+    topic: permits
+    url: "https://www.chatsworthga.gov/departments/building___zoning.php"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Murray County. The state rules are the same everywhere in Georgia.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Sandusky County
+    topic: permits
+    url: "https://sanduskycountyoh.gov/index.php?page=building-code-department"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Sandusky County. The state rules are the same everywhere in Ohio.

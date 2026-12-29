@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: "O'Fallon"
+    topic: permits
+    url: "https://ofallonmo.gov/departments/building_and_permits.php"
+  - name: Wentzville
+    topic: permits
+    url: "https://www.wentzvillemo.gov/departments/community-development/building-division/building-permits/"
 ---
 
 The state offers a statewide license to electrical contractors in St. Charles County. The state rules are the same everywhere in Missouri.

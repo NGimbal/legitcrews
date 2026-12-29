@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+offices:
+  - name: Bellevue
+    topic: permits
+    url: "https://www.bellevueia.gov/building_permits.php"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Jackson County. The state rules are the same everywhere in Iowa.

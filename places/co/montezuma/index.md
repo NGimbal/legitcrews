@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Montezuma County
+    topic: permits
+    url: "https://montezumacounty.gov/planning-zoning/building-in-montezuma-county/"
 ---
 
 The state licenses electricians and plumbers in Montezuma County. The state rules are the same everywhere in Colorado.

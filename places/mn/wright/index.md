@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Wright County
+    topic: permits
+    url: "https://www.wrightcountymn.gov/156/Planning-Zoning"
+  - name: Albertville
+    topic: permits
+    url: "https://www.albertvillemn.gov/business/building-department"
+  - name: Clearwater
+    topic: permits
+    url: "https://clearwatercitymn.gov/buildingpermits"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Wright County. The state rules are the same everywhere in Minnesota.

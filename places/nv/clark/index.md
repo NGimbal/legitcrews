@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+offices:
+  - name: Clark County
+    topic: permits
+    url: "https://www.clarkcountynv.gov/government/departments/building___fire_prevention/main-office"
+  - name: Henderson
+    topic: permits
+    url: "https://www.cityofhenderson.com/government/departments/building-and-fire-safety"
+  - name: Las Vegas
+    topic: permits
+    url: "https://www.lasvegasnevada.gov/Business/Permits-Licenses/Building-Permits/Online-Building-Permits"
+  - name: Mesquite
+    topic: permits
+    url: "https://www.mesquitenv.gov/docs/commercial-building-permit"
 ---
 
 The state licenses contractors in nearly every trade in Clark County. The state rules are the same everywhere in Nevada.

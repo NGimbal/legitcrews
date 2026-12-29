@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Island County
+    topic: permits
+    url: "https://www.islandcountywa.gov/208/Building-Department"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Island County. The state rules are the same everywhere in Washington.

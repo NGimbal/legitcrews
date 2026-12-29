@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Cameron
+    topic: permits
+    url: "https://www.cameronwi.gov/departments/building-zoning/"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Barron County. The state rules are the same everywhere in Wisconsin.

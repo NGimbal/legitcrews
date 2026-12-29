@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Midland
+    topic: permits
+    url: "https://cityofmidlandmi.gov/147/Building-Permits-Inspection-Process"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Midland County. The state rules are the same everywhere in Michigan.

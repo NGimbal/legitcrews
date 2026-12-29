@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: Harrisburg
+    topic: permits
+    url: "https://sd-harrisburg.civicplus.com/207/Building-Services"
 ---
 
 The state licenses electricians and plumbers in Lincoln County. The state rules are the same everywhere in South Dakota.

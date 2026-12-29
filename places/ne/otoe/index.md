@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+offices:
+  - name: Nebraska City
+    topic: permits
+    url: "https://nebraskacityne.gov/departments/building_zoning/index.php"
 ---
 
 The state registers contractors and licenses electricians in Otoe County. The state rules are the same everywhere in Nebraska.

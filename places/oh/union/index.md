@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Union County
+    topic: permits
+    url: "https://www.unioncountyohio.gov/building-regulation-1"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Union County. The state rules are the same everywhere in Ohio.

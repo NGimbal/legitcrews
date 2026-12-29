@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+offices:
+  - name: Fairmont
+    topic: permits
+    url: "https://www.fairmontwv.gov/132/Building-Inspection"
 ---
 
 The state licenses contractors, electricians and plumbers in Marion County. The state rules are the same everywhere in West Virginia.

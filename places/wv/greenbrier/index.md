@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+offices:
+  - name: Greenbrier County
+    topic: permits
+    url: "https://www.greenbrierwv.gov/economic-development/building-code/56"
 ---
 
 The state licenses contractors, electricians and plumbers in Greenbrier County. The state rules are the same everywhere in West Virginia.

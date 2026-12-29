@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+offices:
+  - name: Phenix City
+    topic: permits
+    url: "https://phenixcityal.gov/building-department/"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Russell County. The state rules are the same everywhere in Alabama.

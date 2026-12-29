@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Calhoun County
+    topic: permits
+    url: "https://calhouncounty.sc.gov/departments/building-and-planning"
 ---
 
 The state licenses commercial and residential contractors in Calhoun County. The state rules are the same everywhere in South Carolina.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Keizer
+    topic: permits
+    url: "https://www.keizeror.gov/242/Building-Permit-Division"
+  - name: Woodburn
+    topic: permits
+    url: "https://woodburn-or.gov/329/Building-Division"
 ---
 
 The state licenses contractors, electricians and plumbers in Marion County. The state rules are the same everywhere in Oregon.

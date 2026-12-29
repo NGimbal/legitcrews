@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Champaign
+    topic: permits
+    url: "https://champaignil.gov/2026/08/13/building-permits-issued-26-08-13/"
 ---
 
 The state licenses roofers and plumbers in Champaign County. The state rules are the same everywhere in Illinois.

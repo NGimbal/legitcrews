@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Rockdale
+    topic: licenses
+    url: "https://www.rockdaletx.gov/100/Contractor-Requirements"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Milam County. Texas doesn't license general contractors or roofers at the state level.

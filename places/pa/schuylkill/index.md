@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Orwigsburg
+    topic: permits
+    url: "https://orwigsburg.gov/government/building-zoning/"
 ---
 
 The state registers home improvement contractors in Schuylkill County. The state rules are the same everywhere in Pennsylvania.

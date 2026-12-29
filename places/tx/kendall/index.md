@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Boerne
+    topic: permits
+    url: "https://www.ci.boerne.tx.us/247/Permit-Applications"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Kendall County. Texas doesn't license general contractors or roofers at the state level.

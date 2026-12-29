@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Union County
+    topic: permits
+    url: "https://www.unioncountyga.gov/264/Building-Permits"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Union County. The state rules are the same everywhere in Georgia.

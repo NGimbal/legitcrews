@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Fremont County
+    topic: permits
+    url: "https://fremontcountyco.gov/building/building-department"
 ---
 
 The state licenses electricians and plumbers in Fremont County. The state rules are the same everywhere in Colorado.

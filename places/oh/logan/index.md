@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Logan County
+    topic: permits
+    url: "https://www.logancountyohio.gov/building-authority.html"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Logan County. The state rules are the same everywhere in Ohio.

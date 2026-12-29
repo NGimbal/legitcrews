@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Winchester
+    topic: permits
+    url: "https://www.winchester-in.gov/government/permits/"
 ---
 
 The state licenses plumbers in Randolph County. The state rules are the same everywhere in Indiana.

@@ -9,6 +9,19 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+offices:
+  - name: Camillus
+    topic: permits
+    url: "https://ecode360.com/30085300"
+  - name: Liverpool
+    topic: licenses
+    url: "https://ecode360.com/15361468"
+  - name: Liverpool
+    topic: permits
+    url: "https://ecode360.com/41312887"
+  - name: Skaneateles
+    topic: permits
+    url: "https://www.townofskaneateles.gov/departments/building-and-zoning/"
 ---
 
 Onondaga County licenses master plumbers and publishes a list of their businesses. The City of Syracuse licenses electricians and heating and cooling contractors inside the city.

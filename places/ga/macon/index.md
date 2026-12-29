@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Macon County
+    topic: permits
+    url: "https://www.maconcountyga.gov/building-inspections.cfm"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Macon County. The state rules are the same everywhere in Georgia.

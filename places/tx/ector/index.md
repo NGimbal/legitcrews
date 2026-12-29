@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Odessa
+    topic: permits
+    url: "https://www.odessa-tx.gov/1222/Building-Inspection-Permits"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Ector County. Texas doesn't license general contractors or roofers at the state level.

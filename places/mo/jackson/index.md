@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Blue Springs
+    topic: permits
+    url: "https://ecode360.com/28249536"
+  - name: Independence
+    topic: permits
+    url: "https://www.independencemo.gov/government/city-departments/community-development/building-inspections-division"
 ---
 
 The state offers a statewide license to electrical contractors in Jackson County. The state rules are the same everywhere in Missouri.

@@ -14,6 +14,10 @@ rules:
     url: https://binghamton-ny.gov/government/departments/building-construction-code-enforcement
 todo:
   - Ask the office for a current license list
+offices:
+  - name: Binghamton
+    topic: licenses
+    url: "https://www.binghamton-ny.gov/government/boards-and-commissions/board-of-electrical-examiners"
 ---
 
 The City of Binghamton licenses electricians and plumbers. We haven't found a public list, so call the building department to check a license.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+offices:
+  - name: Sumter County
+    topic: permits
+    url: "https://www.sumtercountyfl.gov/77/Building-Services"
 ---
 
 The state licenses most construction trades in Sumter County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

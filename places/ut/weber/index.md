@@ -10,6 +10,28 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+offices:
+  - name: Weber County
+    topic: permits
+    url: "https://www.webercountyutah.gov/inspection/"
+  - name: Farr West
+    topic: permits
+    url: "https://farrwestcity.gov/departments"
+  - name: North Ogden
+    topic: permits
+    url: "https://northogdencity.gov/departments/building/building_codes.php"
+  - name: Ogden
+    topic: permits
+    url: "https://ogdencity.gov/183/Building-Inspections"
+  - name: Pleasant View
+    topic: permits
+    url: "https://www.pleasantviewut.gov/193/Permits"
+  - name: Riverdale
+    topic: permits
+    url: "https://www.riverdaleutah.gov/business/building_inspections/index.php"
+  - name: West Haven
+    topic: permits
+    url: "https://www.westhavenut.gov/departments/community_development/building_department.php"
 ---
 
 The state licenses contractors, electricians and plumbers in Weber County. The state rules are the same everywhere in Utah.

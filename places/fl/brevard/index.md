@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+offices:
+  - name: Brevard County
+    topic: licenses
+    url: "https://www.brevardfl.gov/PlanningAndDevelopment/ContractorLicensing/LicensedTrades"
+  - name: Palm Bay
+    topic: permits
+    url: "https://www.palmbayfl.gov/government/city-departments-a-to-e/building-permits-inspections/building-permits-faqs"
+  - name: Satellite Beach
+    topic: permits
+    url: "https://www.satellitebeach.gov/departments/community-development/permit-information/"
 ---
 
 The state licenses most construction trades in Brevard County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

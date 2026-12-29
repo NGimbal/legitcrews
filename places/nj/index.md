@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [home-improvement]
+    url: "https://law.justia.com/codes/new-jersey/title-56/section-56-8-138/"
+    note: Home improvement contractors register with the state.
 todo:
   - Open every state link and look for bulk downloads
   - Check the newer rules for home improvement and home elevation contractors

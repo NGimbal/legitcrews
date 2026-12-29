@@ -10,6 +10,22 @@ reviewed: false
 licensed_by: ma
 rules: []
 todo: []
+offices:
+  - name: Berkley
+    topic: permits
+    url: "https://townofberkleyma.gov/building-inspector/"
+  - name: Fall River
+    topic: permits
+    url: "https://fallriverma.gov/departments/inspectional_services/building/index.php"
+  - name: Freetown
+    topic: permits
+    url: "https://www.freetownma.gov/1211/Building-Department"
+  - name: New Bedford
+    topic: permits
+    url: "https://www.newbedford-ma.gov/inspectional-services/permit-applications/building-permit-information/"
+  - name: Rehoboth
+    topic: permits
+    url: "https://www.rehobothma.gov/building-department/pages/building-department-online-permitting"
 ---
 
 The state licenses construction supervisors, electricians and plumbers, and registers home improvement contractors in Bristol County. The state rules are the same everywhere in Massachusetts.

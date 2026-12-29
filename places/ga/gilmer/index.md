@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Gilmer County
+    topic: permits
+    url: "https://gilmercounty-ga.gov/planning-zoning/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Gilmer County. The state rules are the same everywhere in Georgia.

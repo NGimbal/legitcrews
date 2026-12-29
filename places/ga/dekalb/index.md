@@ -10,6 +10,22 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: DeKalb County
+    topic: permits
+    url: "https://dekalbcountyga.gov/planning-and-sustainability/issued-building-permits"
+  - name: Clarkston
+    topic: permits
+    url: "https://www.clarkstonga.gov/community-development/permits-and-inspections"
+  - name: Dunwoody
+    topic: permits
+    url: "https://www.dunwoodyga.gov/government/departments/community-development/permits-inspections"
+  - name: Lithonia
+    topic: permits
+    url: "https://www.lithoniacity.gov/1350/Building-Permits"
+  - name: Stonecrest
+    topic: permits
+    url: "https://www.stonecrestga.gov/158/Building-Department"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in DeKalb County. The state rules are the same everywhere in Georgia.

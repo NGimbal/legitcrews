@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Gordon County
+    topic: permits
+    url: "https://www.gordoncountyga.gov/666/Building-Permit-Procedures"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Gordon County. The state rules are the same everywhere in Georgia.

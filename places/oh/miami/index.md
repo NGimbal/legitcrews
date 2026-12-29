@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Miami County
+    topic: permits
+    url: "https://www.miamicountyohio.gov/building-regulations/"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Miami County. The state rules are the same everywhere in Ohio.

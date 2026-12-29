@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [contractor]
+    url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7048"
+    note: You can do minor work without a license when the whole job costs less than $1,000 and needs no building permit. You need a license at any price when you hire help.
 todo:
   - Open both state links and confirm the download terms
   - Confirm the job size that requires a license

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+offices:
+  - name: Judith Basin County
+    topic: permits
+    url: "https://jbcountymt.gov/permits/"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Judith Basin County. The state rules are the same everywhere in Montana.

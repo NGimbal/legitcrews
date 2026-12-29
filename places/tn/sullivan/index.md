@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Sullivan County
+    topic: permits
+    url: "https://sullivancountytn.gov/planning-and-codes/"
 ---
 
 The state licenses contractors above a set job size in Sullivan County. The state rules are the same everywhere in Tennessee.

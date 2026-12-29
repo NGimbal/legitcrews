@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Brown County
+    topic: permits
+    url: "https://browncountyohio.gov/index.php/building-department"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Brown County. The state rules are the same everywhere in Ohio.

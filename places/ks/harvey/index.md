@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Harvey County
+    topic: permits
+    url: "https://www.harveycounty.gov/permitfeesandapplications"
+  - name: Halstead
+    topic: permits
+    url: "https://www.halsteadks.gov/page/licenses-permits"
+  - name: Hesston
+    topic: permits
+    url: "https://www.hesstonks.gov/how_do_i/permits_licenses_and_fees/building_permits_and_fees.php"
 ---
 
 The state registers roofers in Harvey County. The state rules are the same everywhere in Kansas.

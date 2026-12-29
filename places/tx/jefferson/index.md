@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Jefferson County
+    topic: permits
+    url: "https://jeffersoncountytx.gov/env_cntrl/developmentpermits.htm"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Jefferson County. Texas doesn't license general contractors or roofers at the state level.

@@ -7,7 +7,9 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [electrical]
+    url: "https://law.justia.com/codes/new-hampshire/title-xxx/chapter-319-c/section-319-c-7/"
 todo:
   - Open every state link and look for bulk downloads
 ---

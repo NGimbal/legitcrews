@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+offices:
+  - name: Marshall County
+    topic: permits
+    url: "https://www.marshallcountyky.gov/188/Building-Office"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Marshall County. The state rules are the same everywhere in Kentucky.

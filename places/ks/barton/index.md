@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Great Bend
+    topic: permits
+    url: "https://www.greatbendks.gov/departments/building_inspections/permits.php"
 ---
 
 The state registers roofers in Barton County. The state rules are the same everywhere in Kansas.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+offices:
+  - name: Sweet Grass County
+    topic: permits
+    url: "https://sgcountymt.gov/government-departments/other-departments/planning/forms-permits/"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Sweet Grass County. The state rules are the same everywhere in Montana.

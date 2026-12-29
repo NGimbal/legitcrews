@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Dare County
+    topic: permits
+    url: "https://www.darenc.gov/departments/planning/building-permits-inspections"
+  - name: Kitty Hawk
+    topic: permits
+    url: "https://www.kittyhawknc.gov/departments-and-services/planning-and-inspections/"
+  - name: Manteo
+    topic: permits
+    url: "https://www.manteonc.gov/departments/planning-and-zoning/building-inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Dare County. The state rules are the same everywhere in North Carolina.

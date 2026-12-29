@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Hood River County
+    topic: permits
+    url: "https://www.hoodrivercounty.gov/?SEC=FB3830C0-FC54-4EE7-B1F2-182B29E85D85"
+  - name: Hood River
+    topic: permits
+    url: "https://cityofhoodriver.gov/building/building-department-permits/"
 ---
 
 The state licenses contractors, electricians and plumbers in Hood River County. The state rules are the same everywhere in Oregon.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+offices:
+  - name: Livingston Parish
+    topic: permits
+    url: "https://www.livingstonparishla.gov/permits"
 ---
 
 The state licenses contractors and plumbers in Livingston Parish. The state rules are the same everywhere in Louisiana.

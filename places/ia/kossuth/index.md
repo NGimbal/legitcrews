@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+offices:
+  - name: Algona
+    topic: permits
+    url: "https://www.algonaiowa.gov/12626/permits-and-inspections"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Kossuth County. The state rules are the same everywhere in Iowa.

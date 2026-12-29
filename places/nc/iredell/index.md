@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Iredell County
+    topic: permits
+    url: "https://www.iredellcountync.gov/237/Fee-Schedule-PDF"
+  - name: Mooresville
+    topic: permits
+    url: "https://mooresvillenc.gov/government/departments/building_permitting___inspections/index.php"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Iredell County. The state rules are the same everywhere in North Carolina.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Stearns County
+    topic: permits
+    url: "https://www.stearnscountymn.gov/building-land-related-permits"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Stearns County. The state rules are the same everywhere in Minnesota.

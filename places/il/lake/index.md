@@ -10,6 +10,28 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Lake County
+    topic: permits
+    url: "https://www.lakecountyil.gov/740/Building-Permits"
+  - name: Barrington
+    topic: permits
+    url: "https://www.barrington-il.gov/government/departments/development-services/permits-inspections/"
+  - name: Long Grove
+    topic: permits
+    url: "https://www.longgroveil.gov/building/page/permit-required"
+  - name: Round Lake
+    topic: permits
+    url: "https://www.roundlakeil.gov/pview.aspx?id=20695"
+  - name: Round Lake Beach
+    topic: permits
+    url: "https://www.roundlakebeachil.gov/departments_and_services/building_economic___community_development/building_permits.php"
+  - name: Wauconda
+    topic: permits
+    url: "https://www.wauconda-il.gov/services/departments/community_development/permit_requirements.php"
+  - name: Waukegan
+    topic: permits
+    url: "https://www.waukeganil.gov/983/Building-Permits"
 ---
 
 The state licenses roofers and plumbers in Lake County. The state rules are the same everywhere in Illinois.

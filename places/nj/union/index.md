@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: nj
 rules: []
 todo: []
+offices:
+  - name: Linden
+    topic: permits
+    url: "https://linden-nj.gov/directory/construction-code/"
+  - name: Plainfield
+    topic: permits
+    url: "https://www.plainfieldnj.gov/residents/household/code_enforcement_and_inspections_division/building_division.php"
+  - name: Roselle
+    topic: permits
+    url: "https://ecode360.com/33683606"
 ---
 
 The state registers home improvement contractors and licenses electricians, plumbers and heating and cooling contractors in Union County. The state rules are the same everywhere in New Jersey.

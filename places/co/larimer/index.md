@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Larimer County
+    topic: licenses
+    url: "https://www.larimer.gov/building/contractor-licensing/contractor-licensing-information"
+  - name: Larimer County
+    topic: permits
+    url: "https://www.larimer.gov/building/permits"
+  - name: Fort Collins
+    topic: permits
+    url: "https://www.fortcollins.gov/Business/Permits-and-Licensing/Building-Permits"
 ---
 
 The state licenses electricians and plumbers in Larimer County. The state rules are the same everywhere in Colorado.

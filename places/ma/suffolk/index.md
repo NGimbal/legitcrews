@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ma
 rules: []
 todo: []
+offices:
+  - name: Boston
+    topic: licenses
+    url: "https://www.boston.gov/departments/inspectional-services/home-improvement-contractor"
+  - name: Boston
+    topic: permits
+    url: "https://www.boston.gov/departments/inspectional-services/inspectional-services-contacts"
 ---
 
 The state licenses construction supervisors, electricians and plumbers, and registers home improvement contractors in Suffolk County. The state rules are the same everywhere in Massachusetts.

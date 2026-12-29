@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Greene County
+    topic: permits
+    url: "https://www.greenecountyga.gov/198/Requirements-for-Obtaining-Building-Perm"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Greene County. The state rules are the same everywhere in Georgia.

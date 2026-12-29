@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Oakley
+    topic: permits
+    url: "https://cityofoakleyks.gov/building-permits/"
 ---
 
 The state registers roofers in Logan County. The state rules are the same everywhere in Kansas.

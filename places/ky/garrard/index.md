@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+offices:
+  - name: Garrard County
+    topic: permits
+    url: "https://garrardcountyky.gov/county-department/code-enforcement/building-code-enforcement/"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Garrard County. The state rules are the same everywhere in Kentucky.

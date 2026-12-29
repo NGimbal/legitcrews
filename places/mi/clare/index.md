@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Clare
+    topic: permits
+    url: "https://cityofclare.gov/building-code/"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Clare County. The state rules are the same everywhere in Michigan.

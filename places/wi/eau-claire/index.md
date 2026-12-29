@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Altoona
+    topic: permits
+    url: "https://altoonawi.gov/services/building_inspector/index.php"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Eau Claire County. The state rules are the same everywhere in Wisconsin.

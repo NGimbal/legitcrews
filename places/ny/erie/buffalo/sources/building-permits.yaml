@@ -1,0 +1,12 @@
+id: ny-erie-buffalo-building-permits
+name: Building permits
+records: permits
+trades:
+  - contractor
+url: https://data.buffalony.gov/d/9p2d-f3yt
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Permits since 2007
+enabled: false

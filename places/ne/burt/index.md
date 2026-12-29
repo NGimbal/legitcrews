@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+offices:
+  - name: Burt County
+    topic: permits
+    url: "https://burtcountyne.gov/planning-and-zoning/"
 ---
 
 The state registers contractors and licenses electricians in Burt County. The state rules are the same everywhere in Nebraska.

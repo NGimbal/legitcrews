@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Mitchell County
+    topic: permits
+    url: "https://www.mitchellcountync.gov/departments/building-fire-inspections/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Mitchell County. The state rules are the same everywhere in North Carolina.

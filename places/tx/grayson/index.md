@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Collinsville
+    topic: permits
+    url: "https://ecode360.com/45155208"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Grayson County. Texas doesn't license general contractors or roofers at the state level.

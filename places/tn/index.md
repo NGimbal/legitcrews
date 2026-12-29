@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [home-improvement]
+    url: "https://www.tn.gov/commerce/regboards/contractors/license/get/home-improvement.html"
+    note: Nine counties require a state license for home remodeling jobs from $3,000 to $24,999. They are Bradley, Davidson, Hamilton, Haywood, Knox, Marion, Robertson, Rutherford and Shelby.
 todo:
   - Open every state link and look for bulk downloads
   - Confirm the job sizes for each license

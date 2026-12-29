@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Bamberg County
+    topic: permits
+    url: "https://www.bambergcounty.sc.gov/building-planning/planning-zoning-functions"
 ---
 
 The state licenses commercial and residential contractors in Bamberg County. The state rules are the same everywhere in South Carolina.

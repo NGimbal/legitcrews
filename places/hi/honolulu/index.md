@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: hi
 rules: []
 todo: []
+offices:
+  - name: Honolulu
+    topic: permits
+    url: "https://www.honolulu.gov/dpp/building-permit"
 ---
 
 The state licenses contractors, electricians and plumbers in Honolulu County. The state rules are the same everywhere in Hawaii.

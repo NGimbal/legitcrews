@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [contractor]
+    url: "https://www.ms.gov/Agencies/state-board-contractors"
+    note: The State Board of Contractors issues licenses for the whole state.
 todo:
   - Open every state link and look for bulk downloads
   - Confirm the job sizes that need a license

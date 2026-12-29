@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+offices:
+  - name: Las Vegas
+    topic: permits
+    url: "https://ecode360.com/14557988"
 ---
 
 The state licenses contractors in nearly every trade in San Miguel County. The state rules are the same everywhere in New Mexico.

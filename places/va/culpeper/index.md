@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Culpeper County
+    topic: permits
+    url: "https://web.culpepercounty.gov/building/page/building-permit-information"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Culpeper County. The state rules are the same everywhere in Virginia.

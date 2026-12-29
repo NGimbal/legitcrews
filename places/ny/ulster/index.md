@@ -14,6 +14,28 @@ resources:
   - name: Ulster County Electrical Licensing Board
     url: https://www.ulstercountyny.gov/Boards/Electrical-Licensing-Board
     description: Read about the license classes and how to apply.
+offices:
+  - name: Ulster County
+    topic: licenses
+    url: "https://ecode360.com/35131702"
+  - name: Ulster County
+    topic: permits
+    url: "https://ecode360.com/9671245"
+  - name: New Paltz
+    topic: permits
+    url: "https://www.townofnewpaltzny.gov/building-department"
+  - name: Plattekill
+    topic: permits
+    url: "https://townofplattekill.gov/building-department/"
+  - name: Saugerties
+    topic: permits
+    url: "https://saugertiesny.gov/government/building-department"
+  - name: Wallkill
+    topic: permits
+    url: "https://ecode360.com/42360974"
+  - name: Woodstock
+    topic: permits
+    url: "https://woodstockny.gov/departments/building-department"
 ---
 
 Anyone who runs an electrical contracting business in Ulster County needs a license from the county's Electrical Licensing Board. The rule covers every town, including Woodstock.

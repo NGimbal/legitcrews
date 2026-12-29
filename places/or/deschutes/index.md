@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Bend
+    topic: permits
+    url: "https://bendoregon.gov/departments/community-development/building-safety-division/"
+  - name: Redmond
+    topic: permits
+    url: "https://www.redmondoregon.gov/how-do-i/frequently-asked-questions/get-a-building-permit"
 ---
 
 The state licenses contractors, electricians and plumbers in Deschutes County. The state rules are the same everywhere in Oregon.

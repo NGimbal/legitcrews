@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Granby
+    topic: licenses
+    url: "https://ecode360.com/49241772"
+  - name: Seneca
+    topic: permits
+    url: "https://ecode360.com/29640584"
 ---
 
 The state offers a statewide license to electrical contractors in Newton County. The state rules are the same everywhere in Missouri.

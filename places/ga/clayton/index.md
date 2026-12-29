@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Clayton County
+    topic: permits
+    url: "https://www.claytoncountyga.gov/government/community-development/building-permits"
+  - name: Forest Park
+    topic: permits
+    url: "https://www.forestparkga.gov/departments/planning_and_community_development/building_permits_inspections.php"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Clayton County. The state rules are the same everywhere in Georgia.

@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Summit County
+    topic: licenses
+    url: "https://www.summitcountyco.gov/services/community_development/building_inspection/contractor_registrations/index.php"
+  - name: Summit County
+    topic: permits
+    url: "https://www.summitcountyco.gov/services/community_development/building_inspection/index.php"
+  - name: Keystone
+    topic: permits
+    url: "https://www.keystoneco.gov/building-permit"
 ---
 
 The state licenses electricians and plumbers in Summit County. The state rules are the same everywhere in Colorado.

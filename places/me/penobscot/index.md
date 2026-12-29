@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: me
 rules: []
 todo: []
+offices:
+  - name: Hermon
+    topic: permits
+    url: "https://www.hermonmaine.gov/departments/code-enforcement/"
 ---
 
 The state licenses electricians, plumbers and fuel technicians in Penobscot County. The state rules are the same everywhere in Maine.

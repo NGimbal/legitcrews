@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+offices:
+  - name: North Platte
+    topic: permits
+    url: "https://northplattene.gov/504/Building-Permits-Inspections"
 ---
 
 The state registers contractors and licenses electricians in Lincoln County. The state rules are the same everywhere in Nebraska.

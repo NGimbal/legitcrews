@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+offices:
+  - name: Wasatch County
+    topic: permits
+    url: "https://www.wasatchcounty.gov/212/Building-Permit-Application"
+  - name: Midway
+    topic: permits
+    url: "https://www.midwaycityut.gov/live-work/building-permits-inspections/"
 ---
 
 The state licenses contractors, electricians and plumbers in Wasatch County. The state rules are the same everywhere in Utah.

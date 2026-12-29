@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Balsam Lake
+    topic: permits
+    url: "https://ecode360.com/9032291"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Polk County. The state rules are the same everywhere in Wisconsin.

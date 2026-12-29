@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Roanoke
+    topic: licenses
+    url: "https://www.roanokeva.gov/2689/Contractor-License-Requirements"
+  - name: Vinton
+    topic: permits
+    url: "https://vintonva.gov/174/Permits-Inspections"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Roanoke County. The state rules are the same everywhere in Virginia.

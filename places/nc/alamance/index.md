@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Burlington
+    topic: permits
+    url: "https://burlingtonnc.gov/2248/Inspections-Permits"
+  - name: Mebane
+    topic: licenses
+    url: "https://cityofmebanenc.gov/question/when-is-a-contractor-license-required/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Alamance County. The state rules are the same everywhere in North Carolina.

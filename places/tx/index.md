@@ -7,7 +7,13 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [hvac]
+    url: "https://www.tdlr.texas.gov/acr/acrfaq.htm"
+    note: You need a state license to offer air conditioning work, unless the work is exempt.
+  - trades: [electrical]
+    url: "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+    note: The page lists the electrical work you can do without a state license.
 todo:
   - Open both state links and confirm bulk downloads
   - Check contractor registration in Houston, San Antonio, Dallas, Austin, Fort Worth and El Paso

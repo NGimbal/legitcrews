@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: Fall River County
+    topic: permits
+    url: "https://fallrivercountysd.gov/planning-zoning/"
+  - name: Hot Springs
+    topic: licenses
+    url: "https://hotspringssd.gov/departments/building_development/types_of_contractor_licenses_applications.php"
+  - name: Hot Springs
+    topic: permits
+    url: "https://hotspringssd.gov/departments/building_development/building_permits.php"
 ---
 
 The state licenses electricians and plumbers in Fall River County. The state rules are the same everywhere in South Dakota.

@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+offices:
+  - name: Harford County
+    topic: licenses
+    url: "https://ecode360.com/9373892"
+  - name: Harford County
+    topic: permits
+    url: "https://www.harfordcountymd.gov/295/Building-Inspections"
+  - name: Aberdeen
+    topic: permits
+    url: "https://aberdeenmd.gov/planning-and-community-development/building-permit-procedure-and-documents"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Harford County. The state rules are the same everywhere in Maryland.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+offices:
+  - name: Jackson County
+    topic: permits
+    url: "https://jacksoncountyal.gov/291/Zoning-and-Building-Permits"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Jackson County. The state rules are the same everywhere in Alabama.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Jersey County
+    topic: permits
+    url: "https://jerseycounty-il.gov/code-administrator/building-permits/"
 ---
 
 The state licenses roofers and plumbers in Jersey County. The state rules are the same everywhere in Illinois.

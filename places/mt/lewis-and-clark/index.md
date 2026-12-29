@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+offices:
+  - name: Helena
+    topic: permits
+    url: "https://www.helenamt.gov/Departments/Community-Development/Building/Building-Permitting-Applications/Permit-Types"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Lewis and Clark County. The state rules are the same everywhere in Montana.

@@ -10,6 +10,25 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Cobb County
+    topic: permits
+    url: "https://www.cobbcounty.gov/community-development/building-development/permitting"
+  - name: Acworth
+    topic: permits
+    url: "https://acworth-ga.gov/development/building-department/"
+  - name: Mableton
+    topic: permits
+    url: "https://www.mableton.gov/1425/How-to-Apply-for-Building-Permits"
+  - name: Marietta
+    topic: permits
+    url: "https://www.mariettaga.gov/443/Building-Permits"
+  - name: Powder Springs
+    topic: permits
+    url: "https://powderspringsga.gov/617/Permitting-Inspections"
+  - name: Smyrna
+    topic: permits
+    url: "https://smyrnaga.gov/business/community-development/building-division"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Cobb County. The state rules are the same everywhere in Georgia.

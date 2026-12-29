@@ -1,0 +1,12 @@
+id: ca-los-angeles-los-angeles-certificates-of-occupancy
+name: Los Angeles certificates of occupancy
+records: permits
+trades:
+  - contractor
+url: https://data.lacity.org/d/3f9m-afei
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Lists contractor name and license number
+enabled: false

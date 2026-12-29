@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Abilene
+    topic: licenses
+    url: "https://abilenetx.gov/433/Contractor-Information"
+  - name: Abilene
+    topic: permits
+    url: "https://abilenetx.gov/428/Building-Inspections"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Taylor County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+offices:
+  - name: Fresno County
+    topic: permits
+    url: "https://www.fresnocountyca.gov/Departments/Public-Works-and-Planning/citizens-portal"
+  - name: Fresno
+    topic: permits
+    url: "https://www.fresno.gov/planning/building-and-safety/building-permit-center/"
 ---
 
 The state licenses contractors in Fresno County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Okanogan County
+    topic: permits
+    url: "https://www.okanogancounty.gov/317/Building-Department"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Okanogan County. The state rules are the same everywhere in Washington.

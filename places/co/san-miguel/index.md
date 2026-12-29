@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: San Miguel County
+    topic: permits
+    url: "https://www.sanmiguelcountyco.gov/483/Building-Permit-Fees"
 ---
 
 The state licenses electricians and plumbers in San Miguel County. The state rules are the same everywhere in Colorado.

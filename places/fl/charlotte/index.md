@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+offices:
+  - name: Charlotte County
+    topic: licenses
+    url: "https://www.charlottecountyfl.gov/departments/community-development/licensing/"
+  - name: Charlotte County
+    topic: permits
+    url: "https://www.charlottecountyfl.gov/departments/community-development/building-construction/"
 ---
 
 The state licenses most construction trades in Charlotte County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

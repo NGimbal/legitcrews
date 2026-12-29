@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Bradley County
+    topic: permits
+    url: "https://bradleycountytn.gov/departments/planning/building-inspections/"
 ---
 
 The state licenses contractors above a set job size in Bradley County. The state rules are the same everywhere in Tennessee.

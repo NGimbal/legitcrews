@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Hamilton
+    topic: permits
+    url: "https://www.hamilton-oh.gov/building"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Butler County. The state rules are the same everywhere in Ohio.

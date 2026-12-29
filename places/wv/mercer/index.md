@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+offices:
+  - name: Bluefield
+    topic: permits
+    url: "https://www.bluefieldwv.gov/code-enforcement"
 ---
 
 The state licenses contractors, electricians and plumbers in Mercer County. The state rules are the same everywhere in West Virginia.

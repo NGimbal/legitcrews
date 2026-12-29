@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Brown County
+    topic: permits
+    url: "https://www.browncountymn.gov/228/Planning-Zoning"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Brown County. The state rules are the same everywhere in Minnesota.

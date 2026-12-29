@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Lancaster County
+    topic: permits
+    url: "https://www.lancastercountysc.gov/200/Building"
 ---
 
 The state licenses commercial and residential contractors in Lancaster County. The state rules are the same everywhere in South Carolina.

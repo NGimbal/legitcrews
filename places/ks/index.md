@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [roofing]
+    url: "https://www.ag.ks.gov/divisions/civil/licensing-inspections/roofing-registration"
+    note: Roofers register with the Attorney General before they work for a fee.
 todo:
   - Open every state link and look for bulk downloads
   - Check licensing in Wichita, Topeka, Kansas City and Johnson County

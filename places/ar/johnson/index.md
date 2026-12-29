@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+offices:
+  - name: Clarksville
+    topic: permits
+    url: "https://www.clarksvillear.gov/page/building-inspector"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Johnson County. The state rules are the same everywhere in Arkansas.

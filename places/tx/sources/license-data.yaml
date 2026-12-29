@@ -1,0 +1,12 @@
+id: tx-license-data
+name: State license data
+trades:
+  - electrical
+  - hvac
+url: https://data.texas.gov/d/7358-krk7
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Covers every trade the department licenses
+enabled: false

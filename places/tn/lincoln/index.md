@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Lincoln County
+    topic: permits
+    url: "https://www.lincolncountytn.gov/document_hub/building_permits.php"
 ---
 
 The state licenses contractors above a set job size in Lincoln County. The state rules are the same everywhere in Tennessee.

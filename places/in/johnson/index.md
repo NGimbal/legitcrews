@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Johnson County
+    topic: permits
+    url: "https://johnsoncounty.in.gov/department/division.php?structureid=75"
 ---
 
 The state licenses plumbers in Johnson County. The state rules are the same everywhere in Indiana.

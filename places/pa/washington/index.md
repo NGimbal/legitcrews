@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: New Eagle
+    topic: permits
+    url: "https://ecode360.com/30246357"
 ---
 
 The state registers home improvement contractors in Washington County. The state rules are the same everywhere in Pennsylvania.

@@ -1,0 +1,12 @@
+id: la-orleans-building-permits
+name: New Orleans building permits
+records: permits
+trades:
+  - contractor
+url: https://data.nola.gov/d/rcm3-fn58
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Permits since 2012. Reloads daily. Lists contractors
+enabled: false

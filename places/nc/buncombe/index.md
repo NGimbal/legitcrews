@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Buncombe County
+    topic: permits
+    url: "https://www.buncombenc.gov/424"
+  - name: Asheville
+    topic: permits
+    url: "https://www.ashevillenc.gov/department/development-services/commercial-permits-and-development/apply/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Buncombe County. The state rules are the same everywhere in North Carolina.

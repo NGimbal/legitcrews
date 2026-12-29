@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Bryan
+    topic: licenses
+    url: "https://www.bryantx.gov/engineering-services/contractor-registration-program/"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Brazos County. Texas doesn't license general contractors or roofers at the state level.

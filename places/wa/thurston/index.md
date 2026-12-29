@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Thurston County
+    topic: permits
+    url: "https://www.thurstoncountywa.gov/departments/community-planning-and-economic-development/permitting"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Thurston County. The state rules are the same everywhere in Washington.

@@ -1,0 +1,12 @@
+id: ca-san-francisco-building-permits
+name: San Francisco building permits
+records: permits
+trades:
+  - contractor
+url: https://data.sf.gov/d/i98e-djp9
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Lists contractors, architects and engineers
+enabled: false

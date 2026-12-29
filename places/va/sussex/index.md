@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Sussex County
+    topic: permits
+    url: "https://sussexcountyva.gov/department/building-inspections/"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Sussex County. The state rules are the same everywhere in Virginia.

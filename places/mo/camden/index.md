@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Camden County
+    topic: permits
+    url: "https://camdencountymo.gov/departments/planning-and-zoning/planning-and-zoning-forms/"
 ---
 
 The state offers a statewide license to electrical contractors in Camden County. The state rules are the same everywhere in Missouri.

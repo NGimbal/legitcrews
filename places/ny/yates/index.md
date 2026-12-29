@@ -10,6 +10,10 @@ reviewed: false
 rules: []
 todo:
   - Check Penn Yan
+offices:
+  - name: Penn Yan
+    topic: permits
+    url: "https://www.villageofpennyan.gov/zoning-and-building.html"
 ---
 
 We haven't confirmed the contractor license rules in Yates County yet. Call the local building department before you hire or start work.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+offices:
+  - name: Eupora
+    topic: permits
+    url: "https://cityofeuporams.gov/building-department"
 ---
 
 The state licenses commercial and residential contractors in Webster County. The state rules are the same everywhere in Mississippi.

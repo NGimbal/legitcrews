@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Stephens County
+    topic: permits
+    url: "https://stephenscountyga.gov/building-inspections/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Stephens County. The state rules are the same everywhere in Georgia.

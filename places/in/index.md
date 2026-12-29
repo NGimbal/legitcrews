@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [plumbing]
+    url: "https://www.in.gov/pla/professions/plumbing-home/plumbing-licensing-information/"
+    note: The state licenses plumbing contractors.
 todo:
   - Open every state link and look for bulk downloads
   - Check licensing in Indianapolis, Fort Wayne, Evansville and South Bend

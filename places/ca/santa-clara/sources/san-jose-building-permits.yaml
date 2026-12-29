@@ -1,0 +1,12 @@
+id: ca-santa-clara-san-jose-building-permits
+name: San Jose building permits
+records: permits
+trades:
+  - contractor
+url: https://data.sanjoseca.gov/
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Reloads daily. Lists contractor or applicant
+enabled: false

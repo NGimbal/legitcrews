@@ -10,6 +10,22 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Scott County
+    topic: permits
+    url: "https://www.scottcountymn.gov/933/Building-Inspections-Department"
+  - name: Belle Plaine
+    topic: permits
+    url: "https://www.belleplainemn.gov/295/Permitting---Building-Zoning"
+  - name: Prior Lake
+    topic: permits
+    url: "https://www.priorlakemn.gov/services/building-inspections"
+  - name: Savage
+    topic: permits
+    url: "https://www.savagemn.gov/departments/building-inspections"
+  - name: Shakopee
+    topic: permits
+    url: "https://shakopeemn.gov/government/departments/building_inspections.php"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Scott County. The state rules are the same everywhere in Minnesota.

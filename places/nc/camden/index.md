@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Camden County
+    topic: permits
+    url: "https://www.camdencountync.gov/231/Building-Permits-Inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Camden County. The state rules are the same everywhere in North Carolina.

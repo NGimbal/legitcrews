@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Posey County
+    topic: permits
+    url: "https://www.poseycountyin.gov/county-offices/building-commissioner/"
 ---
 
 The state licenses plumbers in Posey County. The state rules are the same everywhere in Indiana.

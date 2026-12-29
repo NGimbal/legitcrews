@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Haywood County
+    topic: permits
+    url: "https://haywoodtn.gov/haywood-county-code-enforcement-building-inspector/"
 ---
 
 The state licenses contractors above a set job size in Haywood County. The state rules are the same everywhere in Tennessee.

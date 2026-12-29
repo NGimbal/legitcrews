@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+offices:
+  - name: Yellowstone County
+    topic: permits
+    url: "https://www.yellowstonecountymt.gov/publicworks/permits.asp"
+  - name: Billings
+    topic: permits
+    url: "https://www.billingsmt.gov/67/Building"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Yellowstone County. The state rules are the same everywhere in Montana.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+offices:
+  - name: Clinton County
+    topic: permits
+    url: "https://www.clintoncounty-ia.gov/zoning/permits/"
+  - name: Clinton
+    topic: permits
+    url: "https://www.cityofclintoniowa.gov/182/Building-Permits"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Clinton County. The state rules are the same everywhere in Iowa.

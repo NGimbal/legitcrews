@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+offices:
+  - name: Stanton
+    topic: permits
+    url: "https://www.stantonky.gov/planning-and-zoning/planning-and-zoning-permits"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Powell County. The state rules are the same everywhere in Kentucky.

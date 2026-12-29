@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Hart County
+    topic: permits
+    url: "http://www.hartcountyga.gov/permitting.html"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Hart County. The state rules are the same everywhere in Georgia.

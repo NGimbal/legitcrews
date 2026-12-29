@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Terrell
+    topic: permits
+    url: "https://www.terrelltx.gov/177/Building-Permits-and-Inspections"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Kaufman County. Texas doesn't license general contractors or roofers at the state level.

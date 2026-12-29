@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Douglas
+    topic: permits
+    url: "https://cityofdouglasga.gov/97/Building-Inspections-Permits"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Coffee County. The state rules are the same everywhere in Georgia.

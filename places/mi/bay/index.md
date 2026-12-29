@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Auburn
+    topic: permits
+    url: "https://auburnmi.gov/building-departments/"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Bay County. The state rules are the same everywhere in Michigan.

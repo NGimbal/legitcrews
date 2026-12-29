@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+offices:
+  - name: Grafton
+    topic: permits
+    url: "https://graftonnd.gov/departments/building_official/building_permit/applications_for_building_permits.php"
 ---
 
 The state licenses contractors, electricians and plumbers in Walsh County. The state rules are the same everywhere in North Dakota.

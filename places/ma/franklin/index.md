@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ma
 rules: []
 todo: []
+offices:
+  - name: Greenfield
+    topic: permits
+    url: "https://greenfield-ma.gov/departments/building_inspections/"
 ---
 
 The state licenses construction supervisors, electricians and plumbers, and registers home improvement contractors in Franklin County. The state rules are the same everywhere in Massachusetts.

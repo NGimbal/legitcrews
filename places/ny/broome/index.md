@@ -10,6 +10,10 @@ reviewed: false
 rules: []
 todo:
   - Check Johnson City
+offices:
+  - name: Binghamton
+    topic: permits
+    url: "https://townofbinghamton.gov/building-codes-permits/"
 ---
 
 We found no countywide contractor license in Broome County. Local governments set their own rules, and Binghamton and Endicott license trades.

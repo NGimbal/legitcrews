@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Richfield
+    topic: permits
+    url: "https://richfieldwi.gov/109/Building-Inspections"
+  - name: West Bend
+    topic: permits
+    url: "https://www.westbendwi.gov/building_inspection/index.php"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Washington County. The state rules are the same everywhere in Wisconsin.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Sevier County
+    topic: permits
+    url: "https://www.seviercountytn.gov/government/departments/services/building_inspections.php"
 ---
 
 The state licenses contractors above a set job size in Sevier County. The state rules are the same everywhere in Tennessee.

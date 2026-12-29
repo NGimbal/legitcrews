@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Cottage Grove
+    topic: licenses
+    url: "https://www.cottagegrovemn.gov/210/Contractor-License"
+  - name: Stillwater
+    topic: permits
+    url: "https://www.stillwatermn.gov/city-government/departments/building-inspections"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Washington County. The state rules are the same everywhere in Minnesota.

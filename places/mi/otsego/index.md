@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Otsego County
+    topic: licenses
+    url: "https://otsegocountymi.gov/538/Verify-a-Licensed-Contractor"
+  - name: Otsego County
+    topic: permits
+    url: "https://otsegocountymi.gov/216/Building-Permits"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Otsego County. The state rules are the same everywhere in Michigan.

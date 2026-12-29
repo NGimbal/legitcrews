@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+offices:
+  - name: Iowa County
+    topic: licenses
+    url: "https://iowacounty.iowa.gov/environmental_health/certified_contractors"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Iowa County. The state rules are the same everywhere in Iowa.

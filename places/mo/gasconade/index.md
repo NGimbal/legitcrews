@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Hermann
+    topic: permits
+    url: "https://ecode360.com/28609882"
 ---
 
 The state offers a statewide license to electrical contractors in Gasconade County. The state rules are the same everywhere in Missouri.

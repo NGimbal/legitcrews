@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nh
 rules: []
 todo: []
+offices:
+  - name: Lebanon
+    topic: permits
+    url: "https://lebanonnh.gov/535"
 ---
 
 The state licenses electricians, plumbers and fuel gas fitters in Grafton County. The state rules are the same everywhere in New Hampshire.

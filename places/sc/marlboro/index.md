@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Marlboro County
+    topic: permits
+    url: "https://marlborocounty.sc.gov/services/building_permits.php"
 ---
 
 The state licenses commercial and residential contractors in Marlboro County. The state rules are the same everywhere in South Carolina.

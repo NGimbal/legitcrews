@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Big Stone County
+    topic: permits
+    url: "https://bigstonecounty.gov/departments/environmental/planning-zoning/"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Big Stone County. The state rules are the same everywhere in Minnesota.

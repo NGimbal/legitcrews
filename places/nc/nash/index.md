@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Nash County
+    topic: permits
+    url: "https://nashcountync.gov/138/Building-Inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Nash County. The state rules are the same everywhere in North Carolina.

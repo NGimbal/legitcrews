@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+offices:
+  - name: Lafayette
+    topic: permits
+    url: "https://www.lafayettela.gov/business-development/building-and-renovating/building-permits/"
 ---
 
 The state licenses contractors and plumbers in Lafayette Parish. The state rules are the same everywhere in Louisiana.

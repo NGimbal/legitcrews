@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+offices:
+  - name: Pasco County
+    topic: licenses
+    url: "https://www.pascocountyfl.gov/services/building_construction/contractors_licensing.php"
 ---
 
 The state licenses most construction trades in Pasco County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

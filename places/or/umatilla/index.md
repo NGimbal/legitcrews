@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Pendleton
+    topic: permits
+    url: "https://www.pendletonor.gov/cdev/page/building-department"
+  - name: Umatilla
+    topic: permits
+    url: "https://umatilla.gov/209/Building"
 ---
 
 The state licenses contractors, electricians and plumbers in Umatilla County. The state rules are the same everywhere in Oregon.

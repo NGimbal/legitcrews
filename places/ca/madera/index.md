@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+offices:
+  - name: Madera
+    topic: permits
+    url: "https://www.madera.gov/business-building-development/building-development/"
 ---
 
 The state licenses contractors in Madera County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

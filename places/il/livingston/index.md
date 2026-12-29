@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Forrest
+    topic: permits
+    url: "https://ecode360.com/38722598"
 ---
 
 The state licenses roofers and plumbers in Livingston County. The state rules are the same everywhere in Illinois.

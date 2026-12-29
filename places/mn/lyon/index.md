@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Tracy
+    topic: permits
+    url: "https://tracymn.gov/building"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Lyon County. The state rules are the same everywhere in Minnesota.

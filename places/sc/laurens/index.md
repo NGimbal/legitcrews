@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Laurens County
+    topic: permits
+    url: "https://laurenscountysc.gov/departments/building_codes/.php"
 ---
 
 The state licenses commercial and residential contractors in Laurens County. The state rules are the same everywhere in South Carolina.

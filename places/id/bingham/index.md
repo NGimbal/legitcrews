@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+offices:
+  - name: Bingham County
+    topic: permits
+    url: "https://www.binghamid.gov/Building-Construction"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Bingham County. The state rules are the same everywhere in Idaho.

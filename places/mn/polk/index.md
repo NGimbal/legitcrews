@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Polk County
+    topic: permits
+    url: "https://polkcountymn.gov/196/Planning-Zoning"
+  - name: East Grand Forks
+    topic: permits
+    url: "https://eastgrandforks.gov/133"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Polk County. The state rules are the same everywhere in Minnesota.

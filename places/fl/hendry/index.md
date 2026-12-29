@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+offices:
+  - name: Clewiston
+    topic: permits
+    url: "https://www.clewiston-fl.gov/213/Permitting"
 ---
 
 The state licenses most construction trades in Hendry County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

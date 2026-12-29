@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+offices:
+  - name: Teton County
+    topic: permits
+    url: "https://tetoncountyidaho.gov/departments/building_department/index.php"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Teton County. The state rules are the same everywhere in Idaho.

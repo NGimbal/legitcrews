@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+offices:
+  - name: Nye County
+    topic: permits
+    url: "https://www.nyecountynv.gov/322/Building-Department"
 ---
 
 The state licenses contractors in nearly every trade in Nye County. The state rules are the same everywhere in Nevada.

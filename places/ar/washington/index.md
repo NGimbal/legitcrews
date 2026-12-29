@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+offices:
+  - name: Lincoln
+    topic: permits
+    url: "https://ecode360.com/32100795"
+  - name: Springdale
+    topic: permits
+    url: "https://www.springdalear.gov/page/building-department"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Washington County. The state rules are the same everywhere in Arkansas.

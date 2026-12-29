@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+offices:
+  - name: Bismarck
+    topic: permits
+    url: "https://www.bismarcknd.gov/111/Building-Inspections"
 ---
 
 The state licenses contractors, electricians and plumbers in Burleigh County. The state rules are the same everywhere in North Dakota.

@@ -10,6 +10,22 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Stark County
+    topic: permits
+    url: "https://www.starkcountyohio.gov/building-inspection"
+  - name: Canton
+    topic: permits
+    url: "https://cantonohio.gov/161"
+  - name: Louisville
+    topic: licenses
+    url: "https://www.louisvilleohio.gov/219"
+  - name: Massillon
+    topic: permits
+    url: "https://massillonohio.gov/development/building-department/"
+  - name: North Canton
+    topic: permits
+    url: "https://northcantonohio.gov/467/Building-and-Permits"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Stark County. The state rules are the same everywhere in Ohio.

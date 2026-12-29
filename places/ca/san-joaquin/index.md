@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+offices:
+  - name: Mountain House
+    topic: permits
+    url: "https://www.mountainhouseca.gov/193"
 ---
 
 The state licenses contractors in San Joaquin County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

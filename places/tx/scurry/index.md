@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Snyder
+    topic: permits
+    url: "https://snydertx.gov/74/Building-Permits-Inspections"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Scurry County. Texas doesn't license general contractors or roofers at the state level.

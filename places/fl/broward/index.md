@@ -11,6 +11,16 @@ licensed_by: fl
 rules: []
 todo:
   - Check whether the county still issues local licenses
+offices:
+  - name: Coconut Creek
+    topic: permits
+    url: "https://coconutcreek.gov/sustainable-development/building-department"
+  - name: Miramar
+    topic: permits
+    url: "https://www.miramarfl.gov/Departments/Building-Planning-Zoning/Building-Permits-Inspections"
+  - name: Pompano Beach
+    topic: permits
+    url: "https://www.pompanobeachfl.gov/pages/building_inspections"
 ---
 
 The state licenses most construction trades in Broward County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

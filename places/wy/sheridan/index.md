@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+offices:
+  - name: Sheridan County
+    topic: permits
+    url: "https://www.sheridancountywy.gov/departments/planning/building_in_the_county/index.php"
+  - name: Sheridan
+    topic: permits
+    url: "https://www.sheridanwy.gov/government/building/building_permits"
 ---
 
 The state licenses electricians in Sheridan County. The state rules are the same everywhere in Wyoming.

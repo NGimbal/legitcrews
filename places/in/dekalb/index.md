@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: DeKalb County
+    topic: permits
+    url: "https://www.co.dekalb.in.us/topic/index.php?topicid=17&structureid=137"
 ---
 
 The state licenses plumbers in DeKalb County. The state rules are the same everywhere in Indiana.

@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [contractor]
+    url: "https://www.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0444/HRS_0444-0002.htm"
+    note: Handyman jobs up to $1,500 are exempt. The exemption ends when the job needs a building permit.
 todo:
   - Open every state link and look for bulk downloads
 ---

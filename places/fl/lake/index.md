@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+offices:
+  - name: Clermont
+    topic: permits
+    url: "https://clermontfl.gov/508/building-services"
 ---
 
 The state licenses most construction trades in Lake County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

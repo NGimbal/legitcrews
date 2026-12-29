@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [electrical]
+    url: "https://revisor.mo.gov/main/OneSection.aspx?section=324.920"
+    note: Electrical contractors can get one license that works across the state.
 todo:
   - Open every state link and look for bulk downloads
   - Check licensing in St. Louis, St. Louis County, Kansas City, Springfield and Columbia

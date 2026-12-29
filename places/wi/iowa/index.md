@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Barneveld
+    topic: permits
+    url: "https://ecode360.com/33548696"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Iowa County. The state rules are the same everywhere in Wisconsin.

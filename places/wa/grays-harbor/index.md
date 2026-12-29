@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Aberdeen
+    topic: permits
+    url: "https://aberdeenwa.gov/323/Building-Division"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Grays Harbor County. The state rules are the same everywhere in Washington.

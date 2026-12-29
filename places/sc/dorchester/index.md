@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Dorchester County
+    topic: permits
+    url: "https://www.dorchestercountysc.gov/government/building-services"
+  - name: Summerville
+    topic: permits
+    url: "https://summervillesc.gov/170/Building-Department"
 ---
 
 The state licenses commercial and residential contractors in Dorchester County. The state rules are the same everywhere in South Carolina.

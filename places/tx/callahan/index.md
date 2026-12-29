@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Clyde
+    topic: permits
+    url: "https://www.clyde-tx.gov/comm-development/page/building-permits"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Callahan County. Texas doesn't license general contractors or roofers at the state level.

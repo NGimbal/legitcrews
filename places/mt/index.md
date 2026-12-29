@@ -7,7 +7,11 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [contractor]
+    url: "https://boards.bsd.dli.mt.gov/construction-contractor/index.html"
+  - trades: [plumbing]
+    url: "https://boards.bsd.dli.mt.gov/plumbers/"
 todo:
   - Open every state link and look for bulk downloads
 ---

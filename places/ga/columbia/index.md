@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Columbia County
+    topic: permits
+    url: "https://www.columbiacountyga.gov/339/Permit-Requirements"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Columbia County. The state rules are the same everywhere in Georgia.

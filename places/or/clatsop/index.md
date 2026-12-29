@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Astoria
+    topic: permits
+    url: "https://www.astoria.gov/building_permit_application.aspx"
 ---
 
 The state licenses contractors, electricians and plumbers in Clatsop County. The state rules are the same everywhere in Oregon.

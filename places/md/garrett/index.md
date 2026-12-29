@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+offices:
+  - name: Garrett County
+    topic: permits
+    url: "https://www.garrettcountymd.gov/community-development/permits-inspections"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Garrett County. The state rules are the same everywhere in Maryland.

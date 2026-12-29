@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Brown County
+    topic: permits
+    url: "https://browncounty-in.gov/ImageRepository/Document?documentID=397"
 ---
 
 The state licenses plumbers in Brown County. The state rules are the same everywhere in Indiana.

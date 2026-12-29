@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Craven County
+    topic: permits
+    url: "https://cravencountync.gov/340/Central-Permitting"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Craven County. The state rules are the same everywhere in North Carolina.

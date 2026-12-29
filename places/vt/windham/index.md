@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: vt
 rules: []
 todo: []
+offices:
+  - name: Brattleboro
+    topic: permits
+    url: "https://brattleboro.gov/zoning-permits"
 ---
 
 The state registers residential contractors and licenses electricians and plumbers in Windham County. The state rules are the same everywhere in Vermont.

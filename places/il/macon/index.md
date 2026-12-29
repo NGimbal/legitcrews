@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Macon County
+    topic: permits
+    url: "https://maconcounty.illinois.gov/departments/planning-zoning/"
+  - name: Blue Mound
+    topic: permits
+    url: "https://bluemoundil.gov/building-permits-and-inspections"
+  - name: Forsyth
+    topic: permits
+    url: "https://www.forsyth-il.gov/page/building-permits/"
+  - name: Harristown
+    topic: permits
+    url: "https://ecode360.com/14904136"
 ---
 
 The state licenses roofers and plumbers in Macon County. The state rules are the same everywhere in Illinois.

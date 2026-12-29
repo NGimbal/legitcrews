@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+offices:
+  - name: Washington
+    topic: permits
+    url: "https://washingtonutah.gov/development/building"
 ---
 
 The state licenses contractors, electricians and plumbers in Washington County. The state rules are the same everywhere in Utah.

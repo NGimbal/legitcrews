@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+offices:
+  - name: Dundy County
+    topic: permits
+    url: "https://dundycounty.ne.gov/planning-and-zoning/"
 ---
 
 The state registers contractors and licenses electricians in Dundy County. The state rules are the same everywhere in Nebraska.

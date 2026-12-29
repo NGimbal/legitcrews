@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Sampson County
+    topic: permits
+    url: "https://www.sampsoncountync.gov/Government/Departments-A-Z/Building-Inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Sampson County. The state rules are the same everywhere in North Carolina.

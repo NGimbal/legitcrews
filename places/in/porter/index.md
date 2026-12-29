@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Porter County
+    topic: permits
+    url: "https://www.portercountyin.gov/133/Building-Department"
+  - name: Burns Harbor
+    topic: permits
+    url: "https://www.burnsharbor-in.gov/151/Building-Department"
+  - name: Portage
+    topic: permits
+    url: "https://www.portagein.gov/158/Building-Department"
 ---
 
 The state licenses plumbers in Porter County. The state rules are the same everywhere in Indiana.

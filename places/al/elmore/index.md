@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+offices:
+  - name: Wetumpka
+    topic: permits
+    url: "https://wetumpkaal.gov/171"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Elmore County. The state rules are the same everywhere in Alabama.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Powhatan County
+    topic: permits
+    url: "https://powhatanva.gov/201/Building-Inspections"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Powhatan County. The state rules are the same everywhere in Virginia.

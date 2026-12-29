@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+offices:
+  - name: Stone County
+    topic: permits
+    url: "https://www.stonecountyms.gov/planning-building-department/"
 ---
 
 The state licenses commercial and residential contractors in Stone County. The state rules are the same everywhere in Mississippi.

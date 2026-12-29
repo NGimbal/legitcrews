@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [general]
+    url: "https://hollyspringsnc.gov/112/Additional-Web-Resources"
+    note: The Town of Holly Springs lists the state limit. You need a general contractor license for projects of $40,000 or more.
 todo:
   - Open every state link and look for bulk downloads
   - Confirm the job size that needs a general contractor license

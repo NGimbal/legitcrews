@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Brevard
+    topic: permits
+    url: "https://cityofbrevard.com/154/Permits"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Transylvania County. The state rules are the same everywhere in North Carolina.

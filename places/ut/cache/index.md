@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+offices:
+  - name: Cache County
+    topic: permits
+    url: "https://cachecounty.gov/building/building-inspections.html"
+  - name: Logan
+    topic: permits
+    url: "https://www.loganutah.gov/government/departments/community_development/building_department/faqs.php"
+  - name: North Logan
+    topic: permits
+    url: "https://northlogancity.gov/building"
 ---
 
 The state licenses contractors, electricians and plumbers in Cache County. The state rules are the same everywhere in Utah.

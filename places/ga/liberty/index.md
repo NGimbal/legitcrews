@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Liberty County
+    topic: permits
+    url: "https://www.libertycountyga.gov/211/Building-Licensing"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Liberty County. The state rules are the same everywhere in Georgia.

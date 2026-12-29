@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [electrical, plumbing, hvac, roofing]
+    url: "https://oklahoma.gov/cib/frequently-asked-questions.html"
+    note: The Construction Industries Board regulates these trades.
 todo:
   - Open every state link and look for bulk downloads
   - Check contractor rules in Oklahoma City and Tulsa

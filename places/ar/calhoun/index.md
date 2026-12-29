@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+offices:
+  - name: Hampton
+    topic: permits
+    url: "https://cityofhamptonar.gov/building-permits-and-inspections"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Calhoun County. The state rules are the same everywhere in Arkansas.

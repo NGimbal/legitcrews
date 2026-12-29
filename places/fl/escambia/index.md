@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+offices:
+  - name: Escambia County
+    topic: permits
+    url: "https://library.municode.com/fl/escambia_county/codes/code_of_ordinances?nodeId=PTICOOR_CH14BUBURE_ARTVIDUPOBUOF"
 ---
 
 The state licenses most construction trades in Escambia County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

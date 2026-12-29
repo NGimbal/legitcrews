@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Henry County
+    topic: permits
+    url: "https://henrycountyga.gov/263/Building-Plan-Review-Department"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Henry County. The state rules are the same everywhere in Georgia.

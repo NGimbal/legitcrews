@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Fulton County
+    topic: permits
+    url: "https://www.fultoncountyga.gov/inside-fulton-county/fulton-county-departments/public-works/planning-zoning-and-permitting"
+  - name: Atlanta
+    topic: permits
+    url: "https://www.atlantaga.gov/government/departments/city-planning/ordinances-regulations/construction-codes"
+  - name: College Park
+    topic: permits
+    url: "https://www.collegeparkga.gov/184/Building-Property-Sustainability"
+  - name: Johns Creek
+    topic: permits
+    url: "https://johnscreekga.gov/departments/community-development/building-permitting/building-permit-guidelines/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Fulton County. The state rules are the same everywhere in Georgia.

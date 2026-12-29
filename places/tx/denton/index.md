@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Denton County
+    topic: permits
+    url: "https://www.dentoncounty.gov/224/Construction-Operational-Permits"
+  - name: Aubrey
+    topic: permits
+    url: "https://aubreytx.gov/165/Building-Permits"
+  - name: Pilot Point
+    topic: permits
+    url: "https://www.pilotpointtx.gov/167/Permits-Inspections"
+  - name: The Colony
+    topic: licenses
+    url: "https://www.thecolonytx.gov/293/Contractor-Registration"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Denton County. Texas doesn't license general contractors or roofers at the state level.

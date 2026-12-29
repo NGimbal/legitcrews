@@ -10,6 +10,16 @@ reviewed: false
 rules: []
 todo:
   - Check Newark
+offices:
+  - name: Clyde
+    topic: permits
+    url: "https://ecode360.com/12355664"
+  - name: Lyons
+    topic: permits
+    url: "https://ecode360.com/33566147"
+  - name: Marion
+    topic: permits
+    url: "https://marionny.gov/departments/code-enforcement-building-department"
 ---
 
 We haven't confirmed the contractor license rules in Wayne County yet. Call the local building department before you hire or start work.

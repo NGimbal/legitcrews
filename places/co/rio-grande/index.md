@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Rio Grande County
+    topic: permits
+    url: "https://riograndecounty.colorado.gov/departments/building-department"
 ---
 
 The state licenses electricians and plumbers in Rio Grande County. The state rules are the same everywhere in Colorado.

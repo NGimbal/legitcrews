@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Monticello
+    topic: permits
+    url: "https://ecode360.com/32834750"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Green County. The state rules are the same everywhere in Wisconsin.

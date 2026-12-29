@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Northfield
+    topic: permits
+    url: "https://www.northfieldvillage-oh.gov/departments/public_service/building_department/index.php"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Summit County. The state rules are the same everywhere in Ohio.

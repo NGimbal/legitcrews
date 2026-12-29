@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Olmsted County
+    topic: permits
+    url: "https://www.olmstedcounty.gov/business/building-and-planning"
+  - name: Rochester
+    topic: licenses
+    url: "https://www.rochestermn.gov/business-development/business-contractor-licenses-permits/trade-contractor-licenses"
+  - name: Rochester
+    topic: permits
+    url: "https://www.rochestermn.gov/business-development/building-renovating/building-permits/"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Olmsted County. The state rules are the same everywhere in Minnesota.

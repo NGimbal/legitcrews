@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+offices:
+  - name: Hazen
+    topic: permits
+    url: "https://hazennd.gov/permits-licenses-and-forms"
 ---
 
 The state licenses contractors, electricians and plumbers in Mercer County. The state rules are the same everywhere in North Dakota.

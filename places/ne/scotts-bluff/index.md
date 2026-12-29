@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+offices:
+  - name: Scotts Bluff County
+    topic: permits
+    url: "https://scottsbluffcountyne.gov/building-and-zoning/"
 ---
 
 The state registers contractors and licenses electricians in Scotts Bluff County. The state rules are the same everywhere in Nebraska.

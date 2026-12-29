@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Lincoln City
+    topic: permits
+    url: "https://www.lincolncityor.gov/departments/planning-community-development/building-permits-inspection-information"
 ---
 
 The state licenses contractors, electricians and plumbers in Lincoln County. The state rules are the same everywhere in Oregon.

@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: nj
 rules: []
 todo: []
+offices:
+  - name: Burlington
+    topic: permits
+    url: "https://ecode360.com/7629769"
+  - name: Pemberton
+    topic: licenses
+    url: "https://ecode360.com/11298831"
+  - name: Pemberton
+    topic: permits
+    url: "https://ecode360.com/11298745"
 ---
 
 The state registers home improvement contractors and licenses electricians, plumbers and heating and cooling contractors in Burlington County. The state rules are the same everywhere in New Jersey.

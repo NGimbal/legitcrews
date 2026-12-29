@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Vilas County
+    topic: permits
+    url: "https://www.vilascountywi.gov/departments/administration___officials/zoning_and_planning/zoning.php"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Vilas County. The state rules are the same everywhere in Wisconsin.

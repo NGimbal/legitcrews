@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Rockingham County
+    topic: permits
+    url: "https://www.rockinghamcountync.gov/21139/permitting-and-inspections"
+  - name: Reidsville
+    topic: permits
+    url: "https://www.reidsvillenc.gov/building-inspections-permitting"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Rockingham County. The state rules are the same everywhere in North Carolina.

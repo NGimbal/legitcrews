@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+offices:
+  - name: Cecil County
+    topic: licenses
+    url: "https://www.cecilcountymd.gov/789/Plumbing-Licensing-Renewals"
+  - name: Cecil County
+    topic: permits
+    url: "https://www.cecilcountymd.gov/411"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Cecil County. The state rules are the same everywhere in Maryland.

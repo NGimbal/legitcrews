@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: hi
 rules: []
 todo: []
+offices:
+  - name: Maui County
+    topic: permits
+    url: "https://www.mauicounty.gov/1208/Building-Permit"
 ---
 
 The state licenses contractors, electricians and plumbers in Maui County. The state rules are the same everywhere in Hawaii.

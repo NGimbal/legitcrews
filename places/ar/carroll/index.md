@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+offices:
+  - name: Berryville
+    topic: permits
+    url: "https://berryvillear.gov/residents/licenses-permits/building-permits/"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Carroll County. The state rules are the same everywhere in Arkansas.

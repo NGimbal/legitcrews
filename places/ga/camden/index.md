@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: St. Marys
+    topic: permits
+    url: "https://www.stmarysga.gov/departments/building/index.php"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Camden County. The state rules are the same everywhere in Georgia.

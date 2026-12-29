@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Comal County
+    topic: permits
+    url: "https://www.comalcounty.gov/286/Online-Permit-Application"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Comal County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Louisa County
+    topic: permits
+    url: "https://www.louisacounty.gov/2475/Virginia-Building-Code"
+  - name: Louisa
+    topic: permits
+    url: "https://ecode360.com/7267943"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Louisa County. The state rules are the same everywhere in Virginia.

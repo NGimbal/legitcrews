@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: McLean County
+    topic: permits
+    url: "https://www.mcleancountyil.gov/78/Building-Zoning"
+  - name: Bloomington
+    topic: licenses
+    url: "https://www.bloomingtonil.gov/business/contractor-registration"
+  - name: Bloomington
+    topic: permits
+    url: "https://www.bloomingtonil.gov/departments/development-services/building-safety/plan-reviews-and-building-permits"
 ---
 
 The state licenses roofers and plumbers in McLean County. The state rules are the same everywhere in Illinois.

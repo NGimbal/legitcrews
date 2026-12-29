@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Dawson County
+    topic: permits
+    url: "https://www.dawsoncountyga.gov/343/Building-Permits"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Dawson County. The state rules are the same everywhere in Georgia.

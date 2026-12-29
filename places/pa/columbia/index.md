@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Catawissa
+    topic: permits
+    url: "https://ecode360.com/32587001"
 ---
 
 The state registers home improvement contractors in Columbia County. The state rules are the same everywhere in Pennsylvania.

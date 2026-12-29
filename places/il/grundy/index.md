@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Coal City
+    topic: permits
+    url: "https://coalcity-il.gov/department/building-department/"
 ---
 
 The state licenses roofers and plumbers in Grundy County. The state rules are the same everywhere in Illinois.

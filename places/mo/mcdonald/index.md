@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Goodman
+    topic: permits
+    url: "https://ecode360.com/28180682"
 ---
 
 The state offers a statewide license to electrical contractors in McDonald County. The state rules are the same everywhere in Missouri.

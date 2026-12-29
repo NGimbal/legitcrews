@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: Brookings
+    topic: permits
+    url: "https://www.cityofbrookings-sd.gov/529/Building-Services"
 ---
 
 The state licenses electricians and plumbers in Brookings County. The state rules are the same everywhere in South Dakota.

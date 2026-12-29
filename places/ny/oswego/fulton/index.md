@@ -14,6 +14,10 @@ rules:
     url: https://ecode360.com/14872843
 todo:
   - Ask the office for a current license list
+offices:
+  - name: Fulton
+    topic: licenses
+    url: "https://ecode360.com/14876634"
 ---
 
 The City of Fulton licenses plumbers and heating and cooling contractors. We haven't found a public list, so call the building department to check a license.

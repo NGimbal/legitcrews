@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Cook County
+    topic: permits
+    url: "https://cookcountymn.gov/government/departments/land_services/permits.php"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Cook County. The state rules are the same everywhere in Minnesota.

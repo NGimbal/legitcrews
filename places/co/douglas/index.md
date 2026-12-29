@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Douglas County
+    topic: permits
+    url: "https://www.douglasco.gov/building-division/permits/"
+  - name: Castle Pines
+    topic: licenses
+    url: "https://www.castlepinesco.gov/city-services/city-departments/community-development/building-division/contractor-licensing/"
+  - name: Castle Pines
+    topic: permits
+    url: "https://www.castlepinesco.gov/city-services/city-departments/community-development/building-division/"
 ---
 
 The state licenses electricians and plumbers in Douglas County. The state rules are the same everywhere in Colorado.

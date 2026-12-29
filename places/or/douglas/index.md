@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Douglas County
+    topic: permits
+    url: "https://www.douglascountyor.gov/192/Building"
 ---
 
 The state licenses contractors, electricians and plumbers in Douglas County. The state rules are the same everywhere in Oregon.

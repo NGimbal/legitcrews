@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Rocky Mount
+    topic: permits
+    url: "https://www.rockymountnc.gov/526/Building-Trades-Permitting"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Edgecombe County. The state rules are the same everywhere in North Carolina.

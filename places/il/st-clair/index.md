@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: St. Clair County
+    topic: permits
+    url: "https://www.co.st-clair.il.us/departments/building-zoning/building-permits"
 ---
 
 The state licenses roofers and plumbers in St. Clair County. The state rules are the same everywhere in Illinois.

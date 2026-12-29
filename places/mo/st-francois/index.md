@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Farmington
+    topic: permits
+    url: "https://www.farmington-mo.gov/buildings-and-permits"
 ---
 
 The state offers a statewide license to electrical contractors in St. Francois County. The state rules are the same everywhere in Missouri.

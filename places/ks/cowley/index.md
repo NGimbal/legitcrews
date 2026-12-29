@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Cowley County
+    topic: permits
+    url: "https://www.cowleycountyks.gov/205/Licenses-Permits"
 ---
 
 The state registers roofers in Cowley County. The state rules are the same everywhere in Kansas.

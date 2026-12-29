@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [home-improvement]
+    url: "https://sos.vermont.gov/residential-contractors/homeowner-resources"
+    note: Residential contractors register with the state for jobs of $10,000 or more, including labor and materials.
 todo:
   - Open every state link and look for bulk downloads
   - Confirm the job size that needs registration

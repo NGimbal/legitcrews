@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Ennis
+    topic: permits
+    url: "https://www.ennistx.gov/departments/PlanningDevelopment/Permits"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Ellis County. Texas doesn't license general contractors or roofers at the state level.

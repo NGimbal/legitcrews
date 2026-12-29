@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Botetourt County
+    topic: permits
+    url: "https://botetourtva.gov/682/Building-Permits"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Botetourt County. The state rules are the same everywhere in Virginia.

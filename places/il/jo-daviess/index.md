@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Galena
+    topic: permits
+    url: "https://www.cityofgalena.org/government/departments/building/building-department-frequently-asked-questions1/which-contractors-can-work-in-galena-ref-15003"
 ---
 
 The state licenses roofers and plumbers in Jo Daviess County. The state rules are the same everywhere in Illinois.

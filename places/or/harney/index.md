@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Harney County
+    topic: permits
+    url: "https://harneycountyor.gov/why-do-i-need-a-building-permit/"
 ---
 
 The state licenses contractors, electricians and plumbers in Harney County. The state rules are the same everywhere in Oregon.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: vt
 rules: []
 todo: []
+offices:
+  - name: Burlington
+    topic: permits
+    url: "https://www.burlingtonvt.gov/276/Permitting-Inspections"
+  - name: Winooski
+    topic: permits
+    url: "https://winooskivt.gov/338/Building-and-Zoning-Permits"
 ---
 
 The state registers residential contractors and licenses electricians and plumbers in Chittenden County. The state rules are the same everywhere in Vermont.

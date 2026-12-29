@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+offices:
+  - name: Grant County
+    topic: permits
+    url: "https://www.grantcountynm.gov/204/Building-Permits"
 ---
 
 The state licenses contractors in nearly every trade in Grant County. The state rules are the same everywhere in New Mexico.

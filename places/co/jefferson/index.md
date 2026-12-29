@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Arvada
+    topic: licenses
+    url: "https://www.arvadaco.gov/1242"
+  - name: Arvada
+    topic: permits
+    url: "https://www.arvadaco.gov/265/Building-Contractor"
+  - name: Golden
+    topic: licenses
+    url: "https://www.cityofgolden.gov/business/building_construction/contractor_license.php"
 ---
 
 The state licenses electricians and plumbers in Jefferson County. The state rules are the same everywhere in Colorado.

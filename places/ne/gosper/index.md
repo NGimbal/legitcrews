@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+offices:
+  - name: Gosper County
+    topic: permits
+    url: "https://gospercountyne.gov/planning-and-zoning/"
 ---
 
 The state registers contractors and licenses electricians in Gosper County. The state rules are the same everywhere in Nebraska.

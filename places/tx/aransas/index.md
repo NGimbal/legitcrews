@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Rockport
+    topic: permits
+    url: "https://ecode360.com/41819734"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Aransas County. Texas doesn't license general contractors or roofers at the state level.

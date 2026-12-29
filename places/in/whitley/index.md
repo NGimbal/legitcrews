@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Whitley County
+    topic: permits
+    url: "https://www.whitleycounty.in.gov/egov/apps/document/center.egov?id=7877&view=item"
 ---
 
 The state licenses plumbers in Whitley County. The state rules are the same everywhere in Indiana.

@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [contractor]
+    url: "https://roc.az.gov/license-classifications"
+    note: You generally need a license when labor and materials exceed $1,000. You also need one at any price when the job needs a permit.
 todo:
   - Open every state link and look for bulk downloads
   - Look for the bulk license list

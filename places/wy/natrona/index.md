@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+offices:
+  - name: Casper
+    topic: licenses
+    url: "https://www.casperwy.gov/services/building_and_inspections/contractor_licensing/index.php"
+  - name: Casper
+    topic: permits
+    url: "https://www.casperwy.gov/services/building_and_inspections/permit_requirements.php"
 ---
 
 The state licenses electricians in Natrona County. The state rules are the same everywhere in Wyoming.

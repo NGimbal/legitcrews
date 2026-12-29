@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Madison County
+    topic: permits
+    url: "https://www.madisoncountytn.gov/265/Homeowner-Permits"
+  - name: Jackson
+    topic: permits
+    url: "https://www.jacksontn.gov/government/planninggrowthanddevelopment/buildingandcodes"
 ---
 
 The state licenses contractors above a set job size in Madison County. The state rules are the same everywhere in Tennessee.

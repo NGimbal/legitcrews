@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Hinsdale County
+    topic: permits
+    url: "https://hinsdalecounty.colorado.gov/building-department-10"
 ---
 
 The state licenses electricians and plumbers in Hinsdale County. The state rules are the same everywhere in Colorado.

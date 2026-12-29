@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+offices:
+  - name: Torrington
+    topic: permits
+    url: "https://www.torringtonwy.gov/154/Building-Department"
 ---
 
 The state licenses electricians in Goshen County. The state rules are the same everywhere in Wyoming.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Parsons
+    topic: licenses
+    url: "https://ecode360.com/9672730"
 ---
 
 The state registers roofers in Labette County. The state rules are the same everywhere in Kansas.

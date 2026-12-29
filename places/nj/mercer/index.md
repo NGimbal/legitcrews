@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: nj
 rules: []
 todo: []
+offices:
+  - name: Pennington
+    topic: permits
+    url: "https://ecode360.com/10459329"
+  - name: Princeton
+    topic: permits
+    url: "https://www.princetonnj.gov/185/Building-Construction"
+  - name: Robbinsville
+    topic: permits
+    url: "https://ecode360.com/6354001"
 ---
 
 The state registers home improvement contractors and licenses electricians, plumbers and heating and cooling contractors in Mercer County. The state rules are the same everywhere in New Jersey.

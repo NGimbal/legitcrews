@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Bloomfield Hills
+    topic: permits
+    url: "https://www.bloomfieldhills.gov/211/Permits-Forms"
+  - name: Madison Heights
+    topic: permits
+    url: "https://www.madisonheightsmi.gov/190/Permits"
+  - name: Rochester
+    topic: permits
+    url: "https://www.ci.rochester.mi.us/141/Building-Department"
+  - name: Troy
+    topic: permits
+    url: "https://troymi.gov/departments/building_inspections/index.php"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Oakland County. The state rules are the same everywhere in Michigan.

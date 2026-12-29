@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+offices:
+  - name: Shasta County
+    topic: permits
+    url: "https://www.shastacounty.gov/building/page/build-shasta-line-building-permit-applications"
 ---
 
 The state licenses contractors in Shasta County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

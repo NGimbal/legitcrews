@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Ironton
+    topic: permits
+    url: "https://www.irontonmo.gov/186/Permit-Instructions"
 ---
 
 The state offers a statewide license to electrical contractors in Iron County. The state rules are the same everywhere in Missouri.

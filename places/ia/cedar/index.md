@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+offices:
+  - name: Cedar County
+    topic: permits
+    url: "https://cedarcounty.iowa.gov/zoning/building_permits/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Cedar County. The state rules are the same everywhere in Iowa.

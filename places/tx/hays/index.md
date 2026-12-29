@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Kyle
+    topic: permits
+    url: "https://www.cityofkyle.gov/doing-business/building-services-and-permits/"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Hays County. Texas doesn't license general contractors or roofers at the state level.

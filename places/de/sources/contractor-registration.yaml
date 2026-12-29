@@ -2,9 +2,9 @@ id: de-contractor-registration
 name: Contractor registration
 trades:
   - general
-url: https://labor.delaware.gov/
+url: https://contractorregistry.delaware.gov/
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: seen
 enabled: false

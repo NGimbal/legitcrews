@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Corpus Christi
+    topic: permits
+    url: "https://www.corpuschristitx.gov/department-directory/development-services/applications-permits-and-guidance/building-permits/"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Nueces County. Texas doesn't license general contractors or roofers at the state level.

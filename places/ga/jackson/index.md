@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Commerce
+    topic: permits
+    url: "https://commercega.gov/departments/planning-and-development/building-permits-inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Jackson County. The state rules are the same everywhere in Georgia.

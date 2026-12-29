@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Le Sueur County
+    topic: permits
+    url: "https://www.lesueurcounty.gov/239/Planning-Zoning"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Le Sueur County. The state rules are the same everywhere in Minnesota.

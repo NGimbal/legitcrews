@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ak
 rules: []
 todo: []
+offices:
+  - name: Petersburg
+    topic: permits
+    url: "https://www.petersburgak.gov/comdev/page/building-permits-inspections-0"
 ---
 
 The state registers contractors and certifies electricians and plumbers in Petersburg Borough. The state rules are the same everywhere in Alaska.

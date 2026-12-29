@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: San Angelo
+    topic: licenses
+    url: "https://www.sanangelo.gov/772/Registered-Contractors"
+  - name: San Angelo
+    topic: permits
+    url: "https://www.sanangelo.gov/185"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Tom Green County. Texas doesn't license general contractors or roofers at the state level.

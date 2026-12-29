@@ -13,6 +13,13 @@ resources:
   - name: Greene County electrician licenses
     url: https://greenecountyny.gov/departments/electrical/licenses/
     description: Read about license classes and the places that share licenses with the county.
+offices:
+  - name: Cairo
+    topic: permits
+    url: "https://townofcairony.gov/government-and-services/departments/building-and-code-enforcement/"
+  - name: Coxsackie
+    topic: permits
+    url: "https://ecode360.com/13874452"
 ---
 
 Greene County's Board of Electrical Examiners licenses electricians and publishes a list of active master electricians.

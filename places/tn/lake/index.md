@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Lake County
+    topic: permits
+    url: "https://lakecountytn.gov/government/commissions-and-boards/planning-and-zoning"
 ---
 
 The state licenses contractors above a set job size in Lake County. The state rules are the same everywhere in Tennessee.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Isle of Wight County
+    topic: permits
+    url: "https://www.isleofwight.gov/departments/building_inspections/index.php"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Isle of Wight County. The state rules are the same everywhere in Virginia.

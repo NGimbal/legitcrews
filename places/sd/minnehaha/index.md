@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: Minnehaha County
+    topic: permits
+    url: "https://www.minnehahacounty.gov/dept/pl/pl.php"
+  - name: Crooks
+    topic: permits
+    url: "https://www.crookssd.gov/departments/building_inspection/permit_fees.php"
+  - name: Sioux Falls
+    topic: licenses
+    url: "https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing"
+  - name: Sioux Falls
+    topic: permits
+    url: "https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits"
 ---
 
 The state licenses electricians and plumbers in Minnehaha County. The state rules are the same everywhere in South Dakota.

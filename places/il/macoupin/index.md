@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Macoupin County
+    topic: permits
+    url: "https://macoupincountyil.gov/whats-happening-now/licenses-permits-zoning-information/"
 ---
 
 The state licenses roofers and plumbers in Macoupin County. The state rules are the same everywhere in Illinois.

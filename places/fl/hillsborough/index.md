@@ -11,6 +11,13 @@ licensed_by: fl
 rules: []
 todo:
   - Check whether the county still issues local licenses
+offices:
+  - name: Hillsborough County
+    topic: licenses
+    url: "https://hcfl.gov/businesses/hillsgovhub/contractor-licensing"
+  - name: Hillsborough County
+    topic: permits
+    url: "https://hcfl.gov/businesses/permits-and-records/permit-fees/building-permit-fees"
 ---
 
 The state licenses most construction trades in Hillsborough County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

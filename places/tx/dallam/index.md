@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Dalhart
+    topic: licenses
+    url: "https://www.dalharttx.gov/219/Registered-Contractors"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Dallam County. Texas doesn't license general contractors or roofers at the state level.

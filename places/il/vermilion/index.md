@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Oakwood
+    topic: permits
+    url: "https://ecode360.com/31424813"
 ---
 
 The state licenses roofers and plumbers in Vermilion County. The state rules are the same everywhere in Illinois.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+offices:
+  - name: Canyon County
+    topic: permits
+    url: "https://www.canyoncounty.id.gov/building-department/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Canyon County. The state rules are the same everywhere in Idaho.

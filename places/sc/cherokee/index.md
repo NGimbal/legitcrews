@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Cherokee County
+    topic: permits
+    url: "https://cherokeecountysc.gov/building-safety/"
 ---
 
 The state licenses commercial and residential contractors in Cherokee County. The state rules are the same everywhere in South Carolina.

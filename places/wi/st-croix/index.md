@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Hudson
+    topic: permits
+    url: "https://hudsonwi.gov/116/Building-Inspector"
+  - name: New Richmond
+    topic: permits
+    url: "https://www.newrichmondwi.gov/departments/building_and_zoning/index.php"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in St. Croix County. The state rules are the same everywhere in Wisconsin.

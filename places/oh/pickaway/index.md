@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Pickaway County
+    topic: permits
+    url: "https://pickawaycountyohio.gov/offices/building/index.html"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Pickaway County. The state rules are the same everywhere in Ohio.

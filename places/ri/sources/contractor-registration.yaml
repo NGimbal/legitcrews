@@ -8,5 +8,5 @@ url: https://crb.ri.gov/
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: seen
 enabled: false

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+offices:
+  - name: Howard County
+    topic: permits
+    url: "https://www.howardcountymd.gov/inspections-licenses-permits"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Howard County. The state rules are the same everywhere in Maryland.

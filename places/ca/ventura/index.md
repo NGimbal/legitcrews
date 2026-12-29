@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+offices:
+  - name: Ventura County
+    topic: permits
+    url: "https://rma.venturacounty.gov/divisions/building-and-safety/building-permit-information/"
+  - name: Oxnard
+    topic: permits
+    url: "https://www.oxnard.gov/city-managers-office/apply-for-a-film-permit"
 ---
 
 The state licenses contractors in Ventura County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

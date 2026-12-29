@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: McPherson County
+    topic: permits
+    url: "https://mcpherson.sdcounty.gov/planning-zoning/"
 ---
 
 The state licenses electricians and plumbers in McPherson County. The state rules are the same everywhere in South Dakota.

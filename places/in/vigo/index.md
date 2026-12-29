@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Vigo County
+    topic: permits
+    url: "https://www.vigocounty.in.gov/department/"
 ---
 
 The state licenses plumbers in Vigo County. The state rules are the same everywhere in Indiana.

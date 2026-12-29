@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+offices:
+  - name: Moab
+    topic: permits
+    url: "https://www.moabcity.gov/500/Building-Inspection"
 ---
 
 The state licenses contractors, electricians and plumbers in Grand County. The state rules are the same everywhere in Utah.

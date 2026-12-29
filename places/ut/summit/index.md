@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+offices:
+  - name: Summit County
+    topic: permits
+    url: "https://www.summitcountyutah.gov/262/Building"
 ---
 
 The state licenses contractors, electricians and plumbers in Summit County. The state rules are the same everywhere in Utah.

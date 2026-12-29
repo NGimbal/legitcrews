@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Pleasant Prairie
+    topic: permits
+    url: "https://ecode360.com/9343275"
+  - name: Salem
+    topic: permits
+    url: "https://ecode360.com/33356388"
+  - name: Somers
+    topic: permits
+    url: "https://ecode360.com/37200177"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Kenosha County. The state rules are the same everywhere in Wisconsin.

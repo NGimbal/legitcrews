@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [electrical]
+    url: "https://wsfm.wyo.gov/electrical-safety/licensing"
+    note: A journeyman electrician works for a contractor with a state electrical license.
 todo:
   - Open every state link and look for bulk downloads
   - Check licensing in Cheyenne, Casper, Laramie and Teton County

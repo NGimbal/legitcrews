@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Pasco
+    topic: permits
+    url: "https://www.pasco-wa.gov/1410/Building-Division"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Franklin County. The state rules are the same everywhere in Washington.

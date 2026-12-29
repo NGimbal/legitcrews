@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Whitman County
+    topic: permits
+    url: "https://www.whitmancounty.gov/268/Building-Development-Division"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Whitman County. The state rules are the same everywhere in Washington.

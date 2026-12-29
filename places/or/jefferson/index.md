@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Jefferson County
+    topic: permits
+    url: "https://jeffersoncountyor.gov/cd/page/oregon-e-permitting"
 ---
 
 The state licenses contractors, electricians and plumbers in Jefferson County. The state rules are the same everywhere in Oregon.

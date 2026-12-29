@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: Roberts County
+    topic: permits
+    url: "https://robertscosd.gov/planning-and-zoning/"
 ---
 
 The state licenses electricians and plumbers in Roberts County. The state rules are the same everywhere in South Dakota.

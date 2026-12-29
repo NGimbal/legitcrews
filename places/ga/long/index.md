@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Long County
+    topic: permits
+    url: "https://www.longcountyga.gov/planning-zoning"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Long County. The state rules are the same everywhere in Georgia.

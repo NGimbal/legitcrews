@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Putnam County
+    topic: permits
+    url: "https://putnamcountytn.gov/building-codes"
+  - name: Cookeville
+    topic: permits
+    url: "https://www.cookeville-tn.gov/171/Permit-Information"
 ---
 
 The state licenses contractors above a set job size in Putnam County. The state rules are the same everywhere in Tennessee.

@@ -1,0 +1,12 @@
+id: co-license-data
+name: State license data
+trades:
+  - electrical
+  - plumbing
+url: https://data.colorado.gov/d/7s5z-vewr
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Covers contractors and individuals. Reloads daily
+enabled: false

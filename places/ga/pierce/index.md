@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Pierce County
+    topic: permits
+    url: "https://piercecountyga.gov/building-permits/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Pierce County. The state rules are the same everywhere in Georgia.

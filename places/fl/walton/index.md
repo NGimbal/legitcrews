@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+offices:
+  - name: Walton County
+    topic: licenses
+    url: "https://mywaltonfl.gov/78/Contractors-License"
+  - name: Walton County
+    topic: permits
+    url: "https://www.mywaltonfl.gov/74/Building-Division"
 ---
 
 The state licenses most construction trades in Walton County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

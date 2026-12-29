@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Cottonwood County
+    topic: permits
+    url: "https://www.cottonwoodcountymn.gov/i_want_to/apply_for___obtain/building_permit.php"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Cottonwood County. The state rules are the same everywhere in Minnesota.

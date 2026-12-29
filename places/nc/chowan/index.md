@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Chowan County
+    topic: permits
+    url: "https://www.chowancounty-nc.gov/building-planning"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Chowan County. The state rules are the same everywhere in North Carolina.

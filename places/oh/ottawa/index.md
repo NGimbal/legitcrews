@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Ottawa County
+    topic: permits
+    url: "https://www.co.ottawa.oh.us/199/Building-Inspection"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Ottawa County. The state rules are the same everywhere in Ohio.

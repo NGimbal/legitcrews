@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Dyersburg
+    topic: permits
+    url: "https://www.dyersburgtn.gov/214/Permit-Application"
 ---
 
 The state licenses contractors above a set job size in Dyer County. The state rules are the same everywhere in Tennessee.

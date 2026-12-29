@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+offices:
+  - name: Socorro
+    topic: permits
+    url: "https://www.socorronm.gov/city-services/building-inspection-permits/"
 ---
 
 The state licenses contractors in nearly every trade in Socorro County. The state rules are the same everywhere in New Mexico.

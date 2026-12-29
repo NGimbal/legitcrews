@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Lenoir City
+    topic: permits
+    url: "https://www.lenoircitytn.gov/building-inspection-permits/"
 ---
 
 The state licenses contractors above a set job size in Loudon County. The state rules are the same everywhere in Tennessee.

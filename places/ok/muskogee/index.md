@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+offices:
+  - name: Muskogee
+    topic: permits
+    url: "https://www.muskogeeok.gov/departments/planning/permit_process.php"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Muskogee County. The state rules are the same everywhere in Oklahoma.

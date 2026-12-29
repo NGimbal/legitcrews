@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+offices:
+  - name: Calvert County
+    topic: licenses
+    url: "https://www.calvertcountymd.gov/830/Building-Contractors-License"
+  - name: Calvert County
+    topic: permits
+    url: "https://calvertcountymd.gov/497/Inspections-and-Permits"
+  - name: Chesapeake Beach
+    topic: permits
+    url: "https://md-chesapeakebeach.civicplus.com/434/Permits-Inspections"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Calvert County. The state rules are the same everywhere in Maryland.

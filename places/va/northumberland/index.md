@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Northumberland County
+    topic: permits
+    url: "https://ecode360.com/7758830"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Northumberland County. The state rules are the same everywhere in Virginia.

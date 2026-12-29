@@ -12,6 +12,10 @@ rules:
       - electrical
     url: https://ecode360.com/10871565
 todo: []
+offices:
+  - name: Newburgh
+    topic: licenses
+    url: "https://cityofnewburgh-ny.gov/359/Examining-Board-of-Plumbers"
 ---
 
 The City of Newburgh licenses plumbers and electricians. Use the list below to check a name, and call the city office if you can't find it.

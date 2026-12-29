@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Maury County
+    topic: permits
+    url: "https://www.maurycounty-tn.gov/473/Building-Zoning-Office"
+  - name: Columbia
+    topic: permits
+    url: "https://www.columbiatn.gov/222/Building-Codes"
 ---
 
 The state licenses contractors above a set job size in Maury County. The state rules are the same everywhere in Tennessee.

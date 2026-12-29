@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+offices:
+  - name: Bossier Parish
+    topic: permits
+    url: "https://www.bossierparishla.gov/residents/parish-building-permits"
 ---
 
 The state licenses contractors and plumbers in Bossier Parish. The state rules are the same everywhere in Louisiana.

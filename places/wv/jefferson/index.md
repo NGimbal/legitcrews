@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+offices:
+  - name: Ranson
+    topic: permits
+    url: "https://ransonwv.gov/building-site-infrastructure-division/"
 ---
 
 The state licenses contractors, electricians and plumbers in Jefferson County. The state rules are the same everywhere in West Virginia.

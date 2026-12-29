@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+offices:
+  - name: Minot
+    topic: permits
+    url: "https://minotnd.gov/163/Inspections"
 ---
 
 The state licenses contractors, electricians and plumbers in Ward County. The state rules are the same everywhere in North Dakota.

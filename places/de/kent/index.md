@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: de
 rules: []
 todo: []
+offices:
+  - name: Harrington
+    topic: permits
+    url: "https://harringtondelaware.gov/building-in-harrington/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Kent County. The state rules are the same everywhere in Delaware.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+offices:
+  - name: California City
+    topic: permits
+    url: "https://www.californiacity-ca.gov/CC/index.php/building"
 ---
 
 The state licenses contractors in Kern County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

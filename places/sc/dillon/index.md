@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Dillon
+    topic: permits
+    url: "https://www.cityofdillonsc.gov/licensesandpermits"
 ---
 
 The state licenses commercial and residential contractors in Dillon County. The state rules are the same everywhere in South Carolina.

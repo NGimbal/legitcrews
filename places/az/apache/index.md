@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+offices:
+  - name: Apache County
+    topic: permits
+    url: "https://www.apachecountyaz.gov/building-safety"
+  - name: Springerville
+    topic: permits
+    url: "https://www.springervilleaz.gov/building-department"
 ---
 
 The state licenses contractors in nearly every trade in Apache County. The state rules are the same everywhere in Arizona.

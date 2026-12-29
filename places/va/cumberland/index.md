@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Cumberland County
+    topic: permits
+    url: "https://cumberlandcounty.virginia.gov/161"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Cumberland County. The state rules are the same everywhere in Virginia.

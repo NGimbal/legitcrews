@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Marshall County
+    topic: permits
+    url: "https://www.co.marshall.in.us/department/index.php?structureid=14"
+  - name: Plymouth
+    topic: permits
+    url: "https://ecode360.com/47737218"
 ---
 
 The state licenses plumbers in Marshall County. The state rules are the same everywhere in Indiana.

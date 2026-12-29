@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: me
 rules: []
 todo: []
+offices:
+  - name: Bethel
+    topic: permits
+    url: "https://ecode360.com/8907431"
+  - name: Rumford
+    topic: permits
+    url: "https://ecode360.com/35456337"
 ---
 
 The state licenses electricians, plumbers and fuel technicians in Oxford County. The state rules are the same everywhere in Maine.

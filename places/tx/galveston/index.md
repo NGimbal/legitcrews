@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Kemah
+    topic: permits
+    url: "https://kemahtx.gov/232/Permits-and-Inspections"
+  - name: Texas City
+    topic: permits
+    url: "https://texascitytx.gov/164/Building"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Galveston County. Texas doesn't license general contractors or roofers at the state level.

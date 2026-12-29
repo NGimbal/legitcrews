@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+offices:
+  - name: Polk County
+    topic: permits
+    url: "https://polkcounty.nebraska.gov/planning-zoning"
 ---
 
 The state registers contractors and licenses electricians in Polk County. The state rules are the same everywhere in Nebraska.

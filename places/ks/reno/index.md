@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Reno County
+    topic: permits
+    url: "https://www.renocountyks.gov/Planning-Zoning-Division"
 ---
 
 The state registers roofers in Reno County. The state rules are the same everywhere in Kansas.

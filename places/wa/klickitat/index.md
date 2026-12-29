@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Klickitat County
+    topic: permits
+    url: "https://klickitatcounty.gov/198/Building-Department"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Klickitat County. The state rules are the same everywhere in Washington.

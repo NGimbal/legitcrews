@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Tippecanoe County
+    topic: permits
+    url: "https://tippecanoe.in.gov/413"
 ---
 
 The state licenses plumbers in Tippecanoe County. The state rules are the same everywhere in Indiana.

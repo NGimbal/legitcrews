@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Elgin
+    topic: licenses
+    url: "https://elginil.gov/311/Community-Development"
+  - name: Elgin
+    topic: permits
+    url: "https://elginil.gov/2614/Permits"
 ---
 
 The state licenses roofers and plumbers in Kane County. The state rules are the same everywhere in Illinois.

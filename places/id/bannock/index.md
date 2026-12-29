@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+offices:
+  - name: Bannock County
+    topic: permits
+    url: "https://www.bannockcounty.gov/planningo/"
+  - name: Pocatello
+    topic: licenses
+    url: "https://pocatello.gov/166/Contractor-Licenses"
+  - name: Pocatello
+    topic: permits
+    url: "https://pocatello.gov/871/Building-Permit-Fees"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Bannock County. The state rules are the same everywhere in Idaho.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Gainesville
+    topic: permits
+    url: "https://gainesville.tx.us/166/Building-Permits-Inspections"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Cooke County. Texas doesn't license general contractors or roofers at the state level.

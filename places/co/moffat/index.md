@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Moffat County
+    topic: permits
+    url: "https://moffatcounty.colorado.gov/government/departments/building-department"
 ---
 
 The state licenses electricians and plumbers in Moffat County. The state rules are the same everywhere in Colorado.

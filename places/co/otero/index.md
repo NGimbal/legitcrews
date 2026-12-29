@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Otero County
+    topic: permits
+    url: "https://oterocounty.colorado.gov/building-department"
 ---
 
 The state licenses electricians and plumbers in Otero County. The state rules are the same everywhere in Colorado.

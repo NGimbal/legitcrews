@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Stephenson County
+    topic: permits
+    url: "https://www.stephensoncountyil.gov/departments/zoning/construction_permits.php"
 ---
 
 The state licenses roofers and plumbers in Stephenson County. The state rules are the same everywhere in Illinois.

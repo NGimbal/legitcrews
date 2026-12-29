@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: vt
 rules: []
 todo: []
+offices:
+  - name: Stowe
+    topic: permits
+    url: "https://www.stowevt.gov/Departments/Planning-Zoning/Apply-for-a-Zoning-Permit"
 ---
 
 The state registers residential contractors and licenses electricians and plumbers in Lamoille County. The state rules are the same everywhere in Vermont.

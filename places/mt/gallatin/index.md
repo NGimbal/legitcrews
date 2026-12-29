@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+offices:
+  - name: Bozeman
+    topic: permits
+    url: "https://bozemanmt.gov/business/building-inspections"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Gallatin County. The state rules are the same everywhere in Montana.

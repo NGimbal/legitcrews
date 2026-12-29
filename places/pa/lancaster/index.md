@@ -10,6 +10,31 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Adamstown
+    topic: permits
+    url: "https://ecode360.com/31731612"
+  - name: Denver
+    topic: permits
+    url: "https://ecode360.com/10715608"
+  - name: Lancaster
+    topic: licenses
+    url: "https://ecode360.com/8117247"
+  - name: Lititz
+    topic: permits
+    url: "https://ecode360.com/12416236"
+  - name: Marietta
+    topic: permits
+    url: "https://ecode360.com/12331458"
+  - name: Millersville
+    topic: permits
+    url: "https://ecode360.com/9652945"
+  - name: Mount Joy
+    topic: permits
+    url: "https://ecode360.com/15434612"
+  - name: Quarryville
+    topic: permits
+    url: "https://ecode360.com/13348721"
 ---
 
 The state registers home improvement contractors in Lancaster County. The state rules are the same everywhere in Pennsylvania.

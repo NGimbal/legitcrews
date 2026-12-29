@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: me
 rules: []
 todo: []
+offices:
+  - name: Boothbay Harbor
+    topic: permits
+    url: "https://ecode360.com/9221383"
+  - name: Wiscasset
+    topic: permits
+    url: "https://www.wiscasset.gov/184/Code-Enforcement"
 ---
 
 The state licenses electricians, plumbers and fuel technicians in Lincoln County. The state rules are the same everywhere in Maine.

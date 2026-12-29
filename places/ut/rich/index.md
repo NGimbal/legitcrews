@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+offices:
+  - name: Rich County
+    topic: permits
+    url: "https://www.richcounty.gov/planning-zoning/"
 ---
 
 The state licenses contractors, electricians and plumbers in Rich County. The state rules are the same everywhere in Utah.

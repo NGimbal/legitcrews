@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Marshall County
+    topic: permits
+    url: "https://www.marshallcountytn.gov/building-inspector-codes"
 ---
 
 The state licenses contractors above a set job size in Marshall County. The state rules are the same everywhere in Tennessee.

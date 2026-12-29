@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Benson
+    topic: permits
+    url: "https://cityofbensonmn.gov/buildingpermits"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Swift County. The state rules are the same everywhere in Minnesota.

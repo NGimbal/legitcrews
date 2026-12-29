@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Clinton
+    topic: permits
+    url: "https://www.cityofclintonmo.gov/licenses_permits.php"
 ---
 
 The state offers a statewide license to electrical contractors in Henry County. The state rules are the same everywhere in Missouri.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Johnston County
+    topic: permits
+    url: "https://www.johnstonnc.gov/insp/content.cfm?pageid=113"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Johnston County. The state rules are the same everywhere in North Carolina.

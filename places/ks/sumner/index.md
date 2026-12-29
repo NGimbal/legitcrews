@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Mulvane
+    topic: permits
+    url: "https://ecode360.com/29620797"
 ---
 
 The state registers roofers in Sumner County. The state rules are the same everywhere in Kansas.

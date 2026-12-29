@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+offices:
+  - name: Malvern
+    topic: permits
+    url: "https://malvernar.gov/179/building"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Hot Spring County. The state rules are the same everywhere in Arkansas.

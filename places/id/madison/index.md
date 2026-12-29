@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+offices:
+  - name: Sugar City
+    topic: permits
+    url: "https://sugarcityidaho.gov/building-permit/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Madison County. The state rules are the same everywhere in Idaho.

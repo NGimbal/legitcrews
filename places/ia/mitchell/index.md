@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+offices:
+  - name: Mitchell County
+    topic: permits
+    url: "https://mitchellcounty.iowa.gov/licenses-permits/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Mitchell County. The state rules are the same everywhere in Iowa.

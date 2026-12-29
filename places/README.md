@@ -15,7 +15,9 @@ Astro turns each folder into a page at the same address, such as `/ny/ulster/kin
 
 ## What we know so far
 
-New York has real research behind it. The other 49 states are first drafts from general knowledge, with an empty `researched` date. Check the state sources first, because each one covers a whole state. Keep near-identical county pages out of Google until local numbers make them different.
+New York has real research behind it. The page text for the other 49 states is a first draft from general knowledge, with an empty `researched` date. Check the state sources first, because each one covers a whole state.
+
+The office links and state rules come from Firecrawl's government search on December 29, 2026. A script matched each result to its county. We saw every link in the search results, and nobody has opened them one by one. Counties with no office link had no match in that index, so search the web for those next. Keep near-identical county pages out of Google until local numbers make them different.
 
 ## Front matter
 
@@ -28,7 +30,8 @@ New York has real research behind it. The other 49 states are first drafts from 
 | `researched` | Date of the research. Empty means the text is a first draft from general knowledge |
 | `reviewed` | A person checked the facts. Publish a page to Google only when this is `true` |
 | `licensed_by` | The path of the place that handles licensing here, such as `ca` or `ny/new-york-city` |
-| `rules` | The law or office page that requires the license |
+| `rules` | The law or office page that requires the license. An optional `note` states the rule in one or two sentences. County pages show the state rules too |
+| `offices` | Local offices. Each has a `name`, a `topic` (`permits` or `licenses`) and a `url`. A county page also lists the offices from its city, town and village pages |
 | `resources` | Extra local links. Each needs a name, link and description |
 | `photo` | `file` (`./photo.jpg`), `alt`, `author`, `license`, `license_url` and `source_url`. Astro resizes the image |
 | `todo` | Open questions |
@@ -39,6 +42,7 @@ Git is the source registry for now. A scraper or an LLM can read these files dir
 
 | Field | Meaning |
 | --- | --- |
+| `records` | `licenses` or `permits`. Empty means `licenses` |
 | `name`, `trades`, `notes` | Label, trades covered and anything the scraper should know |
 | `id` | Permanent ID. Never change it after the first scrape |
 | `url`, `parent_url` | The list, and the page that links to it. Follow the parent page when a file address changes |

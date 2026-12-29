@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+offices:
+  - name: Missoula County
+    topic: permits
+    url: "https://www.missoulacounty.gov/departments/public-works/building-permits-inspections"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Missoula County. The state rules are the same everywhere in Montana.

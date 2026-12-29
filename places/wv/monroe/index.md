@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+offices:
+  - name: Monroe County
+    topic: permits
+    url: "https://www.monroecountywv.gov/building-commission"
 ---
 
 The state licenses contractors, electricians and plumbers in Monroe County. The state rules are the same everywhere in West Virginia.

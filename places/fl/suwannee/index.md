@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+offices:
+  - name: Suwannee County
+    topic: permits
+    url: "https://suwanneecountyfl.gov/building-department/"
 ---
 
 The state licenses most construction trades in Suwannee County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

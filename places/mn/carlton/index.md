@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Carlton County
+    topic: permits
+    url: "https://www.carltoncountymn.gov/240/Planning-Zoning"
+  - name: Cloquet
+    topic: permits
+    url: "https://www.cloquetmn.gov/departments/faq/building-code-inspections-faq"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Carlton County. The state rules are the same everywhere in Minnesota.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+offices:
+  - name: Rock Hall
+    topic: permits
+    url: "https://ecode360.com/10148343"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Kent County. The state rules are the same everywhere in Maryland.

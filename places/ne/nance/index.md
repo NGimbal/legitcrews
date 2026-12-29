@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+offices:
+  - name: Fullerton
+    topic: permits
+    url: "https://fullertonne.gov/building-permits-and-inspections"
 ---
 
 The state registers contractors and licenses electricians in Nance County. The state rules are the same everywhere in Nebraska.

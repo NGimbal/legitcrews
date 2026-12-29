@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Springfield
+    topic: licenses
+    url: "https://springfieldohio.gov/city_services/contractor-licensing/"
+  - name: Springfield
+    topic: permits
+    url: "https://springfieldohio.gov/city_services/building-permits/"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Clark County. The state rules are the same everywhere in Ohio.

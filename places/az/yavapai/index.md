@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+offices:
+  - name: Prescott
+    topic: permits
+    url: "https://prescott-az.gov/permit-center/permit-categories/building-permits/"
 ---
 
 The state licenses contractors in nearly every trade in Yavapai County. The state rules are the same everywhere in Arizona.

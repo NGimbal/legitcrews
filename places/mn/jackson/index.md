@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Jackson County
+    topic: permits
+    url: "https://jacksoncountymn.gov/?SEC=7E9AA9C0-BEAF-44A1-967B-90CF9C0BB258"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Jackson County. The state rules are the same everywhere in Minnesota.

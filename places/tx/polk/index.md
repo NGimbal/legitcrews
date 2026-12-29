@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Polk County
+    topic: permits
+    url: "https://www.polktx.gov/325"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Polk County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+offices:
+  - name: Douglas County
+    topic: permits
+    url: "https://www.douglascountynv.gov/workspaces/One.aspx?objectId=12595143&contextId=12595143"
 ---
 
 The state licenses contractors in nearly every trade in Douglas County. The state rules are the same everywhere in Nevada.

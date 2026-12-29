@@ -7,7 +7,13 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [electrical, plumbing, hvac]
+    url: "https://sdlegislature.gov/Statutes/9-34-12"
+    note: Cities can license these trades and residential contractors.
+  - trades: [plumbing]
+    url: "https://dlr.sd.gov/plumbing/licensing.aspx"
+    note: The state licenses plumbers too.
 todo:
   - Open every state link and look for bulk downloads
   - Check contractor licensing in Sioux Falls and Rapid City

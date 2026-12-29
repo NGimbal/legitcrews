@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: McHenry County
+    topic: permits
+    url: "https://www.mchenrycountyil.gov/departments/planning-development/building-division"
 ---
 
 The state licenses roofers and plumbers in McHenry County. The state rules are the same everywhere in Illinois.

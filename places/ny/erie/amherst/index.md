@@ -12,6 +12,10 @@ rules:
       - home-improvement
     url: https://www3.erie.gov/consumerprotection/municipal-registration-contractors
 todo: []
+offices:
+  - name: Amherst
+    topic: permits
+    url: "https://ecode360.com/13369582"
 ---
 
 The Town of Amherst licenses home improvement contractors. Use the list below to check a name, and call the town office if you can't find it.

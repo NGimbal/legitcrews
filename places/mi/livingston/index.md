@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Livingston County
+    topic: permits
+    url: "https://milivcounty.gov/building-department/permits/"
+  - name: Brighton
+    topic: permits
+    url: "https://www.brightoncitymi.gov/services___departments/community_development/building_and_permits.php"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Livingston County. The state rules are the same everywhere in Michigan.

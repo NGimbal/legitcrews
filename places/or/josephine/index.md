@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Grants Pass
+    topic: permits
+    url: "https://grantspassoregon.gov/229/Building-Division"
 ---
 
 The state licenses contractors, electricians and plumbers in Josephine County. The state rules are the same everywhere in Oregon.

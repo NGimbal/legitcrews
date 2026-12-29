@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Knox County
+    topic: permits
+    url: "https://library.municode.com/tn/knox_county/codes/code_of_ordinances?nodeId=PTIICO_CH10BUBURE"
 ---
 
 The state licenses contractors above a set job size in Knox County. The state rules are the same everywhere in Tennessee.

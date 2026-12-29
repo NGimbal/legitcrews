@@ -10,6 +10,22 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Washington County
+    topic: permits
+    url: "https://www.washingtoncountyor.gov/lut/building-services/building-permit-timeline"
+  - name: Cornelius
+    topic: permits
+    url: "https://www.corneliusor.gov/215/Building-Permits"
+  - name: Forest Grove
+    topic: permits
+    url: "https://forestgrove-or.gov/158/Building-Division"
+  - name: Sherwood
+    topic: permits
+    url: "https://www.sherwoodoregon.gov/land-division-building-permits/"
+  - name: Tualatin
+    topic: permits
+    url: "https://tualatinoregon.gov/building/building-division-faq/"
 ---
 
 The state licenses contractors, electricians and plumbers in Washington County. The state rules are the same everywhere in Oregon.

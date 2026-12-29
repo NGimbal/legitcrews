@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+offices:
+  - name: Gautier
+    topic: permits
+    url: "https://www.gautier-ms.gov/166/Planning-and-Building-Department"
+  - name: Ocean Springs
+    topic: permits
+    url: "https://oceansprings-ms.gov/162/Building-Department"
 ---
 
 The state licenses commercial and residential contractors in Jackson County. The state rules are the same everywhere in Mississippi.

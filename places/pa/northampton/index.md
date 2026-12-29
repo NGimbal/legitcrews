@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Easton
+    topic: licenses
+    url: "https://ecode360.com/9643304"
+  - name: Pen Argyl
+    topic: permits
+    url: "https://ecode360.com/11583535"
 ---
 
 The state registers home improvement contractors in Northampton County. The state rules are the same everywhere in Pennsylvania.

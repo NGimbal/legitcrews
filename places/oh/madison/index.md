@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Plain City
+    topic: permits
+    url: "https://www.plaincityohio.gov/government/departments/development_services/planning___zoning/building_department.php"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Madison County. The state rules are the same everywhere in Ohio.

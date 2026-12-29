@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Grafton
+    topic: permits
+    url: "https://www.villageofgraftonwi.gov/103/Permits-Inspections"
+  - name: Saukville
+    topic: permits
+    url: "https://ecode360.com/9825797"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Ozaukee County. The state rules are the same everywhere in Wisconsin.

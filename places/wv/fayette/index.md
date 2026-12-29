@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+offices:
+  - name: Oak Hill
+    topic: permits
+    url: "https://oakhillwv.gov/building-construction-permits/"
 ---
 
 The state licenses contractors, electricians and plumbers in Fayette County. The state rules are the same everywhere in West Virginia.

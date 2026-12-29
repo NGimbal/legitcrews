@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Muskingum County
+    topic: permits
+    url: "https://www.muskingumcountyoh.gov/Agencies/Building-Department/"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Muskingum County. The state rules are the same everywhere in Ohio.

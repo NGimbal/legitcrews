@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+offices:
+  - name: Beckley
+    topic: permits
+    url: "https://beckley.gov/code-enforcement/building-permits-and-inspections/"
 ---
 
 The state licenses contractors, electricians and plumbers in Raleigh County. The state rules are the same everywhere in West Virginia.

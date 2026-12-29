@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Grant County
+    topic: permits
+    url: "https://www.grantcountywa.gov/821/Permits"
+  - name: Moses Lake
+    topic: permits
+    url: "https://moseslakewa.gov/1255/Building-Permits"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Grant County. The state rules are the same everywhere in Washington.

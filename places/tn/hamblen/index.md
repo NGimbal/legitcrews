@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Hamblen County
+    topic: permits
+    url: "https://www.hamblencountytn.gov/building-inspections/"
 ---
 
 The state licenses contractors above a set job size in Hamblen County. The state rules are the same everywhere in Tennessee.

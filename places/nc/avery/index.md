@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Avery County
+    topic: permits
+    url: "https://averycountync.gov/i_want_to/check_on_building_permits/index.php"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Avery County. The state rules are the same everywhere in North Carolina.

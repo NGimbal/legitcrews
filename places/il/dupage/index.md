@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: DuPage County
+    topic: licenses
+    url: "https://www.dupagecounty.gov/government/departments/building_and_zoning/building_and_permits/contractor_registration.php"
+  - name: DuPage County
+    topic: permits
+    url: "https://www.dupagecounty.gov/government/departments/building_and_zoning/building_and_permits/"
+  - name: Bensenville
+    topic: permits
+    url: "https://www.bensenville.gov/116/Building-Permits"
+  - name: Naperville
+    topic: permits
+    url: "https://www.naperville.il.us/businesses/development-resources/building-permits/"
 ---
 
 The state licenses roofers and plumbers in DuPage County. The state rules are the same everywhere in Illinois.

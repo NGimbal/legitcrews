@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Haywood County
+    topic: permits
+    url: "http://www.haywoodcountync.gov/155/Building-Inspections"
+  - name: Waynesville
+    topic: permits
+    url: "https://www.waynesvillenc.gov/departments/development-services/building-inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Haywood County. The state rules are the same everywhere in North Carolina.

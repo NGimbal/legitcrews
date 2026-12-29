@@ -10,6 +10,22 @@ reviewed: false
 licensed_by: ma
 rules: []
 todo: []
+offices:
+  - name: Brookline
+    topic: permits
+    url: "https://www.brooklinema.gov/186/FAQs"
+  - name: Cohasset
+    topic: permits
+    url: "https://www.cohassetma.gov/163/Building-Inspections"
+  - name: Dedham
+    topic: permits
+    url: "https://dedham-ma.gov/town-departments/building"
+  - name: Foxborough
+    topic: permits
+    url: "https://www.foxboroughma.gov/departments/inspections/building_permit_fees"
+  - name: Medway
+    topic: permits
+    url: "https://medwayma.gov/departments/building-department/"
 ---
 
 The state licenses construction supervisors, electricians and plumbers, and registers home improvement contractors in Norfolk County. The state rules are the same everywhere in Massachusetts.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Bedford County
+    topic: permits
+    url: "https://www.bedfordcountyva.gov/departments/community-development/building-inspections"
+  - name: Bedford
+    topic: permits
+    url: "https://bedfordva.gov/1331/Town-Building-Permits-and-Inspections"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Bedford County. The state rules are the same everywhere in Virginia.

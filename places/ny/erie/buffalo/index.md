@@ -9,6 +9,10 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+offices:
+  - name: Buffalo
+    topic: permits
+    url: "https://www.buffalony.gov/484/Building-Permits"
 ---
 
 Buffalo licenses general, home improvement, light commercial and handyman contractors. Plumbers and electricians need separate city licenses.

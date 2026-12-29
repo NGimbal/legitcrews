@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Davie County
+    topic: permits
+    url: "https://www.daviecountync.gov/317/Planning-Development-Services"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Davie County. The state rules are the same everywhere in North Carolina.

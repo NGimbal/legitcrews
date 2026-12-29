@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+offices:
+  - name: McComb
+    topic: permits
+    url: "https://mccomb-ms.gov/departments/zoning,_inspections___permits/index.php"
+  - name: Summit
+    topic: permits
+    url: "https://summitms.gov/building-permits-and-inspections"
 ---
 
 The state licenses commercial and residential contractors in Pike County. The state rules are the same everywhere in Mississippi.

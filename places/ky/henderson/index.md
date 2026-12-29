@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+offices:
+  - name: Henderson County
+    topic: permits
+    url: "https://www.hendersoncountyky.gov/150/Electrical-Permits"
+  - name: Henderson
+    topic: permits
+    url: "https://www.hendersonky.gov/96/Building-Codes-Permits"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Henderson County. The state rules are the same everywhere in Kentucky.

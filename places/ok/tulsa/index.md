@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+offices:
+  - name: Bixby
+    topic: permits
+    url: "https://www.bixbyok.gov/302/Building-Permit-Process"
+  - name: Broken Arrow
+    topic: permits
+    url: "https://www.brokenarrowok.gov/i-want-to/apply-for-or-renew/a-permit-or-license"
+  - name: Tulsa
+    topic: permits
+    url: "https://www.cityoftulsa.org/government/departments/development-services/inspection-services/"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Tulsa County. The state rules are the same everywhere in Oklahoma.

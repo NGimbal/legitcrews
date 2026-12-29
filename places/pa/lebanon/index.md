@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Palmyra
+    topic: permits
+    url: "https://ecode360.com/14808134"
 ---
 
 The state registers home improvement contractors in Lebanon County. The state rules are the same everywhere in Pennsylvania.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Evansville
+    topic: permits
+    url: "https://www.evansvillewi.gov/business/building_permits/"
+  - name: Milton
+    topic: permits
+    url: "https://milton-wi.gov/220/Building-Inspections-Permits"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Rock County. The state rules are the same everywhere in Wisconsin.

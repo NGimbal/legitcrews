@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Braham
+    topic: permits
+    url: "https://brahammn.gov/building-permits"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Isanti County. The state rules are the same everywhere in Minnesota.

@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+offices:
+  - name: Park County
+    topic: permits
+    url: "https://parkcounty-wy.gov/planning-and-zoning/"
+  - name: Cody
+    topic: licenses
+    url: "https://www.codywy.gov/131/Obtaining-a-Contractors-License"
+  - name: Cody
+    topic: permits
+    url: "https://www.codywy.gov/130/Obtaining-a-Building-Permit"
 ---
 
 The state licenses electricians in Park County. The state rules are the same everywhere in Wyoming.

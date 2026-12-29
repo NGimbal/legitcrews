@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Mounds View
+    topic: permits
+    url: "https://www.moundsviewmn.gov/government/licenses_and_permits/building_and_zoning_permits.php"
+  - name: Shoreview
+    topic: permits
+    url: "https://www.shoreviewmn.gov/Services/Building-Permits-and-Inspections"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Ramsey County. The state rules are the same everywhere in Minnesota.

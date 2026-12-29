@@ -9,6 +9,10 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+offices:
+  - name: Cayuga County
+    topic: permits
+    url: "https://www.cayugacounty.gov/1560/Code-Enforcement-Office"
 ---
 
 We found no countywide contractor license in Cayuga County. Local governments set their own rules, and Auburn licenses trades.

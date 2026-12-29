@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Mishicot
+    topic: permits
+    url: "https://ecode360.com/30909580"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Manitowoc County. The state rules are the same everywhere in Wisconsin.

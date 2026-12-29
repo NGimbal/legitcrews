@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Rutherford County
+    topic: permits
+    url: "https://rutherfordcountytn.gov/building-faq"
+  - name: La Vergne
+    topic: permits
+    url: "https://www.lavergnetn.gov/286/Permits-General-Rules-Ordinances"
+  - name: Murfreesboro
+    topic: permits
+    url: "https://www.murfreesborotn.gov/2002/Residential-Permits"
 ---
 
 The state licenses contractors above a set job size in Rutherford County. The state rules are the same everywhere in Tennessee.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+offices:
+  - name: Baltimore County
+    topic: permits
+    url: "https://baltimorecountymd.gov/departments/pai/building-inspections"
+  - name: Baltimore
+    topic: permits
+    url: "https://www.baltimorecity.gov/dhcd/our-work/permits-inspections/building-permits"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Baltimore County. The state rules are the same everywhere in Maryland.

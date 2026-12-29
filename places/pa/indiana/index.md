@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Indiana County
+    topic: permits
+    url: "https://www.indianacountypa.gov/departments/treasurers-office/sportsman-pistol-permit/"
 ---
 
 The state registers home improvement contractors in Indiana County. The state rules are the same everywhere in Pennsylvania.

@@ -1,0 +1,12 @@
+id: ma-middlesex-cambridge-building-permits
+name: Cambridge building permits
+records: permits
+trades:
+  - contractor
+url: https://data.cambridgema.gov/
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Separate datasets for each trade. Lists contractor license numbers
+enabled: false

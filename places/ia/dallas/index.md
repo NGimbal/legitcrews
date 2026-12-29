@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+offices:
+  - name: Dallas County
+    topic: permits
+    url: "https://www.dallascountyiowa.gov/659/Building-Permit-Application-Process"
+  - name: Adel
+    topic: permits
+    url: "https://www.adeliowa.gov/departments/building/inspections.php"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Dallas County. The state rules are the same everywhere in Iowa.

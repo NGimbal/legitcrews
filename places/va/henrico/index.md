@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Henrico County
+    topic: permits
+    url: "https://henrico.gov/services/building-permit-commercial/"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Henrico County. The state rules are the same everywhere in Virginia.

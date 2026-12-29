@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Eugene
+    topic: permits
+    url: "https://pdd.eugene-or.gov/buildingpermits"
+  - name: Springfield
+    topic: permits
+    url: "https://springfield-or.gov/city/development-public-works/applications-licenses-and-permits/building-permits-and-applications/"
 ---
 
 The state licenses contractors, electricians and plumbers in Lane County. The state rules are the same everywhere in Oregon.

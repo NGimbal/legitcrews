@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Newton County
+    topic: permits
+    url: "https://www.newtoncountyga.gov/198/Building-Permits-Inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Newton County. The state rules are the same everywhere in Georgia.

@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [contractor]
+    url: "https://law.justia.com/codes/alaska/title-8/chapter-18/article-1/section-08-18-011/"
+    note: Contractors register with the state before they bid or start work.
 todo:
   - Open every state link and look for bulk downloads
 ---

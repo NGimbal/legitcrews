@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Denver County
+    topic: licenses
+    url: "https://denvergov.org/content/denvergov/en/community-planning-and-development/contractor-licenses.html"
+  - name: Denver County
+    topic: permits
+    url: "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Plan-Review-Permits-and-Inspections/Single-Family-and-Duplex-Projects/Redirect-Demolition-Permits-for-Accessory-Structures"
 ---
 
 The state licenses electricians and plumbers in Denver County. The state rules are the same everywhere in Colorado.

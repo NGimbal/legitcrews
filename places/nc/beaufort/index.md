@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Beaufort County
+    topic: permits
+    url: "https://www.beaufortcountync.gov/170/Permitting"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Beaufort County. The state rules are the same everywhere in North Carolina.

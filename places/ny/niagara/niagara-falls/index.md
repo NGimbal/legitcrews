@@ -9,6 +9,10 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+offices:
+  - name: Niagara Falls
+    topic: permits
+    url: "https://www.niagarafallsny.gov/government/departments/code_enforcement/building_licenses.php"
 ---
 
 The City of Niagara Falls licenses electricians, plumbers, heating and cooling contractors and fire protection contractors. Use the list below to check a name, and call the city office if you can't find it.

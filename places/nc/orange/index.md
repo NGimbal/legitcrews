@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Chapel Hill
+    topic: permits
+    url: "https://www.chapelhillnc.gov/Business-and-Development/Building-Permits-and-Inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Orange County. The state rules are the same everywhere in North Carolina.

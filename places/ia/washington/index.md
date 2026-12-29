@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+offices:
+  - name: Washington
+    topic: permits
+    url: "https://washingtoniowa.gov/city-government/development-services/building-information/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Washington County. The state rules are the same everywhere in Iowa.

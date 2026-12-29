@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Charlotte
+    topic: permits
+    url: "https://www.charlottemi.gov/315/Building-Planning"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Eaton County. The state rules are the same everywhere in Michigan.

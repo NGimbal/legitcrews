@@ -10,6 +10,25 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Allouez
+    topic: permits
+    url: "https://www.villageofallouezwi.gov/depts/community-development/building-and-zoning-permits/"
+  - name: Bellevue
+    topic: permits
+    url: "https://www.villageofbellevuewi.gov/departments/community_development/building_inspection_and_permits"
+  - name: De Pere
+    topic: permits
+    url: "https://www.deperewi.gov/topic/index.php?topicid=506&structureid=133"
+  - name: Denmark
+    topic: permits
+    url: "https://ecode360.com/31703365"
+  - name: Green Bay
+    topic: permits
+    url: "https://www.greenbaywi.gov/322/Residential-Permits"
+  - name: Wrightstown
+    topic: permits
+    url: "https://ecode360.com/9845163"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Brown County. The state rules are the same everywhere in Wisconsin.

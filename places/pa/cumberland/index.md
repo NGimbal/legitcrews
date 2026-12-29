@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Carlisle
+    topic: licenses
+    url: "https://ecode360.com/10681578"
+  - name: New Cumberland
+    topic: permits
+    url: "https://ecode360.com/37673947"
+  - name: Shippensburg
+    topic: permits
+    url: "https://ecode360.com/8123798"
 ---
 
 The state registers home improvement contractors in Cumberland County. The state rules are the same everywhere in Pennsylvania.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+offices:
+  - name: Shoshone County
+    topic: permits
+    url: "https://shoshonecounty.id.gov/planning-zoning/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Shoshone County. The state rules are the same everywhere in Idaho.

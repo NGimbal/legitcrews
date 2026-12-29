@@ -10,6 +10,22 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Wake County
+    topic: permits
+    url: "https://www.wake.gov/departments-government/permits-and-inspections"
+  - name: Cary
+    topic: licenses
+    url: "https://www.carync.gov/services-publications/residential-permits-inspections/home-construction-projects/contractor-licensing"
+  - name: Cary
+    topic: permits
+    url: "https://www.carync.gov/business-development/residential-projects"
+  - name: Knightdale
+    topic: permits
+    url: "https://www.knightdalenc.gov/development-services/permits-and-inspections"
+  - name: Wendell
+    topic: permits
+    url: "https://townofwendellnc.gov/departments/planning/building_permits/index.php"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Wake County. The state rules are the same everywhere in North Carolina.

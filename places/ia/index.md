@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [contractor]
+    url: "https://dial.iowa.gov/licenses/building/contractors"
+    note: Contractors register with the state. Plumbing and mechanical contractors need a license too.
 todo:
   - Open every state link and look for bulk downloads
   - Find the public search page for each license

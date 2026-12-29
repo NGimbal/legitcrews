@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+offices:
+  - name: Blaine County
+    topic: permits
+    url: "https://www.blainecountyid.gov/172/Building-Services"
+  - name: Bellevue
+    topic: permits
+    url: "https://bellevueidaho.gov/city-departments/bellevue-building-dept/"
+  - name: Ketchum
+    topic: permits
+    url: "https://ketchumidaho.gov/223"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Blaine County. The state rules are the same everywhere in Idaho.

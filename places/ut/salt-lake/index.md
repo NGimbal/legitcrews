@@ -10,6 +10,22 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+offices:
+  - name: Bluffdale
+    topic: permits
+    url: "https://bluffdale.gov/526/Building-Permits"
+  - name: Draper
+    topic: permits
+    url: "https://www.draperutah.gov/business-development/building-and-renovating/schedule-an-inspection/"
+  - name: Herriman
+    topic: permits
+    url: "https://www.herriman.gov/building-permits"
+  - name: Riverton
+    topic: permits
+    url: "https://www.rivertonutah.gov/building/applications.php"
+  - name: Taylorsville
+    topic: permits
+    url: "https://www.taylorsvilleut.gov/government/building-department"
 ---
 
 The state licenses contractors, electricians and plumbers in Salt Lake County. The state rules are the same everywhere in Utah.

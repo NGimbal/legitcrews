@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Richland County
+    topic: permits
+    url: "https://www.richlandcountyoh.gov/departments/buildingdepartment"
+  - name: Mansfield
+    topic: permits
+    url: "https://mansfieldohio.gov/public-works-departments/building-codes-and-permits/"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Richland County. The state rules are the same everywhere in Ohio.

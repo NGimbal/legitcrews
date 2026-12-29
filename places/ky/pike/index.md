@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+offices:
+  - name: Pikeville
+    topic: permits
+    url: "https://pikevilleky.gov/code-violation-fines/"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Pike County. The state rules are the same everywhere in Kentucky.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+offices:
+  - name: Johnson County
+    topic: permits
+    url: "https://www.johnsoncountyiowa.gov/pds/building-permits-faq"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Johnson County. The state rules are the same everywhere in Iowa.

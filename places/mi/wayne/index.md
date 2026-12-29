@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Wayne County
+    topic: permits
+    url: "https://www.waynecountymi.gov/Services/Permits-Licensing/Construction-Permits"
+  - name: Detroit
+    topic: permits
+    url: "https://detroitmi.gov/departments/buildings-safety-engineering-and-environmental-department-bseed/building-permits"
+  - name: Hamtramck
+    topic: permits
+    url: "https://hamtramckcity.gov/departments/building/"
+  - name: Highland Park
+    topic: permits
+    url: "https://highlandparkmi.gov/services/community-economic-development/building-department"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Wayne County. The state rules are the same everywhere in Michigan.

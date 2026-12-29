@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+offices:
+  - name: Marin County
+    topic: permits
+    url: "https://www.marincounty.gov/departments/cda/building-and-safety/how-apply-building-permit/about-building-permits"
+  - name: Novato
+    topic: permits
+    url: "https://www.novato.gov/government/community-development/building-division"
+  - name: Ross
+    topic: permits
+    url: "https://www.townofrossca.gov/building/page/building-codes"
+  - name: Tiburon
+    topic: permits
+    url: "https://www.townoftiburon.gov/510/Apply-for-a-Building-Permit"
 ---
 
 The state licenses contractors in Marin County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

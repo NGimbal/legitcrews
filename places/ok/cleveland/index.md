@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+offices:
+  - name: Norman
+    topic: permits
+    url: "https://www.normanok.gov/line-inspections-and-permits"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Cleveland County. The state rules are the same everywhere in Oklahoma.

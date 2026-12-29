@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Houston County
+    topic: permits
+    url: "https://www.houstoncountyga.gov/testpage.cms"
+  - name: Perry
+    topic: permits
+    url: "https://perry-ga.gov/business-services/community-development/building-permits"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Houston County. The state rules are the same everywhere in Georgia.

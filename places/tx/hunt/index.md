@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Greenville
+    topic: permits
+    url: "https://greenvilletx.gov/420/Permits-Inspections"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Hunt County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Williamsburg County
+    topic: licenses
+    url: "https://www.williamsburgcounty.sc.gov/196/Contractor-License-Limits"
+  - name: Williamsburg County
+    topic: permits
+    url: "https://www.williamsburgcounty.sc.gov/198/Inspections-Permits-Applications"
 ---
 
 The state licenses commercial and residential contractors in Williamsburg County. The state rules are the same everywhere in South Carolina.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Dumfries
+    topic: permits
+    url: "https://dumfriesva.gov/departments/public-works/building-permits"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Prince William County. The state rules are the same everywhere in Virginia.

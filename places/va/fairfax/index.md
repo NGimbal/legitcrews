@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Fairfax County
+    topic: permits
+    url: "https://www.fairfaxcounty.gov/plan2build/how-become-contractor-fairfax-county"
+  - name: Herndon
+    topic: permits
+    url: "https://www.herndon-va.gov/residents/town-services/building-inspections"
+  - name: Vienna
+    topic: permits
+    url: "https://www.viennava.gov/Town-Departments/Planning-Zoning/Permits-Applications"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Fairfax County. The state rules are the same everywhere in Virginia.

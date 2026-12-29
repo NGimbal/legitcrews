@@ -10,6 +10,28 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Butler
+    topic: permits
+    url: "https://www.butlerwi.gov/services/building_inspection.php"
+  - name: Delafield
+    topic: permits
+    url: "https://cityofdelafieldwi.gov/524/Building-Inspector"
+  - name: Menomonee Falls
+    topic: permits
+    url: "https://www.menomoneefalls.gov/628/Residential"
+  - name: New Berlin
+    topic: permits
+    url: "https://www.newberlinwi.gov/97/Building-Permits-Inspections"
+  - name: Sussex
+    topic: permits
+    url: "https://www.sussexwi.gov/services/building/hiring-a-contractor"
+  - name: Wales
+    topic: permits
+    url: "https://ecode360.com/12433239"
+  - name: Waukesha
+    topic: permits
+    url: "https://www.villageofwaukesha.gov/departments/building/index.php"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Waukesha County. The state rules are the same everywhere in Wisconsin.

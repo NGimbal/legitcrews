@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Franklin County
+    topic: permits
+    url: "https://www.franklincountyga.gov/1266/Building-Department"
+  - name: Lavonia
+    topic: permits
+    url: "https://www.lavoniaga.gov/page/building-permits"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Franklin County. The state rules are the same everywhere in Georgia.

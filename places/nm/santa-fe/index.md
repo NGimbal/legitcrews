@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+offices:
+  - name: Santa Fe
+    topic: permits
+    url: "https://santafenm.gov/land-use/building-permits"
 ---
 
 The state licenses contractors in nearly every trade in Santa Fe County. The state rules are the same everywhere in New Mexico.

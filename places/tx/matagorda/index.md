@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Bay City
+    topic: permits
+    url: "https://www.baycitytx.gov/248/Building-Department"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Matagorda County. Texas doesn't license general contractors or roofers at the state level.

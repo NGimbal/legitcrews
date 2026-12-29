@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Portsmouth
+    topic: permits
+    url: "https://www.portsmouthva.gov/313/About-Building-Permits-Inspections"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Portsmouth. The state rules are the same everywhere in Virginia.

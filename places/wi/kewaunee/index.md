@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Kewaunee
+    topic: permits
+    url: "https://cityofkewauneewi.gov/departments/building-inspection/"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Kewaunee County. The state rules are the same everywhere in Wisconsin.

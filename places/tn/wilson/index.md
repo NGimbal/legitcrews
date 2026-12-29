@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Wilson County
+    topic: permits
+    url: "http://wilsoncountytn.gov/160"
 ---
 
 The state licenses contractors above a set job size in Wilson County. The state rules are the same everywhere in Tennessee.

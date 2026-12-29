@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+offices:
+  - name: Lake County
+    topic: permits
+    url: "https://lakecountyca.gov/444/Building"
 ---
 
 The state licenses contractors in Lake County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

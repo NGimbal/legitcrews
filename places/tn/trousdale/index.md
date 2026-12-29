@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Trousdale County
+    topic: permits
+    url: "https://www.trousdalecountytn.gov/government/local_government/building_codes_zoning_and_planning/index.php"
 ---
 
 The state licenses contractors above a set job size in Trousdale County. The state rules are the same everywhere in Tennessee.

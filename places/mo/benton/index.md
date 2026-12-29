@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Cole Camp
+    topic: permits
+    url: "https://ecode360.com/29956952"
+  - name: Warsaw
+    topic: permits
+    url: "https://www.warsawmo.gov/buildingpermits"
 ---
 
 The state offers a statewide license to electrical contractors in Benton County. The state rules are the same everywhere in Missouri.

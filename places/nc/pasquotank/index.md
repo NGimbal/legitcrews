@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Elizabeth City
+    topic: permits
+    url: "https://elizabethcitync.gov/building-inspect"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Pasquotank County. The state rules are the same everywhere in North Carolina.

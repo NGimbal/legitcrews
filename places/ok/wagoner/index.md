@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+offices:
+  - name: Wagoner County
+    topic: permits
+    url: "https://www.wagonercounty.ok.gov/222/Permitting"
+  - name: Coweta
+    topic: permits
+    url: "https://cityofcoweta-ok.gov/216/Building-Inspections"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Wagoner County. The state rules are the same everywhere in Oklahoma.

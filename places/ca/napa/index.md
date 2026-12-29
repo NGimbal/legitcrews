@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+offices:
+  - name: Calistoga
+    topic: permits
+    url: "https://www.calistogaca.gov/Planning-Building-Department/Building-Division"
 ---
 
 The state licenses contractors in Napa County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

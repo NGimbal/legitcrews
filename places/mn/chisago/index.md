@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Chisago County
+    topic: permits
+    url: "https://www.chisagocountymn.gov/278/Building-Construction-Permits"
+  - name: North Branch
+    topic: permits
+    url: "https://www.northbranchmn.gov/173/Building-and-Inspections"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Chisago County. The state rules are the same everywhere in Minnesota.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Douglas County
+    topic: permits
+    url: "https://www.douglascountyga.gov/460/Building-Applications"
+  - name: Douglasville
+    topic: permits
+    url: "https://www.douglasvillega.gov/Departments/Community-Development/Building-Division/Building-Division-Applications/Building-Permit?oc_lang=es"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Douglas County. The state rules are the same everywhere in Georgia.

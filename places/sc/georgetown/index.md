@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Georgetown County
+    topic: permits
+    url: "https://www.gtcountysc.gov/176/Building-Department"
 ---
 
 The state licenses commercial and residential contractors in Georgetown County. The state rules are the same everywhere in South Carolina.

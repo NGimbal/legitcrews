@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ma
 rules: []
 todo: []
+offices:
+  - name: Oak Bluffs
+    topic: permits
+    url: "https://oakbluffsma.gov/151/building-department"
+  - name: West Tisbury
+    topic: permits
+    url: "https://www.westtisbury-ma.gov/government/building_department/index.php"
 ---
 
 The state licenses construction supervisors, electricians and plumbers, and registers home improvement contractors in Dukes County. The state rules are the same everywhere in Massachusetts.

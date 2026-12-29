@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Jefferson County
+    topic: permits
+    url: "https://www.jeffcomo.gov/267/Permits"
+  - name: Arnold
+    topic: permits
+    url: "https://ecode360.com/30919052"
+  - name: Herculaneum
+    topic: permits
+    url: "https://ecode360.com/28735907"
 ---
 
 The state offers a statewide license to electrical contractors in Jefferson County. The state rules are the same everywhere in Missouri.

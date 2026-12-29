@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+offices:
+  - name: Glasgow
+    topic: permits
+    url: "https://cityofglasgow.gov/city_departments/building_electrical_inspections/"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Barren County. The state rules are the same everywhere in Kentucky.

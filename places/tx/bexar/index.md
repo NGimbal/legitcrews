@@ -11,6 +11,16 @@ licensed_by: tx
 rules: []
 todo:
   - Check contractor registration in San Antonio
+offices:
+  - name: Bexar County
+    topic: permits
+    url: "https://www.bexar.org/1463/Building-Permits"
+  - name: Alamo Heights
+    topic: permits
+    url: "https://www.alamoheightstx.gov/services/development/building-and-misc-permits/"
+  - name: San Antonio
+    topic: licenses
+    url: "https://www.sanantonio.gov/DSD/Online/ContractorConnect"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Bexar County. Texas doesn't license general contractors or roofers at the state level.

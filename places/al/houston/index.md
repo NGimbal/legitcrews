@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+offices:
+  - name: Houston County
+    topic: permits
+    url: "https://houstoncountyal.gov/road_bridge/online_building_permit/"
+  - name: Dothan
+    topic: permits
+    url: "https://al-dothan.civicplus.com/427/Permit-Requirements"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Houston County. The state rules are the same everywhere in Alabama.

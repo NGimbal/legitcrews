@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: nj
 rules: []
 todo: []
+offices:
+  - name: Carteret
+    topic: licenses
+    url: "https://ecode360.com/10002193"
+  - name: Perth Amboy
+    topic: licenses
+    url: "https://ecode360.com/35012050"
 ---
 
 The state registers home improvement contractors and licenses electricians, plumbers and heating and cooling contractors in Middlesex County. The state rules are the same everywhere in New Jersey.

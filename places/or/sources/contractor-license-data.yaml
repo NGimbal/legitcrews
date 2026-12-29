@@ -1,0 +1,11 @@
+id: or-contractor-license-data
+name: Contractor license data
+trades:
+  - contractor
+url: https://data.oregon.gov/d/g77e-6bhs
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Active licenses only. Reloads daily
+enabled: false

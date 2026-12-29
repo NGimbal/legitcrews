@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Cumberland County
+    topic: permits
+    url: "https://www.cumberlandcountync.gov/departments/planning-group/planning-and-inspections/inspections"
+  - name: Fayetteville
+    topic: permits
+    url: "https://www.fayettevillenc.gov/City-Departments/Development-Services/Permitting-Inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Cumberland County. The state rules are the same everywhere in North Carolina.

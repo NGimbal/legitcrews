@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+offices:
+  - name: Rigby
+    topic: permits
+    url: "https://cityofrigby.gov/building-department/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Jefferson County. The state rules are the same everywhere in Idaho.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ct
 rules: []
 todo: []
+offices:
+  - name: Colchester
+    topic: permits
+    url: "https://www.colchesterct.gov/office-building-official/pages/building-permit-faqs"
+  - name: Waterford
+    topic: permits
+    url: "https://www.waterfordct.gov/201/Building"
 ---
 
 The state registers home improvement contractors and licenses electricians, plumbers and heating and cooling contractors in New London County. The state rules are the same everywhere in Connecticut.

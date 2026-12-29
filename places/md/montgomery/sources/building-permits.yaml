@@ -1,0 +1,12 @@
+id: md-montgomery-building-permits
+name: Residential building permits
+records: permits
+trades:
+  - contractor
+url: https://data.montgomerycountymd.gov/d/m88u-pqki
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Commercial permits are in a separate dataset
+enabled: false

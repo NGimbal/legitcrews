@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Vail
+    topic: permits
+    url: "https://www.vail.gov/government/departments/community-development/building-department"
 ---
 
 The state licenses electricians and plumbers in Eagle County. The state rules are the same everywhere in Colorado.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Teller County
+    topic: permits
+    url: "https://www.tellercounty.gov/539/County-Building-Code-PDF"
 ---
 
 The state licenses electricians and plumbers in Teller County. The state rules are the same everywhere in Colorado.

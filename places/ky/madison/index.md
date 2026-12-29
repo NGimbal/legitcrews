@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+offices:
+  - name: Richmond
+    topic: permits
+    url: "https://richmondky.gov/departments/building_inspections/index.php"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Madison County. The state rules are the same everywhere in Kentucky.

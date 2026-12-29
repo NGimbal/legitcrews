@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+offices:
+  - name: Indian River County
+    topic: licenses
+    url: "https://indianriver.gov/services/building_and_facilities_services/building_division/contractor_license/faq.php"
+  - name: Indian River County
+    topic: permits
+    url: "https://www.indianriver.gov/services/community_development/building_division/"
 ---
 
 The state licenses most construction trades in Indian River County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Clay County
+    topic: permits
+    url: "https://claycountymo.gov/177/Building-Commission"
+  - name: Kearney
+    topic: permits
+    url: "https://ecode360.com/28602445"
 ---
 
 The state offers a statewide license to electrical contractors in Clay County. The state rules are the same everywhere in Missouri.

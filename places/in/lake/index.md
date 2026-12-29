@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Cedar Lake
+    topic: permits
+    url: "https://cedarlakein.gov/departments/planning-zoning-building-department/"
+  - name: Gary
+    topic: permits
+    url: "https://www.gary.gov/building"
 ---
 
 The state licenses plumbers in Lake County. The state rules are the same everywhere in Indiana.

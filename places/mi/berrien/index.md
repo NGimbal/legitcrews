@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: New Buffalo
+    topic: permits
+    url: "https://ecode360.com/36698219"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Berrien County. The state rules are the same everywhere in Michigan.

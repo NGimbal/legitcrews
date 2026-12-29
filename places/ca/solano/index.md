@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+offices:
+  - name: Vallejo
+    topic: permits
+    url: "https://www.vallejo.gov/our_city/departments_divisions/planning_development_services/building_division"
 ---
 
 The state licenses contractors in Solano County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

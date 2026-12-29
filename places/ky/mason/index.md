@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+offices:
+  - name: Maysville
+    topic: permits
+    url: "https://www.cityofmaysvilleky.gov/departments/codes_department/building_inspections.php"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Mason County. The state rules are the same everywhere in Kentucky.

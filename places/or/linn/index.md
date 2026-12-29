@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Albany
+    topic: permits
+    url: "https://albanyoregon.gov/building"
+  - name: Millersburg
+    topic: permits
+    url: "https://millersburgoregon.gov/1289/Building-Permits-Applications"
 ---
 
 The state licenses contractors, electricians and plumbers in Linn County. The state rules are the same everywhere in Oregon.

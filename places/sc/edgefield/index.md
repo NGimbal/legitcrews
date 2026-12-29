@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Edgefield County
+    topic: permits
+    url: "https://edgefieldcounty.sc.gov/building-permits-applications-and-fees/"
 ---
 
 The state licenses commercial and residential contractors in Edgefield County. The state rules are the same everywhere in South Carolina.

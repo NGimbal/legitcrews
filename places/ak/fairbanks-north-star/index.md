@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ak
 rules: []
 todo: []
+offices:
+  - name: Fairbanks
+    topic: permits
+    url: "https://fairbanks.gov/building/permit-applications-updated"
 ---
 
 The state registers contractors and certifies electricians and plumbers in Fairbanks North Star Borough. The state rules are the same everywhere in Alaska.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Surry County
+    topic: permits
+    url: "https://www.surrycountyva.gov/150/Building-Inspections"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Surry County. The state rules are the same everywhere in Virginia.

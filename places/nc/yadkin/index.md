@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Yadkin County
+    topic: permits
+    url: "https://www.yadkincountync.gov/134/Central-Permitting"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Yadkin County. The state rules are the same everywhere in North Carolina.

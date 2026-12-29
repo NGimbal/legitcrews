@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Rockford
+    topic: permits
+    url: "https://www.rockfordil.gov/442/Building-Permits"
 ---
 
 The state licenses roofers and plumbers in Winnebago County. The state rules are the same everywhere in Illinois.

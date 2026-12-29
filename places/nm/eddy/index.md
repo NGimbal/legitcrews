@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+offices:
+  - name: Artesia
+    topic: permits
+    url: "https://www.artesianm.gov/277/Building-Inspection"
 ---
 
 The state licenses contractors in nearly every trade in Eddy County. The state rules are the same everywhere in New Mexico.

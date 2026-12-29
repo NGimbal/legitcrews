@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+offices:
+  - name: Story County
+    topic: permits
+    url: "https://www.storycountyiowa.gov/425/Applications-and-Permits"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Story County. The state rules are the same everywhere in Iowa.

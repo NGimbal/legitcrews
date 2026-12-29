@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Newtown
+    topic: permits
+    url: "https://ecode360.com/30829897"
+  - name: Penndel
+    topic: licenses
+    url: "https://ecode360.com/14507221"
+  - name: Perkasie
+    topic: permits
+    url: "https://ecode360.com/10778592"
 ---
 
 The state registers home improvement contractors in Bucks County. The state rules are the same everywhere in Pennsylvania.

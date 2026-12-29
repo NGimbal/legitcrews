@@ -10,6 +10,10 @@ reviewed: false
 rules: []
 todo:
   - Check Salamanca
+offices:
+  - name: Little Valley
+    topic: permits
+    url: "https://ecode360.com/16070289"
 ---
 
 We found no countywide contractor license in Cattaraugus County. Local governments set their own rules, and Olean licenses trades.

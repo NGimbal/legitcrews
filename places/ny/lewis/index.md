@@ -10,6 +10,13 @@ reviewed: false
 rules: []
 todo:
   - Check Lowville
+offices:
+  - name: Lewis County
+    topic: permits
+    url: "https://lewiscountyny.gov/department/building-and-fire-code-dept/"
+  - name: Lowville
+    topic: permits
+    url: "https://ecode360.com/26801290"
 ---
 
 We haven't confirmed the contractor license rules in Lewis County yet. Call the local building department before you hire or start work.

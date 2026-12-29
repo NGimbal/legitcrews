@@ -7,7 +7,13 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [home-improvement]
+    url: "https://www.boston.gov/departments/consumer-affairs-and-licensing/home-improvement-and-contracting-tips"
+    note: Contractors usually register with the state for jobs over $1,000 on a one to four family home where the owner lives.
+  - trades: [general]
+    url: "https://www.mass.gov/regulations/780-CMR-tenth-edition-chapter-110r5-licensing-of-construction-supervisors"
+    note: The state licenses construction supervisors.
 todo:
   - Open every state link and look for bulk downloads
 ---

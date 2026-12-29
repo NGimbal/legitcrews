@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Attica
+    topic: permits
+    url: "https://attica-in.gov/building-permits-zoning/"
 ---
 
 The state licenses plumbers in Fountain County. The state rules are the same everywhere in Indiana.

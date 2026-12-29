@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Rowan County
+    topic: permits
+    url: "https://www.rowancountync.gov/373/Building-Inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Rowan County. The state rules are the same everywhere in North Carolina.

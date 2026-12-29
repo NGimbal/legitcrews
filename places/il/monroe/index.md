@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Monroe County
+    topic: permits
+    url: "https://monroecountyil.gov/departments/zoning-and-building/permits-forms/"
+  - name: Columbia
+    topic: permits
+    url: "https://library.municode.com/il/columbia/codes/code_of_ordinances?nodeId=PTIIUNDERE_TIT55BUPE"
 ---
 
 The state licenses roofers and plumbers in Monroe County. The state rules are the same everywhere in Illinois.

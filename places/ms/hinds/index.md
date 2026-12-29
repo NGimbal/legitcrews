@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+offices:
+  - name: Jackson
+    topic: permits
+    url: "https://jacksonms.gov/government/city-departments/planning-and-development/office-of-code-services/building-permits/"
 ---
 
 The state licenses commercial and residential contractors in Hinds County. The state rules are the same everywhere in Mississippi.

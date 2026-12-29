@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Charleston County
+    topic: permits
+    url: "https://charlestoncounty.gov/departments/building-inspection-services/"
+  - name: Isle of Palms
+    topic: permits
+    url: "https://www.isleofpalms.gov/building-planning-and-zoning"
 ---
 
 The state licenses commercial and residential contractors in Charleston County. The state rules are the same everywhere in South Carolina.

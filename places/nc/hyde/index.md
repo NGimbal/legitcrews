@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Hyde County
+    topic: permits
+    url: "https://hydecountync.gov/departments/click_here_for_downloadable_applications_information_and_forms.php"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Hyde County. The state rules are the same everywhere in North Carolina.

@@ -7,7 +7,14 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [contractor]
+    url: "https://www.rogersar.gov/1501/Contractor-Licensing-Requirements"
+    note: The City of Rogers lists the state limits. You need a state license for home building jobs over $2,000 and commercial jobs over $50,000.
+  - trades: [electrical]
+    url: "https://labor.arkansas.gov/labor/code-enforcement/electrical-inspection-and-licensing/"
+  - trades: [hvac]
+    url: "https://labor.arkansas.gov/labor/code-enforcement/hvac-r/"
 todo:
   - Open every state link and look for bulk downloads
   - Find the current plumbing license office

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nh
 rules: []
 todo: []
+offices:
+  - name: Grantham
+    topic: permits
+    url: "https://granthamnh.gov/building-permits"
 ---
 
 The state licenses electricians, plumbers and fuel gas fitters in Sullivan County. The state rules are the same everywhere in New Hampshire.

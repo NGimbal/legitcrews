@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+offices:
+  - name: Raton
+    topic: permits
+    url: "https://ratonnm.gov/government/departments/planning___zoning/zoning_permits.php"
 ---
 
 The state licenses contractors in nearly every trade in Colfax County. The state rules are the same everywhere in New Mexico.

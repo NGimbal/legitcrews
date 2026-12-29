@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Gloucester County
+    topic: permits
+    url: "https://gloucesterva.gov/building-inspection"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Gloucester County. The state rules are the same everywhere in Virginia.

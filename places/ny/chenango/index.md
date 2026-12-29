@@ -9,6 +9,13 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+offices:
+  - name: Chenango County
+    topic: permits
+    url: "https://www.chenangocountyny.gov/208/Code-Enforcement"
+  - name: Greene
+    topic: permits
+    url: "https://www.nygreene.gov/code-enforcement.html"
 ---
 
 We found no countywide contractor license in Chenango County. Local governments set their own rules, and Norwich licenses trades.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+offices:
+  - name: Benton
+    topic: permits
+    url: "https://www.bentonar.gov/permits-and-applications"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Saline County. The state rules are the same everywhere in Arkansas.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Union City
+    topic: permits
+    url: "https://www.unioncitytn.gov/building-codes/"
 ---
 
 The state licenses contractors above a set job size in Obion County. The state rules are the same everywhere in Tennessee.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+offices:
+  - name: Charleston
+    topic: permits
+    url: "https://charlestonar.gov/permits"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Franklin County. The state rules are the same everywhere in Arkansas.

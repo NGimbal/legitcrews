@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Watonwan County
+    topic: permits
+    url: "https://www.watonwancountymn.gov/157/Building-Permits"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Watonwan County. The state rules are the same everywhere in Minnesota.

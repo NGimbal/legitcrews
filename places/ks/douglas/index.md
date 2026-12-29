@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Douglas County
+    topic: permits
+    url: "https://www.dgcoks.gov/zoning-and-codes/building-code"
+  - name: Lawrence
+    topic: licenses
+    url: "https://www.lawrenceks.gov/City/PDS/Building-Safety/Contractor-Licensing?oc_lang=pt"
+  - name: Lawrence
+    topic: permits
+    url: "https://www.lawrenceks.gov/City/PDS/Building-Safety/1-2-Family-Dwelling-Building-Permits"
 ---
 
 The state registers roofers in Douglas County. The state rules are the same everywhere in Kansas.

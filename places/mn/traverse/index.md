@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Traverse County
+    topic: permits
+    url: "https://traversecountymn.gov/departments/departments/departments-planning-zoning/"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Traverse County. The state rules are the same everywhere in Minnesota.

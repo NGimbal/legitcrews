@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Williamson County
+    topic: permits
+    url: "https://williamsoncounty-tn.gov/393"
 ---
 
 The state licenses contractors above a set job size in Williamson County. The state rules are the same everywhere in Tennessee.

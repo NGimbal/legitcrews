@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+offices:
+  - name: Auburn
+    topic: permits
+    url: "https://www.auburnal.gov/inspection-services/services/"
+  - name: Opelika
+    topic: permits
+    url: "https://www.opelika-al.gov/570/Commercial-Building-Permits"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Lee County. The state rules are the same everywhere in Alabama.

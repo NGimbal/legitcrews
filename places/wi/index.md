@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [general]
+    url: "https://dsps.wi.gov/Pages/Professions/DwellingContractor/Default.aspx"
+    note: A business that works on homes can hold the state dwelling contractor credential.
 todo:
   - Open every state link and look for bulk downloads
 ---

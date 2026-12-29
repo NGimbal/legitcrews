@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Portage County
+    topic: permits
+    url: "https://www.co.portage.wi.gov/352/Planning-Zoning"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Portage County. The state rules are the same everywhere in Wisconsin.

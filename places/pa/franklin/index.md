@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Greencastle
+    topic: permits
+    url: "https://greencastlepa.gov/construction/permits-and-zoning/"
 ---
 
 The state registers home improvement contractors in Franklin County. The state rules are the same everywhere in Pennsylvania.

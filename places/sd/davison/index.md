@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: Mitchell
+    topic: permits
+    url: "https://www.cityofmitchellsd.gov/407/Building-Inspection"
 ---
 
 The state licenses electricians and plumbers in Davison County. The state rules are the same everywhere in South Dakota.

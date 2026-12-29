@@ -10,6 +10,10 @@ reviewed: false
 rules: []
 todo:
   - Check Ogdensburg, Massena and Potsdam
+offices:
+  - name: Potsdam
+    topic: permits
+    url: "https://villageofpotsdamny.gov/code-enforcement-office/"
 ---
 
 We haven't confirmed the contractor license rules in St. Lawrence County yet. Call the local building department before you hire or start work.

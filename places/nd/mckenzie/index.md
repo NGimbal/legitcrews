@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+offices:
+  - name: McKenzie County
+    topic: permits
+    url: "https://mckenziecountynd.gov/departments/building-department/"
+  - name: Watford City
+    topic: permits
+    url: "https://cityofwatfordcity.gov/building-inspections/"
 ---
 
 The state licenses contractors, electricians and plumbers in McKenzie County. The state rules are the same everywhere in North Dakota.

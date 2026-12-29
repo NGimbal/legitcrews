@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Sterling Heights
+    topic: permits
+    url: "https://www.sterlingheights.gov/1949/Demolition-Permit-Requirements"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Macomb County. The state rules are the same everywhere in Michigan.

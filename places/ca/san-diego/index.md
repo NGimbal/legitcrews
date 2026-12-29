@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+offices:
+  - name: Carlsbad
+    topic: permits
+    url: "https://ecode360.com/44008536"
+  - name: Encinitas
+    topic: permits
+    url: "https://www.encinitasca.gov/government/departments/development-services/land-development-building/building"
+  - name: Santee
+    topic: permits
+    url: "https://www.cityofsanteeca.gov/government/planning-and-building/building-permits-inspections"
 ---
 
 The state licenses contractors in San Diego County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

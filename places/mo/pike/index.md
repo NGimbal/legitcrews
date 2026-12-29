@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Bowling Green
+    topic: permits
+    url: "https://bowlinggreen-mo.gov/building-department/"
 ---
 
 The state offers a statewide license to electrical contractors in Pike County. The state rules are the same everywhere in Missouri.

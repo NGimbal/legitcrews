@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Bandera
+    topic: permits
+    url: "https://www.banderatx.gov/permitting"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Bandera County. Texas doesn't license general contractors or roofers at the state level.

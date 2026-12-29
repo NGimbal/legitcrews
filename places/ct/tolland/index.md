@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ct
 rules: []
 todo: []
+offices:
+  - name: Somers
+    topic: permits
+    url: "https://www.somersct.gov/departments/land_use_development/building_department.php"
+  - name: Tolland
+    topic: permits
+    url: "https://www.tollandct.gov/building-department"
 ---
 
 The state registers home improvement contractors and licenses electricians, plumbers and heating and cooling contractors in Tolland County. The state rules are the same everywhere in Connecticut.

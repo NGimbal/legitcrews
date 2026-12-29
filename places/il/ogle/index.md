@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Ogle County
+    topic: permits
+    url: "https://www.oglecountyil.gov/i_want_to/apply/building_permit.php"
+  - name: Polo
+    topic: permits
+    url: "https://www.poloil.gov/page/building-permits"
 ---
 
 The state licenses roofers and plumbers in Ogle County. The state rules are the same everywhere in Illinois.

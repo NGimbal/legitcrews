@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Lake Winnebago
+    topic: licenses
+    url: "https://ecode360.com/28350251"
 ---
 
 The state offers a statewide license to electrical contractors in Cass County. The state rules are the same everywhere in Missouri.

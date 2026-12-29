@@ -9,6 +9,16 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+offices:
+  - name: Warren County
+    topic: permits
+    url: "https://www.warrencountyny.gov/fpbc"
+  - name: Queensbury
+    topic: permits
+    url: "https://www.queensburyny.gov/departments/buildings-and-codes/"
+  - name: Warrensburg
+    topic: permits
+    url: "https://warrensburgny.gov/directory/codeenforcment/"
 ---
 
 We found no countywide contractor license in Warren County. Local governments set their own rules, and Glens Falls licenses trades.

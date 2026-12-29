@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Crawford County
+    topic: permits
+    url: "https://venangotwpcrawfordcounty.gov/building-department/"
+  - name: Meadville
+    topic: licenses
+    url: "https://ecode360.com/42389946"
+  - name: Meadville
+    topic: permits
+    url: "https://ecode360.com/42389881"
 ---
 
 The state registers home improvement contractors in Crawford County. The state rules are the same everywhere in Pennsylvania.

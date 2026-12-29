@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+offices:
+  - name: La Paz County
+    topic: permits
+    url: "https://www.lapaz.gov/589/BUILDING-SAFETY-PERMITS"
 ---
 
 The state licenses contractors in nearly every trade in La Paz County. The state rules are the same everywhere in Arizona.

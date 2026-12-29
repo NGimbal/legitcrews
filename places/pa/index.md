@@ -7,7 +7,13 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [home-improvement]
+    url: "https://www.attorneygeneral.gov/businesses-and-organizations/"
+    note: Contractors register with the state when they do $5,000 or more of home improvement work a year.
+  - trades: [contractor]
+    url: "https://www.pa.gov/agencies/dli/programs-services/labor-management-relations/bureau-of-occupational-and-industrial-safety/uniform-construction-code-home/contractor-licensing"
+    note: Some of the 2,562 municipalities set their own license rules.
 todo:
   - Open every state link and look for bulk downloads
   - Check licensing in Philadelphia, Pittsburgh, Allentown, Erie, Reading and Harrisburg

@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [general]
+    url: "https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-339-2403"
+    note: The state licenses residential builders and repair contractors. The law lists the exemptions, including one for jobs under $600.
 todo:
   - Open every state link and look for bulk downloads
   - Check whether Detroit and other cities still issue their own trade licenses

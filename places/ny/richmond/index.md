@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ny/new-york-city
 rules: []
 todo: []
+offices:
+  - name: Bloomfield
+    topic: permits
+    url: "https://ecode360.com/12237578"
 ---
 
 Richmond County covers Staten Island. New York City licenses contractors here, and its two license lookups cover all five boroughs.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+offices:
+  - name: Campbell County
+    topic: permits
+    url: "https://campbellcountyky.gov/department/index.php?structureid=37"
+  - name: Newport
+    topic: permits
+    url: "https://www.newportky.gov/227/Building-Department"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Campbell County. The state rules are the same everywhere in Kentucky.

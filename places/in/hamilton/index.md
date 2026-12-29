@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Westfield
+    topic: permits
+    url: "http://www.westfieldin.gov/179/Apply-for-a-Permit"
 ---
 
 The state licenses plumbers in Hamilton County. The state rules are the same everywhere in Indiana.

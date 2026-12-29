@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: Roane County
+    topic: permits
+    url: "https://roanecountytn.gov/planning/"
+  - name: Oliver Springs
+    topic: permits
+    url: "https://oliversprings-tn.gov/964/Building-Permits"
 ---
 
 The state licenses contractors above a set job size in Roane County. The state rules are the same everywhere in Tennessee.

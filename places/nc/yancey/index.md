@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Yancey County
+    topic: permits
+    url: "https://yanceycountync.gov/163/Building-Inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Yancey County. The state rules are the same everywhere in North Carolina.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Virginia Beach
+    topic: permits
+    url: "https://planning.virginiabeach.gov/permits/building/commercial-building-permits"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Virginia Beach. The state rules are the same everywhere in Virginia.

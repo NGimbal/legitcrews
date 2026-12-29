@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+offices:
+  - name: Boyd County
+    topic: permits
+    url: "https://boydcountyky.gov/202/Construction-Permits-Inspection"
+  - name: Ashland
+    topic: permits
+    url: "https://www.ashlandky.gov/departments/community___economic_development/code_enforcement/building_inspection.php"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Boyd County. The state rules are the same everywhere in Kentucky.

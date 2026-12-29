@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Wilkin County
+    topic: permits
+    url: "https://wilkincounty.gov/zoningpermits"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Wilkin County. The state rules are the same everywhere in Minnesota.

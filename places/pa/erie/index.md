@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Erie
+    topic: licenses
+    url: "https://ecode360.com/40593696"
 ---
 
 The state registers home improvement contractors in Erie County. The state rules are the same everywhere in Pennsylvania.

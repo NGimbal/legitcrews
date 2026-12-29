@@ -10,6 +10,10 @@ reviewed: false
 rules: []
 todo:
   - Call Elmira Code Enforcement, 607-737-5654
+offices:
+  - name: Southport
+    topic: permits
+    url: "https://ecode360.com/9625995"
 ---
 
 We haven't confirmed the contractor license rules in Chemung County yet. Call the local building department before you hire or start work.

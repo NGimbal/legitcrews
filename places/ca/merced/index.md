@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+offices:
+  - name: Dos Palos
+    topic: permits
+    url: "https://dospalos.gov/departments/community/buildings"
 ---
 
 The state licenses contractors in Merced County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

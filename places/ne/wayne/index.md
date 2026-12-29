@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+offices:
+  - name: Wayne County
+    topic: permits
+    url: "https://waynecountyne.gov/102/Building-Permits"
 ---
 
 The state registers contractors and licenses electricians in Wayne County. The state rules are the same everywhere in Nebraska.

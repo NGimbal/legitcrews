@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Geauga County
+    topic: permits
+    url: "https://bocc.geauga.oh.gov/departments/building-department/"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Geauga County. The state rules are the same everywhere in Ohio.

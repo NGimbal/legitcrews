@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+offices:
+  - name: Murray
+    topic: permits
+    url: "https://www.murrayky.gov/specialty/119/building-permit-application"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Calloway County. The state rules are the same everywhere in Kentucky.

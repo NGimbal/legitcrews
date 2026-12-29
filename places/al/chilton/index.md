@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+offices:
+  - name: Clanton
+    topic: permits
+    url: "https://clantonal.gov/160/Building-Zoning"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Chilton County. The state rules are the same everywhere in Alabama.

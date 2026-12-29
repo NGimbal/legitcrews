@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Buena Vista
+    topic: permits
+    url: "https://buenavistaco.gov/2282/Building-Permits"
 ---
 
 The state licenses electricians and plumbers in Chaffee County. The state rules are the same everywhere in Colorado.

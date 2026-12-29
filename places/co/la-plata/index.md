@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Durango
+    topic: permits
+    url: "https://www.durangoco.gov/311/Applying-for-a-Building-Permit"
 ---
 
 The state licenses electricians and plumbers in La Plata County. The state rules are the same everywhere in Colorado.

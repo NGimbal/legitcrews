@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+offices:
+  - name: McCracken County
+    topic: permits
+    url: "https://mccrackencountyky.gov/inspection-department-2/"
+  - name: Paducah
+    topic: permits
+    url: "https://paducahky.gov/permitting-and-licensing-guide"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in McCracken County. The state rules are the same everywhere in Kentucky.

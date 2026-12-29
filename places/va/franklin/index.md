@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Franklin County
+    topic: permits
+    url: "https://www.franklincountyva.gov/204/Building-Inspections"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Franklin County. The state rules are the same everywhere in Virginia.

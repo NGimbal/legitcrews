@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Clintonville
+    topic: permits
+    url: "https://www.clintonvillewi.gov/economic-development/page/building-permits-and-inspections"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Waupaca County. The state rules are the same everywhere in Wisconsin.

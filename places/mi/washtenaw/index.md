@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Washtenaw County
+    topic: permits
+    url: "https://www.washtenaw.org/building-construction"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Washtenaw County. The state rules are the same everywhere in Michigan.

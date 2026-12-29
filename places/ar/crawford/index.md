@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+offices:
+  - name: Alma
+    topic: permits
+    url: "https://www.almaarkansas.gov/planning-building-zoning/"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Crawford County. The state rules are the same everywhere in Arkansas.

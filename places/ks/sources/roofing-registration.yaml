@@ -2,9 +2,9 @@ id: ks-roofing-registration
 name: Roofing registration
 trades:
   - roofing
-url: https://ag.ks.gov/
+url: https://ag.ks.gov/divisions/public-protection/action-center/check-your-roofer-s-registration
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: seen
 enabled: false

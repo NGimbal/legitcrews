@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+offices:
+  - name: Gila County
+    topic: permits
+    url: "https://www.gilacountyaz.gov/government/community_development/building_safety/manufactured_home_permits.php"
+  - name: Globe
+    topic: permits
+    url: "https://www.globeaz.gov/page/building-safety-department"
+  - name: Payson
+    topic: permits
+    url: "https://www.paysonaz.gov/departments/community-development/building-division"
 ---
 
 The state licenses contractors in nearly every trade in Gila County. The state rules are the same everywhere in Arizona.

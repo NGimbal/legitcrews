@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: Delta County
+    topic: permits
+    url: "https://www.deltacountyco.gov/730/BuildingLand-UseSubdivision"
 ---
 
 The state licenses electricians and plumbers in Delta County. The state rules are the same everywhere in Colorado.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Stevens County
+    topic: permits
+    url: "https://www.stevenscountywa.gov/20891/building-division"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Stevens County. The state rules are the same everywhere in Washington.

@@ -10,6 +10,10 @@ reviewed: false
 rules: []
 todo:
   - Check Geneva and Canandaigua
+offices:
+  - name: Victor
+    topic: permits
+    url: "https://www.townofvictorny.gov/158/Building-Permit-Forms-Applications"
 ---
 
 We haven't confirmed the contractor license rules in Ontario County yet. Call the local building department before you hire or start work.

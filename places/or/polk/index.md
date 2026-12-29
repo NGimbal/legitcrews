@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+offices:
+  - name: Polk County
+    topic: permits
+    url: "https://www.polkcountyor.gov/351/Building"
+  - name: Dallas
+    topic: permits
+    url: "https://www.dallasor.gov/ecd/page/building-permits-contractors"
+  - name: Independence
+    topic: permits
+    url: "https://www.ci.independence.or.us/building/"
 ---
 
 The state licenses contractors, electricians and plumbers in Polk County. The state rules are the same everywhere in Oregon.

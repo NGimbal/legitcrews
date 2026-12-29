@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+offices:
+  - name: Hobbs
+    topic: permits
+    url: "https://www.hobbsnm.gov/building_services.html"
 ---
 
 The state licenses contractors in nearly every trade in Lea County. The state rules are the same everywhere in New Mexico.

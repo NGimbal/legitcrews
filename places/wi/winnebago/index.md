@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Winnebago County
+    topic: permits
+    url: "https://www.winnebagocountywi.gov/466/Permits"
+  - name: Winneconne
+    topic: permits
+    url: "http://winneconnewi.gov/services/building_zoning_permits/building_permit___inspection_fees/index.php"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Winnebago County. The state rules are the same everywhere in Wisconsin.

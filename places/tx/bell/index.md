@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Salado
+    topic: permits
+    url: "https://www.saladotx.gov/development-services/webform/building-permit-application-0"
+  - name: Temple
+    topic: permits
+    url: "https://www.templetx.gov/departments/city_departments/building_permits___inspections/index.php"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Bell County. Texas doesn't license general contractors or roofers at the state level.

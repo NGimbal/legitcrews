@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+offices:
+  - name: Ponca City
+    topic: permits
+    url: "https://poncacityok.gov/705/Building-Services"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Kay County. The state rules are the same everywhere in Oklahoma.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Richland Center
+    topic: permits
+    url: "https://www.richlandcenterwi.gov/building-zoning/page/building-permits-0"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Richland County. The state rules are the same everywhere in Wisconsin.

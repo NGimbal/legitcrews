@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Borger
+    topic: permits
+    url: "https://www.borgertx.gov/156/Permits-Building-Inspections-Code-Inform"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Hutchinson County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: LaPorte County
+    topic: permits
+    url: "https://laporteco.in.gov/boards-commissions/planning-commission/building-inspections/"
+  - name: Michigan City
+    topic: permits
+    url: "https://michigancityin.gov/city-departments/building-inspections/"
 ---
 
 The state licenses plumbers in LaPorte County. The state rules are the same everywhere in Indiana.

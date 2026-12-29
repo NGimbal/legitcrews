@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [contractor]
+    url: "https://law.justia.com/codes/new-mexico/chapter-60/article-13/section-60-13-12/"
+    note: You need a state license for the type of work before you act as a contractor.
 todo:
   - Open every state link and look for bulk downloads
   - Find the direct lookup address

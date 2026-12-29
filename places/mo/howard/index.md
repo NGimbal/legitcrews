@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: Glasgow
+    topic: permits
+    url: "https://ecode360.com/33497929"
 ---
 
 The state offers a statewide license to electrical contractors in Howard County. The state rules are the same everywhere in Missouri.

@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+offices:
+  - name: Cochise County
+    topic: permits
+    url: "https://www.cochise.az.gov/211/Building-Safety"
+  - name: Benson
+    topic: permits
+    url: "https://www.bensonaz.gov/171/Building-Safety"
+  - name: Sierra Vista
+    topic: permits
+    url: "https://www.sierravistaaz.gov/our-city/departments/community-development/building-permits"
 ---
 
 The state licenses contractors in nearly every trade in Cochise County. The state rules are the same everywhere in Arizona.

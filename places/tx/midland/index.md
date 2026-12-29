@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Midland
+    topic: licenses
+    url: "https://www.midlandtexas.gov/1270/Contractor-Registration"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Midland County. Texas doesn't license general contractors or roofers at the state level.

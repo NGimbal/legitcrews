@@ -10,6 +10,10 @@ reviewed: false
 rules: []
 todo:
   - Check Plattsburgh
+offices:
+  - name: Plattsburgh
+    topic: permits
+    url: "https://www.cityofplattsburgh-ny.gov/department/building-inspector"
 ---
 
 We haven't confirmed the contractor license rules in Clinton County yet. Call the local building department before you hire or start work.

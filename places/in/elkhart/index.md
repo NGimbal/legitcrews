@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Elkhart
+    topic: permits
+    url: "https://www.cityofelkhartin.gov/departments/permit-center/permit-center-faq/"
 ---
 
 The state licenses plumbers in Elkhart County. The state rules are the same everywhere in Indiana.

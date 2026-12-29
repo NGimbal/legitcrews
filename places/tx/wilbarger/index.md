@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Vernon
+    topic: permits
+    url: "https://www.vernontx.gov/95/Building-Services"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Wilbarger County. Texas doesn't license general contractors or roofers at the state level.

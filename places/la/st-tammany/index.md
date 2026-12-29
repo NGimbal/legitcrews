@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+offices:
+  - name: St. Tammany Parish
+    topic: permits
+    url: "https://www.sttammany.gov/departments/permits_and_inspections/index.php"
 ---
 
 The state licenses contractors and plumbers in St. Tammany Parish. The state rules are the same everywhere in Louisiana.

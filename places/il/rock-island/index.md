@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Rock Island County
+    topic: permits
+    url: "https://www.rockislandcountyil.gov/366/Building-Permits"
+  - name: Moline
+    topic: licenses
+    url: "https://www.moline.il.us/429/General-Contractor"
+  - name: Moline
+    topic: permits
+    url: "https://il-moline.civicplus.com/491/Steps-to-Obtain-a-Permit"
 ---
 
 The state licenses roofers and plumbers in Rock Island County. The state rules are the same everywhere in Illinois.

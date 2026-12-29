@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [contractor]
+    url: "https://business.idaho.gov/faq"
+    note: Contractors register with the state when they charge $2,000 or more for work on one project.
 todo:
   - Open every state link and look for bulk downloads
 ---

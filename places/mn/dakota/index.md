@@ -10,6 +10,22 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Dakota County
+    topic: permits
+    url: "https://dakotacountymn.gov/businesses/licenses-permits/building-zoning-permits"
+  - name: Farmington
+    topic: permits
+    url: "https://www.farmingtonmn.gov/160/Building-Inspections"
+  - name: Hastings
+    topic: permits
+    url: "https://www.hastingsmn.gov/home-living/building-and-remodeling/"
+  - name: Lakeville
+    topic: permits
+    url: "https://www.lakevillemn.gov/167/Building-Inspections"
+  - name: Mendota Heights
+    topic: permits
+    url: "https://mendotaheightsmn.gov/444/Building-Permits"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Dakota County. The state rules are the same everywhere in Minnesota.

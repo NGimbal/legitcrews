@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Beltrami County
+    topic: permits
+    url: "https://www.beltramicountymn.gov/business-development/environmental-services/building-and-construction/"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Beltrami County. The state rules are the same everywhere in Minnesota.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Benton County
+    topic: permits
+    url: "https://www.bentoncounty.in.gov/department/building-inspector"
 ---
 
 The state licenses plumbers in Benton County. The state rules are the same everywhere in Indiana.

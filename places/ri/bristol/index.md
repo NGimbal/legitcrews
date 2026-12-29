@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ri
 rules: []
 todo: []
+offices:
+  - name: Bristol
+    topic: permits
+    url: "https://bristolri.gov/163/Building-Inspection"
 ---
 
 The state registers contractors and licenses electricians, plumbers and mechanical contractors in Bristol County. The state rules are the same everywhere in Rhode Island.

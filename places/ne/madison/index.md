@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+offices:
+  - name: Madison County
+    topic: permits
+    url: "https://madisoncountyne.gov/planning-and-zoning/"
+  - name: Norfolk
+    topic: permits
+    url: "https://norfolkne.gov/citycode/Chapters/Chapter%206.htm"
 ---
 
 The state registers contractors and licenses electricians in Madison County. The state rules are the same everywhere in Nebraska.

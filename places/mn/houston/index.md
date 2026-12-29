@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Houston County
+    topic: permits
+    url: "https://www.hocomn.gov/departments/zoning_planning/permits.php"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Houston County. The state rules are the same everywhere in Minnesota.

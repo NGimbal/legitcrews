@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Goodland
+    topic: permits
+    url: "https://goodlandks.gov/city-departments/building-inspection-and-code-enforcement/"
 ---
 
 The state registers roofers in Sherman County. The state rules are the same everywhere in Kansas.

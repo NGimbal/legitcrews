@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Stratford
+    topic: permits
+    url: "https://ecode360.com/13547674"
+  - name: Weston
+    topic: permits
+    url: "https://westonwi.gov/384/Permit-Applications"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Marathon County. The state rules are the same everywhere in Wisconsin.

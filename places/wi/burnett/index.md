@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Grantsburg
+    topic: permits
+    url: "https://www.villageofgrantsburg.gov/forms-permits/"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Burnett County. The state rules are the same everywhere in Wisconsin.

@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: Fort Bend County
+    topic: permits
+    url: "https://www.fortbendcountytx.gov/government/departments/county-services/engineering/permits/development-permit"
+  - name: Missouri City
+    topic: permits
+    url: "https://missouricitytx.gov/237"
+  - name: Rosenberg
+    topic: permits
+    url: "https://www.rosenbergtx.gov/323/Building-Permits-Inspections"
+  - name: Stafford
+    topic: permits
+    url: "https://www.staffordtx.gov/158/Building-Permits-Inspections"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Fort Bend County. Texas doesn't license general contractors or roofers at the state level.

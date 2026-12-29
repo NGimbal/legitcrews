@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+offices:
+  - name: Shelton
+    topic: permits
+    url: "https://www.sheltonwa.gov/government/departments/community_development/planning_and_building_permit_applications_and_forms.php"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Mason County. The state rules are the same everywhere in Washington.

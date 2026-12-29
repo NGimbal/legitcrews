@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: Sangamon County
+    topic: permits
+    url: "https://sangamonil.gov/departments/a-c/building-and-zoning/permits"
 ---
 
 The state licenses roofers and plumbers in Sangamon County. The state rules are the same everywhere in Illinois.

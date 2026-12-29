@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: me
 rules: []
 todo: []
+offices:
+  - name: Wilton
+    topic: permits
+    url: "https://www.wiltonmaine.gov/departments/code-enforcement/"
 ---
 
 The state licenses electricians, plumbers and fuel technicians in Franklin County. The state rules are the same everywhere in Maine.

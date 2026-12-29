@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Pine County
+    topic: permits
+    url: "https://www.pinecountymn.gov/departments/planning_and_zoning/building_site_permits.php"
+  - name: Hinckley
+    topic: permits
+    url: "https://hinckleymn.gov/departments/forms/building_zoning.php"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Pine County. The state rules are the same everywhere in Minnesota.

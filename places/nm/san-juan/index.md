@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+offices:
+  - name: Farmington
+    topic: permits
+    url: "https://farmingtonnm.gov/887/Building-Inspection"
 ---
 
 The state licenses contractors in nearly every trade in San Juan County. The state rules are the same everywhere in New Mexico.

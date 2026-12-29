@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Newton County
+    topic: permits
+    url: "https://www.newtoncounty.in.gov/department/"
 ---
 
 The state licenses plumbers in Newton County. The state rules are the same everywhere in Indiana.

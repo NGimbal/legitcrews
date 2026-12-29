@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+offices:
+  - name: Sublette County
+    topic: permits
+    url: "https://www.sublettecountywy.gov/576/Building-Permits---Commercial"
 ---
 
 The state licenses electricians in Sublette County. The state rules are the same everywhere in Wyoming.

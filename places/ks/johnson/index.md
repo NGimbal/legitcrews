@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Gardner
+    topic: permits
+    url: "https://gardnerkansas.gov/services/building_inspections/index.php"
+  - name: Olathe
+    topic: permits
+    url: "https://olatheks.gov/government/building-codes-permits/permit-inspections/commercial-building-inspections"
+  - name: Prairie Village
+    topic: permits
+    url: "https://www.prairievillageks.gov/403/Permits-Inspections"
 ---
 
 The state registers roofers in Johnson County. The state rules are the same everywhere in Kansas.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Worthington
+    topic: permits
+    url: "https://www.worthingtonmn.gov/Departments/Community-Development/Building-Inspections"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Nobles County. The state rules are the same everywhere in Minnesota.

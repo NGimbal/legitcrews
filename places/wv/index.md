@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [contractor]
+    url: "https://code.wvlegislature.gov/30-42-3/"
+    note: You need a state license for home jobs of $5,000 or more and commercial jobs of $25,000 or more.
 todo:
   - Open every state link and look for bulk downloads
   - Confirm which office now handles contractor licenses

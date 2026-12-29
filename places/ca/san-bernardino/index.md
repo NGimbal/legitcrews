@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+offices:
+  - name: Adelanto
+    topic: permits
+    url: "https://adelantoca.gov/services/building_safety/index.php"
+  - name: Ontario
+    topic: permits
+    url: "https://www.ontarioca.gov/government/community-development/building/apply-residential-reroof-and-solar-permits"
+  - name: San Bernardino
+    topic: permits
+    url: "https://sanbernardino.gov/205/Building-Safety"
 ---
 
 The state licenses contractors in San Bernardino County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

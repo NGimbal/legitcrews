@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+offices:
+  - name: Council Bluffs
+    topic: licenses
+    url: "https://www.councilbluffs-ia.gov/2274/Contractor-Licensing"
+  - name: Council Bluffs
+    topic: permits
+    url: "https://www.councilbluffs-ia.gov/2273/Building-Division"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Pottawattamie County. The state rules are the same everywhere in Iowa.

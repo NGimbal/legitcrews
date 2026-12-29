@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: St. Louis County
+    topic: permits
+    url: "https://www.stlouiscountymn.gov/departments-a-z/planning-zoning"
+  - name: Duluth
+    topic: licenses
+    url: "https://duluthmn.gov/csi/permits-applications/contractor-licensing/"
+  - name: Duluth
+    topic: permits
+    url: "https://duluthmn.gov/csi/permits-applications/permit-fees/"
+  - name: Hibbing
+    topic: permits
+    url: "https://hibbingmn.gov/172/Permits-Applications"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in St. Louis County. The state rules are the same everywhere in Minnesota.

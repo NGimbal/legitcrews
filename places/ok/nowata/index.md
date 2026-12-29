@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+offices:
+  - name: Nowata
+    topic: permits
+    url: "https://nowataok.gov/departments/community-development/building-permits/"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Nowata County. The state rules are the same everywhere in Oklahoma.

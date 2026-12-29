@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+offices:
+  - name: Berks County
+    topic: permits
+    url: "https://www.berkspa.gov/departments/planning-commission/partnerships/uniform-construction-code"
 ---
 
 The state registers home improvement contractors in Berks County. The state rules are the same everywhere in Pennsylvania.

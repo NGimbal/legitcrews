@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+offices:
+  - name: Plantersville
+    topic: permits
+    url: "https://plantersvillems.gov/building-and-safety"
 ---
 
 The state licenses commercial and residential contractors in Lee County. The state rules are the same everywhere in Mississippi.

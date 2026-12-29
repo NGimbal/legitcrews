@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+offices:
+  - name: Bridgeport
+    topic: permits
+    url: "https://www.bridgeportwv.gov/page/2/11/1/bridgeport-wv-building-permits"
 ---
 
 The state licenses contractors, electricians and plumbers in Harrison County. The state rules are the same everywhere in West Virginia.

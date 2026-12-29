@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+offices:
+  - name: Boyle County
+    topic: permits
+    url: "https://www.boylecountyky.gov/161/Building-Inspection"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Boyle County. The state rules are the same everywhere in Kentucky.

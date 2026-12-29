@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Branch County
+    topic: permits
+    url: "https://branchcounty.gov/departments/building/"
+  - name: Coldwater
+    topic: permits
+    url: "https://ecode360.com/28076091"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Branch County. The state rules are the same everywhere in Michigan.

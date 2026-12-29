@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Spartanburg County
+    topic: permits
+    url: "https://www.spartanburgcounty.gov/173/Building-Codes"
 ---
 
 The state licenses commercial and residential contractors in Spartanburg County. The state rules are the same everywhere in South Carolina.

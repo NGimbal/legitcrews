@@ -9,6 +9,28 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+offices:
+  - name: Orange County
+    topic: licenses
+    url: "https://www.orangecountyny.gov/877/Licensed-Electricians-PDF"
+  - name: Chester
+    topic: permits
+    url: "https://chester-ny.gov/town-departments/building-department/"
+  - name: Cornwall
+    topic: permits
+    url: "https://cornwallny.gov/Town-Hall/Departments/Building-Department"
+  - name: Goshen
+    topic: permits
+    url: "https://townofgoshenny.gov/building-zoning/"
+  - name: Monroe
+    topic: permits
+    url: "https://ecode360.com/6415251"
+  - name: Wallkill
+    topic: permits
+    url: "https://townofwallkill.gov/departments/building.html"
+  - name: Warwick
+    topic: permits
+    url: "https://townofwarwickny.gov/building-department/"
 ---
 
 Orange County's Electrical Licensing Board licenses electricians. The cities of Middletown, Newburgh and Port Jervis run licensing of their own, so check the city rules for a job inside those limits.

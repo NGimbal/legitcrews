@@ -10,6 +10,19 @@ reviewed: false
 rules: []
 todo:
   - Check Cohoes, Watervliet and Colonie
+offices:
+  - name: Altamont
+    topic: permits
+    url: "https://www.altamontvillageny.gov/building-department"
+  - name: Cohoes
+    topic: permits
+    url: "https://www.cohoes-ny.gov/185/Building-Code"
+  - name: Colonie
+    topic: permits
+    url: "https://colonievillage.gov/building-department/"
+  - name: Menands
+    topic: permits
+    url: "https://menandsny.gov/departments/building-department/"
 ---
 
 We found no countywide contractor license in Albany County. Local governments set their own rules, and Albany licenses trades.

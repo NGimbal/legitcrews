@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Hanover County
+    topic: permits
+    url: "https://www.hanovercounty.gov/1219/Apply-for-Permit"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Hanover County. The state rules are the same everywhere in Virginia.

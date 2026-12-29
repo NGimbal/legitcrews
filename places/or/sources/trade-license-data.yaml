@@ -1,0 +1,12 @@
+id: or-trade-license-data
+name: Trade license data
+trades:
+  - electrical
+  - plumbing
+url: https://data.oregon.gov/d/vhbr-cuaq
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Active licenses from the Building Codes Division
+enabled: false

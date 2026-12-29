@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nj
 rules: []
 todo: []
+offices:
+  - name: Somers Point
+    topic: licenses
+    url: "https://ecode360.com/11359067"
 ---
 
 The state registers home improvement contractors and licenses electricians, plumbers and heating and cooling contractors in Atlantic County. The state rules are the same everywhere in New Jersey.

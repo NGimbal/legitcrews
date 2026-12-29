@@ -1,0 +1,12 @@
+id: nj-construction-permits
+name: State construction permits
+records: permits
+trades:
+  - contractor
+url: https://data.nj.gov/d/w9se-dmra
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Covers the whole state. Loads monthly around the 7th. Has no street address or contractor names
+enabled: false

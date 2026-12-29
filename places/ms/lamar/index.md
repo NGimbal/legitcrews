@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+offices:
+  - name: Lamar County
+    topic: permits
+    url: "https://lamarcountyms.gov/ms/residential-construction-permit/"
 ---
 
 The state licenses commercial and residential contractors in Lamar County. The state rules are the same everywhere in Mississippi.

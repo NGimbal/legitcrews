@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Oglethorpe County
+    topic: permits
+    url: "https://www.oglethorpecountyga.gov/building-inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Oglethorpe County. The state rules are the same everywhere in Georgia.

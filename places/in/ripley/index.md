@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: Ripley County
+    topic: permits
+    url: "https://ripleycounty.in.gov/area-planning/building-permit-requirements/"
 ---
 
 The state licenses plumbers in Ripley County. The state rules are the same everywhere in Indiana.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Arenac County
+    topic: permits
+    url: "https://www.arenaccountymi.gov/BuildingMaint/"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Arenac County. The state rules are the same everywhere in Michigan.

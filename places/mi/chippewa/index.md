@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: Chippewa County
+    topic: permits
+    url: "https://www.chippewacountymi.gov/building-department"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Chippewa County. The state rules are the same everywhere in Michigan.

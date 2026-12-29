@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+offices:
+  - name: Great Falls
+    topic: licenses
+    url: "https://www.greatfallsmt.gov/877/Hire-a-Registered-Contractor"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Cascade County. The state rules are the same everywhere in Montana.

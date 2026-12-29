@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+offices:
+  - name: Indianola
+    topic: permits
+    url: "https://www.indianolams.gov/inspection-departmentplanning"
 ---
 
 The state licenses commercial and residential contractors in Sunflower County. The state rules are the same everywhere in Mississippi.

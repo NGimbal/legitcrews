@@ -1,0 +1,12 @@
+id: la-east-baton-rouge-building-permits
+name: Baton Rouge building permits
+records: permits
+trades:
+  - contractor
+url: https://data.brla.gov/d/7fq7-8j7r
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Permits since October 2011. Reloads daily. Lists contractors
+enabled: false

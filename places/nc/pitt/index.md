@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Pitt County
+    topic: permits
+    url: "https://www.pittcountync.gov/1418/New-Construction-Permits-Inspections"
+  - name: Greenville
+    topic: permits
+    url: "https://www.greenvillenc.gov/525/Inspections-and-Permits"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Pitt County. The state rules are the same everywhere in North Carolina.

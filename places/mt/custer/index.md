@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+offices:
+  - name: Miles City
+    topic: permits
+    url: "https://www.milescitymt.gov/building-department"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Custer County. The state rules are the same everywhere in Montana.

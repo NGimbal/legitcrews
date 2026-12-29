@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Lima
+    topic: permits
+    url: "https://www.limaohio.gov/194/Building-Department"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Allen County. The state rules are the same everywhere in Ohio.

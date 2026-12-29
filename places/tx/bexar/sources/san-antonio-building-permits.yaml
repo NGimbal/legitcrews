@@ -1,0 +1,12 @@
+id: tx-bexar-san-antonio-building-permits
+name: San Antonio building permits
+records: permits
+trades:
+  - contractor
+url: https://data.sanantonio.gov/dataset/building-permits
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Permits since July 2020. License is CC BY
+enabled: false

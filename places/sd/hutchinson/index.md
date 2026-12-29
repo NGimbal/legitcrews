@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: Hutchinson County
+    topic: permits
+    url: "https://www.hutchinsoncountysd.gov/departments/fees___permits.php"
 ---
 
 The state licenses electricians and plumbers in Hutchinson County. The state rules are the same everywhere in South Dakota.

@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Florence
+    topic: permits
+    url: "https://www.cityofflorencesc.gov/building-department"
+  - name: Lake City
+    topic: permits
+    url: "http://www.lakecitysc.gov/165/Building-Permits"
 ---
 
 The state licenses commercial and residential contractors in Florence County. The state rules are the same everywhere in South Carolina.

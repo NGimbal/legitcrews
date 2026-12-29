@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+offices:
+  - name: Frederick County
+    topic: permits
+    url: "https://frederickcountymd.gov/7974/Permits-and-Inspections"
+  - name: Frederick
+    topic: licenses
+    url: "https://cityoffrederickmd.gov/665/Licensed-Contractors"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Frederick County. The state rules are the same everywhere in Maryland.

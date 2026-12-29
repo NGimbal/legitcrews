@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Andover
+    topic: permits
+    url: "https://www.andoverks.gov/20/Building-Inspections-Department"
 ---
 
 The state registers roofers in Butler County. The state rules are the same everywhere in Kansas.

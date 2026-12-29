@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+offices:
+  - name: Churchill County
+    topic: permits
+    url: "https://www.churchillcountynv.gov/98/Building-Department"
 ---
 
 The state licenses contractors in nearly every trade in Churchill County. The state rules are the same everywhere in Nevada.

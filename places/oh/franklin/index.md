@@ -10,6 +10,22 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Franklin County
+    topic: permits
+    url: "https://www.franklincountyohio.gov/Business-Development/Development-Planning/Building-Permits"
+  - name: Columbus
+    topic: licenses
+    url: "https://www.columbus.gov/Business-Development/Business-Licenses-Resources/Contractor-Licenses/Home-Improvement-Contractors"
+  - name: Columbus
+    topic: permits
+    url: "https://www.columbus.gov/Business-Development/Get-a-Permit/Get-or-Track-a-Building-Permit"
+  - name: Dublin
+    topic: permits
+    url: "https://dublinohiousa.gov/applications-permits/building-permits-applications/"
+  - name: Reynoldsburg
+    topic: permits
+    url: "https://reynoldsburg.gov/157/Building-Department"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Franklin County. The state rules are the same everywhere in Ohio.

@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: Beaufort County
+    topic: permits
+    url: "https://www.beaufortcountysc.gov/code-enforcement/faq.html"
+  - name: Beaufort
+    topic: permits
+    url: "https://cityofbeaufort.org/474/Building-Permits"
+  - name: Hilton Head Island
+    topic: licenses
+    url: "https://hiltonheadislandsc.gov/services/building/contractor_license.php"
 ---
 
 The state licenses commercial and residential contractors in Beaufort County. The state rules are the same everywhere in South Carolina.

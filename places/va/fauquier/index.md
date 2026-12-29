@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Fauquier County
+    topic: permits
+    url: "https://www.fauquiercounty.gov/government/departments-a-g/community-development/building-permitting-inspections"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Fauquier County. The state rules are the same everywhere in Virginia.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Wittenberg
+    topic: permits
+    url: "https://ecode360.com/47784078"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Shawano County. The state rules are the same everywhere in Wisconsin.

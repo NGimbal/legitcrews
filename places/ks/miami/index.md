@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: Louisburg
+    topic: permits
+    url: "https://louisburgkansas.gov/148/Permits-Licenses"
 ---
 
 The state registers roofers in Miami County. The state rules are the same everywhere in Kansas.

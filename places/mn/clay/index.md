@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+offices:
+  - name: Clay County
+    topic: permits
+    url: "https://claycountymn.gov/323/Planning-Zoning"
+  - name: Moorhead
+    topic: permits
+    url: "https://www.moorheadmn.gov/property-services/building-and-home-improvement/building-permits/"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Clay County. The state rules are the same everywhere in Minnesota.

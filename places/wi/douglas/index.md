@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+offices:
+  - name: Superior
+    topic: permits
+    url: "https://www.superiorwi.gov/325/Building-Permits"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Douglas County. The state rules are the same everywhere in Wisconsin.

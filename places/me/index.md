@@ -7,7 +7,13 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [electrical]
+    url: "https://legislature.maine.gov/legis/statutes/32/title32sec1201.html"
+    note: A licensed electrician does the electrical work, with a few exceptions.
+  - trades: [contractor]
+    url: "https://legislature.maine.gov/statutes/10/title10sec1487.html"
+    note: State law sets the terms of a home construction contract.
 todo:
   - Open every state link and look for bulk downloads
 ---

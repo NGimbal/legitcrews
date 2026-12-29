@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+offices:
+  - name: Campbell County
+    topic: permits
+    url: "https://www.campbellcountywy.gov/192/Concealed-Weapons-Permits"
+  - name: Gillette
+    topic: permits
+    url: "https://www.gillettewy.gov/Departments/Development-Services/Building-Division"
 ---
 
 The state licenses electricians in Campbell County. The state rules are the same everywhere in Wyoming.

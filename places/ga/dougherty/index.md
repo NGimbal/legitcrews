@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: Albany
+    topic: permits
+    url: "https://www.albanyga.gov/City-Departments/Planning-Development/Development-Services"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Dougherty County. The state rules are the same everywhere in Georgia.

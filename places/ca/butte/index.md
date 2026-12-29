@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+offices:
+  - name: Chico
+    topic: permits
+    url: "https://chicoca.gov/Departments/Community-Development/Building-Division/Building-Permit-Information/index.html"
+  - name: Oroville
+    topic: permits
+    url: "https://www.orovilleca.gov/242/Building-Division"
 ---
 
 The state licenses contractors in Butte County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

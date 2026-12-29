@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: Lancaster
+    topic: licenses
+    url: "https://lancasterohio.gov/903/Contractor-Information"
+  - name: Lancaster
+    topic: permits
+    url: "https://www.lancasterohio.gov/345/Certified-Building-Department"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Fairfield County. The state rules are the same everywhere in Ohio.

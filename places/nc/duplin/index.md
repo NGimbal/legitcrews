@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: Duplin County
+    topic: permits
+    url: "https://duplinnc.gov/182/Building-Inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Duplin County. The state rules are the same everywhere in North Carolina.

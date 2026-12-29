@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: Appomattox County
+    topic: permits
+    url: "https://www.appomattoxcountyva.gov/169/Building-Inspections"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Appomattox County. The state rules are the same everywhere in Virginia.

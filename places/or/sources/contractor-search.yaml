@@ -9,5 +9,5 @@ url: https://search.ccb.state.or.us/search/
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: seen
 enabled: false

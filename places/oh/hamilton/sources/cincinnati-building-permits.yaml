@@ -1,0 +1,12 @@
+id: oh-hamilton-cincinnati-building-permits
+name: Cincinnati building permits
+records: permits
+trades:
+  - contractor
+url: https://data.cincinnati-oh.gov/d/uhjb-xac9
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: Lists the contractor company
+enabled: false

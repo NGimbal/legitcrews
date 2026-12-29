@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+offices:
+  - name: Fargo
+    topic: permits
+    url: "https://fargond.gov/work/commercial-permitting-process/obtain-building-permit"
+  - name: West Fargo
+    topic: permits
+    url: "https://www.westfargond.gov/201/Residential-Building-Permits"
 ---
 
 The state licenses contractors, electricians and plumbers in Cass County. The state rules are the same everywhere in North Dakota.
