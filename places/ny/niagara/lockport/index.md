@@ -2,6 +2,8 @@
 place: Lockport
 kind: city
 county: Niagara
+wikipedia: https://en.wikipedia.org/wiki/Lockport,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Lockport%2C%20New%20York
 status: unconfirmed
 researched: 2026-12-29
 reviewed: false

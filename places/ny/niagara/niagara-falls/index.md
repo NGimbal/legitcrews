@@ -2,6 +2,8 @@
 place: Niagara Falls
 kind: city
 county: Niagara
+wikipedia: https://en.wikipedia.org/wiki/Niagara_Falls,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Niagara%20Falls%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

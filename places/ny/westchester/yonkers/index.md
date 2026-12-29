@@ -2,6 +2,8 @@
 place: Yonkers
 kind: city
 county: Westchester
+wikipedia: https://en.wikipedia.org/wiki/Yonkers,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Yonkers%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

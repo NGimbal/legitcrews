@@ -2,6 +2,8 @@
 place: Irondequoit
 kind: town
 county: Monroe
+wikipedia: https://en.wikipedia.org/wiki/Irondequoit,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Irondequoit%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

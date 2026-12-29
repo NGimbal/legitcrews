@@ -2,6 +2,8 @@
 place: Oswego
 kind: city
 county: Oswego
+wikipedia: https://en.wikipedia.org/wiki/Oswego,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Oswego%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

@@ -2,6 +2,8 @@
 place: Sullivan County
 kind: county
 county: Sullivan
+wikipedia: https://en.wikipedia.org/wiki/Sullivan_County,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Sullivan%20County%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

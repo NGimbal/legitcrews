@@ -20,6 +20,8 @@ test('source IDs are unique', () => {
 for (const place of places) {
   test(place.path, () => {
     assert.ok(place.place && place.researched && place.body)
+    assert.match(place.wikipedia, /^https:\/\/en\.wikipedia\.org\/wiki\/\S+$/)
+    assert.match(place.wikimedia_search, /^https:\/\/commons\.wikimedia\.org\/wiki\/Special:MediaSearch\?type=image&search=\S+$/)
     assertOneOf(place.kind, ['state', 'county', 'city', 'town', 'village'], 'kind')
     assertOneOf(place.status, ['confirmed', 'unconfirmed'], 'status')
     assert.equal(typeof place.reviewed, 'boolean')

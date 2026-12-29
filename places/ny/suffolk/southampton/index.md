@@ -2,6 +2,8 @@
 place: Southampton
 kind: town
 county: Suffolk
+wikipedia: https://en.wikipedia.org/wiki/Southampton,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Southampton%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

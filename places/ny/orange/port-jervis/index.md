@@ -2,6 +2,8 @@
 place: Port Jervis
 kind: city
 county: Orange
+wikipedia: https://en.wikipedia.org/wiki/Port_Jervis,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Port%20Jervis%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

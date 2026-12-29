@@ -2,6 +2,8 @@
 place: Ithaca
 kind: city
 county: Tompkins
+wikipedia: https://en.wikipedia.org/wiki/Ithaca,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Ithaca%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

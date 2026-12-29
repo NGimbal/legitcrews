@@ -2,6 +2,8 @@
 place: Binghamton
 kind: city
 county: Broome
+wikipedia: https://en.wikipedia.org/wiki/Binghamton,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Binghamton%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

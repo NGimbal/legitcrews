@@ -2,6 +2,8 @@
 place: Kingston
 kind: city
 county: Ulster
+wikipedia: https://en.wikipedia.org/wiki/Kingston,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Kingston%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

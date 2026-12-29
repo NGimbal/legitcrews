@@ -2,6 +2,8 @@
 place: Fulton
 kind: city
 county: Oswego
+wikipedia: https://en.wikipedia.org/wiki/Fulton,_Oswego_County,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Fulton%2C%20Oswego%20County%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

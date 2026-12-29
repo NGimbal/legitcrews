@@ -2,6 +2,8 @@
 place: Glens Falls
 kind: city
 county: Warren
+wikipedia: https://en.wikipedia.org/wiki/Glens_Falls,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Glens%20Falls%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

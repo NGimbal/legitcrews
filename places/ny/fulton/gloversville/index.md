@@ -2,6 +2,8 @@
 place: Gloversville
 kind: city
 county: Fulton
+wikipedia: https://en.wikipedia.org/wiki/Gloversville,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Gloversville%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

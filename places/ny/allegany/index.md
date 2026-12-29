@@ -2,6 +2,8 @@
 place: Allegany County
 kind: county
 county: Allegany
+wikipedia: https://en.wikipedia.org/wiki/Allegany_County,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Allegany%20County%2C%20New%20York
 status: unconfirmed
 researched: 2026-12-29
 reviewed: false

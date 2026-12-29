@@ -174,3 +174,19 @@ p { margin: 0; }
 @media (max-width: 52rem) {
   .place-top { grid-template-columns: minmax(0, 1fr); }
 }
+
+.insight + .insight { margin-top: 2.5rem; }
+.insight p { margin-top: 0.375rem; }
+.bars { display: block; width: 100%; height: auto; margin-top: 1.5rem; }
+.bars text { fill: var(--spruce-soft); font-size: 16px; text-anchor: middle; }
+.bars .value { fill: var(--spruce); font-weight: 800; }
+.bars line { stroke: var(--spruce); }
+.bars .bar { fill: var(--spruce-soft); }
+.bars .latest { fill: var(--spruce); }
+.bars .hit { fill: transparent; }
+.bars g:hover .bar { fill: var(--flag); }
+.insight details { margin-top: 0.75rem; }
+.insight summary { width: fit-content; cursor: pointer; padding: 0.375rem 0; }
+.insight table { border-collapse: collapse; }
+.insight :is(th, td) { padding: 0.25rem 2rem 0.25rem 0; text-align: left; font-variant-numeric: tabular-nums; }
+.insight + .date { margin-top: 1.5rem; }

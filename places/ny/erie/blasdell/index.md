@@ -2,6 +2,8 @@
 place: Blasdell
 kind: village
 county: Erie
+wikipedia: https://en.wikipedia.org/wiki/Blasdell,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Blasdell%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

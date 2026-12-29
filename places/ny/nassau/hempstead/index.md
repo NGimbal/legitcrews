@@ -2,6 +2,8 @@
 place: Hempstead
 kind: town
 county: Nassau
+wikipedia: https://en.wikipedia.org/wiki/Hempstead_(town),_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Hempstead%2C%20New%20York
 status: unconfirmed
 researched: 2026-12-29
 reviewed: false

@@ -2,6 +2,8 @@
 place: Orchard Park
 kind: town
 county: Erie
+wikipedia: https://en.wikipedia.org/wiki/Orchard_Park,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Orchard%20Park%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

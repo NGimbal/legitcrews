@@ -2,6 +2,8 @@
 place: Erie County
 kind: county
 county: Erie
+wikipedia: https://en.wikipedia.org/wiki/Erie_County,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Erie%20County%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

@@ -17,7 +17,11 @@ places/ny/ulster/kingston/photo.jpg             Optional photo
 
 | Field | Meaning |
 | --- | --- |
+| `place`, `kind`, `county` | Name, type and county. Types are `state`, `county`, `city`, `town` and `village` |
+| `wikipedia` | Wikipedia article for the place |
+| `wikimedia_search` | Wikimedia Commons image search. Use it to find `photo.jpg` |
 | `status` | `confirmed` or `unconfirmed`. Unconfirmed means we haven't proved who licenses contractors there |
+| `researched` | Date of the research |
 | `reviewed` | A person checked the facts. Publish a page to Google only when this is `true` |
 | `licensed_by` | Another place file that handles licensing here |
 | `rules` | The law or office page that requires the license |
@@ -27,7 +31,7 @@ places/ny/ulster/kingston/photo.jpg             Optional photo
 
 ## Source files
 
-Each source becomes one row in the sources table.
+Git is the source registry for now. A scraper or an LLM can read these files directly.
 
 | Field | Meaning |
 | --- | --- |
@@ -39,7 +43,11 @@ Each source becomes one row in the sources table.
 | `checked` | `opened` means we read the source or its catalog page. `seen` means we only found the link |
 | `enabled` | The scheduler may run it. Tests refuse `true` until access is allowed and the source is opened |
 
-The sync step will copy sources into the database. Jobs read the database and never read these files.
+Keep run history, failures and last-fetched times in the database, because they change on every run. Move the source definitions there only when Git gets in the way, such as when people outside engineering add sources.
+
+## Market data
+
+`npm run market` downloads home ages and building permits from the U.S. Census Bureau into `places/ny/market.json`. County pages show a Local market section once that file exists. Run the command once a year. Set `CENSUS_API_KEY` if the Census Bureau asks for a key.
 
 ## Scrape in this order
 

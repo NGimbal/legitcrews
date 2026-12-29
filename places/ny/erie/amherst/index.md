@@ -2,6 +2,8 @@
 place: Amherst
 kind: town
 county: Erie
+wikipedia: https://en.wikipedia.org/wiki/Amherst,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Amherst%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

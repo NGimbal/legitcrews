@@ -2,6 +2,8 @@
 place: Richmond County
 kind: county
 county: Richmond
+wikipedia: https://en.wikipedia.org/wiki/Staten_Island
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Staten%20Island%2C%20New%20York%20City
 status: confirmed
 researched: 2026-12-29
 reviewed: false

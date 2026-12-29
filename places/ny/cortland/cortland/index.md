@@ -2,6 +2,8 @@
 place: Cortland
 kind: city
 county: Cortland
+wikipedia: https://en.wikipedia.org/wiki/Cortland,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Cortland%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

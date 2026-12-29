@@ -2,6 +2,8 @@
 place: Greene County
 kind: county
 county: Greene
+wikipedia: https://en.wikipedia.org/wiki/Greene_County,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Greene%20County%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

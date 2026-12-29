@@ -1,5 +1,6 @@
-import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { marked } from 'marked'
+import { marketInsights } from './insights.mjs'
 import { nearbyCounties, placeMap, slug, stateMap } from './maps.mjs'
 import { loadPlaces } from './places.mjs'
 import { buildSitemap } from './sitemap.mjs'
@@ -7,6 +8,8 @@ import { buildSitemap } from './sitemap.mjs'
 const publicDir = new URL('../public/', import.meta.url)
 const [shellTop, shellBottom] = readFileSync(new URL('404.html', publicDir), 'utf8').split(/<main id="main">[\s\S]*<\/main>/)
 const places = loadPlaces()
+const marketFile = new URL('../places/ny/market.json', import.meta.url)
+const market = existsSync(marketFile) ? JSON.parse(readFileSync(marketFile, 'utf8')) : null
 const state = places.find(place => place.kind === 'state')
 const tradeNames = {
   contractor: 'Contractors', 'construction-trades': 'Construction trades', electrical: 'Electricians', 'fire-protection': 'Fire protection contractors',
@@ -63,6 +66,7 @@ ${photo(place)}
 ${section('Look up a license', list(licensing.sources.map(source => `<h3>${link(source.parent_url ?? source.url, source.name)}</h3><p>${trades(source)}</p><p class="date">${formatNames[source.format]}</p>`)))}
 ${section('Read the local rules', list(place.rules.map(rule => `<h3>${link(rule.url, trades(rule))}</h3>`)))}
 ${section('Cities, towns and villages', list(localities.map(locality => `<h3>${link(`/${locality.path}/`, locality.place)}</h3><p>${locality.kind[0].toUpperCase()}${locality.kind.slice(1)}</p>`)))}
+${section('Local market', market && place.kind === 'county' ? marketInsights(place.county, market) : '')}
 ${section('Check before you hire', list(resources.map(resource => `<h3>${link(resource.url, resource.name)}</h3><p>${escape(resource.description)}</p>`)))}
 ${section(place.kind === 'state' ? 'All 62 counties' : 'Nearby counties', countyLinks.length && `<ul class="county-links">${countyLinks.map(name => `<li>${link(`/ny/${slug(name)}/`, `${name} County`)}</li>`).join('')}</ul>`) || ''}
 <p class="wrap researched">Researched ${longDate(place.researched)}. <a href="mailto:hello@legitcrews.com?subject=${encodeURIComponent(`Correction: ${place.place}`)}">Tell us about a mistake</a>.</p>`

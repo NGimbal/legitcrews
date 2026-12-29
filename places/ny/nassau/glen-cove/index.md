@@ -2,6 +2,8 @@
 place: Glen Cove
 kind: city
 county: Nassau
+wikipedia: https://en.wikipedia.org/wiki/Glen_Cove,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Glen%20Cove%2C%20New%20York
 status: unconfirmed
 researched: 2026-12-29
 reviewed: false

@@ -2,6 +2,8 @@
 place: New York City
 kind: city
 county: null
+wikipedia: https://en.wikipedia.org/wiki/New_York_City
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=New%20York%20City
 status: confirmed
 researched: 2026-12-29
 reviewed: false

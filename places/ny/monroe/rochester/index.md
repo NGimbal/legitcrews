@@ -2,6 +2,8 @@
 place: Rochester
 kind: city
 county: Monroe
+wikipedia: https://en.wikipedia.org/wiki/Rochester,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Rochester%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false

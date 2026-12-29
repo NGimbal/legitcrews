@@ -2,6 +2,8 @@
 place: New York State
 kind: state
 county: null
+wikipedia: https://en.wikipedia.org/wiki/New_York_(state)
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=New%20York%20State%20landscape
 status: confirmed
 researched: 2026-12-29
 reviewed: false

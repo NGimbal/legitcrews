@@ -2,6 +2,8 @@
 place: East Hills
 kind: village
 county: Nassau
+wikipedia: https://en.wikipedia.org/wiki/East_Hills,_New_York
+wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=East%20Hills%2C%20New%20York
 status: confirmed
 researched: 2026-12-29
 reviewed: false
