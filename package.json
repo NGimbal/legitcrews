@@ -1,0 +1,14 @@
+{
+  "name": "legitcrews",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "sitemap": "node scripts/sitemap.mjs",
+    "test": "node --test tests/site.test.mjs",
+    "deploy": "npm run sitemap && npm test && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  }
+}
