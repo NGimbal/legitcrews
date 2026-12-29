@@ -7,7 +7,10 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: null
 reviewed: false
-rules: []
+rules:
+  - trades: [roofing]
+    url: "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=1346&ChapterID=20"
+    note: The state licenses roofing contractors.
 todo:
   - Open every state link and look for bulk downloads
   - Check licensing in Chicago, Aurora, Rockford, Joliet and Naperville
