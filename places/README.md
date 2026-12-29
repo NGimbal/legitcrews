@@ -11,7 +11,7 @@ places/ny/ulster/kingston/index.md              City of Kingston page
 places/ny/ulster/kingston/photo.jpg             Optional photo
 ```
 
-`npm run build` turns each folder into a page at the same address, such as `/ny/ulster/kingston/`. The build adds the map, lookups, nearby counties and statewide resources.
+Astro turns each folder into a page at the same address, such as `/ny/ulster/kingston/`. The build adds the map, lookups, nearby counties and statewide resources. It checks every file against `src/content.config.ts` and names the field that needs a fix.
 
 ## Front matter
 
@@ -26,7 +26,7 @@ places/ny/ulster/kingston/photo.jpg             Optional photo
 | `licensed_by` | The path of the place that handles licensing here, such as `ca` or `ny/new-york-city` |
 | `rules` | The law or office page that requires the license |
 | `resources` | Extra local links. Each needs a name, link and description |
-| `photo` | Credit for `photo.jpg`: `alt`, `author`, `license`, `license_url` and `source_url` |
+| `photo` | `file` (`./photo.jpg`), `alt`, `author`, `license`, `license_url` and `source_url`. Astro resizes the image |
 | `todo` | Open questions |
 
 ## Source files
@@ -42,7 +42,7 @@ Git is the source registry for now. A scraper or an LLM can read these files dir
 | `schedule` | `weekly`, `monthly` or `manual` |
 | `access` | `unchecked`, `allowed` or `blocked`. Set `allowed` after you read the site's terms and robots.txt |
 | `checked` | `opened` means we read the source or its catalog page. `seen` means we only found the link. `unverified` means nobody has looked yet |
-| `enabled` | The scheduler may run it. Tests refuse `true` until access is allowed and the source is opened |
+| `enabled` | The scheduler may run it. The build refuses `true` until access is allowed and the source is opened |
 
 Keep run history, failures and last-fetched times in the database, because they change on every run. Move the source definitions there only when Git gets in the way, such as when people outside engineering add sources.
 

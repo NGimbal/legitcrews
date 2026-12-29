@@ -1,29 +1,9 @@
-<!doctype html>
-<html lang="en-US">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LegitCrews: your crew's official record</title>
-<meta name="description" content="A free, verified record of the contractors who build things, open to the people and AI assistants who hire them.">
-<link rel="canonical" href="https://legitcrews.com/">
-<meta property="og:title" content="LegitCrews: your crew's official record">
-<meta property="og:description" content="A free, verified record of the contractors who build things, open to the people and AI assistants who hire them.">
-<meta property="og:url" content="https://legitcrews.com/">
-<meta property="og:site_name" content="LegitCrews">
-<meta property="og:type" content="website">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/styles.css">
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="bar">
-<a class="brand" href="/">LegitCrews</a>
-<nav class="links" aria-label="Main">
-<a href="/blog/">Guides</a>
-<a href="mailto:hello@legitcrews.com">Contact</a>
-</nav>
-</header>
-<main id="main">
+---
+import GuideList from '../components/GuideList.astro'
+import Site from '../layouts/Site.astro'
+---
+
+<Site title="LegitCrews: your crew's official record" description="A free, verified record of the contractors who build things, open to the people and AI assistants who hire them.">
 <div class="wrap hero">
 <div class="hero-text">
 <h1>Your crew's official record</h1>
@@ -68,21 +48,6 @@
 
 <section class="wrap split">
 <h2>Guides</h2>
-<ul class="posts">
-<li><h3><a href="/blog/get-chatgpt-to-recommend-your-trade-business">How to get ChatGPT to recommend your trade business</a></h3><p>Seven practical steps that help AI assistants find, understand and recommend your plumbing, electrical or contracting company.</p></li>
-<li><h3><a href="/blog/check-contractor-license-westchester-county">How to check a contractor's license in Westchester County</a></h3><p>Which Westchester County lookup to use for plumbers, electricians and home improvement contractors, and what a license leaves out.</p></li>
-</ul>
+<GuideList heading="h3" />
 </section>
-</main>
-<footer class="site-foot">
-<div class="bar">
-<a class="brand" href="/">LegitCrews</a>
-<nav class="links" aria-label="Footer">
-<a href="/blog/">Guides</a>
-<a href="/terms">Terms of use</a>
-<a href="/privacy">Privacy</a>
-</nav>
-</div>
-</footer>
-</body>
-</html>
+</Site>

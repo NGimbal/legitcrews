@@ -1,0 +1,55 @@
+---
+import { Image } from 'astro:assets'
+import { render } from 'astro:content'
+import Section from '../components/Section.astro'
+import Site from '../layouts/Site.astro'
+import { longDate } from '../lib/format'
+import { marketInsights } from '../lib/insights.mjs'
+import { formatNames, tradeList } from '../lib/labels'
+import { placeMap, stateMap } from '../lib/maps.mjs'
+import { capitalize, countyLinks, getPlace, localitiesInCounty, localitiesOf, marketKey, parentsOf, places, sourcesFor, stateName, titleFor, type Place } from '../lib/places'
+import { states } from '../lib/states.mjs'
+
+export function getStaticPaths() {
+  return places.map(place => ({ params: { path: place.path }, props: { place } }))
+}
+
+interface Props {
+  place: Place
+}
+
+const { place } = Astro.props
+const { Content } = await render(place.entry)
+const title = titleFor(place)
+const isState = place.kind === 'state'
+const licensing = place.licensed_by ? getPlace(place.licensed_by) : place
+const sources = sourcesFor(licensing)
+const localities = localitiesOf(place)
+const parents = parentsOf(place)
+const counties = countyLinks(place)
+const resources = [...new Set([place, licensing, getPlace(place.state)].flatMap(source => source.resources))]
+const map = isState ? stateMap(place) : placeMap(place, localitiesInCounty(place))
+const [market] = Object.values(import.meta.glob<any>('../../places/market.json', { eager: true, import: 'default' }))
+const insights = market && place.kind === 'county' ? marketInsights(place.county, market.homesYear, market.counties[marketKey(place)]) : ''
+const where = isState ? place.place : `${place.place}, ${stateName(place)}`
+---
+
+<Site {title} description={`Find out who licenses contractors in ${where}, and where to look up a license.`} hidden={!place.reviewed}>
+<div class="wrap place-top">
+<div class="place-text">
+{parents.length > 0 && <nav class="crumbs" aria-label="Breadcrumb">{parents.map((parent, i) => <>{i > 0 && <span aria-hidden="true">/</span>}<a href={`/${parent.path}/`}>{parent.place}</a></>)}</nav>}
+<h1>{title}</h1>
+<div class="prose"><Content /></div>
+{!place.reviewed && <p class="draft">This page is a draft. We're still checking the rules, so confirm them with the local office.</p>}
+</div>
+<figure class="map-box"><Fragment set:html={map} /><figcaption>County lines from the U.S. Census Bureau. Town locations from <a href="https://www.geonames.org/">GeoNames</a>.</figcaption></figure>
+</div>
+{place.photo && <figure class="wrap photo"><Image src={place.photo.file} alt={place.photo.alt} width={1216} /><figcaption>Photo by <a href={place.photo.source_url}>{place.photo.author}</a>, <a href={place.photo.license_url}>{place.photo.license}</a></figcaption></figure>}
+{sources.length > 0 && <Section title="Look up a license"><ul class="posts">{sources.map(source => <li><h3><a href={source.parent_url ?? source.url}>{source.name}</a></h3><p>{tradeList(source)}</p><p class="date">{formatNames[source.format]}</p></li>)}</ul></Section>}
+{place.rules.length > 0 && <Section title="Read the local rules"><ul class="posts">{place.rules.map(rule => <li><h3><a href={rule.url}>{tradeList(rule)}</a></h3></li>)}</ul></Section>}
+{localities.length > 0 && <Section title="Cities, towns and villages"><ul class="posts">{localities.map(locality => <li><h3><a href={`/${locality.path}/`}>{locality.place}</a></h3><p>{capitalize(locality.kind)}</p></li>)}</ul></Section>}
+{insights && <Section title="Local market"><Fragment set:html={insights} /></Section>}
+{resources.length > 0 && <Section title="Check before you hire"><ul class="posts">{resources.map(resource => <li><h3><a href={resource.url}>{resource.name}</a></h3><p>{resource.description}</p></li>)}</ul></Section>}
+{counties.length > 0 && <Section title={isState ? `All ${states[place.state].counties} counties` : 'Nearby counties'}><ul class="county-links">{counties.map(county => <li><a href={`/${county.path}/`}>{county.place}</a></li>)}</ul></Section>}
+<p class="wrap researched">{place.researched && `Researched ${longDate(place.researched)}. `}<a href={`mailto:hello@legitcrews.com?subject=${encodeURIComponent(`Correction: ${place.place}`)}`}>Tell us about a mistake</a>.</p>
+</Site>

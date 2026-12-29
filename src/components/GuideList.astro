@@ -1,0 +1,14 @@
+---
+import { getCollection } from 'astro:content'
+
+interface Props {
+  heading: 'h2' | 'h3'
+}
+
+const Heading = Astro.props.heading
+const guides = (await getCollection('guides')).sort((a, b) => b.data.updated.getTime() - a.data.updated.getTime() || b.id.localeCompare(a.id))
+---
+
+<ul class="posts">
+{guides.map(({ id, data }) => <li><Heading><a href={`/blog/${id}/`}>{data.title}</a></Heading><p>{data.description}</p></li>)}
+</ul>

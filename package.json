@@ -3,21 +3,27 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "wrangler dev",
-    "test": "node --test tests/*.test.mjs",
-    "deploy": "npm test && wrangler deploy",
-    "build": "node scripts/build.mjs",
-    "predev": "npm run build",
-    "pretest": "npm run build",
-    "market": "node scripts/market.mjs"
+    "dev": "astro dev",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "deploy": "npm run check && npm test && wrangler deploy",
+    "build": "astro build",
+    "market": "node scripts/market.mjs",
+    "preview": "npm run build && wrangler dev",
+    "check": "astro check"
   },
   "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@types/d3-geo": "3.1.1",
+    "@types/topojson-client": "3.1.5",
     "all-the-cities": "3.1.0",
+    "astro": "7.5.4",
     "d3-geo": "3.1.2",
-    "marked": "18.4.5",
     "topojson-client": "3.1.0",
+    "typescript": "6.0.3",
     "us-atlas": "3.0.1",
-    "wrangler": "4.177.0",
-    "yaml": "2.9.1"
+    "wrangler": "4.177.0"
+  },
+  "overrides": {
+    "@astrojs/astro2tsx": "0.1.5"
   }
 }

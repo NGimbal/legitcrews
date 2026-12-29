@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { marketInsights } from '../scripts/insights.mjs'
+import { marketInsights } from '../src/lib/insights.mjs'
 import { parseHomes, parsePermits } from '../scripts/market.mjs'
 
 const permitsFor = counts => counts.map((units, i) => [2020 + i, units])

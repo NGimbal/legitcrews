@@ -11,7 +11,7 @@ rules: []
 todo: []
 resources:
   - name: Our Westchester license guide
-    url: /blog/check-contractor-license-westchester-county
+    url: /blog/check-contractor-license-westchester-county/
     description: Follow the steps for each trade and compare the license with your contract.
   - name: Choosing a contractor
     url: https://consumer.westchestercountyny.gov/home-contractors-and-trades/choosing-a-contractor

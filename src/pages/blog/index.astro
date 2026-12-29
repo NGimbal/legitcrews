@@ -1,0 +1,13 @@
+---
+import GuideList from '../../components/GuideList.astro'
+import Site from '../../layouts/Site.astro'
+
+const title = 'Guides for contractors and the people who hire them'
+---
+
+<Site {title} description="Plain guides to contractor licenses, getting found by AI assistants and checking who you hire.">
+<div class="page">
+<h1>{title}</h1>
+<GuideList heading="h2" />
+</div>
+</Site>

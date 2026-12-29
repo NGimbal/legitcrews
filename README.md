@@ -1,10 +1,18 @@
 # LegitCrews website
 
-Plain HTML pages in `public/`, served by Cloudflare Workers static assets. A small build turns the folders in `places/` into location pages, such as `public/ny/`. There is no Worker code.
+An Astro site that builds to static HTML. Cloudflare Workers serves the files. There is no Worker code and no browser JavaScript.
+
+| Folder | Contents |
+| --- | --- |
+| `places/` | Location pages and license sources. See [places/README.md](places/README.md) |
+| `guides/` | Articles, one Markdown file each |
+| `src/pages/` | Homepage, terms, privacy and page templates |
+| `src/content.config.ts` | The front matter schema. A build fails when a file breaks it |
+| `src/styles/global.css` | Colors, type and layout. The brand colors sit at the top |
 
 ## Run it
 
-You need Node 22 or later.
+You need Node 22.23.4 or later.
 
 ```sh
 npm install
@@ -13,23 +21,26 @@ npm run dev
 
 ## Add a guide
 
-1. Copy an article in `public/blog/`. The file name becomes the URL.
-2. Update the title, description, canonical link, dates and JSON-LD.
-3. Link it from `public/blog/index.html` and the homepage.
-4. Run `npm test`. The test command rebuilds the sitemap.
+Add a Markdown file to `guides/` with a `title`, `description` and `updated` date. The file name becomes the address. The guide list and sitemap update themselves.
 
 ## Edit a location page
 
-Edit the folder in `places/`, not the page in `public/ny/`. See [places/README.md](places/README.md). A page stays out of Google until its `reviewed` field is `true`.
+Edit the folder in `places/`. A page stays out of Google until its `reviewed` field is `true`.
 
-## Deploy
+## Check and deploy
 
 ```sh
+npm run check
+npm test
 npx wrangler login
 npm run deploy
 ```
 
+`npm run preview` serves the built site through Cloudflare's local server.
+
 The first deploy gives you a `workers.dev` address. Add `legitcrews.com` to Cloudflare, then connect it to the Worker under Settings, Domains & Routes.
+
+`package.json` pins `@astrojs/astro2tsx` to 0.1.5 because 0.1.6 breaks `npm run check`. Remove the pin after a fixed release.
 
 ## Before launch
 

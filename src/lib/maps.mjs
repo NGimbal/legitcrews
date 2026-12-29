@@ -1,10 +1,9 @@
 import cities from 'all-the-cities'
 import { geoContains, geoMercator, geoPath } from 'd3-geo'
-import { readFileSync } from 'node:fs'
 import { feature, neighbors } from 'topojson-client'
+import atlas from 'us-atlas/counties-10m.json' with { type: 'json' }
 import { states } from './states.mjs'
 
-const atlas = JSON.parse(readFileSync(new URL('../node_modules/us-atlas/counties-10m.json', import.meta.url), 'utf8'))
 const atlases = Object.fromEntries(Object.entries(states).map(([code, { fips }]) => {
   const geometries = atlas.objects.counties.geometries.filter(county => county.id.startsWith(fips))
   return [code, { counties: feature(atlas, { type: 'GeometryCollection', geometries }).features, adjacent: neighbors(geometries) }]

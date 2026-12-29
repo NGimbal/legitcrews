@@ -1,5 +1,5 @@
 import { writeFileSync } from 'node:fs'
-import { states } from './states.mjs'
+import { states } from '../src/lib/states.mjs'
 
 const homesYear = 2024
 const permitYears = Array.from({ length: 10 }, (_, i) => 2016 + i)
