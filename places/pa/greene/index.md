@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://greenecountypa.gov"
+offices:
+  - name: "Greene County"
+    topic: permits
+    url: "https://www.greenecountypa.gov/resources/32130"
+    phone: "724-852-5399"
 ---
 
 The state registers home improvement contractors in Greene County. The state rules are the same everywhere in Pennsylvania.

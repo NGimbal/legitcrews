@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://randolphcounty-mo.com"
+offices:
+  - name: "Moberly"
+    topic: permits
+    url: "https://www.moberlymo.org/359/Building-Construction"
+    phone: "660-269-8705"
 ---
 
 The state offers a statewide license to electrical contractors in Randolph County. The state rules are the same everywhere in Missouri.

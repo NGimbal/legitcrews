@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://crowleycounty.colorado.gov"
+offices:
+  - name: "Crowley County"
+    topic: permits
+    url: "https://crowleycounty.colorado.gov/government-offices/planning-zoning-building-inspection"
+    phone: "719-267-5218"
 ---
 
 The state licenses electricians and plumbers in Crowley County. The state rules are the same everywhere in Colorado.

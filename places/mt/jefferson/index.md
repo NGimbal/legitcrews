@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://jeffersoncounty-mt.gov"
+offices:
+  - name: "Jefferson County"
+    topic: permits
+    url: "https://jeffersoncounty-mt.gov/planning/"
+    phone: "406-225-4040"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Jefferson County. The state rules are the same everywhere in Montana.

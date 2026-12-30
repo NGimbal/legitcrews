@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.co.anson.nc.us"
+offices:
+  - name: "Anson County"
+    topic: permits
+    url: "https://www.co.anson.nc.us/163/Building-Inspections-Permitting"
+    phone: "704-694-5818"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Anson County. The state rules are the same everywhere in North Carolina.

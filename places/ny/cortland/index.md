@@ -9,6 +9,7 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+website: "https://www.cortlandcountyny.gov"
 ---
 
 We found no countywide contractor license in Cortland County. Local governments set their own rules, and Cortland licenses trades.

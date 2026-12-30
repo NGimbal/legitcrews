@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://dawescounty.ne.gov"
 offices:
-  - name: Dawes County
+  - name: "Dawes County"
     topic: permits
     url: "https://dawescounty.ne.gov/file_download/inline/8348cf03-58f8-4bb8-ba84-0712475d9480"
+    phone: "308-432-0103"
 ---
 
 The state registers contractors and licenses electricians in Dawes County. The state rules are the same everywhere in Nebraska.

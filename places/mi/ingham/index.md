@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://inghamcountymi.gov"
 offices:
-  - name: Lansing
+  - name: "Lansing"
     topic: permits
     url: "https://lansingmi.gov/asset/e3239f6a-f8fa-4f74-a1c4-e738525446d0"
-  - name: Stockbridge
+  - name: "Stockbridge"
     topic: permits
     url: "https://villageofstockbridgemi.gov/building-department/"
 ---

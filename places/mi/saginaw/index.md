@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.saginawcountymi.gov"
+offices:
+  - name: "Saginaw"
+    topic: permits
+    url: "https://www.saginaw-mi.com/168/Building-Permits-Inspection-and-Enforcem"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Saginaw County. The state rules are the same everywhere in Michigan.

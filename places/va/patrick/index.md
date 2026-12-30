@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.co.patrick.va.us"
+offices:
+  - name: "Patrick County"
+    topic: permits
+    url: "https://www.co.patrick.va.us/160/Building-Inspections"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Patrick County. The state rules are the same everywhere in Virginia.

@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.fountaincounty.net"
 offices:
-  - name: Attica
+  - name: "Fountain County"
+    topic: permits
+    url: "https://www.fountaincounty.net/1257/Zoning-Administrator-Permits"
+  - name: "Attica"
     topic: permits
     url: "https://attica-in.gov/building-permits-zoning/"
 ---

@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.klickitatcounty.gov"
 offices:
-  - name: Klickitat County
+  - name: "Klickitat County"
     topic: permits
     url: "https://klickitatcounty.gov/198/Building-Department"
+    phone: "509-773-3706"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Klickitat County. The state rules are the same everywhere in Washington.

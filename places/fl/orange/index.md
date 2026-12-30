@@ -12,10 +12,10 @@ rules: []
 todo:
   - Check whether the county still issues local licenses
 offices:
-  - name: Oakland
+  - name: "Oakland"
     topic: permits
     url: "https://oaklandfl.gov/1014/Building-Permit-Department"
-  - name: Orlando
+  - name: "Orlando"
     topic: permits
     url: "https://www.orlando.gov/Building-Development/Permits-Inspections/Apply-for-Residential-Building-Permit-Exemption"
 ---

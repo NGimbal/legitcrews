@@ -9,8 +9,9 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+website: "https://www.cayugacounty.gov"
 offices:
-  - name: Cayuga County
+  - name: "Cayuga County"
     topic: permits
     url: "https://www.cayugacounty.gov/1560/Code-Enforcement-Office"
 ---

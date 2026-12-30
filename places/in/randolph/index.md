@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.in.gov"
 offices:
-  - name: Winchester
+  - name: "Randolph County"
+    topic: permits
+    url: "https://www.in.gov/counties/randolph/departments/building-commission/apply-building-permit/"
+  - name: "Winchester"
     topic: permits
     url: "https://www.winchester-in.gov/government/permits/"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.carteretcountync.gov"
+offices:
+  - name: "Carteret County"
+    topic: permits
+    url: "https://www.carteretcountync.gov/173/Permit-Application-Process"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Carteret County. The state rules are the same everywhere in North Carolina.

@@ -7,17 +7,28 @@ wikimedia_search: https://commons.wikimedia.org/wiki/Special:MediaSearch?type=im
 status: unconfirmed
 researched: 2026-12-29
 reviewed: false
-rules: []
+rules:
+  - trades: [contractor]
+    url: "https://geneseony.org/services/town-departments/code-enforcement-town/"
+    note: Contractors register with the Town of Geneseo before they apply for a permit.
 todo:
-  - Check Geneseo and Dansville
+  - Check Dansville
+website: "https://www.livingstoncountyny.gov"
 offices:
-  - name: Avon
+  - name: "Livingston County"
+    topic: permits
+    url: "https://www.livingstoncountyny.gov/210/Planning-Department"
+  - name: "Avon"
     topic: permits
     url: "https://avon-ny.gov/town-of-avon/building-zoning.html"
-  - name: Livonia
+  - name: "Geneseo"
+    topic: permits
+    url: "https://geneseony.org/services/town-departments/code-enforcement-town/"
+    phone: "585-991-5009"
+  - name: "Livonia"
     topic: permits
     url: "https://www.livoniany.gov/building-zoning"
-  - name: Mount Morris
+  - name: "Mount Morris"
     topic: permits
     url: "https://ecode360.com/13743495"
 ---

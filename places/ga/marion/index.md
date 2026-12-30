@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.marioncountyga.org"
+offices:
+  - name: "Marion County"
+    topic: permits
+    url: "https://www.marioncountyga.org/by-department/building-and-zoning/"
+    phone: "229-649-5670"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Marion County. The state rules are the same everywhere in Georgia.

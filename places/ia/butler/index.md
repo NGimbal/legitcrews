@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://butlercounty.iowa.gov"
+offices:
+  - name: "Butler County"
+    topic: permits
+    url: "https://butlercounty.iowa.gov/departments/zoning"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Butler County. The state rules are the same everywhere in Iowa.

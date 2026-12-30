@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.williamsburgva.gov"
+offices:
+  - name: "Williamsburg"
+    topic: permits
+    url: "https://www.williamsburgva.gov/193/Permit-Process"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Williamsburg. The state rules are the same everywhere in Virginia.

@@ -11,7 +11,7 @@ licensed_by: ak
 rules: []
 todo: []
 offices:
-  - name: Petersburg
+  - name: "Petersburg"
     topic: permits
     url: "https://www.petersburgak.gov/comdev/page/building-permits-inspections-0"
 ---

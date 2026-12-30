@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://www.trippcounty.us"
+offices:
+  - name: "Tripp County"
+    topic: permits
+    url: "https://trippsd.com/permits-licenses-forms"
+    phone: "605-935-6332"
 ---
 
 The state licenses electricians and plumbers in Tripp County. The state rules are the same everywhere in South Dakota.

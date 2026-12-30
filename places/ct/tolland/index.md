@@ -11,10 +11,10 @@ licensed_by: ct
 rules: []
 todo: []
 offices:
-  - name: Somers
+  - name: "Somers"
     topic: permits
     url: "https://www.somersct.gov/departments/land_use_development/building_department.php"
-  - name: Tolland
+  - name: "Tolland"
     topic: permits
     url: "https://www.tollandct.gov/building-department"
 ---

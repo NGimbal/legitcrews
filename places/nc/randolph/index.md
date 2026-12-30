@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.randolphcountync.gov"
 offices:
-  - name: Randolph County
+  - name: "Randolph County"
     topic: permits
     url: "https://www.randolphcountync.gov/161/Building-Inspections"
 ---

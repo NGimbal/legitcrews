@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://perryco.org"
+offices:
+  - name: "Perry County"
+    topic: permits
+    url: "https://perryco.org/departments/planning-commission/"
 ---
 
 The state registers home improvement contractors in Perry County. The state rules are the same everywhere in Pennsylvania.

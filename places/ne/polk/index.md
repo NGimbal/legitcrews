@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://polkcounty.nebraska.gov"
 offices:
-  - name: Polk County
+  - name: "Polk County"
     topic: permits
     url: "https://polkcounty.nebraska.gov/planning-zoning"
 ---

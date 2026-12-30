@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.skagitcountywa.gov"
 offices:
-  - name: Skagit County
+  - name: "Skagit County"
     topic: permits
     url: "https://skagitcountywa.gov/departments/planningandpermit/dept.htm"
-  - name: Mount Vernon
+  - name: "Mount Vernon"
     topic: permits
     url: "https://www.mountvernonwa.gov/1287/Building"
 ---

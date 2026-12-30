@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+website: "https://www.mohave.gov"
 offices:
-  - name: Mohave County
+  - name: "Mohave County"
     topic: permits
     url: "https://www.mohave.gov/departments/development-services/building-division/documents/benefits-of-building-permits"
+  - name: "Mohave County"
+    topic: portal
+    url: "https://co-mohave-az.smartgovcommunity.com/"
+    phone: "928-757-0903"
 ---
 
 The state licenses contractors in nearly every trade in Mohave County. The state rules are the same everywhere in Arizona.

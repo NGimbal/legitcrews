@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.kcgov.us"
 offices:
-  - name: Hayden
+  - name: "Kootenai County"
+    topic: permits
+    url: "https://www.kcgov.us/223/Building-Permit-Reports"
+    phone: "208-446-1040"
+  - name: "Hayden"
     topic: permits
     url: "https://www.haydenid.gov/departments/building/index.php"
-  - name: Rathdrum
+  - name: "Rathdrum"
     topic: permits
     url: "https://rathdrum.gov/pview.aspx?id=773"
 ---

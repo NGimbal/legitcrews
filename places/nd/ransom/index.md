@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://ransomcountynd.net"
+offices:
+  - name: "Lisbon"
+    topic: permits
+    url: "https://cityoflisbon.net/2018/08/21/chapter-14-building-regulations/"
 ---
 
 The state licenses contractors, electricians and plumbers in Ransom County. The state rules are the same everywhere in North Dakota.

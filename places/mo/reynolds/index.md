@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://reynoldscounty-mo.gov"
 ---
 
 The state offers a statewide license to electrical contractors in Reynolds County. The state rules are the same everywhere in Missouri.

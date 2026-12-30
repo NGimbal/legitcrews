@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://wellscounty.org"
+offices:
+  - name: "Bluffton"
+    topic: permits
+    url: "https://blufftonindiana.net/193/Building-Department"
+    phone: "260-824-6068"
 ---
 
 The state licenses plumbers in Wells County. The state rules are the same everywhere in Indiana.

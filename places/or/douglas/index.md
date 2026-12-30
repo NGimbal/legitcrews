@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://douglascountyor.gov"
 offices:
-  - name: Douglas County
+  - name: "Douglas County"
     topic: permits
     url: "https://www.douglascountyor.gov/192/Building"
 ---

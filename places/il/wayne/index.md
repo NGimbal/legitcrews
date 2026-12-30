@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: "Fairfield"
+    topic: permits
+    url: "https://cityoffairfieldillinois.com/building-permits/"
+    phone: "618-842-2294"
 ---
 
 The state licenses roofers and plumbers in Wayne County. The state rules are the same everywhere in Illinois.

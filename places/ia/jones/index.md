@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.jonescountyiowa.gov"
 offices:
-  - name: Jones County
+  - name: "Jones County"
     topic: permits
     url: "https://www.jonescountyiowa.gov/land_use/planning_and_zoning_commission/"
+    phone: "319-462-2282"
+  - name: "Anamosa"
+    topic: permits
+    url: "https://www.anamosa-iowa.org/government/licenses___permits.php"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Jones County. The state rules are the same everywhere in Iowa.

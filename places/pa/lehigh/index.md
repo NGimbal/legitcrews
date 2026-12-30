@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://lehighcountypa.gov"
 offices:
-  - name: Allentown
+  - name: "Allentown"
     topic: permits
     url: "https://www.allentownpa.gov/en-us/Government/Departments/Community-Economic-Development/Building-Standards-and-Safety/Building-Construction"
 ---

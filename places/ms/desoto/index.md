@@ -10,10 +10,11 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://www.desotocountyms.gov"
 offices:
-  - name: DeSoto County
+  - name: "DeSoto County"
     topic: permits
-    url: "https://www.desotocountyms.gov/536/Permits"
+    url: "https://www.desotocountyms.gov/240/Building-Inspections"
 ---
 
 The state licenses commercial and residential contractors in DeSoto County. The state rules are the same everywhere in Mississippi.

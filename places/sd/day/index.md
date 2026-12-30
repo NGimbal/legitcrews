@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: "Day County"
+    topic: permits
+    url: "https://day.sdcounties.org/planning-zoning/"
+    phone: "605-345-9502"
 ---
 
 The state licenses electricians and plumbers in Day County. The state rules are the same everywhere in South Dakota.

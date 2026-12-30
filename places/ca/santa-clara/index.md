@@ -10,17 +10,18 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://plandev.santaclaracounty.gov"
 offices:
-  - name: Santa Clara County
+  - name: "Santa Clara County"
     topic: permits
     url: "https://plandev.santaclaracounty.gov/services/development-services/building/apply-building-permit"
-  - name: Palo Alto
+  - name: "Palo Alto"
     topic: permits
     url: "https://www.paloalto.gov/Departments/Planning-Development-Services/Development-Services/Start-the-Permit-Process/Apply-for-a-Building-Permit"
-  - name: San Jose
+  - name: "San Jose"
     topic: permits
     url: "https://www.sanjoseca.gov/business/development-services-permit-center/building-division"
-  - name: Santa Clara
+  - name: "Santa Clara"
     topic: permits
     url: "https://www.santaclaraca.gov/business-development/development-projects/building-division"
 ---

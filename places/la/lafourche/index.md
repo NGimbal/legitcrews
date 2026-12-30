@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+offices:
+  - name: "Lafourche Parish"
+    topic: permits
+    url: "https://www.lafourchegov.org/permits-and-planning"
 ---
 
 The state licenses contractors and plumbers in Lafourche Parish. The state rules are the same everywhere in Louisiana.

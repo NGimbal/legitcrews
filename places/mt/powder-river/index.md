@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://prco.mt.gov"
+offices:
+  - name: "Broadus"
+    topic: permits
+    url: "https://townofbroadus.com/planning-and-inspections"
+    phone: "406-436-2409"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Powder River County. The state rules are the same everywhere in Montana.

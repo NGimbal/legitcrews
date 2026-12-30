@@ -10,8 +10,20 @@ reviewed: false
 rules: []
 todo:
   - Call Elmira Code Enforcement, 607-737-5654
+website: "https://www.chemungcountyny.gov"
 offices:
-  - name: Southport
+  - name: "Chemung County"
+    topic: licenses
+    url: "https://www.chemungcountyny.gov/409/Contractor-Information"
+  - name: "Chemung County"
+    topic: permits
+    url: "https://www.chemungcountyny.gov/339/Permits"
+    phone: "607-733-1837"
+  - name: "Elmira"
+    topic: permits
+    url: "https://www.cityofelmirany.gov/214/Permit-Applications"
+    note: "Plumbers register with the city."
+  - name: "Southport"
     topic: permits
     url: "https://ecode360.com/9625995"
 ---

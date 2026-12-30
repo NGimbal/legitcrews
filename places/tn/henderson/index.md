@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.hendersoncountytn.gov"
+offices:
+  - name: "Lexington"
+    topic: permits
+    url: "https://www.lexingtontn.gov/bldg_inspector.html"
+    phone: "731-968-7091"
 ---
 
 The state licenses contractors above a set job size in Henderson County. The state rules are the same everywhere in Tennessee.

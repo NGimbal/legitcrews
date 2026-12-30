@@ -11,7 +11,7 @@ licensed_by: ny/new-york-city
 rules: []
 todo: []
 offices:
-  - name: Bloomfield
+  - name: "Bloomfield"
     topic: permits
     url: "https://ecode360.com/12237578"
 ---

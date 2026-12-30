@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.miamicountyin.gov"
+offices:
+  - name: "Miami County"
+    topic: permits
+    url: "https://www.miamicountyin.gov/603/Planning-Department"
 ---
 
 The state licenses plumbers in Miami County. The state rules are the same everywhere in Indiana.

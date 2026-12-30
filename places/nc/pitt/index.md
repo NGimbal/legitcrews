@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.pittcountync.gov"
 offices:
-  - name: Pitt County
+  - name: "Pitt County"
     topic: permits
     url: "https://www.pittcountync.gov/1418/New-Construction-Permits-Inspections"
-  - name: Greenville
+    phone: "252-902-3150"
+  - name: "Greenville"
     topic: permits
     url: "https://www.greenvillenc.gov/525/Inspections-and-Permits"
 ---

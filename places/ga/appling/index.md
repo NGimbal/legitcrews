@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://applingcountyga.org"
+offices:
+  - name: "Appling County"
+    topic: permits
+    url: "https://applingcountyga.org/?page_id=155"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Appling County. The state rules are the same everywhere in Georgia.

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.mason.tx.us"
+offices:
+  - name: "Mason"
+    topic: permits
+    url: "https://www.cityofmason.us/181/Building-Permits-Inspection-Department"
+    phone: "325-347-6449"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Mason County. Texas doesn't license general contractors or roofers at the state level.

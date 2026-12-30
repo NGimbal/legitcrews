@@ -10,26 +10,28 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.webercountyutah.gov"
 offices:
-  - name: Weber County
+  - name: "Weber County"
     topic: permits
     url: "https://www.webercountyutah.gov/inspection/"
-  - name: Farr West
+    phone: "801-399-8770"
+  - name: "Farr West"
     topic: permits
     url: "https://farrwestcity.gov/departments"
-  - name: North Ogden
+  - name: "North Ogden"
     topic: permits
     url: "https://northogdencity.gov/departments/building/building_codes.php"
-  - name: Ogden
+  - name: "Ogden"
     topic: permits
     url: "https://ogdencity.gov/183/Building-Inspections"
-  - name: Pleasant View
+  - name: "Pleasant View"
     topic: permits
     url: "https://www.pleasantviewut.gov/193/Permits"
-  - name: Riverdale
+  - name: "Riverdale"
     topic: permits
     url: "https://www.riverdaleutah.gov/business/building_inspections/index.php"
-  - name: West Haven
+  - name: "West Haven"
     topic: permits
     url: "https://www.westhavenut.gov/departments/community_development/building_department.php"
 ---

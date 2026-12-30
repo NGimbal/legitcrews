@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.lamb.tx.us"
+offices:
+  - name: "Lamb County"
+    topic: permits
+    url: "https://www.co.lamb.tx.us/page/permits"
+    phone: "806-385-4222"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Lamb County. Texas doesn't license general contractors or roofers at the state level.

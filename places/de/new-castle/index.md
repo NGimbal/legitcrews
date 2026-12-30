@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: de
 rules: []
 todo: []
+website: "https://www.newcastlede.gov"
 offices:
-  - name: New Castle County
+  - name: "New Castle County"
     topic: licenses
     url: "https://www.newcastlede.gov/180/Contractor-Licensing"
-  - name: New Castle County
+  - name: "New Castle County"
     topic: permits
-    url: "https://www.newcastlede.gov/775/Local-Permits"
-  - name: Newark
+    url: "https://www.newcastlede.gov/2503/Permits-Inspections"
+  - name: "Newark"
     topic: permits
     url: "https://newarkde.gov/95/Building-Permits"
 ---

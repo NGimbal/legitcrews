@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.greencountywi.org"
 offices:
-  - name: Monticello
+  - name: "Green County"
+    topic: permits
+    url: "https://www.greencountywi.org/324/Policies-Procedures-and-Permits"
+  - name: "Monticello"
     topic: permits
     url: "https://ecode360.com/32834750"
 ---

@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://hamblencountytn.gov"
 offices:
-  - name: Hamblen County
+  - name: "Hamblen County"
     topic: permits
     url: "https://www.hamblencountytn.gov/building-inspections/"
+    phone: "423-581-1373"
 ---
 
 The state licenses contractors above a set job size in Hamblen County. The state rules are the same everywhere in Tennessee.

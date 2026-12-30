@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.co.somerset.pa.us"
+offices:
+  - name: "Somerset County"
+    topic: permits
+    url: "https://www.co.somerset.pa.us/department.asp?deptnum=231"
 ---
 
 The state registers home improvement contractors in Somerset County. The state rules are the same everywhere in Pennsylvania.

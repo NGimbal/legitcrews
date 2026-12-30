@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.lagrangecounty.org"
+offices:
+  - name: "LaGrange County"
+    topic: permits
+    url: "https://www.lagrangecounty.org/department/index.php?structureid=45"
 ---
 
 The state licenses plumbers in LaGrange County. The state rules are the same everywhere in Indiana.

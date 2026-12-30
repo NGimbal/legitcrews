@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://www.crosscountyar.org"
+offices:
+  - name: "Wynne"
+    topic: permits
+    url: "https://www.cityofwynne.gov/planning-department"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Cross County. The state rules are the same everywhere in Arkansas.

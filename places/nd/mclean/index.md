@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.mcleancountynd.gov"
+offices:
+  - name: "McLean County"
+    topic: permits
+    url: "https://www.mcleancountynd.gov/departments/planning-zoning/"
+    phone: "701-462-8806"
 ---
 
 The state licenses contractors, electricians and plumbers in McLean County. The state rules are the same everywhere in North Dakota.

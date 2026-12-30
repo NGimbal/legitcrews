@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://oklahoma.gov"
+offices:
+  - name: "Cordell"
+    topic: permits
+    url: "https://cityofcordell.com/building-permits-and-inspections"
+    phone: "580-832-3825"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Washita County. The state rules are the same everywhere in Oklahoma.

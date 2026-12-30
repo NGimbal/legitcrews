@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "http://www.georgecountyms.com"
+offices:
+  - name: "Lucedale"
+    topic: permits
+    url: "https://cityoflucedale.com/departments/zoning-planning/"
+    phone: "601-947-2082"
 ---
 
 The state licenses commercial and residential contractors in George County. The state rules are the same everywhere in Mississippi.

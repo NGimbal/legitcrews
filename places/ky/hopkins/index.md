@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://hopkinscounty.ky.gov"
+offices:
+  - name: "Hopkins County"
+    topic: permits
+    url: "https://hopkinscounty.ky.gov/index.php/departments/133-hopkins-county-planning-and-zoning"
+    phone: "270-825-4457"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Hopkins County. The state rules are the same everywhere in Kentucky.

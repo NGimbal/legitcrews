@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://adamscounty.iowa.gov"
+offices:
+  - name: "Adams County"
+    topic: permits
+    url: "https://adamscounty.iowa.gov/zoning/"
+    phone: "641-322-4312"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Adams County. The state rules are the same everywhere in Iowa.

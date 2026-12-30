@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://custercounty-co.gov"
 offices:
-  - name: Custer County
+  - name: "Custer County"
     topic: permits
     url: "https://custercounty-co.gov/departments/planning-zoning/building-permits-applications/"
 ---

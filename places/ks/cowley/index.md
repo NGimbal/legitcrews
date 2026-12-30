@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.cowleycountyks.gov"
 offices:
-  - name: Cowley County
+  - name: "Cowley County"
     topic: permits
     url: "https://www.cowleycountyks.gov/205/Licenses-Permits"
 ---

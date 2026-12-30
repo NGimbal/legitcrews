@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://jeffersoncountyfl.gov"
 offices:
-  - name: Jefferson County
+  - name: "Jefferson County"
     topic: permits
     url: "https://www.jeffersoncountyfl.gov/p/county-departments/building"
 ---

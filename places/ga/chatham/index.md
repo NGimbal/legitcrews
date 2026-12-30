@@ -10,17 +10,18 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://buildingsafety.chathamcountyga.gov"
 offices:
-  - name: Chatham County
+  - name: "Chatham County"
     topic: permits
     url: "https://buildingsafety.chathamcountyga.gov/PermitsInspections/Forms"
-  - name: Garden City
+  - name: "Garden City"
     topic: permits
     url: "https://gardencity-ga.gov/Departments/Planning-Economic-Development/Development-Review-Permitting"
-  - name: Pooler
+  - name: "Pooler"
     topic: permits
     url: "https://www.pooler-ga.gov/departments/building-inspections/"
-  - name: Port Wentworth
+  - name: "Port Wentworth"
     topic: permits
     url: "https://portwentworthga.gov/srvc-permitting/"
 ---

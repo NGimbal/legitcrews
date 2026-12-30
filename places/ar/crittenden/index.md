@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+offices:
+  - name: "Marion"
+    topic: permits
+    url: "https://marionar.gov/1198/Permits-Inspections"
+    phone: "870-739-5410"
+  - name: "West Memphis"
+    topic: permits
+    url: "https://www.westmemphisar.gov/460/APPLICATIONS-PERMITS"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Crittenden County. The state rules are the same everywhere in Arkansas.

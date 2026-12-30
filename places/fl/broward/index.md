@@ -12,13 +12,16 @@ rules: []
 todo:
   - Check whether the county still issues local licenses
 offices:
-  - name: Coconut Creek
+  - name: "Broward County"
+    topic: permits
+    url: "https://epermits.broward.org/"
+  - name: "Coconut Creek"
     topic: permits
     url: "https://coconutcreek.gov/sustainable-development/building-department"
-  - name: Miramar
+  - name: "Miramar"
     topic: permits
     url: "https://www.miramarfl.gov/Departments/Building-Planning-Zoning/Building-Permits-Inspections"
-  - name: Pompano Beach
+  - name: "Pompano Beach"
     topic: permits
     url: "https://www.pompanobeachfl.gov/pages/building_inspections"
 ---

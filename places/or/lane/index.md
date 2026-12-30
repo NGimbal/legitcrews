@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://lanecounty.org"
 offices:
-  - name: Eugene
+  - name: "Lane County"
+    topic: permits
+    url: "https://lanecounty.org/how_do_i/apply/building_permits"
+  - name: "Eugene"
     topic: permits
     url: "https://pdd.eugene-or.gov/buildingpermits"
-  - name: Springfield
+  - name: "Springfield"
     topic: permits
     url: "https://springfield-or.gov/city/development-public-works/applications-licenses-and-permits/building-permits-and-applications/"
 ---

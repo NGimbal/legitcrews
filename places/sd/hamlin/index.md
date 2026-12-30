@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://hamlinco.us"
+offices:
+  - name: "Hamlin County"
+    topic: permits
+    url: "https://hamlinco.us/"
 ---
 
 The state licenses electricians and plumbers in Hamlin County. The state rules are the same everywhere in South Dakota.

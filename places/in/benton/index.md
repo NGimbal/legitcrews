@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.bentoncounty.in.gov"
 offices:
-  - name: Benton County
+  - name: "Benton County"
     topic: permits
     url: "https://www.bentoncounty.in.gov/department/building-inspector"
 ---

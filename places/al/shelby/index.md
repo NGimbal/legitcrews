@@ -11,9 +11,16 @@ licensed_by: al
 rules: []
 todo: []
 offices:
-  - name: Pelham
+  - name: "Shelby County"
+    topic: permits
+    url: "https://www.shelbyal.com/227/Development-Services"
+    phone: "205-620-6650"
+  - name: "Pelham"
     topic: permits
     url: "https://pelhamalabama.gov/164/Building-Department"
+  - name: "Shelby"
+    topic: permits
+    url: "https://www.shelbyal.com/236/Permits-and-Inspections"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Shelby County. The state rules are the same everywhere in Alabama.

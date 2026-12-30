@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: "Albemarle County"
+    topic: permits
+    url: "https://www.albemarle.org/how-do-i/apply/apply-for-a-building-permit"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Albemarle County. The state rules are the same everywhere in Virginia.

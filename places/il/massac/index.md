@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://massaccountyil.gov"
+offices:
+  - name: "Metropolis"
+    topic: permits
+    url: "https://www.metropolisil.gov/page/building-zoning-frequently-asked-questions/"
 ---
 
 The state licenses roofers and plumbers in Massac County. The state rules are the same everywhere in Illinois.

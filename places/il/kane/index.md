@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.kanecountyil.gov"
 offices:
-  - name: Elgin
+  - name: "Kane County"
+    topic: permits
+    url: "https://www.kanecountyil.gov/FDER/Pages/Development/Building&ZoningDivision.aspx"
+  - name: "Elgin"
     topic: licenses
     url: "https://elginil.gov/311/Community-Development"
-  - name: Elgin
+  - name: "Elgin"
     topic: permits
     url: "https://elginil.gov/2614/Permits"
 ---

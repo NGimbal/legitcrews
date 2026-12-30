@@ -11,9 +11,10 @@ licensed_by: ms
 rules: []
 todo: []
 offices:
-  - name: Brookhaven
+  - name: "Brookhaven"
     topic: permits
     url: "https://brookhaven-ms.gov/forms-and-documents/building-permits/"
+    phone: "601-833-7766"
 ---
 
 The state licenses commercial and residential contractors in Lincoln County. The state rules are the same everywhere in Mississippi.

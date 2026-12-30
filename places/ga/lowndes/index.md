@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.lowndescounty.com"
+offices:
+  - name: "Lowndes County"
+    topic: permits
+    url: "https://www.lowndescounty.com/498/Building-Permits-and-Inspections"
+    phone: "229-671-3240"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Lowndes County. The state rules are the same everywhere in Georgia.

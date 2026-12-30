@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.colecounty.org"
 offices:
-  - name: Jefferson City
+  - name: "Cole County"
+    topic: permits
+    url: "https://www.colecounty.org/280/Building-Permits"
+    phone: "573-634-9100"
+  - name: "Jefferson City"
     topic: licenses
     url: "https://jeffersoncitymo.gov/government/building_regulations/electrical.php"
-  - name: Jefferson City
+  - name: "Jefferson City"
     topic: permits
     url: "https://www.jeffersoncitymo.gov/government/building_regulations/permits.php"
 ---

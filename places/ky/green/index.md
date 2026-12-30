@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://www.greenupcountyky.gov"
+offices:
+  - name: "Green County"
+    topic: permits
+    url: "https://www.greenupcountyky.gov/buildingpermits"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Green County. The state rules are the same everywhere in Kentucky.

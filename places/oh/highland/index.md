@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.highlandcountyeng.org"
+offices:
+  - name: "Highland County"
+    topic: permits
+    url: "https://www.co.highland.oh.us/offices/planning.html"
+    phone: "937-393-1911"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Highland County. The state rules are the same everywhere in Ohio.

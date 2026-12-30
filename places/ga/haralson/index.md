@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.haralsoncountyga.gov"
 offices:
-  - name: Haralson County
+  - name: "Haralson County"
     topic: permits
     url: "https://www.haralsoncountyga.gov/planning-and-zoning.cfm"
-  - name: Tallapoosa
+  - name: "Tallapoosa"
     topic: permits
     url: "https://tallapoosaga.gov/download-pages/building-permit-residential/"
 ---

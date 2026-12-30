@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.starkco.illinois.gov"
+offices:
+  - name: "Stark County"
+    topic: permits
+    url: "https://www.starkco.illinois.gov/departments/building-and-zoning"
 ---
 
 The state licenses roofers and plumbers in Stark County. The state rules are the same everywhere in Illinois.

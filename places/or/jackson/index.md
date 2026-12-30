@@ -10,17 +10,18 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://jacksoncountyor.gov"
 offices:
-  - name: Jackson County
+  - name: "Jackson County"
     topic: permits
     url: "https://jacksoncountyor.gov/departments/development_services/building/index.php"
-  - name: Ashland
+  - name: "Ashland"
     topic: permits
     url: "https://ashlandoregon.gov/162/Building-Division"
-  - name: Central Point
+  - name: "Central Point"
     topic: permits
     url: "https://centralpointoregon.gov/160/Building"
-  - name: Medford
+  - name: "Medford"
     topic: permits
     url: "https://www.medfordoregon.gov/Government/Departments/Building-Safety/Apply-for-a-Permit"
 ---

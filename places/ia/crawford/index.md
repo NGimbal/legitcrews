@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.crawfordcounty.iowa.gov"
+offices:
+  - name: "Crawford County"
+    topic: permits
+    url: "https://www.crawfordcounty.iowa.gov/zoning/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Crawford County. The state rules are the same everywhere in Iowa.

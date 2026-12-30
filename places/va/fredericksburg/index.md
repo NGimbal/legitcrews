@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.fredericksburgva.gov"
+offices:
+  - name: "Fredericksburg"
+    topic: permits
+    url: "https://www.fredericksburgva.gov/814/Building-Services"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Fredericksburg. The state rules are the same everywhere in Virginia.

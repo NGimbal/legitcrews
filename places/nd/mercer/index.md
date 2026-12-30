@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.mercercountynd.com"
 offices:
-  - name: Hazen
+  - name: "Mercer County"
+    topic: permits
+    url: "https://www.mercercountynd.com/boards/planning-zoning"
+  - name: "Hazen"
     topic: permits
     url: "https://hazennd.gov/permits-licenses-and-forms"
 ---

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.beltramicountymn.gov"
 offices:
-  - name: Beltrami County
+  - name: "Beltrami County"
     topic: permits
     url: "https://www.beltramicountymn.gov/business-development/environmental-services/building-and-construction/"
 ---

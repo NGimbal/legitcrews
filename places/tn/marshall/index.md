@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.marshallcountytn.gov"
 offices:
-  - name: Marshall County
+  - name: "Marshall County"
     topic: permits
     url: "https://www.marshallcountytn.gov/building-inspector-codes"
 ---

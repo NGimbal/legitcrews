@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://fayettecountyga.gov"
 offices:
-  - name: Fayette County
+  - name: "Fayette County"
     topic: permits
     url: "https://fayettecountyga.gov/departments/building_safety/faqs.php"
-  - name: Fayetteville
+  - name: "Fayetteville"
     topic: licenses
     url: "https://www.fayetteville-ga.gov/165/Contractor-Licensing-Requirements"
-  - name: Fayetteville
+  - name: "Fayetteville"
     topic: permits
     url: "https://www.fayetteville-ga.gov/162/Building-Inspections"
 ---

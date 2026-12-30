@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://www.independencecounty.com"
+offices:
+  - name: "Batesville"
+    topic: permits
+    url: "https://www.batesvillearkansas.gov/City-Documents/Monthly-Permits"
+    phone: "870-698-2400"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Independence County. The state rules are the same everywhere in Arkansas.

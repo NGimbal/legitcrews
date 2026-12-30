@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://www.escambiacountyal.gov"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Escambia County. The state rules are the same everywhere in Alabama.

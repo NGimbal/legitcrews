@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://dolocnty.colorado.gov"
+offices:
+  - name: "Dolores County"
+    topic: permits
+    url: "https://dolocnty.colorado.gov/permits"
+    phone: "970-677-2383"
 ---
 
 The state licenses electricians and plumbers in Dolores County. The state rules are the same everywhere in Colorado.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://leecountytx.gov"
+offices:
+  - name: "Lee County"
+    topic: permits
+    url: "https://leecountytx.gov/development-services/"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Lee County. Texas doesn't license general contractors or roofers at the state level.

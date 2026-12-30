@@ -10,8 +10,17 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.lyoncountymn.gov"
 offices:
-  - name: Tracy
+  - name: "Lyon County"
+    topic: permits
+    url: "https://www.lyoncountymn.gov/departments/planning-and-zoning"
+    phone: "507-532-8207"
+  - name: "Marshall"
+    topic: permits
+    url: "https://ci.marshall.mn.us/community_planning/permits/index.php"
+    phone: "507-537-6773"
+  - name: "Tracy"
     topic: permits
     url: "https://tracymn.gov/building"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://casscountyil.gov"
+offices:
+  - name: "Cass County"
+    topic: permits
+    url: "https://casscountyil.gov/download_file/view/194/235"
 ---
 
 The state licenses roofers and plumbers in Cass County. The state rules are the same everywhere in Illinois.

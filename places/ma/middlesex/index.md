@@ -11,40 +11,40 @@ licensed_by: ma
 rules: []
 todo: []
 offices:
-  - name: Arlington
+  - name: "Arlington"
     topic: permits
     url: "https://www.arlingtonma.gov/departments/inspectional-services/building-permit-activity"
-  - name: Bedford
+  - name: "Bedford"
     topic: permits
     url: "https://bedfordma.gov/162/Building-Department"
-  - name: Cambridge
+  - name: "Cambridge"
     topic: permits
     url: "https://www.cambridgema.gov/inspection"
-  - name: Dracut
+  - name: "Dracut"
     topic: permits
     url: "https://www.dracutma.gov/187/Building-Permits---When-Are-They-Require"
-  - name: Groton
+  - name: "Groton"
     topic: permits
     url: "https://www.grotonma.gov/government/departments/building-department/"
-  - name: Marlborough
+  - name: "Marlborough"
     topic: permits
     url: "https://marlborough-ma.gov/248/Inspectional-Services"
-  - name: Somerville
+  - name: "Somerville"
     topic: permits
     url: "https://www.somervillema.gov/departments/isd/building-division"
-  - name: Tewksbury
+  - name: "Tewksbury"
     topic: permits
     url: "https://tewksbury-ma.gov/189/Building-Department"
-  - name: Wakefield
+  - name: "Wakefield"
     topic: permits
     url: "https://www.wakefieldma.gov/273/Inspectional-Services-Zoning"
-  - name: Watertown
+  - name: "Watertown"
     topic: permits
     url: "https://www.watertown-ma.gov/inspectional-services"
-  - name: Westford
+  - name: "Westford"
     topic: permits
     url: "https://westfordma.gov/852/Small-Business-Permitting-Guide-PDF"
-  - name: Woburn
+  - name: "Woburn"
     topic: permits
     url: "https://woburnma.gov/government/inspectional-services/"
 ---

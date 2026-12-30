@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://lafayettecountymo.gov"
 offices:
-  - name: Lafayette County
+  - name: "Lafayette County"
     topic: permits
     url: "https://lafayettecountymo.gov/services/planning___economic_development/applications.php"
-  - name: Lexington
+    phone: "660-259-4439"
+  - name: "Lexington"
     topic: permits
     url: "https://lexingtonmo.gov/building"
 ---

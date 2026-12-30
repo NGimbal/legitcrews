@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://centrecountypa.gov"
+offices:
+  - name: "Centre County"
+    topic: permits
+    url: "https://centrecountypa.gov/939/Building-Permit-Reports"
 ---
 
 The state registers home improvement contractors in Centre County. The state rules are the same everywhere in Pennsylvania.

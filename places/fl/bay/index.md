@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.baycountyfl.gov"
 offices:
-  - name: Bay County
+  - name: "Bay County"
     topic: licenses
     url: "https://www.baycountyfl.gov/157/Contractor-Licensing"
+  - name: "Bay County"
+    topic: permits
+    url: "https://www.baycountyfl.gov/154/Building-Safety"
 ---
 
 The state licenses most construction trades in Bay County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

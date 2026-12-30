@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.goliad.tx.us"
+offices:
+  - name: "Goliad"
+    topic: permits
+    url: "http://goliadtx.net/2152/Building-Inspection"
+    phone: "361-645-3454"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Goliad County. Texas doesn't license general contractors or roofers at the state level.

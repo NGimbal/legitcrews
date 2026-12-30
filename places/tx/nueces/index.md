@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.nuecesco.com"
 offices:
-  - name: Corpus Christi
+  - name: "Corpus Christi"
     topic: permits
     url: "https://www.corpuschristitx.gov/department-directory/development-services/applications-permits-and-guidance/building-permits/"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.yoakumcounty.gov"
+offices:
+  - name: "Denver City"
+    topic: permits
+    url: "https://denvercitytexas.org/how_do_i_/building_permit.php"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Yoakum County. Texas doesn't license general contractors or roofers at the state level.

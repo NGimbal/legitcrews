@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www2.auglaizecounty.org"
+offices:
+  - name: "Auglaize County"
+    topic: permits
+    url: "https://www2.auglaizecounty.org/county-info/zoning-regulations"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Auglaize County. The state rules are the same everywhere in Ohio.

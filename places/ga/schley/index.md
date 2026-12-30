@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://schleycountyga.us"
+offices:
+  - name: "Ellaville"
+    topic: permits
+    url: "https://www.ellavillega.org/planning-and-zoning-board"
+    phone: "229-937-2143"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Schley County. The state rules are the same everywhere in Georgia.

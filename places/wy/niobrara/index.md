@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://www.niobraracounty.org"
+offices:
+  - name: "Niobrara County"
+    topic: permits
+    url: "https://www.niobraracounty.org/_departments/_planning_and_zoning/index.asp"
+    phone: "307-334-2211"
 ---
 
 The state licenses electricians in Niobrara County. The state rules are the same everywhere in Wyoming.

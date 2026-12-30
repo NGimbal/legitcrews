@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.keweenawcountyonline.org"
+offices:
+  - name: "Keweenaw County"
+    topic: permits
+    url: "https://www.keweenawcountyonline.org/department-zoning.php"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Keweenaw County. The state rules are the same everywhere in Michigan.

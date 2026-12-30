@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.montourcounty.gov"
+offices:
+  - name: "Montour County"
+    topic: permits
+    url: "https://www.montourcounty.gov/departments/zoning"
 ---
 
 The state registers home improvement contractors in Montour County. The state rules are the same everywhere in Pennsylvania.

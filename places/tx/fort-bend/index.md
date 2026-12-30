@@ -10,17 +10,19 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.fortbendcountytx.gov"
 offices:
-  - name: Fort Bend County
+  - name: "Fort Bend County"
     topic: permits
     url: "https://www.fortbendcountytx.gov/government/departments/county-services/engineering/permits/development-permit"
-  - name: Missouri City
+  - name: "Missouri City"
     topic: permits
     url: "https://missouricitytx.gov/237"
-  - name: Rosenberg
+  - name: "Rosenberg"
     topic: permits
     url: "https://www.rosenbergtx.gov/323/Building-Permits-Inspections"
-  - name: Stafford
+    phone: "832-595-3500"
+  - name: "Stafford"
     topic: permits
     url: "https://www.staffordtx.gov/158/Building-Permits-Inspections"
 ---

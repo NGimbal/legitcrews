@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.maconcountync.gov"
+offices:
+  - name: "Macon County"
+    topic: permits
+    url: "https://www.maconcountync.gov/344/Permits-Licenses-Inspections"
+  - name: "Macon County"
+    topic: portal
+    url: "https://app.govwell.com/macon-county-nc"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Macon County. The state rules are the same everywhere in North Carolina.

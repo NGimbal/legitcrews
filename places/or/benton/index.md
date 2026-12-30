@@ -10,14 +10,16 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://cd.bentoncountyor.gov"
 offices:
-  - name: Benton County
+  - name: "Benton County"
     topic: permits
-    url: "https://cd.bentoncountyor.gov/permits/"
-  - name: Corvallis
+    url: "https://cd.bentoncountyor.gov/building-division-permit-process"
+    phone: "541-766-6819"
+  - name: "Corvallis"
     topic: permits
     url: "https://www.corvallisoregon.gov/ds/page/structural-building-permit"
-  - name: Philomath
+  - name: "Philomath"
     topic: permits
     url: "https://www.philomathoregon.gov/building/page/building-permits"
 ---

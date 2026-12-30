@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://noblecountyohio.gov"
+offices:
+  - name: "Noble County"
+    topic: permits
+    url: "https://noblecountyohio.gov/noble-county-planning-commission/"
+    phone: "740-732-2702"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Noble County. The state rules are the same everywhere in Ohio.

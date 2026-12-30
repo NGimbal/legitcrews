@@ -10,10 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://jeffersoncounty.in.gov"
 offices:
-  - name: Jefferson County
+  - name: "Jefferson County"
     topic: permits
-    url: "https://jeffersoncounty.in.gov/293/Planning-Zoning-Building-Inspection"
+    url: "https://jeffersoncounty.in.gov/307/Building-Permits-Inspection"
 ---
 
 The state licenses plumbers in Jefferson County. The state rules are the same everywhere in Indiana.

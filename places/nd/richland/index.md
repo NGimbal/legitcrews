@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.co.richland.nd.us"
+offices:
+  - name: "Wahpeton"
+    topic: permits
+    url: "https://www.wahpeton.com/buildingofficial"
 ---
 
 The state licenses contractors, electricians and plumbers in Richland County. The state rules are the same everywhere in North Dakota.

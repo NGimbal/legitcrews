@@ -11,16 +11,16 @@ licensed_by: nj
 rules: []
 todo: []
 offices:
-  - name: Barrington
+  - name: "Barrington"
     topic: permits
     url: "https://ecode360.com/38916908"
-  - name: Merchantville
+  - name: "Merchantville"
     topic: permits
     url: "https://ecode360.com/34642347"
-  - name: Pennsauken
+  - name: "Pennsauken"
     topic: permits
     url: "https://ecode360.com/11305961"
-  - name: Runnemede
+  - name: "Runnemede"
     topic: permits
     url: "https://ecode360.com/13117465"
 ---

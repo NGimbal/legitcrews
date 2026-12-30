@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://co.caroline.va.us"
+offices:
+  - name: "Caroline County"
+    topic: permits
+    url: "https://co.caroline.va.us/406/Building-Inspections"
+    phone: "804-633-4303"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Caroline County. The state rules are the same everywhere in Virginia.

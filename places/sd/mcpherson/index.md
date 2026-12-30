@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://mcpherson.sdcounty.gov"
 offices:
-  - name: McPherson County
+  - name: "McPherson County"
     topic: permits
     url: "https://mcpherson.sdcounty.gov/planning-zoning/"
 ---

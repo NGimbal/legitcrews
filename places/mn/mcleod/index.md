@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.mcleodcountymn.gov"
+offices:
+  - name: "McLeod County"
+    topic: permits
+    url: "https://www.mcleodcountymn.gov/departments/environmental_services/planning___zoning/forms___applications.php"
+    phone: "320-484-4300"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in McLeod County. The state rules are the same everywhere in Minnesota.

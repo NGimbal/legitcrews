@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://alleghanycounty-nc.gov"
+offices:
+  - name: "Alleghany County"
+    topic: permits
+    url: "https://alleghanycounty-nc.gov/planning-inspection/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Alleghany County. The state rules are the same everywhere in North Carolina.

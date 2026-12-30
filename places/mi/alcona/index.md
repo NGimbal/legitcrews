@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://alconacountymi.com"
+offices:
+  - name: "Alcona County"
+    topic: permits
+    url: "https://alconacountymi.com/building-department/"
+    phone: "989-724-9440"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Alcona County. The state rules are the same everywhere in Michigan.

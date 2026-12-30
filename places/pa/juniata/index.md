@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://juniatacountypa.gov"
 ---
 
 The state registers home improvement contractors in Juniata County. The state rules are the same everywhere in Pennsylvania.

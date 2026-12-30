@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.buckinghamcountyva.org"
+offices:
+  - name: "Buckingham County"
+    topic: permits
+    url: "https://www.buckinghamcountyva.org/departments/building_inspections/index.php"
+    phone: "434-969-4242"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Buckingham County. The state rules are the same everywhere in Virginia.

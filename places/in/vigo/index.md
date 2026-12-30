@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.vigocounty.in.gov"
 offices:
-  - name: Vigo County
+  - name: "Vigo County"
     topic: permits
     url: "https://www.vigocounty.in.gov/department/"
+    phone: "812-462-3365"
 ---
 
 The state licenses plumbers in Vigo County. The state rules are the same everywhere in Indiana.

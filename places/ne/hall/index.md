@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://www.hallcountyne.gov"
+offices:
+  - name: "Hall County"
+    topic: permits
+    url: "https://www.hallcountyne.gov/departments/building_inspection/index.php"
+  - name: "Grand Island"
+    topic: permits
+    url: "https://www.grand-island.com/page/building-permit-requirements/"
 ---
 
 The state registers contractors and licenses electricians in Hall County. The state rules are the same everywhere in Nebraska.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.deltacountytx.com"
+offices:
+  - name: "Delta County"
+    topic: permits
+    url: "https://www.deltacountytx.com/development-services"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Delta County. Texas doesn't license general contractors or roofers at the state level.

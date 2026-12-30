@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://walworthco.org"
+offices:
+  - name: "Walworth County"
+    topic: permits
+    url: "https://walworthco.org/planning-zoning/walworth-county-building-permit-application/"
 ---
 
 The state licenses electricians and plumbers in Walworth County. The state rules are the same everywhere in South Dakota.

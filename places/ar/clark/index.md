@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://clarkcountyar.gov"
+offices:
+  - name: "Clark County"
+    topic: permits
+    url: "https://www.clarkcountyar.gov/building"
+  - name: "Arkadelphia"
+    topic: permits
+    url: "https://www.arkadelphia.gov/1197/Building-Department"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Clark County. The state rules are the same everywhere in Arkansas.

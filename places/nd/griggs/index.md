@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.griggscountynd.gov"
+offices:
+  - name: "Cooperstown"
+    topic: permits
+    url: "https://www.cooperstownnd.com/permits-forms"
 ---
 
 The state licenses contractors, electricians and plumbers in Griggs County. The state rules are the same everywhere in North Dakota.

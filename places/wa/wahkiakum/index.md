@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.co.wahkiakum.wa.us"
+offices:
+  - name: "Wahkiakum County"
+    topic: permits
+    url: "https://www.co.wahkiakum.wa.us/280/Building-Planning"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Wahkiakum County. The state rules are the same everywhere in Washington.

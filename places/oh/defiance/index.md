@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.defiance-county.com"
+offices:
+  - name: "Defiance County"
+    topic: permits
+    url: "https://www.defiance-county.com/engineer/engineer4.htm"
+  - name: "Defiance"
+    topic: permits
+    url: "https://cityofdefiance.com/157/Building-Inspection"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Defiance County. The state rules are the same everywhere in Ohio.

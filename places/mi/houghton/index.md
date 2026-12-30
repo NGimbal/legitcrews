@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.houghtoncounty.net"
+offices:
+  - name: "Houghton"
+    topic: permits
+    url: "https://www.cityofhoughton.com/building-planning-zoning/"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Houghton County. The state rules are the same everywhere in Michigan.

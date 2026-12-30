@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://clark.wa.gov"
 offices:
-  - name: Clark County
+  - name: "Clark County"
     topic: permits
     url: "https://clark.wa.gov/community-development/building-permits"
 ---

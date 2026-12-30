@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.co.huron.mi.us"
+offices:
+  - name: "Huron County"
+    topic: permits
+    url: "https://www.co.huron.mi.us/building-and-zoning-applications"
+    phone: "989-269-9269"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Huron County. The state rules are the same everywhere in Michigan.

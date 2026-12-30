@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.willacy.gov"
+offices:
+  - name: "Willacy County"
+    topic: permits
+    url: "https://www.willacy.gov/page/willacy.permits"
+    phone: "956-689-3393"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Willacy County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.whitesidecountyil.gov"
 offices:
-  - name: Whiteside County
+  - name: "Whiteside County"
     topic: permits
     url: "https://www.whitesidecountyil.gov/204/Building-Zoning"
-  - name: Sterling
+  - name: "Sterling"
     topic: permits
     url: "https://sterling-il.gov/347/Building-and-Construction-Permits"
 ---

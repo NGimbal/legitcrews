@@ -13,6 +13,11 @@ rules:
     url: https://ecode360.com/6520029
 todo:
   - Ask the office for a current license list
+offices:
+  - name: "Saratoga Springs"
+    topic: permits
+    url: "https://www.saratogaspringsny.gov/160/Building-Department"
+    phone: "518-587-3550"
 ---
 
 The City of Saratoga Springs licenses plumbers. We haven't found a public list, so call the building department to check a license.

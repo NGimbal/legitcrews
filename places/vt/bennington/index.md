@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: vt
 rules: []
 todo: []
+offices:
+  - name: "Bennington"
+    topic: permits
+    url: "https://www.benningtonvt.org/services/planning___permitting/building___zoning_ordinances.php"
+    phone: "802-442-1037"
 ---
 
 The state registers residential contractors and licenses electricians and plumbers in Bennington County. The state rules are the same everywhere in Vermont.

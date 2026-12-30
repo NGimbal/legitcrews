@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://www.jeffparish.gov"
 offices:
-  - name: Jefferson Parish
+  - name: "Jefferson Parish"
     topic: permits
     url: "https://www.jeffparish.gov/173/Building-Permits"
 ---

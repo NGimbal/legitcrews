@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.adamscountypa.gov"
 offices:
-  - name: Gettysburg
+  - name: "Adams County"
+    topic: permits
+    url: "https://liberty.adamscountypa.gov/departments/permit-applications"
+    phone: "717-337-9824"
+  - name: "Gettysburg"
     topic: permits
     url: "https://www.gettysburgpa.gov/314/Code-Enforcement"
 ---

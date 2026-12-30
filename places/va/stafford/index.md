@@ -10,10 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://staffordcountyva.gov"
 offices:
-  - name: Stafford County
+  - name: "Stafford County"
     topic: permits
-    url: "https://staffordcountyva.gov/government/departments_p-z/public_works/community_development/building/index.php"
+    url: "https://staffordcountyva.gov/government/departments_p-z/public_works/community_development/building/residential_building/index.php"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Stafford County. The state rules are the same everywhere in Virginia.

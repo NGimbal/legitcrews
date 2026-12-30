@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://co.umatilla.or.us"
 offices:
-  - name: Pendleton
+  - name: "Umatilla County"
+    topic: permits
+    url: "https://co.umatilla.or.us/departments/planning"
+  - name: "Pendleton"
     topic: permits
     url: "https://www.pendletonor.gov/cdev/page/building-department"
-  - name: Umatilla
+  - name: "Umatilla"
     topic: permits
     url: "https://umatilla.gov/209/Building"
 ---

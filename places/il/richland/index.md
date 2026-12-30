@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://richlandcounty.illinois.gov"
+offices:
+  - name: "Olney"
+    topic: permits
+    url: "https://www.ci.olney.il.us/departments/code_enforcement/index.php"
 ---
 
 The state licenses roofers and plumbers in Richland County. The state rules are the same everywhere in Illinois.

@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://stlandry.gov"
 ---
 
 The state licenses contractors and plumbers in St. Landry Parish. The state rules are the same everywhere in Louisiana.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://www.stmartinparish.net"
+offices:
+  - name: "St. Martin Parish"
+    topic: permits
+    url: "https://www.stmartinparish.net/government_services/building_permits/index.php"
 ---
 
 The state licenses contractors and plumbers in St. Martin Parish. The state rules are the same everywhere in Louisiana.

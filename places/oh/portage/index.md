@@ -10,14 +10,18 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.portagecounty-oh.gov"
 offices:
-  - name: Portage County
+  - name: "Portage County"
     topic: licenses
     url: "https://www.portagecounty-oh.gov/portage-county-building-department/files/contractor-registration-matrix"
-  - name: Kent
+  - name: "Portage County"
+    topic: permits
+    url: "https://www.portagecounty-oh.gov/building-department-and-floodplain-administration/pages/building-permits-issued"
+  - name: "Kent"
     topic: licenses
     url: "https://www.kentohio.gov/business-building-development/permits-inspections-contractor-registrations"
-  - name: Kent
+  - name: "Kent"
     topic: permits
     url: "https://www.kentohio.gov/business-building-development/contractors-building-services"
 ---

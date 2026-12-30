@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: ma
 rules: []
 todo: []
+website: "https://capecod.gov"
 offices:
-  - name: Barnstable
+  - name: "Barnstable"
     topic: permits
     url: "https://barnstable.gov/departments/building/building-permits-online-submittal.asp"
-  - name: Chatham
+  - name: "Chatham"
     topic: permits
     url: "https://chatham-ma.gov/174/Building-Division"
 ---

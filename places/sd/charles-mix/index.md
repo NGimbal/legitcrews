@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://charlesmixcounty.gov"
+offices:
+  - name: "Charles Mix County"
+    topic: permits
+    url: "https://charlesmixcounty.gov/director-of-equalization/cmix-bldg-permit/"
 ---
 
 The state licenses electricians and plumbers in Charles Mix County. The state rules are the same everywhere in South Dakota.

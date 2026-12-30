@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://hscounty.com"
 ---
 
 The state licenses electricians in Hot Springs County. The state rules are the same everywhere in Wyoming.

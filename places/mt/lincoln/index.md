@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://lincolncountymt.us"
+offices:
+  - name: "Lincoln County"
+    topic: permits
+    url: "https://lincolncountymt.us/planning-homepage/contact/"
+    phone: "406-283-2309"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Lincoln County. The state rules are the same everywhere in Montana.

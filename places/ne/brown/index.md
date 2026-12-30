@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://browncountyne.gov"
 offices:
-  - name: Brown County
+  - name: "Brown County"
     topic: permits
     url: "https://browncountyne.gov/planning-and-zoning/"
+    phone: "402-382-8004"
 ---
 
 The state registers contractors and licenses electricians in Brown County. The state rules are the same everywhere in Nebraska.

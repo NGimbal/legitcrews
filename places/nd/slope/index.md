@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://slopecountynd.gov"
+offices:
+  - name: "Slope County"
+    topic: permits
+    url: "https://slopecountynd.gov/residents/zoning.php"
 ---
 
 The state licenses contractors, electricians and plumbers in Slope County. The state rules are the same everywhere in North Dakota.

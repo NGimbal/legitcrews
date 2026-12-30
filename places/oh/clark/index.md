@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.clarkcountyohio.gov"
 offices:
-  - name: Springfield
+  - name: "Clark County"
+    topic: permits
+    url: "https://www.clarkcountyohio.gov/280/Building"
+    phone: "937-521-2160"
+  - name: "Springfield"
     topic: licenses
     url: "https://springfieldohio.gov/city_services/contractor-licensing/"
-  - name: Springfield
+  - name: "Springfield"
     topic: permits
     url: "https://springfieldohio.gov/city_services/building-permits/"
 ---

@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.cambriacountypa.gov"
 offices:
-  - name: Johnstown
+  - name: "Cambria County"
+    topic: permits
+    url: "https://www.cambriacountypa.gov/planning-commission/"
+  - name: "Johnstown"
     topic: permits
     url: "https://johnstownpa.gov/departments/code_enforcement/index.php"
 ---

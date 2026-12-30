@@ -11,10 +11,10 @@ licensed_by: ct
 rules: []
 todo: []
 offices:
-  - name: Cromwell
+  - name: "Cromwell"
     topic: permits
     url: "https://cromwellct.gov/196/Building-Department"
-  - name: Old Saybrook
+  - name: "Old Saybrook"
     topic: permits
     url: "https://www.oldsaybrookct.gov/179/Building"
 ---

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.jeffersoncountyga.gov"
 offices:
-  - name: Jefferson County
+  - name: "Jefferson County"
     topic: permits
     url: "https://www.jeffersoncountyga.gov/183/Building-Permits-Inspections"
 ---

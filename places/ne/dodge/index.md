@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://dodgecounty.nebraska.gov"
 offices:
-  - name: Fremont
+  - name: "Dodge County"
+    topic: permits
+    url: "https://dodgecounty.nebraska.gov/zoning-department"
+  - name: "Fremont"
     topic: permits
     url: "https://fremontne.gov/20/Building-Permits-Inspections"
+    phone: "402-727-2636"
 ---
 
 The state registers contractors and licenses electricians in Dodge County. The state rules are the same everywhere in Nebraska.

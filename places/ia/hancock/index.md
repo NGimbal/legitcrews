@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://hancockcountyia.gov"
+offices:
+  - name: "Hancock County"
+    topic: permits
+    url: "https://hancockcountyia.gov/zoning/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Hancock County. The state rules are the same everywhere in Iowa.

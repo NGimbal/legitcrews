@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://elkhartcounty.com"
 offices:
-  - name: Elkhart
+  - name: "Elkhart County"
+    topic: permits
+    url: "https://www.elkhartcountyplanninganddevelopment.com/Building.html"
+  - name: "Elkhart"
     topic: permits
     url: "https://www.cityofelkhartin.gov/departments/permit-center/permit-center-faq/"
 ---

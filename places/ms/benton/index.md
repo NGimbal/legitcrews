@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://www.bentoncountyms.gov"
+offices:
+  - name: "Benton County"
+    topic: permits
+    url: "https://www.bentoncountyms.gov/s-projects-side-by-side"
 ---
 
 The state licenses commercial and residential contractors in Benton County. The state rules are the same everywhere in Mississippi.

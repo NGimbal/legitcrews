@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: nh
 rules: []
 todo: []
+website: "https://cooscountynh.gov"
 offices:
-  - name: Gorham
+  - name: "Berlin"
+    topic: permits
+    url: "https://www.berlinnh.gov/264/Applications-for-Permits-Forms"
+    phone: "603-752-1630"
+  - name: "Gorham"
     topic: permits
     url: "https://www.gorhamnh.gov/pages/building"
 ---

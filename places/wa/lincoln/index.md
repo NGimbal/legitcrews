@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.lincolncountywa.com"
+offices:
+  - name: "Lincoln County"
+    topic: permits
+    url: "https://www.lincolncountywa.com/288/Building-Division"
+    phone: "509-721-0539"
+  - name: "Lincoln County"
+    topic: portal
+    url: "https://aca-prod.accela.com/LINCOLNCOWA/Cap/CapHome.aspx?module=Building&TabName=Home"
+    phone: "509-721-0539"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Lincoln County. The state rules are the same everywhere in Washington.

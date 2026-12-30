@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://allamakeecounty.iowa.gov"
+offices:
+  - name: "Allamakee County"
+    topic: permits
+    url: "https://allamakeecounty.iowa.gov/documents/application-for-building-permit"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Allamakee County. The state rules are the same everywhere in Iowa.

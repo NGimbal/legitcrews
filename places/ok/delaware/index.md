@@ -11,7 +11,7 @@ licensed_by: ok
 rules: []
 todo: []
 offices:
-  - name: Grove
+  - name: "Grove"
     topic: permits
     url: "https://www.cityofgroveok.gov/1228/Building-Permit-On-Line-Applications"
 ---

@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.countyofsb.org"
+offices:
+  - name: "Santa Barbara County"
+    topic: permits
+    url: "https://www.countyofsb.org/pl-permitting"
+  - name: "Santa Barbara County"
+    topic: portal
+    url: "https://aca-prod.accela.com/sbco/default.aspx"
+    phone: "805-681-4200"
 ---
 
 The state licenses contractors in Santa Barbara County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

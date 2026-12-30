@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.casscountyia.gov"
+offices:
+  - name: "Cass County"
+    topic: permits
+    url: "https://www.casscountyia.gov/county-departments/zoning-and-planning/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Cass County. The state rules are the same everywhere in Iowa.

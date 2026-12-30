@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://hopewellva.gov"
+offices:
+  - name: "Hopewell"
+    topic: permits
+    url: "https://hopewellva.gov/272/Permits-Inspection-Fees"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Hopewell. The state rules are the same everywhere in Virginia.

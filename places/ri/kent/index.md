@@ -11,13 +11,13 @@ licensed_by: ri
 rules: []
 todo: []
 offices:
-  - name: Coventry
+  - name: "Coventry"
     topic: permits
     url: "https://ecode360.com/6646477"
-  - name: East Greenwich
+  - name: "East Greenwich"
     topic: permits
     url: "https://www.eastgreenwichri.gov/165/Building-Permits-Information"
-  - name: West Warwick
+  - name: "West Warwick"
     topic: permits
     url: "https://westwarwickri.gov/building-zoning"
 ---

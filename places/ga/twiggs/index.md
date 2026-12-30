@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.twiggscounty.us"
+offices:
+  - name: "Twiggs County"
+    topic: permits
+    url: "https://www.twiggscounty.us/planning-and-zoning/"
+    phone: "478-945-3629"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Twiggs County. The state rules are the same everywhere in Georgia.

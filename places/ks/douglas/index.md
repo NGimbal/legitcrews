@@ -10,14 +10,18 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.dgcoks.gov"
 offices:
-  - name: Douglas County
+  - name: "Douglas County"
     topic: permits
     url: "https://www.dgcoks.gov/zoning-and-codes/building-code"
-  - name: Lawrence
+  - name: "Douglas County"
+    topic: portal
+    url: "https://co-douglas-ks.smartgovcommunity.com/"
+  - name: "Lawrence"
     topic: licenses
     url: "https://www.lawrenceks.gov/City/PDS/Building-Safety/Contractor-Licensing?oc_lang=pt"
-  - name: Lawrence
+  - name: "Lawrence"
     topic: permits
     url: "https://www.lawrenceks.gov/City/PDS/Building-Safety/1-2-Family-Dwelling-Building-Permits"
 ---

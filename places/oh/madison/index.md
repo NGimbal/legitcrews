@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.co.madison.oh.us"
 offices:
-  - name: Plain City
+  - name: "Madison County"
+    topic: permits
+    url: "https://www.co.madison.oh.us/departments/building/index.php"
+    phone: "614-379-5250"
+  - name: "Plain City"
     topic: permits
     url: "https://www.plaincityohio.gov/government/departments/development_services/planning___zoning/building_department.php"
 ---

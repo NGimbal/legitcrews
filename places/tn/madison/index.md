@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.madisoncountytn.gov"
 offices:
-  - name: Madison County
+  - name: "Madison County"
     topic: permits
-    url: "https://www.madisoncountytn.gov/265/Homeowner-Permits"
-  - name: Jackson
+    url: "https://madisoncountytn.gov/76/Building-Department"
+    phone: "731-423-6014"
+  - name: "Jackson"
     topic: permits
     url: "https://www.jacksontn.gov/government/planninggrowthanddevelopment/buildingandcodes"
 ---

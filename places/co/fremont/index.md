@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://fremontcountyco.gov"
 offices:
-  - name: Fremont County
+  - name: "Fremont County"
     topic: permits
     url: "https://fremontcountyco.gov/building/building-department"
 ---

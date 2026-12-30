@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://hitchcockcounty.ne.gov"
+offices:
+  - name: "Hitchcock County"
+    topic: permits
+    url: "https://hitchcockcounty.ne.gov/planning-and-zoning/forms-permits-and-regulations/"
 ---
 
 The state registers contractors and licenses electricians in Hitchcock County. The state rules are the same everywhere in Nebraska.

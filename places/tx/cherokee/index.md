@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.cherokee.tx.us"
+offices:
+  - name: "Jacksonville"
+    topic: permits
+    url: "https://www.jacksonvilletx.org/920/Building-Inspection-Permitting"
+  - name: "Rusk"
+    topic: permits
+    url: "https://www.rusktx.org/building-permit-application-iworq/"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Cherokee County. Texas doesn't license general contractors or roofers at the state level.

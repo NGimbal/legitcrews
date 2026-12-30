@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://co.lincoln.or.us"
 offices:
-  - name: Lincoln City
+  - name: "Lincoln County"
+    topic: permits
+    url: "https://co.lincoln.or.us/816/Building-Permits-Applications"
+    phone: "541-265-4192"
+  - name: "Lincoln City"
     topic: permits
     url: "https://www.lincolncityor.gov/departments/planning-community-development/building-permits-inspection-information"
 ---

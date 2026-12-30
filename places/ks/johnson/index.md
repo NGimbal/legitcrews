@@ -10,16 +10,26 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://jocokansas.gov"
 offices:
-  - name: Gardner
+  - name: "De Soto"
+    topic: permits
+    url: "https://www.desotoks.us/177/Permit-Application-Forms"
+  - name: "Gardner"
     topic: permits
     url: "https://gardnerkansas.gov/services/building_inspections/index.php"
-  - name: Olathe
+  - name: "Olathe"
     topic: permits
     url: "https://olatheks.gov/government/building-codes-permits/permit-inspections/commercial-building-inspections"
-  - name: Prairie Village
+  - name: "Overland Park"
+    topic: permits
+    url: "https://www.opkansas.gov/permits-licenses-and-inspections"
+  - name: "Prairie Village"
     topic: permits
     url: "https://www.prairievillageks.gov/403/Permits-Inspections"
+  - name: "Westwood"
+    topic: permits
+    url: "https://www.westwoodks.org/forms-permits"
 ---
 
 The state registers roofers in Johnson County. The state rules are the same everywhere in Kansas.

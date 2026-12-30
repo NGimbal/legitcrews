@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.wasatchcounty.gov"
 offices:
-  - name: Wasatch County
+  - name: "Wasatch County"
     topic: permits
     url: "https://www.wasatchcounty.gov/212/Building-Permit-Application"
-  - name: Midway
+    phone: "435-657-3200"
+  - name: "Midway"
     topic: permits
     url: "https://www.midwaycityut.gov/live-work/building-permits-inspections/"
 ---

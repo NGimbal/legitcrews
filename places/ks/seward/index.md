@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.sewardcountyks.org"
+offices:
+  - name: "Seward County"
+    topic: permits
+    url: "https://www.sewardcountyks.org/284/Building-Codes"
+    phone: "620-626-3212"
+  - name: "Liberal"
+    topic: permits
+    url: "https://www.cityofliberal.org/154/Building-Department"
 ---
 
 The state registers roofers in Seward County. The state rules are the same everywhere in Kansas.

@@ -10,6 +10,11 @@ reviewed: false
 rules: []
 todo:
   - Check the Village of Wellsville
+website: "https://www.alleganyco.gov"
+offices:
+  - name: "Allegany County"
+    topic: permits
+    url: "https://www.alleganyco.gov/community/forms/permit/"
 ---
 
 We haven't confirmed the contractor license rules in Allegany County yet. Call the local building department before you hire or start work.

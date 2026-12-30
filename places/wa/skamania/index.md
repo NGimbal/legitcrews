@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.skamaniacounty.gov"
+offices:
+  - name: "Skamania County"
+    topic: permits
+    url: "https://www.skamaniacounty.gov/departments-offices/community-development"
+    phone: "509-427-3900"
+  - name: "Stevenson"
+    topic: permits
+    url: "https://www.stevensonwa.gov/1194/Building"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Skamania County. The state rules are the same everywhere in Washington.

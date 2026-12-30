@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://www.claycountywv.us"
 ---
 
 The state licenses contractors, electricians and plumbers in Clay County. The state rules are the same everywhere in West Virginia.

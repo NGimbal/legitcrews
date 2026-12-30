@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.vernoncountywi.gov"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Vernon County. The state rules are the same everywhere in Wisconsin.

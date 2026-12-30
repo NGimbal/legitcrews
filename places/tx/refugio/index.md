@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.refugio.tx.us"
+offices:
+  - name: "Refugio County"
+    topic: permits
+    url: "https://www.co.refugio.tx.us/page/refugio.Regulations"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Refugio County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://charltoncountyga.us"
+offices:
+  - name: "Charlton County"
+    topic: permits
+    url: "https://charltoncountyga.us/180/Permitting-Code-Enforcement"
+    phone: "912-496-3826"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Charlton County. The state rules are the same everywhere in Georgia.

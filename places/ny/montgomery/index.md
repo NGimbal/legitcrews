@@ -9,6 +9,11 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+website: "https://www.montgomerycountyny.gov"
+offices:
+  - name: "Montgomery County"
+    topic: permits
+    url: "https://www.montgomerycountyny.gov/web/sites/departments/publicworks/permits.asp"
 ---
 
 We found no countywide contractor license in Montgomery County. Local governments set their own rules, and Amsterdam licenses trades.

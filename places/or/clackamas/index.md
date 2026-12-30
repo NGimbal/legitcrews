@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://clackamas.gov"
 offices:
-  - name: West Linn
+  - name: "Clackamas"
+    topic: permits
+    url: "https://clackamas.us/building"
+    phone: "503-742-4240"
+  - name: "West Linn"
     topic: permits
     url: "https://westlinnoregon.gov/building/building-permit"
 ---

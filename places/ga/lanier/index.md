@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://laniercountyboc.com"
+offices:
+  - name: "Lanier County"
+    topic: permits
+    url: "https://laniercountyboc.com/wp/code-enforcement/"
+    phone: "229-482-2090"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Lanier County. The state rules are the same everywhere in Georgia.

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+website: "https://www.storeycounty.org"
+offices:
+  - name: "Storey County"
+    topic: permits
+    url: "https://www.storeycounty.org/429/Building-Codes"
+    phone: "775-847-0966"
 ---
 
 The state licenses contractors in nearly every trade in Storey County. The state rules are the same everywhere in Nevada.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://webstercountyga.org"
+offices:
+  - name: "Webster County"
+    topic: permits
+    url: "https://webstercountyga.org/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Webster County. The state rules are the same everywhere in Georgia.

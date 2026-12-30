@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.huntington.in.us"
+offices:
+  - name: "Huntington County"
+    topic: permits
+    url: "https://www.huntington.in.us/city/departments/community_development_redevelopment/building_permits.php"
 ---
 
 The state licenses plumbers in Huntington County. The state rules are the same everywhere in Indiana.

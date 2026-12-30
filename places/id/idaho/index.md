@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://idahocounty.org"
+offices:
+  - name: "Idaho County"
+    topic: permits
+    url: "https://idahocounty.org/planb/commissioners/ordinances/10-building-permit/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Idaho County. The state rules are the same everywhere in Idaho.

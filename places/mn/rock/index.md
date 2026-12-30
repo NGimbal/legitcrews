@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.rockmn.gov"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Rock County. The state rules are the same everywhere in Minnesota.

@@ -10,23 +10,24 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.contracosta.ca.gov"
 offices:
-  - name: Contra Costa County
+  - name: "Contra Costa County"
     topic: permits
     url: "https://www.contracosta.ca.gov/4781/Building-Permit-Forms"
-  - name: Clayton
+  - name: "Clayton"
     topic: permits
     url: "https://www.claytonca.gov/174/Building"
-  - name: Hercules
+  - name: "Hercules"
     topic: permits
     url: "https://herculesca.gov/government/building"
-  - name: Oakley
+  - name: "Oakley"
     topic: permits
     url: "https://www.oakleyca.gov/213/Building-Permits"
-  - name: Orinda
+  - name: "Orinda"
     topic: permits
     url: "https://www.cityoforinda.gov/432/Building-Permits"
-  - name: Walnut Creek
+  - name: "Walnut Creek"
     topic: permits
     url: "https://www.walnutcreekca.gov/government/community-development-department/permits/building-permits"
 ---

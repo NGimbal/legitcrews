@@ -10,20 +10,24 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.saltlakecounty.gov"
 offices:
-  - name: Bluffdale
+  - name: "Salt Lake County"
+    topic: permits
+    url: "https://www.saltlakecounty.gov/zoning-construction-permits"
+  - name: "Bluffdale"
     topic: permits
     url: "https://bluffdale.gov/526/Building-Permits"
-  - name: Draper
+  - name: "Draper"
     topic: permits
     url: "https://www.draperutah.gov/business-development/building-and-renovating/schedule-an-inspection/"
-  - name: Herriman
+  - name: "Herriman"
     topic: permits
     url: "https://www.herriman.gov/building-permits"
-  - name: Riverton
+  - name: "Riverton"
     topic: permits
     url: "https://www.rivertonutah.gov/building/applications.php"
-  - name: Taylorsville
+  - name: "Taylorsville"
     topic: permits
     url: "https://www.taylorsvilleut.gov/government/building-department"
 ---

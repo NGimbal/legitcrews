@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.houstoncountyga.gov"
 offices:
-  - name: Houston County
+  - name: "Houston County"
     topic: permits
     url: "https://www.houstoncountyga.gov/testpage.cms"
-  - name: Perry
+    phone: "478-542-2018"
+  - name: "Perry"
     topic: permits
     url: "https://perry-ga.gov/business-services/community-development/building-permits"
 ---

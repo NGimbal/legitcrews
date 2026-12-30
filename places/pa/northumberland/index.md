@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://northumberlandcountypa.gov"
 offices:
-  - name: Sunbury
+  - name: "Northumberland County"
+    topic: permits
+    url: "https://northumberlandcountypa.gov/planning/"
+    phone: "570-988-4220"
+  - name: "Sunbury"
     topic: permits
     url: "https://ecode360.com/11628862"
 ---

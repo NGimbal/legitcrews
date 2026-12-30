@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.co.sheridan.nd.us"
 ---
 
 The state licenses contractors, electricians and plumbers in Sheridan County. The state rules are the same everywhere in North Dakota.

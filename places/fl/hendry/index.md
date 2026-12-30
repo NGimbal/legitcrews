@@ -11,7 +11,11 @@ licensed_by: fl
 rules: []
 todo: []
 offices:
-  - name: Clewiston
+  - name: "Hendry County"
+    topic: permits
+    url: "https://www.hendryfla.net/building_code_enforcement/"
+    phone: "863-675-5220"
+  - name: "Clewiston"
     topic: permits
     url: "https://www.clewiston-fl.gov/213/Permitting"
 ---

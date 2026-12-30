@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://custercountymt.gov"
 offices:
-  - name: Miles City
+  - name: "Custer County"
+    topic: permits
+    url: "https://custercountymt.gov/services/land-use/"
+  - name: "Miles City"
     topic: permits
     url: "https://www.milescitymt.gov/building-department"
 ---

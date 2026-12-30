@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: me
 rules: []
 todo: []
+website: "https://sagadahoccountyme.gov"
 offices:
-  - name: Bath
+  - name: "Bath"
     topic: permits
     url: "https://www.cityofbathmaine.gov/Departments/Code-Enforcement"
-  - name: Brunswick
+  - name: "Brunswick"
     topic: permits
     url: "https://www.brunswickme.gov/235/Permits-Applications"
-  - name: Topsham
+  - name: "Topsham"
     topic: permits
     url: "https://ecode360.com/9085194"
 ---

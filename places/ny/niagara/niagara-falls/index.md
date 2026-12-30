@@ -10,7 +10,7 @@ reviewed: false
 rules: []
 todo: []
 offices:
-  - name: Niagara Falls
+  - name: "Niagara Falls"
     topic: permits
     url: "https://www.niagarafallsny.gov/government/departments/code_enforcement/building_licenses.php"
 ---

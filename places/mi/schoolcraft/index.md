@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.schoolcraftcounty.net"
+offices:
+  - name: "Schoolcraft County"
+    topic: permits
+    url: "https://www.schoolcraftcounty.net/departments/building-code-administration"
+    phone: "906-341-3678"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Schoolcraft County. The state rules are the same everywhere in Michigan.

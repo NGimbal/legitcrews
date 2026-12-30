@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.sevier.utah.gov"
 offices:
-  - name: Sevier County
+  - name: "Sevier County"
     topic: permits
     url: "https://www.sevier.utah.gov/departments/county_departments/building___planning___zoning/obtaining_a_building_permit.php"
 ---

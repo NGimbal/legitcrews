@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://franklincountyal.org"
+offices:
+  - name: "Russellville"
+    topic: permits
+    url: "https://www.russellvilleal.org/building-licensing-zoning"
+    phone: "256-332-6060"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Franklin County. The state rules are the same everywhere in Alabama.

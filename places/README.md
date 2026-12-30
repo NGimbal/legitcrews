@@ -17,7 +17,7 @@ Astro turns each folder into a page at the same address, such as `/ny/ulster/kin
 
 New York has real research behind it. The page text for the other 49 states is a first draft from general knowledge, with an empty `researched` date. Check the state sources first, because each one covers a whole state.
 
-The office links and state rules come from Firecrawl's government search on December 29, 2026. A script matched each result to its county. We saw every link in the search results, and nobody has opened them one by one. Counties with no office link had no match in that index, so search the web for those next. Keep near-identical county pages out of Google until local numbers make them different.
+The office links and state rules come from two searches on December 29, 2026: Firecrawl's government search and one web search per county. A script matched each result to its place with the federal .gov registry, ZIP codes and area codes. We saw almost every link in search results only, so open a link before you rely on it. In hand checks of random links, a few in every 100 pointed to the wrong office. Phone numbers come from the same results. Counties with no permit link need a manual search next. Keep near-identical county pages out of Google until local numbers make them different.
 
 ## Front matter
 
@@ -31,7 +31,8 @@ The office links and state rules come from Firecrawl's government search on Dece
 | `reviewed` | A person checked the facts. Publish a page to Google only when this is `true` |
 | `licensed_by` | The path of the place that handles licensing here, such as `ca` or `ny/new-york-city` |
 | `rules` | The law or office page that requires the license. An optional `note` states the rule in one or two sentences. County pages show the state rules too |
-| `offices` | Local offices. Each has a `name`, a `topic` (`permits` or `licenses`) and a `url`. A county page also lists the offices from its city, town and village pages |
+| `website` | The official website of the place |
+| `offices` | Local offices. Each has a `name`, a `topic` and a `url`. Topics are `permits`, `licenses` and `portal`, which means an online permit system. `phone` and a one-sentence `note` are optional. A page also lists the offices from its towns and from the place that licenses contractors there |
 | `resources` | Extra local links. Each needs a name, link and description |
 | `photo` | `file` (`./photo.jpg`), `alt`, `author`, `license`, `license_url` and `source_url`. Astro resizes the image |
 | `todo` | Open questions |

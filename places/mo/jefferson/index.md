@@ -10,14 +10,19 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.jeffcomo.gov"
 offices:
-  - name: Jefferson County
+  - name: "Jefferson County"
     topic: permits
-    url: "https://www.jeffcomo.gov/267/Permits"
-  - name: Arnold
+    url: "https://www.jeffcomo.gov/365/Building-Permits"
+  - name: "Arnold"
     topic: permits
     url: "https://ecode360.com/30919052"
-  - name: Herculaneum
+  - name: "De Soto"
+    topic: permits
+    url: "https://www.desotomo.com/1249/Building-Permit"
+    phone: "636-586-3326"
+  - name: "Herculaneum"
     topic: permits
     url: "https://ecode360.com/28735907"
 ---

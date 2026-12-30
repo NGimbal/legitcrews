@@ -9,10 +9,15 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+website: "https://www.tompkinscountyny.gov"
 offices:
-  - name: Ithaca
+  - name: "Tompkins County"
+    topic: permits
+    url: "https://www.tompkinscountyny.gov/All-Departments/Planning-and-Sustainability/Email-Planning-and-Sustainability-Department"
+  - name: "Ithaca"
     topic: permits
     url: "https://townithacany.gov/building-permits/"
+    phone: "607-273-1783"
 ---
 
 We found no countywide contractor license in Tompkins County. Local governments set their own rules, and Ithaca licenses trades.

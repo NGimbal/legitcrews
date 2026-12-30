@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.vilascountywi.gov"
 offices:
-  - name: Vilas County
+  - name: "Vilas County"
     topic: permits
     url: "https://www.vilascountywi.gov/departments/administration___officials/zoning_and_planning/zoning.php"
 ---

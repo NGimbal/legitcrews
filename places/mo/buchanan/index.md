@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.co.buchanan.mo.us"
+offices:
+  - name: "Buchanan County"
+    topic: permits
+    url: "https://www.co.buchanan.mo.us/permits-and-licenses"
+    phone: "816-271-1528"
 ---
 
 The state offers a statewide license to electrical contractors in Buchanan County. The state rules are the same everywhere in Missouri.

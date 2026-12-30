@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+website: "https://frederickcountymd.gov"
 offices:
-  - name: Frederick County
+  - name: "Frederick County"
     topic: permits
     url: "https://frederickcountymd.gov/7974/Permits-and-Inspections"
-  - name: Frederick
+  - name: "Frederick"
     topic: licenses
     url: "https://cityoffrederickmd.gov/665/Licensed-Contractors"
 ---

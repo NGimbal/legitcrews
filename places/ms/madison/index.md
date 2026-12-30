@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://www.madison-co.com"
 ---
 
 The state licenses commercial and residential contractors in Madison County. The state rules are the same everywhere in Mississippi.

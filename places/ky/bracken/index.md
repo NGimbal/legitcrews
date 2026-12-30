@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://brackencounty.ky.gov"
+offices:
+  - name: "Bracken County"
+    topic: permits
+    url: "https://brackencounty.ky.gov/government/boards_commissions/planning_commission.php"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Bracken County. The state rules are the same everywhere in Kentucky.

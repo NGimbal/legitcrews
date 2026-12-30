@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.trinitycounty.org"
+offices:
+  - name: "Trinity County"
+    topic: permits
+    url: "https://www.trinitycounty.org/201/Building-Division"
+    phone: "530-623-4890"
 ---
 
 The state licenses contractors in Trinity County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

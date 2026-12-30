@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://brunswickco.com"
+offices:
+  - name: "Brunswick County"
+    topic: permits
+    url: "https://brunswickco.com/how_do_i/apply_for/building_permit"
+    phone: "434-848-0882"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Brunswick County. The state rules are the same everywhere in Virginia.

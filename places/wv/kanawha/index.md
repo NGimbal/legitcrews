@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://kanawha.us"
 offices:
-  - name: Charleston
+  - name: "Kanawha County"
+    topic: permits
+    url: "https://kanawha.us/about-us/commission-departments/planning-development/"
+  - name: "Charleston"
     topic: permits
     url: "https://www.charlestonwv.gov/government/city-departments/building-commission/permits"
-  - name: Dunbar
+    phone: "304-348-6833"
+  - name: "Dunbar"
     topic: permits
     url: "https://cityofdunbarwv.gov/buildinginspector.html"
 ---

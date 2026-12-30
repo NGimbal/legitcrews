@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.greenecountyga.gov"
 offices:
-  - name: Greene County
+  - name: "Greene County"
     topic: permits
     url: "https://www.greenecountyga.gov/198/Requirements-for-Obtaining-Building-Perm"
 ---

@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://www.lawrence.sd.us"
 offices:
-  - name: Spearfish
+  - name: "Lawrence County"
+    topic: permits
+    url: "https://lawrence.sd.us/282/Building-Permit-Application"
+  - name: "Spearfish"
     topic: permits
     url: "https://www.spearfish.gov/174/Building-Services"
 ---

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nh
 rules: []
 todo: []
+offices:
+  - name: "Keene"
+    topic: permits
+    url: "http://keenenh.gov/permits-licenses/"
 ---
 
 The state licenses electricians, plumbers and fuel gas fitters in Cheshire County. The state rules are the same everywhere in New Hampshire.

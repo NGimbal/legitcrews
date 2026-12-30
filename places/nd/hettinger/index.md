@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.hettingercountynd.com"
 ---
 
 The state licenses contractors, electricians and plumbers in Hettinger County. The state rules are the same everywhere in North Dakota.

@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://masoncountykentucky.us"
 offices:
-  - name: Maysville
+  - name: "Mason County"
+    topic: permits
+    url: "https://masoncountykentucky.us/departments/building_inspection_.php"
+  - name: "Maysville"
     topic: permits
     url: "https://www.cityofmaysvilleky.gov/departments/codes_department/building_inspections.php"
 ---

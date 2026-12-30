@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://doolycountyga.com"
+offices:
+  - name: "Dooly County"
+    topic: permits
+    url: "https://doolycountyga.com/building-department/"
+    phone: "229-268-4228"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Dooly County. The state rules are the same everywhere in Georgia.

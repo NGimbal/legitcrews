@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://www.noxubeecounty.org"
+offices:
+  - name: "Noxubee County"
+    topic: permits
+    url: "https://www.noxubeecounty.org/"
+    phone: "662-726-4744"
+  - name: "Macon"
+    topic: permits
+    url: "http://www.cityofmacon.org/forms"
+    phone: "662-726-5847"
 ---
 
 The state licenses commercial and residential contractors in Noxubee County. The state rules are the same everywhere in Mississippi.

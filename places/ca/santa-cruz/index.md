@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://cdi.santacruzcountyca.gov"
+offices:
+  - name: "Santa Cruz County"
+    topic: permits
+    url: "https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety.aspx"
+    phone: "831-454-2580"
 ---
 
 The state licenses contractors in Santa Cruz County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

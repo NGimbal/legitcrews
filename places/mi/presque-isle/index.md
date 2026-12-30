@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://presqueislecounty.org"
+offices:
+  - name: "Presque Isle County"
+    topic: permits
+    url: "https://presqueislecounty.org/building-and-zoning-department/"
+    phone: "989-734-2915"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Presque Isle County. The state rules are the same everywhere in Michigan.

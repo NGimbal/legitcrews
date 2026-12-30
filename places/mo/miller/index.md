@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://millercountymo.gov"
 offices:
-  - name: Lake Ozark
+  - name: "Lake Ozark"
     topic: licenses
     url: "https://ecode360.com/28060708"
 ---

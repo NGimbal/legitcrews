@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.chathamcountync.gov"
 offices:
-  - name: Chatham County
+  - name: "Chatham County"
     topic: permits
     url: "https://www.chathamcountync.gov/government/departments-programs-a-h/central-permitting-inspections/contact-us"
 ---

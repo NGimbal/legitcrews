@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.accomack.gov"
 offices:
-  - name: Accomack County
+  - name: "Accomack County"
     topic: permits
     url: "https://www.accomack.gov/330/Building-Permits-Code-Inspections"
-  - name: Chincoteague
+  - name: "Chincoteague"
     topic: permits
     url: "https://chincoteague-va.gov/how-to-obtain-a-building-permit/"
 ---

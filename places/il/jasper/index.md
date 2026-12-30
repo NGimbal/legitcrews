@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://jaspercountyillinois.gov"
+offices:
+  - name: "Jasper County"
+    topic: permits
+    url: "https://jaspercountyillinois.gov/zoning/"
 ---
 
 The state licenses roofers and plumbers in Jasper County. The state rules are the same everywhere in Illinois.

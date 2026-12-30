@@ -10,17 +10,18 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+website: "https://www.pinal.gov"
 offices:
-  - name: Pinal County
+  - name: "Pinal County"
     topic: permits
     url: "https://www.pinal.gov/189/Building-Safety"
-  - name: Apache Junction
+  - name: "Apache Junction"
     topic: permits
     url: "https://apachejunctionaz.gov/622/Permits"
-  - name: Florence
+  - name: "Florence"
     topic: permits
     url: "https://www.florenceaz.gov/when-is-a-building-permit-required/"
-  - name: Maricopa
+  - name: "Maricopa"
     topic: permits
     url: "https://www.maricopa-az.gov/Departments/Development-Services/Building-Safety"
 ---

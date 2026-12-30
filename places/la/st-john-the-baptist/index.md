@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://www.sjbparish.gov"
 offices:
-  - name: St. John the Baptist Parish
+  - name: "St. John the Baptist Parish"
     topic: permits
     url: "https://www.sjbparish.gov/Departments/Planning-and-Zoning/Building-Permits"
+    phone: "985-651-5565"
 ---
 
 The state licenses contractors and plumbers in St. John the Baptist Parish. The state rules are the same everywhere in Louisiana.

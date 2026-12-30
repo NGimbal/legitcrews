@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: nj
 rules: []
 todo: []
+website: "https://passaiccountynj.gov"
 offices:
-  - name: Paterson
+  - name: "Paterson"
     topic: permits
     url: "https://ecode360.com/8550759"
-  - name: Totowa
+  - name: "Totowa"
     topic: permits
     url: "https://ecode360.com/10392720"
 ---

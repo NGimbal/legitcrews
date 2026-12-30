@@ -10,17 +10,19 @@ reviewed: false
 licensed_by: de
 rules: []
 todo: []
+website: "https://sussexcountyde.gov"
 offices:
-  - name: Sussex County
+  - name: "Sussex County"
     topic: permits
     url: "https://sussexcountyde.gov/view-building-permits"
-  - name: Bridgeville
+    phone: "302-855-7720"
+  - name: "Bridgeville"
     topic: permits
     url: "https://ecode360.com/8858837"
-  - name: Lewes
+  - name: "Lewes"
     topic: permits
     url: "https://www.ci.lewes.de.us/241/Building-Permits-Property-Maintenance"
-  - name: Rehoboth Beach
+  - name: "Rehoboth Beach"
     topic: permits
     url: "https://www.rehobothbeachde.gov/at-your-service/you-need-a-permit-for-that/building-permit/"
 ---

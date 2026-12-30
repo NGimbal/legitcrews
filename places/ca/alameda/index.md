@@ -10,20 +10,25 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://alamedacounty.gov"
 offices:
-  - name: Alameda
+  - name: "Alameda County"
+    topic: permits
+    url: "https://permit.acgov.org/BuildingPermitsResidential.aspx"
+    phone: "510-670-5440"
+  - name: "Alameda"
     topic: permits
     url: "https://www.alamedaca.gov/Departments/Planning-Building-and-Transportation/Apply-for-a-Building-Permit"
-  - name: Albany
+  - name: "Albany"
     topic: permits
     url: "https://www.albanyca.gov/Departments/Community-Development/Building/Building-Permits"
-  - name: Berkeley
+  - name: "Berkeley"
     topic: permits
     url: "https://berkeleyca.gov/construction-development/permits-design-parameters/permit-types/building-permits"
-  - name: Fremont
+  - name: "Fremont"
     topic: permits
     url: "https://www.fremont.gov/government/departments/community-development/planning-building-permit-services/planning-building-permits"
-  - name: Newark
+  - name: "Newark"
     topic: permits
     url: "https://www.newarkca.gov/departments/public-works/building-inspection-division/applying-for-a-permit"
 ---

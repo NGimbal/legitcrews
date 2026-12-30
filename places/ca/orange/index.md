@@ -10,20 +10,24 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://pwds.oc.gov"
 offices:
-  - name: Fountain Valley
+  - name: "Orange County"
+    topic: permits
+    url: "https://pwds.oc.gov/service-areas/oc-development-services/building-safety"
+  - name: "Fountain Valley"
     topic: permits
     url: "https://fountainvalley.gov/393/Building-Division"
-  - name: La Habra
+  - name: "La Habra"
     topic: permits
     url: "https://www.lahabraca.gov/205/Building-Safety"
-  - name: Laguna Woods
+  - name: "Laguna Woods"
     topic: permits
     url: "https://www.lagunawoods.gov/building-permitting/"
-  - name: San Clemente
+  - name: "San Clemente"
     topic: permits
     url: "https://www.sanclemente.gov/248/Building-Services"
-  - name: Seal Beach
+  - name: "Seal Beach"
     topic: licenses
     url: "https://www.sealbeachca.gov/Departments/Community-Development/Building-Safety/Permit-Contractors-License"
 ---

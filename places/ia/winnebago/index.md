@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.winnebagocountyiowa.gov"
+offices:
+  - name: "Winnebago County"
+    topic: permits
+    url: "https://www.winnebagocountyiowa.gov/zoning/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Winnebago County. The state rules are the same everywhere in Iowa.

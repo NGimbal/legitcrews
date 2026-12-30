@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.santafecountynm.gov"
 offices:
-  - name: Santa Fe
+  - name: "Santa Fe County"
+    topic: permits
+    url: "https://www.santafecountynm.gov/growth-management/building-development/permitpackets"
+    phone: "505-986-6225"
+  - name: "Santa Fe"
     topic: permits
     url: "https://santafenm.gov/land-use/building-permits"
 ---

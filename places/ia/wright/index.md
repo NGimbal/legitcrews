@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.wrightcounty.iowa.gov"
+offices:
+  - name: "Wright County"
+    topic: permits
+    url: "https://www.wrightcounty.iowa.gov/residents/planning_and_zoning/contact_us.php"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Wright County. The state rules are the same everywhere in Iowa.

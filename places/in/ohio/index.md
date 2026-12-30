@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "http://ohiocountyin.gov"
+offices:
+  - name: "Ohio County"
+    topic: permits
+    url: "http://ohiocountyin.gov/building-inspector/"
+    phone: "812-438-3368"
 ---
 
 The state licenses plumbers in Ohio County. The state rules are the same everywhere in Indiana.

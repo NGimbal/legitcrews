@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+website: "https://www.qac.org"
+offices:
+  - name: "Queen Anne's County"
+    topic: permits
+    url: "https://www.qac.org/894/Issued-Permits"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Queen Anne's County. The state rules are the same everywhere in Maryland.

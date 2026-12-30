@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.blancocountytexas.gov"
+offices:
+  - name: "Blanco County"
+    topic: permits
+    url: "https://www.blancocountytexas.gov/page/Development"
+  - name: "Blanco"
+    topic: permits
+    url: "https://www.cityofblancotx.gov/1210/Utilities"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Blanco County. Texas doesn't license general contractors or roofers at the state level.

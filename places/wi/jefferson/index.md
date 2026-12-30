@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.jeffersoncountywi.gov"
 offices:
-  - name: Jefferson
+  - name: "Jefferson County"
+    topic: permits
+    url: "https://www.jeffersoncountywi.gov/forms,_applications,_permits.php"
+    phone: "920-674-7130"
+  - name: "Jefferson"
     topic: permits
     url: "https://ecode360.com/9780665"
-  - name: Watertown
+  - name: "Watertown"
     topic: permits
     url: "https://townofwatertownwi.gov/building-inspector/"
 ---

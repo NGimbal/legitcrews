@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://www.spencercountyky.gov"
+offices:
+  - name: "Spencer County"
+    topic: permits
+    url: "https://www.spencercountyky.gov/services/planning_zoning/applications_forms.php"
+    phone: "502-477-3218"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Spencer County. The state rules are the same everywhere in Kentucky.

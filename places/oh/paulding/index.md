@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: "Paulding"
+    topic: permits
+    url: "https://www.villageofpaulding.com/zoning"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Paulding County. The state rules are the same everywhere in Ohio.

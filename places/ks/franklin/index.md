@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.franklincountyks.gov"
+offices:
+  - name: "Franklin County"
+    topic: permits
+    url: "https://www.franklincountyks.gov/374/Building-Department-Requirements-and-Per"
+    phone: "785-229-3570"
+  - name: "Ottawa"
+    topic: permits
+    url: "https://www.ottawaks.gov/205/Building-Codes"
+    phone: "785-229-3600"
 ---
 
 The state registers roofers in Franklin County. The state rules are the same everywhere in Kansas.

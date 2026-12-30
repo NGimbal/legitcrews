@@ -11,10 +11,11 @@ licensed_by: tn
 rules: []
 todo: []
 offices:
-  - name: Davidson County
+  - name: "Goodlettsville"
     topic: permits
-    url: "https://goodlettsville.gov/238/Davidson-County-Permit-Requirements"
-  - name: Nashville
+    url: "https://goodlettsville.gov/239"
+    phone: "615-452-1467"
+  - name: "Nashville"
     topic: permits
     url: "https://www.nashville.gov/tag/programs/building-permits-codes"
 ---

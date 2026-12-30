@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.livingstoncountyil.gov"
 offices:
-  - name: Forrest
+  - name: "Livingston County"
+    topic: permits
+    url: "https://www.livingstoncountyil.gov/department/regional_planning_zoning/index.php"
+  - name: "Forrest"
     topic: permits
     url: "https://ecode360.com/38722598"
 ---

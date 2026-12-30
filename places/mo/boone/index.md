@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.boonemo.gov"
+offices:
+  - name: "Boone County"
+    topic: permits
+    url: "https://www.boonemo.gov/resource-management/inspections/"
+  - name: "Columbia"
+    topic: permits
+    url: "https://www.como.gov/CMS/permit_data/?start_date=2016-01-01&end_date=2016-12-31"
 ---
 
 The state offers a statewide license to electrical contractors in Boone County. The state rules are the same everywhere in Missouri.

@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.chaffeecounty.org"
 offices:
-  - name: Buena Vista
+  - name: "Chaffee County"
+    topic: permits
+    url: "https://www.chaffeecounty.org/departments/building_department/index.php"
+  - name: "Buena Vista"
     topic: permits
     url: "https://buenavistaco.gov/2282/Building-Permits"
 ---

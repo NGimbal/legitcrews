@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.stephens.tx.us"
+offices:
+  - name: "Breckenridge"
+    topic: permits
+    url: "https://www.breckenridgetx.gov/departments/community_development/permits.php"
+    phone: "254-559-8287"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Stephens County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.webbcountytx.gov"
 offices:
-  - name: Laredo
+  - name: "Webb County"
+    topic: permits
+    url: "https://legacy.webbcountytx.gov/Planning/"
+    phone: "956-523-4100"
+  - name: "Laredo"
     topic: permits
     url: "https://www.cityoflaredo.com/departments/building-development-services/building-permit-resources"
 ---

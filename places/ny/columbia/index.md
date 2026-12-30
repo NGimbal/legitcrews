@@ -10,16 +10,20 @@ reviewed: false
 rules: []
 todo:
   - Check Hudson
+website: "https://www.columbiacountyny.gov"
 offices:
-  - name: Columbia County
+  - name: "Columbia County"
     topic: permits
     url: "https://www.columbiacountyny.gov/512"
-  - name: Chatham
+  - name: "Chatham"
     topic: permits
     url: "https://villageofchathamny.gov/building-and-zoning"
-  - name: Greenport
+  - name: "Greenport"
     topic: permits
     url: "https://www.townofgreenportny.gov/departments-services/building-deptcode-enforcement"
+  - name: "Hudson"
+    topic: permits
+    url: "https://www.hudsonny.gov/departments/code_enforcement_department/index.php"
 ---
 
 We haven't confirmed the contractor license rules in Columbia County yet. Call the local building department before you hire or start work.

@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://osceolacountyfl.gov"
 offices:
-  - name: Kissimmee
+  - name: "Osceola County"
+    topic: portal
+    url: "https://aca-prod.accela.com/OSCEOLA/Default.aspx"
+    phone: "407-742-0200"
+  - name: "Kissimmee"
     topic: permits
     url: "https://www.kissimmee.gov/Business-Development/Permits-Inspections"
 ---

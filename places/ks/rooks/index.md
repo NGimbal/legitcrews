@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.rookscountyks.gov"
+offices:
+  - name: "Stockton"
+    topic: permits
+    url: "https://stocktonks.com/2183/Building-Permit"
 ---
 
 The state registers roofers in Rooks County. The state rules are the same everywhere in Kansas.

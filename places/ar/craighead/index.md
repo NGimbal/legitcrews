@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://craigheadcountyar.gov"
+offices:
+  - name: "Craighead County"
+    topic: permits
+    url: "https://craigheadcountyar.gov/businesses/permits"
+  - name: "Jonesboro"
+    topic: permits
+    url: "https://www.jonesboroar.gov/133/Inspections"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Craighead County. The state rules are the same everywhere in Arkansas.

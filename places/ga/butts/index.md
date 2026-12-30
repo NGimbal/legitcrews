@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://buttscountyga.com"
+offices:
+  - name: "Butts County"
+    topic: permits
+    url: "https://buttscountyga.com/building-permits-inspections/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Butts County. The state rules are the same everywhere in Georgia.

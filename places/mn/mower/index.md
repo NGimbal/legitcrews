@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://mowercountymn.gov"
+offices:
+  - name: "Mower County"
+    topic: permits
+    url: "https://mowercountymn.gov/524/Permitting"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Mower County. The state rules are the same everywhere in Minnesota.

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://lakecountytn.gov"
 offices:
-  - name: Lake County
+  - name: "Lake County"
     topic: permits
     url: "https://lakecountytn.gov/government/commissions-and-boards/planning-and-zoning"
 ---

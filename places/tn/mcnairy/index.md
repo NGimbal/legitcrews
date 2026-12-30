@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.mcnairycountytn.org"
+offices:
+  - name: "Selmer"
+    topic: permits
+    url: "https://www.townofselmer.com/building-inspector-applications"
 ---
 
 The state licenses contractors above a set job size in McNairy County. The state rules are the same everywhere in Tennessee.

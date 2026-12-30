@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://delawarecountyzoning.iowa.gov"
 offices:
-  - name: Delaware County
+  - name: "Delaware County"
     topic: permits
     url: "https://delawarecountyzoning.iowa.gov/"
 ---

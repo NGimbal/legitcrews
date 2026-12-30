@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.erath.tx.us"
+offices:
+  - name: "Stephenville"
+    topic: permits
+    url: "https://www.stephenvilletx.gov/195/Permitting"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Erath County. Texas doesn't license general contractors or roofers at the state level.

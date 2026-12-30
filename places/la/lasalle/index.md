@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+offices:
+  - name: "Jena"
+    topic: permits
+    url: "https://www.townofjena.com/permits-licenses/building-permit/"
+    phone: "318-992-2148"
 ---
 
 The state licenses contractors and plumbers in LaSalle Parish. The state rules are the same everywhere in Louisiana.

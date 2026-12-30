@@ -10,14 +10,18 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.kentcountymi.gov"
 offices:
-  - name: Grand Rapids
+  - name: "Kent County"
+    topic: permits
+    url: "https://www.kentcountymi.gov/822/Permit-Applications"
+  - name: "Grand Rapids"
     topic: permits
     url: "https://www.grandrapidsmi.gov/grow-and-thrive/development-center/permits/residential-building-permits/residential-remodel-or-repair-building-permit/"
-  - name: Walker
+  - name: "Walker"
     topic: permits
     url: "https://www.walkermi.gov/building"
-  - name: Wyoming
+  - name: "Wyoming"
     topic: permits
     url: "https://www.wyomingmi.gov/About-Wyoming/City-Departments/Inspections"
 ---

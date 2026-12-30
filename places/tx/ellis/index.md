@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.elliscountytx.gov"
 offices:
-  - name: Ennis
+  - name: "Ennis"
     topic: permits
     url: "https://www.ennistx.gov/departments/PlanningDevelopment/Permits"
 ---

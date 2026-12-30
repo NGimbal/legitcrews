@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.martin.fl.us"
+offices:
+  - name: "Martin County"
+    topic: permits
+    url: "https://www.martin.fl.us/martin-county-services/apply-building-permit"
+  - name: "Martin County"
+    topic: portal
+    url: "https://aca-prod.accela.com/MARTINCO/Welcome.aspx?TabName=Home"
 ---
 
 The state licenses most construction trades in Martin County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

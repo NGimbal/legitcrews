@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.co.northumberland.va.us"
 offices:
-  - name: Northumberland County
+  - name: "Northumberland County"
     topic: permits
-    url: "https://ecode360.com/7758830"
+    url: "https://www.co.northumberland.va.us/1277/Building-Zoning"
+    phone: "804-580-8910"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Northumberland County. The state rules are the same everywhere in Virginia.

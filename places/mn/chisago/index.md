@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.chisagocountymn.gov"
 offices:
-  - name: Chisago County
+  - name: "Chisago County"
     topic: permits
-    url: "https://www.chisagocountymn.gov/278/Building-Construction-Permits"
-  - name: North Branch
+    url: "https://www.chisagocountymn.gov/289/New-Home-Building-Permit-Checklist"
+    phone: "651-213-8370"
+  - name: "North Branch"
     topic: permits
     url: "https://www.northbranchmn.gov/173/Building-and-Inspections"
 ---

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "http://www.co.bertie.nc.us"
+offices:
+  - name: "Bertie County"
+    topic: permits
+    url: "http://www.co.bertie.nc.us/departments/pi/pi.html"
+    phone: "252-794-5322"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Bertie County. The state rules are the same everywhere in North Carolina.

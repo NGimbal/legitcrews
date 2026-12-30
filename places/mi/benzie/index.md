@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.benzieco.gov"
+offices:
+  - name: "Benzie County"
+    topic: permits
+    url: "https://www.benzieco.gov/government/building_safety___code_enforcement/index.php"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Benzie County. The state rules are the same everywhere in Michigan.

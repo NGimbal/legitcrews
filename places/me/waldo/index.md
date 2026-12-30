@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: me
 rules: []
 todo: []
+website: "https://www.waldocountyme.gov"
 ---
 
 The state licenses electricians, plumbers and fuel technicians in Waldo County. The state rules are the same everywhere in Maine.

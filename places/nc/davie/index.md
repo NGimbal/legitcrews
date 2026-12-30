@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.daviecountync.gov"
 offices:
-  - name: Davie County
+  - name: "Davie County"
     topic: permits
     url: "https://www.daviecountync.gov/317/Planning-Development-Services"
 ---

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.whitecountytn.gov"
+offices:
+  - name: "White County"
+    topic: permits
+    url: "https://www.whitecountytn.gov/303/Building-Inspector"
+    phone: "931-837-4570"
 ---
 
 The state licenses contractors above a set job size in White County. The state rules are the same everywhere in Tennessee.

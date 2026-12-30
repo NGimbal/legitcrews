@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://volusia.gov"
 offices:
-  - name: Orange City
+  - name: "Volusia County"
+    topic: permits
+    url: "https://permitguide.volusia.org/"
+    phone: "386-822-5013"
+  - name: "Orange City"
     topic: permits
     url: "https://www.orangecityfl.gov/departments/development-services/frequently-asked-questions/building-division/"
 ---

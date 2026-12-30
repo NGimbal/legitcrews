@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.spartanburgcounty.gov"
 offices:
-  - name: Spartanburg County
+  - name: "Spartanburg County"
     topic: permits
     url: "https://www.spartanburgcounty.gov/173/Building-Codes"
 ---

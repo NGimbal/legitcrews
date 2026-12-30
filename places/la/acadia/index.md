@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+offices:
+  - name: "Crowley"
+    topic: permits
+    url: "https://crowley-la.com/building-permit-online-forms/"
 ---
 
 The state licenses contractors and plumbers in Acadia Parish. The state rules are the same everywhere in Louisiana.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: "Childress"
+    topic: permits
+    url: "https://www.cityofchildress.com/code-enforcement"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Childress County. Texas doesn't license general contractors or roofers at the state level.

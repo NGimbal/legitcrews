@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.pikecounty.in.gov"
+offices:
+  - name: "Pike County"
+    topic: permits
+    url: "https://www.pikecounty.in.gov/egov/apps/document/center.egov?id=476&view=item"
+    phone: "812-354-6584"
 ---
 
 The state licenses plumbers in Pike County. The state rules are the same everywhere in Indiana.

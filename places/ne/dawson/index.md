@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://www.dawsoncountyne.gov"
+offices:
+  - name: "Dawson County"
+    topic: permits
+    url: "https://www.dawsoncountyne.gov/administrative/planning_zoning.php"
+    phone: "308-324-4256"
 ---
 
 The state registers contractors and licenses electricians in Dawson County. The state rules are the same everywhere in Nebraska.

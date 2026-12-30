@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://mercercountypa.gov"
+offices:
+  - name: "Mercer County"
+    topic: permits
+    url: "https://www.mcrpc.com/"
+    phone: "724-981-2412"
 ---
 
 The state registers home improvement contractors in Mercer County. The state rules are the same everywhere in Pennsylvania.

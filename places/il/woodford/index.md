@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.woodford-county.org"
+offices:
+  - name: "Woodford County"
+    topic: permits
+    url: "https://www.woodford-county.org/153/BuildingZoning"
+    phone: "309-467-3023"
 ---
 
 The state licenses roofers and plumbers in Woodford County. The state rules are the same everywhere in Illinois.

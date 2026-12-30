@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.unioncountync.gov"
+offices:
+  - name: "Union County"
+    topic: permits
+    url: "https://www.unioncountync.gov/business/permits/building-code-enforcement"
+    phone: "704-283-3500"
+  - name: "Union County"
+    topic: portal
+    url: "https://ucinspect.unioncountync.gov/evolvepublic/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Union County. The state rules are the same everywhere in North Carolina.

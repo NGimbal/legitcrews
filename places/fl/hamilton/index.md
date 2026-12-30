@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://hamiltoncountyfl.com"
+offices:
+  - name: "Hamilton County"
+    topic: permits
+    url: "https://hamiltoncountyfl.com/building-department/"
 ---
 
 The state licenses most construction trades in Hamilton County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

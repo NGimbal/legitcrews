@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.pikecountyohcommissioners.gov"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Pike County. The state rules are the same everywhere in Ohio.

@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://grantcountyar.com"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Grant County. The state rules are the same everywhere in Arkansas.

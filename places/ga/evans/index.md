@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://evanscounty.org"
+offices:
+  - name: "Evans County"
+    topic: permits
+    url: "https://evanscounty.org/departments/code-enforcement/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Evans County. The state rules are the same everywhere in Georgia.

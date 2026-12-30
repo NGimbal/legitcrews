@@ -11,7 +11,10 @@ licensed_by: pa
 rules: []
 todo: []
 offices:
-  - name: Catawissa
+  - name: "Bloomsburg"
+    topic: permits
+    url: "https://www.bloomsburgpa.org/form/building-zoning-permit-application/"
+  - name: "Catawissa"
     topic: permits
     url: "https://ecode360.com/32587001"
 ---

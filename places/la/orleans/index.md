@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+offices:
+  - name: "New Orleans"
+    topic: permits
+    url: "https://nola.gov/guide-to-building-permits/"
+    phone: "504-658-4000"
 ---
 
 The state licenses contractors and plumbers in Orleans Parish. The state rules are the same everywhere in Louisiana.

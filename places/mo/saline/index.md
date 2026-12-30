@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.salinecountymo.gov"
+offices:
+  - name: "Marshall"
+    topic: permits
+    url: "https://marshall-mo.com/city-inspection-department/"
 ---
 
 The state offers a statewide license to electrical contractors in Saline County. The state rules are the same everywhere in Missouri.

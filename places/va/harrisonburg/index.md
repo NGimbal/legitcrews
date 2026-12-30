@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.harrisonburgva.gov"
 offices:
-  - name: Harrisonburg
+  - name: "Harrisonburg"
     topic: permits
     url: "https://www.harrisonburgva.gov/building-permit"
+    phone: "540-432-7700"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Harrisonburg. The state rules are the same everywhere in Virginia.

@@ -10,17 +10,18 @@ reviewed: false
 licensed_by: me
 rules: []
 todo: []
+website: "https://knoxcountymaine.gov"
 offices:
-  - name: Camden
+  - name: "Camden"
     topic: permits
     url: "https://www.camdenmaine.gov/departments/planning___code_enforcement/index.php"
-  - name: Rockland
+  - name: "Rockland"
     topic: permits
     url: "https://rocklandmaine.gov/179/Code-Enforcement-Permits"
-  - name: Rockport
+  - name: "Rockport"
     topic: permits
     url: "https://rockportmaine.gov/codes"
-  - name: Thomaston
+  - name: "Thomaston"
     topic: permits
     url: "https://thomastonmaine.gov/codeenforcement"
 ---

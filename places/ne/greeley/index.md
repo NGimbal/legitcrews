@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://greeleycounty.ne.gov"
 ---
 
 The state registers contractors and licenses electricians in Greeley County. The state rules are the same everywhere in Nebraska.

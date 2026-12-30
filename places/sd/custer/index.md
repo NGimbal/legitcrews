@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://www.custercountysd.com"
 offices:
-  - name: Custer County
+  - name: "Custer County"
     topic: permits
     url: "https://www.custercountysd.com/cwp-2/"
+    phone: "605-673-8100"
 ---
 
 The state licenses electricians and plumbers in Custer County. The state rules are the same everywhere in South Dakota.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+offices:
+  - name: "Prentiss"
+    topic: permits
+    url: "https://townofprentiss.gov/building-permits-and-inspections"
 ---
 
 The state licenses commercial and residential contractors in Jefferson Davis County. The state rules are the same everywhere in Mississippi.

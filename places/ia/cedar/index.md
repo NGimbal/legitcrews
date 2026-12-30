@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://cedarcounty.iowa.gov"
 offices:
-  - name: Cedar County
+  - name: "Cedar County"
     topic: permits
     url: "https://cedarcounty.iowa.gov/zoning/building_permits/"
 ---

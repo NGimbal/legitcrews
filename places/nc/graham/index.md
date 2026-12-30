@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://grahamcounty.org"
+offices:
+  - name: "Graham County"
+    topic: permits
+    url: "https://grahamcounty.org/bldg_inspections.html"
+    phone: "828-479-7982"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Graham County. The state rules are the same everywhere in North Carolina.

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.plumascounty.us"
+offices:
+  - name: "Plumas County"
+    topic: permits
+    url: "https://www.plumascounty.us/77/Building-Department"
+    phone: "530-283-7011"
 ---
 
 The state licenses contractors in Plumas County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://www.kimballcountyne.gov"
+offices:
+  - name: "Kimball County"
+    topic: permits
+    url: "https://www.kimballcountyne.gov/zoning"
+    phone: "308-235-2235"
+  - name: "Kimball"
+    topic: permits
+    url: "https://kimballne.org/forms-permits/"
 ---
 
 The state registers contractors and licenses electricians in Kimball County. The state rules are the same everywhere in Nebraska.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.cockecountytn.gov"
+offices:
+  - name: "Cocke County"
+    topic: permits
+    url: "https://www.cockecountytn.gov/zoning-department"
 ---
 
 The state licenses contractors above a set job size in Cocke County. The state rules are the same everywhere in Tennessee.

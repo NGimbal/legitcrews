@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://ottawaok.gov"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Ottawa County. The state rules are the same everywhere in Oklahoma.

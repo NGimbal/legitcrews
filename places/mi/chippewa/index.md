@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.chippewacountymi.gov"
 offices:
-  - name: Chippewa County
+  - name: "Chippewa County"
     topic: permits
     url: "https://www.chippewacountymi.gov/building-department"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://texascountyok.gov"
+offices:
+  - name: "Texas County"
+    topic: permits
+    url: "https://texas.okcounties.org/permits"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Texas County. The state rules are the same everywhere in Oklahoma.

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://callawaycounty.org"
+offices:
+  - name: "Callaway County"
+    topic: permits
+    url: "https://callawaycounty.org/commission/callaway-county-planning-and-zoning-information/"
+    phone: "573-751-1851"
 ---
 
 The state offers a statewide license to electrical contractors in Callaway County. The state rules are the same everywhere in Missouri.

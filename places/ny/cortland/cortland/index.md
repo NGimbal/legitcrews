@@ -14,6 +14,11 @@ rules:
     url: https://ecode360.com/37585541
 todo:
   - Ask the office for a current license list
+offices:
+  - name: "Cortland"
+    topic: permits
+    url: "https://www.cortlandny.gov/612/Permits"
+    phone: "607-753-0872"
 ---
 
 The City of Cortland licenses plumbers and heating and cooling contractors. We haven't found a public list, so call the building department to check a license.

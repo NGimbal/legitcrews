@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://arthurcounty.nebraska.gov"
+offices:
+  - name: "Arthur County"
+    topic: permits
+    url: "https://arthurcounty.nebraska.gov/node/20"
+    phone: "308-764-2201"
 ---
 
 The state registers contractors and licenses electricians in Arthur County. The state rules are the same everywhere in Nebraska.

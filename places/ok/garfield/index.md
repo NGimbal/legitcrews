@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://commissioner.garfieldok.com"
+offices:
+  - name: "Garfield County"
+    topic: permits
+    url: "https://commissioner.garfieldok.com/permits"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Garfield County. The state rules are the same everywhere in Oklahoma.

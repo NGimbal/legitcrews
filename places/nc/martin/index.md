@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.martincountync.gov"
+offices:
+  - name: "Martin County"
+    topic: permits
+    url: "https://www.martincountync.gov/departments/building_inspections/index.php"
+    phone: "252-789-4310"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Martin County. The state rules are the same everywhere in North Carolina.

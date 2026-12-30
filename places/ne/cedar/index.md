@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://cedarcountyne.gov"
+offices:
+  - name: "Cedar County"
+    topic: permits
+    url: "https://cedarcountyne.gov/planning-and-zoning/forms-permits-and-regulations/"
+    phone: "402-254-6870"
 ---
 
 The state registers contractors and licenses electricians in Cedar County. The state rules are the same everywhere in Nebraska.

@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://polkcountymo.gov"
+offices:
+  - name: "Polk County"
+    topic: permits
+    url: "https://polkcountymo.gov/permits-and-licenses/"
+  - name: "Bolivar"
+    topic: permits
+    url: "https://www.bolivar.mo.us/community-development/page/buildings-inspections"
 ---
 
 The state offers a statewide license to electrical contractors in Polk County. The state rules are the same everywhere in Missouri.

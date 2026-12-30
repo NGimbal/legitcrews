@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://mitchellcounty.iowa.gov"
 offices:
-  - name: Mitchell County
+  - name: "Mitchell County"
     topic: permits
     url: "https://mitchellcounty.iowa.gov/licenses-permits/"
 ---

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.fallschurchva.gov"
+offices:
+  - name: "Falls Church"
+    topic: permits
+    url: "https://www.fallschurchva.gov/1914/When-a-Building-Permit-is-Required"
+    phone: "703-248-5080"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Falls Church. The state rules are the same everywhere in Virginia.

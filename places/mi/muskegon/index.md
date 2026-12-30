@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://co.muskegon.mi.us"
 offices:
-  - name: Muskegon
+  - name: "Muskegon"
     topic: permits
     url: "https://muskegon-mi.gov/city-services/public-safety-inspections/building-inspection-services/"
+  - name: "North Muskegon"
+    topic: permits
+    url: "https://www.northmuskegon.org/forms-and-permits/"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Muskegon County. The state rules are the same everywhere in Michigan.

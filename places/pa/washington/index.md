@@ -10,10 +10,19 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.washingtoncopa.gov"
 offices:
-  - name: New Eagle
+  - name: "Washington County"
+    topic: permits
+    url: "https://www.washingtoncopa.gov/planning"
+    phone: "724-228-6811"
+  - name: "New Eagle"
     topic: permits
     url: "https://ecode360.com/30246357"
+  - name: "Washington"
+    topic: permits
+    url: "https://washingtonpa.us/licenses-permits-fees/"
+    phone: "724-223-4218"
 ---
 
 The state registers home improvement contractors in Washington County. The state rules are the same everywhere in Pennsylvania.

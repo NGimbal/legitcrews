@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.pasquotankcountync.org"
 offices:
-  - name: Elizabeth City
+  - name: "Pasquotank County"
+    topic: permits
+    url: "https://www.pasquotankcountync.org/building-compliance-inspections"
+  - name: "Elizabeth City"
     topic: permits
     url: "https://elizabethcitync.gov/building-inspect"
 ---

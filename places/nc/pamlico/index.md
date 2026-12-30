@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.pamlicocounty.org"
+offices:
+  - name: "Pamlico County"
+    topic: permits
+    url: "https://www.pamlicocounty.org/departments/inspections_department/index.php"
+    phone: "252-745-3861"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Pamlico County. The state rules are the same everywhere in North Carolina.

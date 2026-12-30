@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://trimblecountyky.gov"
+offices:
+  - name: "Trimble County"
+    topic: permits
+    url: "https://trimblecountyky.gov/building-division/"
+    phone: "502-255-7196"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Trimble County. The state rules are the same everywhere in Kentucky.

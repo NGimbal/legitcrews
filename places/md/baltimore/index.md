@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+website: "https://www.baltimorecountymd.gov"
 offices:
-  - name: Baltimore County
+  - name: "Baltimore County"
     topic: permits
     url: "https://baltimorecountymd.gov/departments/pai/building-inspections"
-  - name: Baltimore
+  - name: "Baltimore County"
+    topic: portal
+    url: "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapHome.aspx?module=Permits&TabName=Home"
+  - name: "Baltimore"
     topic: permits
     url: "https://www.baltimorecity.gov/dhcd/our-work/permits-inspections/building-permits"
 ---

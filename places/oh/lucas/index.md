@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.co.lucas.oh.us"
 offices:
-  - name: Lucas County
+  - name: "Lucas County"
     topic: permits
     url: "https://www.co.lucas.oh.us/325/Building-Regulations"
-  - name: Whitehouse
+    phone: "419-213-2990"
+  - name: "Whitehouse"
     topic: permits
     url: "https://whitehouseoh.gov/departments/administration/building-zoning-department/"
 ---

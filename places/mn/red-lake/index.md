@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://redlakecounty.gov"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Red Lake County. The state rules are the same everywhere in Minnesota.

@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.highlandsfl.gov"
+offices:
+  - name: "Highlands County"
+    topic: permits
+    url: "https://www.highlandsfl.gov/departments/development_services/building/index.php"
+  - name: "Highlands County"
+    topic: portal
+    url: "https://highlandsfl.gov/etrakit/index.php"
 ---
 
 The state licenses most construction trades in Highlands County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

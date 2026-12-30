@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.bartoncounty.org"
 offices:
-  - name: Great Bend
+  - name: "Barton County"
+    topic: permits
+    url: "https://www.bartoncounty.org/vnews/display.v/ART/516d76802049f"
+  - name: "Great Bend"
     topic: permits
     url: "https://www.greatbendks.gov/departments/building_inspections/permits.php"
 ---

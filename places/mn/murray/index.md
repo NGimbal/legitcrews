@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.murraycountymn.com"
+offices:
+  - name: "Murray County"
+    topic: permits
+    url: "https://www.murraycountymn.com/county_departments/environmental_services/permits.php"
+    phone: "507-836-1166"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Murray County. The state rules are the same everywhere in Minnesota.

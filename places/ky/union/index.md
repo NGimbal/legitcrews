@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://www.unioncountyky.org"
+offices:
+  - name: "Union County"
+    topic: permits
+    url: "https://www.unioncountyky.org/local-government/planning-commission/building-code"
+    phone: "502-573-0373"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Union County. The state rules are the same everywhere in Kentucky.

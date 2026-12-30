@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.pwcva.gov"
 offices:
-  - name: Dumfries
+  - name: "Prince William County"
+    topic: permits
+    url: "https://www.pwcva.gov/department/building-development-division"
+    phone: "703-792-6924"
+  - name: "Dumfries"
     topic: permits
     url: "https://dumfriesva.gov/departments/public-works/building-permits"
 ---

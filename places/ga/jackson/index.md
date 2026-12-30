@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.jacksoncountygov.com"
 offices:
-  - name: Commerce
+  - name: "Jackson County"
+    topic: permits
+    url: "https://www.jacksoncountygov.com/159/Building-Permits-Inspections"
+    phone: "706-367-6338"
+  - name: "Commerce"
     topic: permits
     url: "https://commercega.gov/departments/planning-and-development/building-permits-inspections"
 ---

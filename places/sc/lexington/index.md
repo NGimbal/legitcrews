@@ -10,11 +10,18 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://lex-co.sc.gov"
 offices:
-  - name: Cayce
+  - name: "Lexington County"
+    topic: permits
+    url: "https://lex-co.sc.gov/departments/building-services"
+  - name: "Cayce"
     topic: permits
     url: "https://caycesc.gov/building-services-faqs.php"
-  - name: West Columbia
+  - name: "Lexington"
+    topic: permits
+    url: "https://www.lexsc.gov/823/Applications-Forms-and-Permits"
+  - name: "West Columbia"
     topic: permits
     url: "https://westcolumbiasc.gov/building-permits/"
 ---

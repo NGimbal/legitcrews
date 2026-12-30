@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://www.dallascounty-al.org"
 offices:
-  - name: Selma
+  - name: "Selma"
     topic: permits
     url: "https://selma-al.gov/departments/building-inspector/"
 ---

@@ -10,7 +10,7 @@ reviewed: false
 rules: []
 todo: []
 offices:
-  - name: Albany
+  - name: "Albany"
     topic: licenses
     url: "https://www.albanyny.gov/753/Electrical-Examining-Board"
 ---

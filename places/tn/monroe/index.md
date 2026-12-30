@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://monroetn.gov"
+offices:
+  - name: "Monroe County"
+    topic: permits
+    url: "https://www.monroeplanning.com/monroe_co_planning/index.html"
+    phone: "423-545-8276"
 ---
 
 The state licenses contractors above a set job size in Monroe County. The state rules are the same everywhere in Tennessee.

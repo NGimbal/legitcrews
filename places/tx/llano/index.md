@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.llanocounty.gov"
 offices:
-  - name: Horseshoe Bay
+  - name: "Horseshoe Bay"
     topic: permits
     url: "https://www.horseshoe-bay-tx.gov/794/Permits"
+  - name: "Llano"
+    topic: permits
+    url: "https://www.cityofllano.com/FormCenter/Building-Permit-10/Building-Permit-64"
+    phone: "325-247-4158"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Llano County. Texas doesn't license general contractors or roofers at the state level.

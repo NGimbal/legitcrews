@@ -10,11 +10,12 @@ reviewed: false
 rules: []
 todo:
   - Check Lowville
+website: "https://lewiscountyny.gov"
 offices:
-  - name: Lewis County
+  - name: "Lewis County"
     topic: permits
     url: "https://lewiscountyny.gov/department/building-and-fire-code-dept/"
-  - name: Lowville
+  - name: "Lowville"
     topic: permits
     url: "https://ecode360.com/26801290"
 ---

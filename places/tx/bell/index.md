@@ -10,11 +10,18 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.bellcountytx.com"
 offices:
-  - name: Salado
+  - name: "Bell County"
+    topic: permits
+    url: "https://www.bellcountytx.com/departments/fire_marshal/online_permits.php"
+  - name: "Nolanville"
+    topic: permits
+    url: "https://www.nolanvilletx.gov/page/Departments%20Building%20Permits%20and%20Inspections"
+  - name: "Salado"
     topic: permits
     url: "https://www.saladotx.gov/development-services/webform/building-permit-application-0"
-  - name: Temple
+  - name: "Temple"
     topic: permits
     url: "https://www.templetx.gov/departments/city_departments/building_permits___inspections/index.php"
 ---

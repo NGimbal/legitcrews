@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: nj
 rules: []
 todo: []
+website: "https://www.atlanticcountynj.gov"
 offices:
-  - name: Somers Point
+  - name: "Atlantic County"
+    topic: permits
+    url: "https://www.atlanticcountynj.gov/business/department-of-regional-planning-development"
+  - name: "Somers Point"
     topic: licenses
     url: "https://ecode360.com/11359067"
 ---

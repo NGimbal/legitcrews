@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://www.washingtoncounty.ms"
+offices:
+  - name: "Greenville"
+    topic: permits
+    url: "https://greenvillems.org/planning-development/"
+    phone: "662-378-1500"
 ---
 
 The state licenses commercial and residential contractors in Washington County. The state rules are the same everywhere in Mississippi.

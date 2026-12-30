@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.greenwoodcounty.org"
 ---
 
 The state registers roofers in Greenwood County. The state rules are the same everywhere in Kansas.

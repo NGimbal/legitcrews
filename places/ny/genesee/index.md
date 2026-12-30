@@ -9,6 +9,12 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+website: "https://www.geneseeny.gov"
+offices:
+  - name: "Genesee County"
+    topic: permits
+    url: "https://www.geneseeny.gov/Department-Content/Planning"
+    phone: "585-815-7901"
 ---
 
 We found no countywide contractor license in Genesee County. Local governments set their own rules, and Batavia licenses trades.

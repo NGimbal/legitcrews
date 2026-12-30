@@ -10,29 +10,36 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.danecounty.gov"
 offices:
-  - name: Dane County
+  - name: "Dane County"
     topic: permits
     url: "https://www.danecounty.gov/permits-and-licenses"
-  - name: Cottage Grove
+    phone: "608-266-4266"
+  - name: "Cottage Grove"
     topic: permits
     url: "https://ecode360.com/9760748"
-  - name: De Forest
+  - name: "De Forest"
     topic: permits
     url: "https://www.deforestwi.gov/559/Apply-for-a-Building-Permit"
-  - name: Fitchburg
+  - name: "Fitchburg"
     topic: permits
     url: "https://www.fitchburgwi.gov/3010/Building-Permit-Fee-Schedule"
-  - name: Madison
+  - name: "Madison"
     topic: permits
     url: "https://www.cityofmadison.com/dpced/building-inspection/zoning-signs/trh/apply"
-  - name: Mount Horeb
+    phone: "608-266-4551"
+  - name: "Mount Horeb"
     topic: permits
     url: "https://ecode360.com/27693564"
-  - name: Oregon
+  - name: "Oregon"
     topic: permits
     url: "https://www.oregonwi.gov/158/Building-Inspection-Zoning"
-  - name: Windsor
+  - name: "Sauk City"
+    topic: permits
+    url: "https://www.saukcity.net/forms"
+    phone: "608-643-8109"
+  - name: "Windsor"
     topic: permits
     url: "https://www.windsorwi.gov/inspection"
 ---

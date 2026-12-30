@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://www.jacksoncountyal.gov"
 offices:
-  - name: Jackson County
+  - name: "Jackson County"
     topic: permits
     url: "https://jacksoncountyal.gov/291/Zoning-and-Building-Permits"
+  - name: "Scottsboro"
+    topic: permits
+    url: "https://cityofscottsboro.com/departments/building-department/"
+    phone: "256-574-3100"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Jackson County. The state rules are the same everywhere in Alabama.

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://plattecountymo.gov"
+offices:
+  - name: "Platte City"
+    topic: permits
+    url: "https://www.plattecity.org/pview.aspx?id=43742&catid=624"
+    phone: "816-858-3046"
 ---
 
 The state offers a statewide license to electrical contractors in Platte County. The state rules are the same everywhere in Missouri.

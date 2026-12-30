@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.peoriacounty.gov"
+offices:
+  - name: "Peoria County"
+    topic: permits
+    url: "https://www.peoriacounty.gov/559/Building-Permit-PDF"
+    phone: "309-672-6915"
 ---
 
 The state licenses roofers and plumbers in Peoria County. The state rules are the same everywhere in Illinois.

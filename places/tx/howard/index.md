@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.howard.tx.us"
+offices:
+  - name: "Big Spring"
+    topic: permits
+    url: "https://www.bigspringtx.gov/259/Permits-Inspections"
+    phone: "432-264-2504"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Howard County. Texas doesn't license general contractors or roofers at the state level.

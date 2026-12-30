@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.waynecountypa.gov"
+offices:
+  - name: "Wayne County"
+    topic: permits
+    url: "https://www.waynecountypa.gov/820/NPDES-Permit-Information"
 ---
 
 The state registers home improvement contractors in Wayne County. The state rules are the same everywhere in Pennsylvania.

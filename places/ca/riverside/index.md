@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://rivco.gov"
 offices:
-  - name: Riverside County
+  - name: "Riverside County"
     topic: permits
-    url: "https://rivco.gov/services/certificates-licenses-and-permits"
-  - name: Palm Springs
+    url: "https://building.rctlma.org/forms"
+    phone: "951-955-1800"
+  - name: "Palm Springs"
     topic: permits
     url: "https://www.palmspringsca.gov/government/departments/building/permits"
 ---

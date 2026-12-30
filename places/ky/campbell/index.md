@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://campbellcountyky.gov"
 offices:
-  - name: Campbell County
+  - name: "Campbell County"
     topic: permits
     url: "https://campbellcountyky.gov/department/index.php?structureid=37"
-  - name: Newport
+  - name: "Campbell County"
+    topic: portal
+    url: "https://co-campbell-ky.smartgovcommunity.com/"
+    phone: "859-292-3880"
+  - name: "Newport"
     topic: permits
     url: "https://www.newportky.gov/227/Building-Department"
 ---

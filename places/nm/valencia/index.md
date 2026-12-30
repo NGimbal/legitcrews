@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.valencianm.gov"
+offices:
+  - name: "Valencia County"
+    topic: permits
+    url: "https://www.co.valencia.nm.us/202/Planning-Zoning"
 ---
 
 The state licenses contractors in nearly every trade in Valencia County. The state rules are the same everywhere in New Mexico.

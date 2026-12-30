@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://houstoncountytn.gov"
+offices:
+  - name: "Erin"
+    topic: permits
+    url: "https://www.cityoferintn.gov/codes.html"
+    phone: "931-289-4108"
 ---
 
 The state licenses contractors above a set job size in Houston County. The state rules are the same everywhere in Tennessee.

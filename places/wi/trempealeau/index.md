@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://trempcountywi.gov"
+offices:
+  - name: "Trempealeau"
+    topic: permits
+    url: "https://www.trempealeauwi.gov/zoning-building-inspection/"
+    phone: "608-534-6434"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Trempealeau County. The state rules are the same everywhere in Wisconsin.

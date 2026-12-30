@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.co.jackson.wi.us"
+offices:
+  - name: "Jackson County"
+    topic: permits
+    url: "https://www.co.jackson.wi.us/?SEC=DF895D07-460E-457F-A418-E34DF83E2438"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Jackson County. The state rules are the same everywhere in Wisconsin.

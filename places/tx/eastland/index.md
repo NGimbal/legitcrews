@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.eastlandcounty.gov"
+offices:
+  - name: "Eastland"
+    topic: permits
+    url: "https://www.eastlandtexas.gov/formsandpermits"
+    phone: "254-629-8321"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Eastland County. Texas doesn't license general contractors or roofers at the state level.

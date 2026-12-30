@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://www.allenparishpolicejury.com"
+offices:
+  - name: "Allen Parish"
+    topic: permits
+    url: "https://www.allenparishpolicejury.com/residents/index.php"
+    phone: "337-639-4328"
 ---
 
 The state licenses contractors and plumbers in Allen Parish. The state rules are the same everywhere in Louisiana.

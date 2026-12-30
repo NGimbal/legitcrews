@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://piatt.gov"
+offices:
+  - name: "Piatt County"
+    topic: permits
+    url: "https://highway.piatt.gov/permits/index.php"
+  - name: "Monticello"
+    topic: permits
+    url: "https://www.cityofmonticello.net/916/Building-Permits"
 ---
 
 The state licenses roofers and plumbers in Piatt County. The state rules are the same everywhere in Illinois.

@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.transylvaniacounty.org"
 offices:
-  - name: Brevard
+  - name: "Transylvania County"
+    topic: permits
+    url: "https://www.transylvaniacounty.org/residential-and-commercial-forms"
+    phone: "828-884-3209"
+  - name: "Brevard"
     topic: permits
     url: "https://cityofbrevard.com/154/Permits"
 ---

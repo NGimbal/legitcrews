@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.grandcountyutah.net"
 offices:
-  - name: Moab
+  - name: "Grand County"
+    topic: permits
+    url: "https://www.grandcountyutah.net/759/What-Requires-a-Permit"
+  - name: "Moab"
     topic: permits
     url: "https://www.moabcity.gov/500/Building-Inspection"
 ---

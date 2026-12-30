@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://www.talladegacountyal.org"
+offices:
+  - name: "Talladega"
+    topic: permits
+    url: "https://www.talladega.com/government/departments/building-inspector"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Talladega County. The state rules are the same everywhere in Alabama.

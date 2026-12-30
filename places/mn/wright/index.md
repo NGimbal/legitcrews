@@ -10,14 +10,16 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.wrightcountymn.gov"
 offices:
-  - name: Wright County
+  - name: "Wright County"
     topic: permits
-    url: "https://www.wrightcountymn.gov/156/Planning-Zoning"
-  - name: Albertville
+    url: "https://www.wrightcountymn.gov/165/Building-Permit-Information"
+    phone: "763-682-3900"
+  - name: "Albertville"
     topic: permits
     url: "https://www.albertvillemn.gov/business/building-department"
-  - name: Clearwater
+  - name: "Clearwater"
     topic: permits
     url: "https://clearwatercitymn.gov/buildingpermits"
 ---

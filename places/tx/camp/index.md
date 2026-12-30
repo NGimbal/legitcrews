@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.camp.tx.us"
+offices:
+  - name: "Pittsburg"
+    topic: permits
+    url: "https://www.pittsburgtx.gov/320/Permits-Forms"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Camp County. Texas doesn't license general contractors or roofers at the state level.

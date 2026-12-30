@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.yorkcounty.gov"
+offices:
+  - name: "York County"
+    topic: permits
+    url: "https://www.yorkcounty.gov/4582/Building-Permits"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in York County. The state rules are the same everywhere in Virginia.

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.portsmouthva.gov"
 offices:
-  - name: Portsmouth
+  - name: "Portsmouth"
     topic: permits
     url: "https://www.portsmouthva.gov/313/About-Building-Permits-Inspections"
 ---

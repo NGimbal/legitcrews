@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.bearlakecounty.info"
+offices:
+  - name: "Bear Lake County"
+    topic: permits
+    url: "https://www.bearlakecounty.info/building-permits.html"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Bear Lake County. The state rules are the same everywhere in Idaho.

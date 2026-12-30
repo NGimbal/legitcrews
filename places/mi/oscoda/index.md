@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.oscodacountymi.com"
+offices:
+  - name: "Oscoda County"
+    topic: permits
+    url: "https://www.oscodacountymi.com/building-department/"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Oscoda County. The state rules are the same everywhere in Michigan.

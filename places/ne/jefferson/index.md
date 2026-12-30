@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://jeffersoncounty.nebraska.gov"
+offices:
+  - name: "Jefferson County"
+    topic: permits
+    url: "https://jeffersoncounty.nebraska.gov/planning-and-zoning-administrator"
+    phone: "402-729-3602"
 ---
 
 The state registers contractors and licenses electricians in Jefferson County. The state rules are the same everywhere in Nebraska.

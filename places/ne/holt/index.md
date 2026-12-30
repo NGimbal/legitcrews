@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://holtcounty.nebraska.gov"
+offices:
+  - name: "Holt County"
+    topic: permits
+    url: "https://holtcounty.nebraska.gov/about/planning-zoning-administrator"
+    phone: "402-340-0747"
 ---
 
 The state registers contractors and licenses electricians in Holt County. The state rules are the same everywhere in Nebraska.

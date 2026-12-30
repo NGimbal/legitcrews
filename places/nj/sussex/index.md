@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: nj
 rules: []
 todo: []
+website: "https://www.sussex.nj.us"
 ---
 
 The state registers home improvement contractors and licenses electricians, plumbers and heating and cooling contractors in Sussex County. The state rules are the same everywhere in New Jersey.

@@ -10,8 +10,13 @@ reviewed: false
 rules: []
 todo:
   - Check Plattsburgh
+website: "https://www.clintoncountyny.gov"
 offices:
-  - name: Plattsburgh
+  - name: "Clinton County"
+    topic: permits
+    url: "https://www.clintoncountyny.gov/legislative/building-rules-and-regulations"
+    phone: "518-565-4711"
+  - name: "Plattsburgh"
     topic: permits
     url: "https://www.cityofplattsburgh-ny.gov/department/building-inspector"
 ---

@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.spaldingcounty.com"
+offices:
+  - name: "Spalding County"
+    topic: permits
+    url: "https://www.spaldingcounty.com/business/building-permits"
+  - name: "Spalding County"
+    topic: portal
+    url: "https://www.sagesgov.com/spaldingcounty-ga"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Spalding County. The state rules are the same everywhere in Georgia.

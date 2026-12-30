@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://stanleycountysd.gov"
+offices:
+  - name: "Stanley County"
+    topic: permits
+    url: "https://stanleycountysd.gov/departments/planning-zoning/"
 ---
 
 The state licenses electricians and plumbers in Stanley County. The state rules are the same everywhere in South Dakota.

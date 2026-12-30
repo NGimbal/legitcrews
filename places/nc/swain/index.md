@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.swaincountync.gov"
 offices:
-  - name: Swain County
+  - name: "Swain County"
     topic: permits
     url: "https://www.swaincountync.gov/building-inspections"
+    phone: "828-488-9134"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Swain County. The state rules are the same everywhere in North Carolina.

@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.vercounty.org"
 offices:
-  - name: Oakwood
+  - name: "Danville"
+    topic: permits
+    url: "https://www.cityofdanville.org/233/Permits"
+  - name: "Oakwood"
     topic: permits
     url: "https://ecode360.com/31424813"
 ---

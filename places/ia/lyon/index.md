@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://lyoncounty.iowa.gov"
+offices:
+  - name: "Lyon County"
+    topic: permits
+    url: "https://lyoncounty.iowa.gov/zoning/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Lyon County. The state rules are the same everywhere in Iowa.

@@ -11,9 +11,14 @@ licensed_by: mi
 rules: []
 todo: []
 offices:
-  - name: Clare
+  - name: "Clare County"
+    topic: permits
+    url: "https://clareco-buildingdev.net/inspections-permits/"
+    phone: "989-539-2761"
+  - name: "Clare"
     topic: permits
     url: "https://cityofclare.gov/building-code/"
+    phone: "989-539-2761"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Clare County. The state rules are the same everywhere in Michigan.

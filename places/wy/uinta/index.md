@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://uintacountywy.gov"
 offices:
-  - name: Uinta County
+  - name: "Uinta County"
     topic: permits
     url: "https://www.uintacountywy.gov/972/Land-Use-Building-Permits"
 ---

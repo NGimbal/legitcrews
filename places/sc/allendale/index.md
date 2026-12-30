@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.allendalecounty.com"
 ---
 
 The state licenses commercial and residential contractors in Allendale County. The state rules are the same everywhere in South Carolina.

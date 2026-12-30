@@ -10,26 +10,31 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.waukeshacounty.gov"
 offices:
-  - name: Butler
+  - name: "Waukesha County"
+    topic: permits
+    url: "https://www.waukeshacounty.gov/permits-and-licenses/"
+    phone: "262-896-8300"
+  - name: "Butler"
     topic: permits
     url: "https://www.butlerwi.gov/services/building_inspection.php"
-  - name: Delafield
+  - name: "Delafield"
     topic: permits
     url: "https://cityofdelafieldwi.gov/524/Building-Inspector"
-  - name: Menomonee Falls
+  - name: "Menomonee Falls"
     topic: permits
     url: "https://www.menomoneefalls.gov/628/Residential"
-  - name: New Berlin
+  - name: "New Berlin"
     topic: permits
     url: "https://www.newberlinwi.gov/97/Building-Permits-Inspections"
-  - name: Sussex
+  - name: "Sussex"
     topic: permits
     url: "https://www.sussexwi.gov/services/building/hiring-a-contractor"
-  - name: Wales
+  - name: "Wales"
     topic: permits
     url: "https://ecode360.com/12433239"
-  - name: Waukesha
+  - name: "Waukesha"
     topic: permits
     url: "https://www.villageofwaukesha.gov/departments/building/index.php"
 ---

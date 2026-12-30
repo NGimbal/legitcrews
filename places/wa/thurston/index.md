@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.thurstoncountywa.gov"
 offices:
-  - name: Thurston County
+  - name: "Thurston County"
     topic: permits
     url: "https://www.thurstoncountywa.gov/departments/community-planning-and-economic-development/permitting"
 ---

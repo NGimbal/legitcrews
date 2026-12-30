@@ -10,14 +10,16 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.cameroncountytx.gov"
 offices:
-  - name: Cameron County
+  - name: "Cameron County"
     topic: permits
     url: "https://www.cameroncountytx.gov/worksite-permit-issued-for-fluidstack-data-center-project/"
-  - name: Brownsville
+    phone: "956-247-3500"
+  - name: "Brownsville"
     topic: permits
     url: "https://www.brownsvilletx.gov/1914/Building-Permits-and-Inspections-Divisio"
-  - name: Harlingen
+  - name: "Harlingen"
     topic: permits
     url: "https://www.harlingentx.gov/departments/building_inspections/index.php"
 ---

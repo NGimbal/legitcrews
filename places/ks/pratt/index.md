@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.prattcounty.org"
+offices:
+  - name: "Pratt County"
+    topic: permits
+    url: "https://www.prattcounty.org/304/Zoning-Regulations"
+  - name: "Pratt"
+    topic: permits
+    url: "https://www.cityofprattks.com/161/Permits-License-Fees"
 ---
 
 The state registers roofers in Pratt County. The state rules are the same everywhere in Kansas.

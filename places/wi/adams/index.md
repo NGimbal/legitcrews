@@ -10,10 +10,11 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.co.adams.wi.us"
 offices:
-  - name: Adams County
+  - name: "Adams County"
     topic: permits
-    url: "https://ecode360.com/31299533"
+    url: "https://www.co.adams.wi.us/departments/land-water-conservation/ordinancespermits"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Adams County. The state rules are the same everywhere in Wisconsin.

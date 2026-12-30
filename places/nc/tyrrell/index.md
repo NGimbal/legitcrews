@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "http://tyrrellcounty.org"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Tyrrell County. The state rules are the same everywhere in North Carolina.

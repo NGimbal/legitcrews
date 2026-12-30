@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: vt
 rules: []
 todo: []
+website: "https://essexcountyvermont.gov"
 ---
 
 The state registers residential contractors and licenses electricians and plumbers in Essex County. The state rules are the same everywhere in Vermont.

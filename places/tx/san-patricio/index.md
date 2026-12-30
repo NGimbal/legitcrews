@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.sanpatriciocountytx.gov"
 offices:
-  - name: Portland
+  - name: "Aransas Pass"
+    topic: permits
+    url: "https://aptx.gov/312/Building-Department"
+  - name: "Portland"
     topic: permits
     url: "https://www.portlandtx.gov/612/Permits"
 ---

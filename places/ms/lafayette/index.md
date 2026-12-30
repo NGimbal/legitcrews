@@ -10,6 +10,13 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+offices:
+  - name: "Lafayette County"
+    topic: portal
+    url: "https://app.govwell.com/lafayetteco"
+  - name: "Oxford"
+    topic: permits
+    url: "https://www.oxfordms.net/business/building-and-development"
 ---
 
 The state licenses commercial and residential contractors in Lafayette County. The state rules are the same everywhere in Mississippi.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.co.kittson.mn.us"
+offices:
+  - name: "Kittson County"
+    topic: permits
+    url: "https://www.co.kittson.mn.us/government/departments/zoning.php"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Kittson County. The state rules are the same everywhere in Minnesota.

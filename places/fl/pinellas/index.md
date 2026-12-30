@@ -11,14 +11,20 @@ licensed_by: fl
 rules: []
 todo:
   - Check whether the county still issues local licenses
+website: "https://pinellas.gov"
 offices:
-  - name: Pinellas County
+  - name: "Pinellas County"
     topic: licenses
     url: "https://pinellas.gov/check-building-permit-status-without-a-contractors-license/"
-  - name: Pinellas County
+  - name: "Pinellas County"
     topic: permits
     url: "https://pinellas.gov/expedited-residential-building-permits/"
-  - name: Dunedin
+    phone: "727-464-3888"
+  - name: "Pinellas County"
+    topic: portal
+    url: "https://aca-prod.accela.com/pinellas/default.aspx"
+    phone: "727-464-3888"
+  - name: "Dunedin"
     topic: permits
     url: "https://www.dunedin.gov/City-Services/Business-Development/Building-Codes-Permits-Construction/Permits-Inspections"
 ---

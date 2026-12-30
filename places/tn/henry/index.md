@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://henrycountytn.org"
+offices:
+  - name: "Henry County"
+    topic: permits
+    url: "https://henrycountytn.org/property-subdivision-and-codes-enforcement/"
+    phone: "731-642-1672"
 ---
 
 The state licenses contractors above a set job size in Henry County. The state rules are the same everywhere in Tennessee.

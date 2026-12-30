@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://hayescounty.ne.gov"
+offices:
+  - name: "Hayes County"
+    topic: permits
+    url: "https://hayescounty.ne.gov/planning-and-zoning/forms-permits-and-regulations/"
+    phone: "308-286-3413"
 ---
 
 The state registers contractors and licenses electricians in Hayes County. The state rules are the same everywhere in Nebraska.

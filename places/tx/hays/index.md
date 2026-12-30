@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.hayscountytx.gov"
 offices:
-  - name: Kyle
+  - name: "Hays County"
+    topic: permits
+    url: "https://www.hayscountytx.gov/320/Development-Services"
+  - name: "Kyle"
     topic: permits
     url: "https://www.cityofkyle.gov/doing-business/building-services-and-permits/"
 ---

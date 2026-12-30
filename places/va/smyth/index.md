@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.smythcounty.gov"
+offices:
+  - name: "Smyth County"
+    topic: permits
+    url: "https://www.smythcounty.gov/building___zoning_department/index.php"
+    phone: "276-783-3298"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Smyth County. The state rules are the same everywhere in Virginia.

@@ -15,7 +15,7 @@ rules:
 todo:
   - Ask the office for a current license list
 offices:
-  - name: Binghamton
+  - name: "Binghamton"
     topic: licenses
     url: "https://www.binghamton-ny.gov/government/boards-and-commissions/board-of-electrical-examiners"
 ---

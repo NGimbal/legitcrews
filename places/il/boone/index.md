@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.boonecountyil.gov"
+offices:
+  - name: "Boone County"
+    topic: permits
+    url: "https://www.boonecountyil.gov/government/departments/new_planning_building_(page_under_construction)/building_department.php"
+    phone: "815-544-6176"
 ---
 
 The state licenses roofers and plumbers in Boone County. The state rules are the same everywhere in Illinois.

@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.polkcountymn.gov"
 offices:
-  - name: Polk County
+  - name: "Polk County"
     topic: permits
     url: "https://polkcountymn.gov/196/Planning-Zoning"
-  - name: East Grand Forks
+    phone: "218-281-5408"
+  - name: "East Grand Forks"
     topic: permits
     url: "https://eastgrandforks.gov/133"
 ---

@@ -10,20 +10,21 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://washingtoncountyor.gov"
 offices:
-  - name: Washington County
+  - name: "Washington County"
     topic: permits
     url: "https://www.washingtoncountyor.gov/lut/building-services/building-permit-timeline"
-  - name: Cornelius
+  - name: "Cornelius"
     topic: permits
     url: "https://www.corneliusor.gov/215/Building-Permits"
-  - name: Forest Grove
+  - name: "Forest Grove"
     topic: permits
     url: "https://forestgrove-or.gov/158/Building-Division"
-  - name: Sherwood
+  - name: "Sherwood"
     topic: permits
     url: "https://www.sherwoodoregon.gov/land-division-building-permits/"
-  - name: Tualatin
+  - name: "Tualatin"
     topic: permits
     url: "https://tualatinoregon.gov/building/building-division-faq/"
 ---

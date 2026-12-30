@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://nemahacountyne.gov"
+offices:
+  - name: "Nemaha County"
+    topic: permits
+    url: "https://nemahacountyne.gov/planning-and-zoning/forms-permits-and-regulations/"
+    phone: "402-274-4285"
 ---
 
 The state registers contractors and licenses electricians in Nemaha County. The state rules are the same everywhere in Nebraska.

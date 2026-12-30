@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.muscatinecountyiowa.gov"
 offices:
-  - name: Muscatine County
+  - name: "Muscatine County"
     topic: permits
     url: "https://www.muscatinecountyiowa.gov/county_development/building_permit/"
-  - name: Muscatine
+    phone: "563-263-0482"
+  - name: "Muscatine"
     topic: permits
     url: "https://muscatineiowa.gov/1301/Building-Construction-Permits"
 ---

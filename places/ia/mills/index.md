@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.millscountyiowa.gov"
 offices:
-  - name: Mills County
+  - name: "Mills County"
     topic: permits
     url: "https://www.millscountyiowa.gov/183/Building-Zoning"
+    phone: "712-527-4347"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Mills County. The state rules are the same everywhere in Iowa.

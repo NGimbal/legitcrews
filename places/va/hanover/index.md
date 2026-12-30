@@ -10,10 +10,16 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.hanovercounty.gov"
 offices:
-  - name: Hanover County
+  - name: "Hanover County"
     topic: permits
-    url: "https://www.hanovercounty.gov/1219/Apply-for-Permit"
+    url: "https://www.hanovercounty.gov/1326/Building-Inspections-Online-Services"
+    phone: "804-365-4850"
+  - name: "Hanover County"
+    topic: portal
+    url: "https://communitydevelopment.hanovercounty.gov/eTRAKiT/"
+    phone: "804-365-6040"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Hanover County. The state rules are the same everywhere in Virginia.

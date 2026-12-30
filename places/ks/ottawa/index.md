@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "http://www.ottawacounty.org"
+offices:
+  - name: "Ottawa County"
+    topic: permits
+    url: "https://ottawa-county.cichosting.com/main/departments/planning-zoning/zoning"
 ---
 
 The state registers roofers in Ottawa County. The state rules are the same everywhere in Kansas.

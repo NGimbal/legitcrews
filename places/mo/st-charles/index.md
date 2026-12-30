@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.sccmo.org"
 offices:
+  - name: "St. Charles County"
+    topic: permits
+    url: "https://www.sccmo.org/1565/Permits"
   - name: "O'Fallon"
     topic: permits
     url: "https://ofallonmo.gov/departments/building_and_permits.php"
-  - name: Wentzville
+  - name: "Wentzville"
     topic: permits
     url: "https://www.wentzvillemo.gov/departments/community-development/building-division/building-permits/"
 ---

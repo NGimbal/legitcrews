@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://galaxva.gov"
+offices:
+  - name: "Galax"
+    topic: permits
+    url: "https://galaxva.com/city-of-galax-building-permit/"
+    phone: "276-236-7297"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Galax. The state rules are the same everywhere in Virginia.

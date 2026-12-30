@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: nh
 rules: []
 todo: []
+website: "https://sullivancountynh.gov"
 offices:
-  - name: Grantham
+  - name: "Claremont"
+    topic: permits
+    url: "https://www.claremontnh.com/building-safety"
+    phone: "603-542-7026"
+  - name: "Grantham"
     topic: permits
     url: "https://granthamnh.gov/building-permits"
 ---

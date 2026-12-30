@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.jacksoncountyks.com"
+offices:
+  - name: "Jackson County"
+    topic: permits
+    url: "https://www.jacksoncountyks.com/207/Permits"
 ---
 
 The state registers roofers in Jackson County. The state rules are the same everywhere in Kansas.

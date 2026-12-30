@@ -9,6 +9,10 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+offices:
+  - name: "Schenectady"
+    topic: permits
+    url: "https://www.cityofschenectady.gov/179/Building-Permits"
 ---
 
 The City of Schenectady licenses electricians and plumbers. Use the list below to check a name, and call the city office if you can't find it.

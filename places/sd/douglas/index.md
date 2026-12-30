@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: "Douglas County"
+    topic: permits
+    url: "https://douglas.sdcounties.org/planning-and-zoning/building-permit-2/"
+    phone: "605-724-2688"
 ---
 
 The state licenses electricians and plumbers in Douglas County. The state rules are the same everywhere in South Dakota.

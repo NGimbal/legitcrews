@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.orangecountync.gov"
 offices:
-  - name: Chapel Hill
+  - name: "Orange County"
+    topic: permits
+    url: "https://www.orangecountync.gov/3042/Building-Inspections"
+    phone: "919-732-8181"
+  - name: "Chapel Hill"
     topic: permits
     url: "https://www.chapelhillnc.gov/Business-and-Development/Building-Permits-and-Inspections"
 ---

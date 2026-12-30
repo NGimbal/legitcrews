@@ -10,8 +10,17 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.solanocounty.gov"
 offices:
-  - name: Vallejo
+  - name: "Solano County"
+    topic: permits
+    url: "https://www.solanocounty.gov/government/resource-management/building-safety-services"
+    phone: "707-784-6765"
+  - name: "Solano County"
+    topic: portal
+    url: "https://aca-prod.accela.com/SOLANOCO/Default.aspx"
+    phone: "707-784-6765"
+  - name: "Vallejo"
     topic: permits
     url: "https://www.vallejo.gov/our_city/departments_divisions/planning_development_services/building_division"
 ---

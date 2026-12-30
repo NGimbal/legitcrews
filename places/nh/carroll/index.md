@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: nh
 rules: []
 todo: []
+website: "https://www.carrollcountynh.gov"
 ---
 
 The state licenses electricians, plumbers and fuel gas fitters in Carroll County. The state rules are the same everywhere in New Hampshire.

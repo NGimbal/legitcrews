@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.coshoctoncounty.net"
+offices:
+  - name: "Coshocton"
+    topic: permits
+    url: "https://www.cityofcoshocton.com/building-zoning-planning/"
+    phone: "740-455-7905"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Coshocton County. The state rules are the same everywhere in Ohio.

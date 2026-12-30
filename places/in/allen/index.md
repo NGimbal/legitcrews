@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.allencounty.in.gov"
 offices:
-  - name: Allen County
+  - name: "Allen County"
     topic: licenses
     url: "https://www.allencounty.in.gov/237/Contractor-Licensing"
-  - name: Allen County
+  - name: "Allen County"
     topic: permits
     url: "https://www.allencounty.in.gov/234/Building-Department"
 ---

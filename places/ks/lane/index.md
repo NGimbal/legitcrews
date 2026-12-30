@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.lanecountyks.org"
+offices:
+  - name: "Dighton"
+    topic: permits
+    url: "https://dightonkansas.com/building-permits-and-inspections"
 ---
 
 The state registers roofers in Lane County. The state rules are the same everywhere in Kansas.

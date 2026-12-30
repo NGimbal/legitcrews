@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.montgomerycountyva.gov"
 offices:
-  - name: Montgomery County
+  - name: "Montgomery County"
     topic: permits
     url: "https://www.montgomerycountyva.gov/1/departments-services/building-permits-inspections"
+    phone: "540-382-5750"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Montgomery County. The state rules are the same everywhere in Virginia.

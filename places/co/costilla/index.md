@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.costillacounty.gov"
 offices:
-  - name: Costilla County
+  - name: "Costilla County"
     topic: permits
     url: "https://www.costillacounty.gov/planning-and-zoning/page/planning-zoning-resources"
 ---

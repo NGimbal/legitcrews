@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://crawfordco.org"
+offices:
+  - name: "Crawford County"
+    topic: permits
+    url: "https://crawfordco.org/offices-departments/building-safety/"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Crawford County. The state rules are the same everywhere in Michigan.

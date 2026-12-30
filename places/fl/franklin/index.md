@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.franklincountyflorida.com"
 offices:
-  - name: Franklin County
+  - name: "Franklin County"
     topic: permits
-    url: "https://building.franklincountyflorida.gov/pages/permits-licenses"
+    url: "https://www.franklincountyflorida.com/county-government/building-department/"
+    phone: "850-653-9783"
 ---
 
 The state licenses most construction trades in Franklin County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

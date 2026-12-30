@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.harriscountyga.gov"
+offices:
+  - name: "Harris County"
+    topic: permits
+    url: "https://www.harriscountyga.gov/building-permit/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Harris County. The state rules are the same everywhere in Georgia.

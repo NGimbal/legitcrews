@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://www.creekcountyonline.com"
 offices:
-  - name: Sapulpa
+  - name: "Creek County"
+    topic: permits
+    url: "https://www.creekcountyonline.com/planning"
+    phone: "918-227-6369"
+  - name: "Sapulpa"
     topic: permits
     url: "https://www.sapulpaok.gov/vnews/display.v/SEC/Departments%7CBuilding%20Inspections"
 ---

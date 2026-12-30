@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.in.gov"
+offices:
+  - name: "Parke County"
+    topic: permits
+    url: "https://www.in.gov/counties/parke/planning-and-zoning"
+    phone: "765-569-3394"
 ---
 
 The state licenses plumbers in Parke County. The state rules are the same everywhere in Indiana.

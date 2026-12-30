@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://jeffcowv.gov"
 offices:
-  - name: Ranson
+  - name: "Charles Town"
+    topic: permits
+    url: "https://www.charlestownwv.us/services/community_development/building_inspection_code_compliance.php"
+  - name: "Ranson"
     topic: permits
     url: "https://ransonwv.gov/building-site-infrastructure-division/"
+    phone: "304-725-1010"
 ---
 
 The state licenses contractors, electricians and plumbers in Jefferson County. The state rules are the same everywhere in West Virginia.

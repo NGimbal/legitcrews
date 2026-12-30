@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+offices:
+  - name: "Lakota"
+    topic: permits
+    url: "http://www.lakota-nd.com/index.asp?SEC=A91C6444-62AA-4A4F-BA84-5522924AE5C5&DE=A2FBC1BA-4D1D-4478-A907-A86792A7431A"
 ---
 
 The state licenses contractors, electricians and plumbers in Nelson County. The state rules are the same everywhere in North Dakota.

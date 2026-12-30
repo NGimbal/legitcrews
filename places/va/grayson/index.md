@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.graysoncountyva.gov"
 offices:
-  - name: Grayson County
+  - name: "Grayson County"
     topic: permits
     url: "https://graysoncountyva.gov/179/Building-Department"
+    phone: "276-773-2322"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Grayson County. The state rules are the same everywhere in Virginia.

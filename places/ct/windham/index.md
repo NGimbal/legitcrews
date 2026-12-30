@@ -11,7 +11,7 @@ licensed_by: ct
 rules: []
 todo: []
 offices:
-  - name: Windham
+  - name: "Windham"
     topic: permits
     url: "https://windhamct.gov/194/Building-Services"
 ---

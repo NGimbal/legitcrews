@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.daggettcounty.gov"
+offices:
+  - name: "Daggett County"
+    topic: permits
+    url: "https://www.daggettcounty.gov/496/Applications"
+    phone: "435-784-3222"
 ---
 
 The state licenses contractors, electricians and plumbers in Daggett County. The state rules are the same everywhere in Utah.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://howellcountymo.gov"
+offices:
+  - name: "West Plains"
+    topic: permits
+    url: "https://westplains.gov/departments/planning/building-and-planning/"
 ---
 
 The state offers a statewide license to electrical contractors in Howell County. The state rules are the same everywhere in Missouri.

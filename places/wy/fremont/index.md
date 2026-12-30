@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://fremontcountywy.gov"
 offices:
-  - name: Lander
+  - name: "Fremont County"
+    topic: permits
+    url: "https://fremontcountywy.org/government/departments/planning_department/building_codes.php"
+  - name: "Lander"
     topic: permits
     url: "https://www.landerwy.gov/media/786"
-  - name: Riverton
+  - name: "Riverton"
     topic: permits
     url: "https://www.rivertonwy.gov/departments/community_dev/building_permits___inspections/index.php"
 ---

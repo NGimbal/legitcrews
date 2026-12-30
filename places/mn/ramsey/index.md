@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.ramseycountymn.gov"
 offices:
-  - name: Mounds View
+  - name: "Ramsey County"
+    topic: permits
+    url: "https://www.ramseycountymn.gov/businesses/licenses-permits-inspections"
+  - name: "Mounds View"
     topic: permits
     url: "https://www.moundsviewmn.gov/government/licenses_and_permits/building_and_zoning_permits.php"
-  - name: Shoreview
+  - name: "Shoreview"
     topic: permits
     url: "https://www.shoreviewmn.gov/Services/Building-Permits-and-Inspections"
 ---

@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.marioncoks.net"
+offices:
+  - name: "Marion County"
+    topic: permits
+    url: "https://www.marioncoks.net/377/Planning-Zoning"
+  - name: "Marion"
+    topic: permits
+    url: "https://www.marionks.net/1238/Building-Permit-Applications"
 ---
 
 The state registers roofers in Marion County. The state rules are the same everywhere in Kansas.

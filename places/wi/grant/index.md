@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://gcinternetwebsite.co.grant.wi.gov"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Grant County. The state rules are the same everywhere in Wisconsin.

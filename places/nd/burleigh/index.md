@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.burleigh.gov"
 offices:
-  - name: Bismarck
+  - name: "Burleigh County"
+    topic: permits
+    url: "https://www.burleigh.gov/departments/buildingplanningzoning/online-permits-and-inspections/"
+    phone: "701-221-3727"
+  - name: "Bismarck"
     topic: permits
     url: "https://www.bismarcknd.gov/111/Building-Inspections"
 ---

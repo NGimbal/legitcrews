@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.meigscounty.org"
+offices:
+  - name: "Meigs County"
+    topic: permits
+    url: "https://www.meigscounty.org/resources/electrical-permit"
 ---
 
 The state licenses contractors above a set job size in Meigs County. The state rules are the same everywhere in Tennessee.

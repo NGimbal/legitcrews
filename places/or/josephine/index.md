@@ -10,8 +10,15 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://josephinecounty.gov"
 offices:
-  - name: Grants Pass
+  - name: "Josephine County"
+    topic: permits
+    url: "https://josephinecounty.gov/departments/community_development/building_safety"
+  - name: "Josephine County"
+    topic: portal
+    url: "https://co-josephine-or.smartgovcommunity.com"
+  - name: "Grants Pass"
     topic: permits
     url: "https://grantspassoregon.gov/229/Building-Division"
 ---

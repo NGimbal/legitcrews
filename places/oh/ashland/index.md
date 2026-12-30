@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.ashlandcounty.org"
+offices:
+  - name: "Ashland County"
+    topic: permits
+    url: "https://www.ashlandcounty.org/engineer/index.php?id=road-closings-1-1"
+    phone: "419-281-7645"
+  - name: "Ashland"
+    topic: permits
+    url: "https://www.ashland-ohio.com/page/building-and-zoning/"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Ashland County. The state rules are the same everywhere in Ohio.

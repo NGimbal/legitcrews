@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.hardincountyia.gov"
+offices:
+  - name: "Hardin County"
+    topic: permits
+    url: "https://www.hardincountyia.gov/building-permit-pdf"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Hardin County. The state rules are the same everywhere in Iowa.

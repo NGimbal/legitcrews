@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://burkecounty-ga.gov"
 offices:
-  - name: Burke County
+  - name: "Burke County"
     topic: permits
     url: "https://burkecounty-ga.gov/departments/planning_department/permits_and_inspections.php"
+  - name: "Waynesboro"
+    topic: permits
+    url: "https://www.waynesboroga.com/235/Building-Permits"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Burke County. The state rules are the same everywhere in Georgia.

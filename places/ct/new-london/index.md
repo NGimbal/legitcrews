@@ -11,10 +11,10 @@ licensed_by: ct
 rules: []
 todo: []
 offices:
-  - name: Colchester
+  - name: "Colchester"
     topic: permits
     url: "https://www.colchesterct.gov/office-building-official/pages/building-permit-faqs"
-  - name: Waterford
+  - name: "Waterford"
     topic: permits
     url: "https://www.waterfordct.gov/201/Building"
 ---

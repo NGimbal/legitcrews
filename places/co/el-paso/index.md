@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.elpasoco.com"
+offices:
+  - name: "El Paso County"
+    topic: permits
+    url: "https://www.elpasoco.com/pikes-peak-regional-building-department/"
+    phone: "719-327-2880"
 ---
 
 The state licenses electricians and plumbers in El Paso County. The state rules are the same everywhere in Colorado.

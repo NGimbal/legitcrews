@@ -10,20 +10,24 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://dekalbcountyga.gov"
 offices:
-  - name: DeKalb County
+  - name: "DeKalb County"
     topic: permits
     url: "https://dekalbcountyga.gov/planning-and-sustainability/issued-building-permits"
-  - name: Clarkston
+  - name: "Clarkston"
     topic: permits
     url: "https://www.clarkstonga.gov/community-development/permits-and-inspections"
-  - name: Dunwoody
+  - name: "Decatur"
+    topic: permits
+    url: "https://www.decaturga.com/planning/page/building-permit"
+  - name: "Dunwoody"
     topic: permits
     url: "https://www.dunwoodyga.gov/government/departments/community-development/permits-inspections"
-  - name: Lithonia
+  - name: "Lithonia"
     topic: permits
     url: "https://www.lithoniacity.gov/1350/Building-Permits"
-  - name: Stonecrest
+  - name: "Stonecrest"
     topic: permits
     url: "https://www.stonecrestga.gov/158/Building-Department"
 ---

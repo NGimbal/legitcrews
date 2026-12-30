@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://bureaucounty-il.gov"
+offices:
+  - name: "Bureau County"
+    topic: permits
+    url: "https://bureaucounty-il.gov/zoning-ordinance/"
+    phone: "815-875-2014"
 ---
 
 The state licenses roofers and plumbers in Bureau County. The state rules are the same everywhere in Illinois.

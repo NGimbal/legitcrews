@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://atokacountyok.gov"
+offices:
+  - name: "Atoka"
+    topic: permits
+    url: "https://www.atokaok.org/200/Code-Enforcement"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Atoka County. The state rules are the same everywhere in Oklahoma.

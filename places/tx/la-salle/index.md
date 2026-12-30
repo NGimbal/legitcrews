@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://lasallecountytx.com"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in La Salle County. Texas doesn't license general contractors or roofers at the state level.

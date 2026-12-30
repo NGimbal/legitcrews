@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://hardincountyohio.gov"
+offices:
+  - name: "Hardin County"
+    topic: permits
+    url: "https://hardincountyohio.gov/regional-planning/"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Hardin County. The state rules are the same everywhere in Ohio.

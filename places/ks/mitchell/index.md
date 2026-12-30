@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.mitchellcountykansas.com"
+offices:
+  - name: "Mitchell County"
+    topic: permits
+    url: "https://www.mitchellcountykansas.com/permit--license-fees.html"
+  - name: "Beloit"
+    topic: permits
+    url: "https://www.beloitks.org/formsandpermits"
+    phone: "785-738-3551"
 ---
 
 The state registers roofers in Mitchell County. The state rules are the same everywhere in Kansas.

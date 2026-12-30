@@ -10,17 +10,18 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://yamhillcounty.gov"
 offices:
-  - name: Yamhill County
+  - name: "Yamhill County"
     topic: permits
     url: "https://www.yamhillcounty.gov/290/Building"
-  - name: Amity
+  - name: "Amity"
     topic: permits
     url: "https://www.amityoregon.gov/building"
-  - name: McMinnville
+  - name: "McMinnville"
     topic: permits
     url: "https://www.mcminnvilleoregon.gov/building"
-  - name: Newberg
+  - name: "Newberg"
     topic: permits
     url: "https://www.newbergoregon.gov/government/departments/community_development/building/index.php"
 ---

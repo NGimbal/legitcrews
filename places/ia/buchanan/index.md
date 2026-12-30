@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.buchanancounty.iowa.gov"
+offices:
+  - name: "Buchanan County"
+    topic: permits
+    url: "https://www.buchanancounty.iowa.gov/departments/planning_and_zoning/forms.php"
+    phone: "319-334-2873"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Buchanan County. The state rules are the same everywhere in Iowa.

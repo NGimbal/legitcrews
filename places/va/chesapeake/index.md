@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://chesapeakeva.gov"
+offices:
+  - name: "Chesapeake"
+    topic: permits
+    url: "https://www.cityofchesapeake.net/226/Building-Permits-Plan-Review-Inspections"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Chesapeake. The state rules are the same everywhere in Virginia.

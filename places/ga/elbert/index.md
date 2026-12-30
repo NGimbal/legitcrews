@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://elbertga.us"
+offices:
+  - name: "Elbert County"
+    topic: permits
+    url: "https://elbertga.us/code-enforcement-planning-zoning.php"
+    phone: "706-283-2000"
+  - name: "Elberton"
+    topic: permits
+    url: "https://www.cityofelberton.net/business-planning.php"
+    phone: "706-213-3100"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Elbert County. The state rules are the same everywhere in Georgia.

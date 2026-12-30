@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://seminolecountyok.com"
+offices:
+  - name: "Seminole County"
+    topic: permits
+    url: "https://seminolecountyok.com/county-permits"
+  - name: "Seminole"
+    topic: permits
+    url: "https://www.seminole-oklahoma.net/building-permit"
+    phone: "405-382-4330"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Seminole County. The state rules are the same everywhere in Oklahoma.

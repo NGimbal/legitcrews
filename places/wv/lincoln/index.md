@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://lincolncountywv.org"
+offices:
+  - name: "Lincoln County"
+    topic: permits
+    url: "https://lincolnchd.org/permitting/"
 ---
 
 The state licenses contractors, electricians and plumbers in Lincoln County. The state rules are the same everywhere in West Virginia.

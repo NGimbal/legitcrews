@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.madisoncountymo.us"
+offices:
+  - name: "Fredericktown"
+    topic: permits
+    url: "https://www.fredericktownmo.org/forms.html"
+    phone: "573-783-2154"
 ---
 
 The state offers a statewide license to electrical contractors in Madison County. The state rules are the same everywhere in Missouri.

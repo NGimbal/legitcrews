@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://kerrcountytx.gov"
+offices:
+  - name: "Kerrville"
+    topic: permits
+    url: "https://kerrvilletx.gov/1380/Building-Permits/1000"
+    phone: "830-257-8000"
+  - name: "Kerrville"
+    topic: portal
+    url: "https://www.kerrvilletx.gov/1703/MyGovernmentOnline"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Kerr County. Texas doesn't license general contractors or roofers at the state level.

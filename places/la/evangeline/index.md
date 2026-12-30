@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://evangelineparishpolicejury.com"
 ---
 
 The state licenses contractors and plumbers in Evangeline Parish. The state rules are the same everywhere in Louisiana.

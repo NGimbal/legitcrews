@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.averycountync.gov"
 offices:
-  - name: Avery County
+  - name: "Avery County"
     topic: permits
     url: "https://averycountync.gov/i_want_to/check_on_building_permits/index.php"
 ---

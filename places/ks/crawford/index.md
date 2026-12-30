@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.crawfordcountykansas.org"
+offices:
+  - name: "Crawford County"
+    topic: permits
+    url: "https://www.crawfordcountykansas.org/apply-for-permits.html"
 ---
 
 The state registers roofers in Crawford County. The state rules are the same everywhere in Kansas.

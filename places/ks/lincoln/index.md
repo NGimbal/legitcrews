@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://lincoln-county.cichosting.com"
+offices:
+  - name: "Lincoln"
+    topic: permits
+    url: "https://lincolnks.org/permits"
 ---
 
 The state registers roofers in Lincoln County. The state rules are the same everywhere in Kansas.

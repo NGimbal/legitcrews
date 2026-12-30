@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.ellisco.net"
+offices:
+  - name: "Ellis County"
+    topic: permits
+    url: "https://www.ellisco.net/184/Permits-Policies"
 ---
 
 The state registers roofers in Ellis County. The state rules are the same everywhere in Kansas.

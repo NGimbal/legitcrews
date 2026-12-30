@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://overtoncountytn.com"
+offices:
+  - name: "Overton County"
+    topic: permits
+    url: "https://overtoncountytn.com/1488-2/"
+    phone: "931-823-1269"
 ---
 
 The state licenses contractors above a set job size in Overton County. The state rules are the same everywhere in Tennessee.

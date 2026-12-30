@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.co.davidson.nc.us"
+offices:
+  - name: "Davidson County"
+    topic: permits
+    url: "https://www.co.davidson.nc.us/224/Inspections-Central-Permitting"
+    phone: "336-242-2220"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Davidson County. The state rules are the same everywhere in North Carolina.

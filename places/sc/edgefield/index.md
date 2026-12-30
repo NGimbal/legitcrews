@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://edgefieldcounty.sc.gov"
 offices:
-  - name: Edgefield County
+  - name: "Edgefield County"
     topic: permits
     url: "https://edgefieldcounty.sc.gov/building-permits-applications-and-fees/"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://ibervilleparish.com"
+offices:
+  - name: "Iberville Parish"
+    topic: permits
+    url: "https://ibervilleparish.com/permits-inspections/"
 ---
 
 The state licenses contractors and plumbers in Iberville Parish. The state rules are the same everywhere in Louisiana.

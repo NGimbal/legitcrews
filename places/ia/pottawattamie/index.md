@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.pottcounty-ia.gov"
 offices:
-  - name: Council Bluffs
+  - name: "Pottawattamie County"
+    topic: permits
+    url: "https://www.pottcounty-ia.gov/planning_and_development/"
+  - name: "Council Bluffs"
     topic: licenses
     url: "https://www.councilbluffs-ia.gov/2274/Contractor-Licensing"
-  - name: Council Bluffs
+  - name: "Council Bluffs"
     topic: permits
     url: "https://www.councilbluffs-ia.gov/2273/Building-Division"
 ---

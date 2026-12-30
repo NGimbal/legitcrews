@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://phelpscounty.ne.gov"
+offices:
+  - name: "Phelps County"
+    topic: permits
+    url: "https://phelpscounty.ne.gov/planning-and-zoning/"
 ---
 
 The state registers contractors and licenses electricians in Phelps County. The state rules are the same everywhere in Nebraska.

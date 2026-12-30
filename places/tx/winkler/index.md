@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.winkler.tx.us"
+offices:
+  - name: "Winkler County"
+    topic: permits
+    url: "https://www.co.winkler.tx.us/221/Permits"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Winkler County. Texas doesn't license general contractors or roofers at the state level.

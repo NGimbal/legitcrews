@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://www.buttesd.gov"
+offices:
+  - name: "Butte County"
+    topic: permits
+    url: "https://www.buttesd.gov/planning"
 ---
 
 The state licenses electricians and plumbers in Butte County. The state rules are the same everywhere in South Dakota.

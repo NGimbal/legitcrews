@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.camdencountync.gov"
 offices:
-  - name: Camden County
+  - name: "Camden County"
     topic: permits
     url: "https://www.camdencountync.gov/231/Building-Permits-Inspections"
+    phone: "252-338-1919"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Camden County. The state rules are the same everywhere in North Carolina.

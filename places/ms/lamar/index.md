@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://lamarcountyms.gov"
 offices:
-  - name: Lamar County
+  - name: "Lamar County"
     topic: permits
     url: "https://lamarcountyms.gov/ms/residential-construction-permit/"
 ---

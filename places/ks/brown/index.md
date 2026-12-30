@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.brcoks.org"
+offices:
+  - name: "Brown County"
+    topic: permits
+    url: "https://www.brcoks.org/1359/Zoning-in-Brown-County"
 ---
 
 The state registers roofers in Brown County. The state rules are the same everywhere in Kansas.

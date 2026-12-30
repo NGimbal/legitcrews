@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://www.parkcountymt.gov"
+offices:
+  - name: "Park County"
+    topic: permits
+    url: "https://www.parkcountymt.gov/Government-Departments/Planning/"
+  - name: "Livingston"
+    topic: permits
+    url: "https://www.livingstonmontana.org/buildingplanning/page/building-department"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Park County. The state rules are the same everywhere in Montana.

@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://www.bossierparishla.gov"
 offices:
-  - name: Bossier Parish
+  - name: "Bossier Parish"
     topic: permits
     url: "https://www.bossierparishla.gov/residents/parish-building-permits"
+    phone: "318-549-1546"
 ---
 
 The state licenses contractors and plumbers in Bossier Parish. The state rules are the same everywhere in Louisiana.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: "Crockett"
+    topic: permits
+    url: "https://www.crocketttexas.org/zoning-building-official"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Houston County. Texas doesn't license general contractors or roofers at the state level.

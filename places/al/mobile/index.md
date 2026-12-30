@@ -10,8 +10,16 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://www.mobilecountyal.gov"
 offices:
-  - name: Semmes
+  - name: "Mobile County"
+    topic: permits
+    url: "https://www.mobilecountyal.gov/government/departments/inspection-services/"
+  - name: "Satsuma"
+    topic: permits
+    url: "https://www.cityofsatsuma.com/235/Building-Inspection"
+    phone: "251-675-1440"
+  - name: "Semmes"
     topic: permits
     url: "https://cityofsemmesal.gov/departments/permitting-inspections/"
 ---

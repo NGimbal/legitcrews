@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://www.sheridancountywy.gov"
 offices:
-  - name: Sheridan County
+  - name: "Sheridan County"
     topic: permits
     url: "https://www.sheridancountywy.gov/departments/planning/building_in_the_county/index.php"
-  - name: Sheridan
+    phone: "307-674-2900"
+  - name: "Sheridan"
     topic: permits
     url: "https://www.sheridanwy.gov/government/building/building_permits"
 ---

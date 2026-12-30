@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.burkecountynd.com"
+offices:
+  - name: "Burke County"
+    topic: permits
+    url: "https://www.burkecountynd.com/planning-and-zoning"
+    phone: "701-377-6242"
 ---
 
 The state licenses contractors, electricians and plumbers in Burke County. The state rules are the same everywhere in North Dakota.

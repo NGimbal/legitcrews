@@ -11,7 +11,7 @@ licensed_by: ok
 rules: []
 todo: []
 offices:
-  - name: Okemah
+  - name: "Okemah"
     topic: permits
     url: "https://okemahok.gov/city-hall/permits-applications/city-building-permit/"
 ---

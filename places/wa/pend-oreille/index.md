@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.pendoreille.gov"
+offices:
+  - name: "Pend Oreille County"
+    topic: permits
+    url: "https://www.pendoreille.gov/community-development/page/building-permitting-information"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Pend Oreille County. The state rules are the same everywhere in Washington.

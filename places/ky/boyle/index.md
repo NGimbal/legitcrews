@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://www.boylecountyky.gov"
 offices:
-  - name: Boyle County
+  - name: "Boyle County"
     topic: permits
     url: "https://www.boylecountyky.gov/161/Building-Inspection"
 ---

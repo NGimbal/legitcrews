@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.fcva.us"
+offices:
+  - name: "Frederick County"
+    topic: permits
+    url: "https://www.fcva.us/departments/building-inspections"
+    phone: "540-665-5600"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Frederick County. The state rules are the same everywhere in Virginia.

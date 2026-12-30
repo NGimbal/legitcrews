@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://dodgecountymn.gov"
+offices:
+  - name: "Dodge County"
+    topic: permits
+    url: "https://dodgecountymn.gov/departments/permits_and_forms.php"
+  - name: "Dodge Center"
+    topic: permits
+    url: "https://www.ci.dodgecenter.mn.us/167/Building-Permits-Inspections"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Dodge County. The state rules are the same everywhere in Minnesota.

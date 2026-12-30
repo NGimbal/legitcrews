@@ -10,8 +10,15 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.sjcounty.net"
 offices:
-  - name: Farmington
+  - name: "San Juan County"
+    topic: permits
+    url: "https://www.sjcounty.net/government/community-development/building-department"
+  - name: "San Juan County"
+    topic: portal
+    url: "https://co-sanjuan-nm.smartgovcommunity.com/"
+  - name: "Farmington"
     topic: permits
     url: "https://farmingtonnm.gov/887/Building-Inspection"
 ---

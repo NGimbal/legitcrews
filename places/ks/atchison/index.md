@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.atchisoncountyks.org"
+offices:
+  - name: "Atchison"
+    topic: permits
+    url: "https://cityofatchison.com/city-government/licenses-permits/"
+    phone: "913-367-5500"
 ---
 
 The state registers roofers in Atchison County. The state rules are the same everywhere in Kansas.

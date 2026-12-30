@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://eaglecounty.gov"
 offices:
-  - name: Vail
+  - name: "Vail"
     topic: permits
     url: "https://www.vail.gov/government/departments/community-development/building-department"
 ---

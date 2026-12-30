@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://stantoncounty.nebraska.gov"
+offices:
+  - name: "Stanton County"
+    topic: permits
+    url: "https://stantoncounty.nebraska.gov/about/planning-and-zoning"
 ---
 
 The state registers contractors and licenses electricians in Stanton County. The state rules are the same everywhere in Nebraska.

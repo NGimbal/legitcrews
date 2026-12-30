@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.lincolncountyid.gov"
 offices:
-  - name: Lincoln County
+  - name: "Lincoln County"
     topic: permits
     url: "https://www.lincolncountyid.gov/media/731"
+  - name: "Shoshone"
+    topic: permits
+    url: "https://www.shoshonecityid.gov/planning--zoning.html"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Lincoln County. The state rules are the same everywhere in Idaho.

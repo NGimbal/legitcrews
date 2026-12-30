@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.newtoncountyga.gov"
 offices:
-  - name: Newton County
+  - name: "Newton County"
     topic: permits
     url: "https://www.newtoncountyga.gov/198/Building-Permits-Inspections"
 ---

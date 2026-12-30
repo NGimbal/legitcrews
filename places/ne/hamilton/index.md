@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://hamiltoncountyne.gov"
 offices:
-  - name: Hamilton County
+  - name: "Hamilton County"
     topic: permits
     url: "https://hamiltoncountyne.gov/planning-zoning/"
 ---

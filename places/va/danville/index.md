@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.danvilleva.gov"
+offices:
+  - name: "Danville"
+    topic: permits
+    url: "https://onlinepermits.danvilleva.gov/portalprod"
+    phone: "434-799-5260"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Danville. The state rules are the same everywhere in Virginia.

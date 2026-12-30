@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.bentoncountywa.gov"
 offices:
-  - name: Benton County
+  - name: "Benton County"
     topic: permits
     url: "https://www.bentoncountywa.gov/departments/community_development/building_division/index.php"
-  - name: Richland
+    phone: "509-786-5612"
+  - name: "Richland"
     topic: permits
     url: "https://www.richlandwa.gov/departments/development-services/building-permitting"
 ---

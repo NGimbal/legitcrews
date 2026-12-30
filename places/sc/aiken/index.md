@@ -10,14 +10,19 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://aikencountysc.gov"
 offices:
-  - name: Aiken
+  - name: "Aiken County"
+    topic: permits
+    url: "https://aikencountysc.gov/DspSvc.php?qSvcID=91"
+    phone: "803-642-1518"
+  - name: "Aiken"
     topic: permits
     url: "https://www.cityofaikensc.gov/offices/building-inspection-division/"
-  - name: North Augusta
+  - name: "North Augusta"
     topic: licenses
     url: "https://www.northaugustasc.gov/government/city-departments/building-standards/contractor-licensing"
-  - name: North Augusta
+  - name: "North Augusta"
     topic: permits
     url: "https://www.northaugustasc.gov/government/city-departments/building-standards/permits"
 ---

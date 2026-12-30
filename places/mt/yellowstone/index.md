@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://www.yellowstonecountymt.gov"
 offices:
-  - name: Yellowstone County
+  - name: "Yellowstone County"
     topic: permits
     url: "https://www.yellowstonecountymt.gov/publicworks/permits.asp"
-  - name: Billings
+  - name: "Billings"
     topic: permits
     url: "https://www.billingsmt.gov/67/Building"
 ---

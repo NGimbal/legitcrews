@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://www.marshallal.gov"
+offices:
+  - name: "Guntersville"
+    topic: permits
+    url: "https://guntersvilleal.org/departments/building-department/"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Marshall County. The state rules are the same everywhere in Alabama.

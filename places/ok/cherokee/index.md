@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+offices:
+  - name: "Tahlequah"
+    topic: permits
+    url: "https://www.cityoftahlequah.com/528/Building-Permits-Inspections"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Cherokee County. The state rules are the same everywhere in Oklahoma.

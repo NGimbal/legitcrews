@@ -10,14 +10,16 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.olmstedcounty.gov"
 offices:
-  - name: Olmsted County
+  - name: "Olmsted County"
     topic: permits
     url: "https://www.olmstedcounty.gov/business/building-and-planning"
-  - name: Rochester
+    phone: "507-328-7100"
+  - name: "Rochester"
     topic: licenses
     url: "https://www.rochestermn.gov/business-development/business-contractor-licenses-permits/trade-contractor-licenses"
-  - name: Rochester
+  - name: "Rochester"
     topic: permits
     url: "https://www.rochestermn.gov/business-development/building-renovating/building-permits/"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://adaircoclerkky.gov"
+offices:
+  - name: "Adair County"
+    topic: permits
+    url: "https://adaircoclerkky.gov/?page_id=344"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Adair County. The state rules are the same everywhere in Kentucky.

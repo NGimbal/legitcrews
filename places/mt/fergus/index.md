@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://fergusmt.gov"
+offices:
+  - name: "Fergus County"
+    topic: permits
+    url: "https://fergusmt.gov/departments/planning-office"
+    phone: "406-535-9046"
+  - name: "Lewistown"
+    topic: permits
+    url: "https://www.cityoflewistown.com/services/building-department"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Fergus County. The state rules are the same everywhere in Montana.

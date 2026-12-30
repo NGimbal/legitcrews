@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://www.popecountyar.gov"
+offices:
+  - name: "Pottsville"
+    topic: permits
+    url: "https://www.pottsvillear.gov/1295/Residential-Building-Checklist"
+    phone: "479-968-1800"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Pope County. The state rules are the same everywhere in Arkansas.

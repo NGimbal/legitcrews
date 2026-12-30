@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://ravallicounty.gov"
+offices:
+  - name: "Ravalli County"
+    topic: permits
+    url: "https://ravallicounty.gov/177/Planning"
+    phone: "406-375-6530"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Ravalli County. The state rules are the same everywhere in Montana.

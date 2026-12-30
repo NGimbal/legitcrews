@@ -10,23 +10,24 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://montgomerycountypa.gov"
 offices:
-  - name: Horsham
+  - name: "Horsham"
     topic: permits
     url: "https://ecode360.com/9949935"
-  - name: Norristown
+  - name: "Norristown"
     topic: licenses
     url: "https://ecode360.com/11550038"
-  - name: Norristown
+  - name: "Norristown"
     topic: permits
     url: "https://norristown.gov/181/Building-Construction"
-  - name: Schwenksville
+  - name: "Schwenksville"
     topic: permits
     url: "https://ecode360.com/6328029"
-  - name: Skippack
+  - name: "Skippack"
     topic: licenses
     url: "https://ecode360.com/12533829"
-  - name: Skippack
+  - name: "Skippack"
     topic: permits
     url: "https://ecode360.com/6989705"
 ---

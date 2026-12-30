@@ -10,47 +10,49 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://cuyahogacounty.gov"
 offices:
-  - name: Cuyahoga County
+  - name: "Cuyahoga County"
     topic: permits
     url: "https://cuyahogacounty.gov/fiscal-officer/departments/building-standards"
-  - name: Bedford
+    phone: "216-443-8209"
+  - name: "Bedford"
     topic: permits
     url: "https://bedfordoh.gov/departments/building-department/"
-  - name: Cleveland
+  - name: "Cleveland"
     topic: permits
     url: "https://www.clevelandohio.gov/city-hall/departments/building-housing/faqs"
-  - name: Fairview Park
+  - name: "Fairview Park"
     topic: permits
     url: "https://www.fairviewparkohio.gov/165/Building-Department"
-  - name: Lakewood
+  - name: "Lakewood"
     topic: licenses
     url: "https://lakewoodoh.gov/housing-and-building/contractor-registration/"
-  - name: Lakewood
+  - name: "Lakewood"
     topic: permits
     url: "https://lakewoodoh.gov/housing-and-building/building-permits/"
-  - name: Maple Heights
+  - name: "Maple Heights"
     topic: licenses
     url: "https://mapleheightsohio.gov/departments/building/licensed-contractors/"
-  - name: Parma Heights
+  - name: "Parma Heights"
     topic: permits
     url: "https://parmaheightsoh.gov/building-department/"
-  - name: Rocky River
+  - name: "Rocky River"
     topic: permits
     url: "https://www.rockyriverohio.gov/building-department"
-  - name: Shaker Heights
+  - name: "Shaker Heights"
     topic: licenses
     url: "https://www.shakerheightsoh.gov/181/Contractor-License"
-  - name: Shaker Heights
+  - name: "Shaker Heights"
     topic: permits
     url: "https://shakerheightsoh.gov/473/Building-Permits"
-  - name: Solon
+  - name: "Solon"
     topic: licenses
     url: "https://www.solonohio.gov/132/Contractor-Registration"
-  - name: Solon
+  - name: "Solon"
     topic: permits
     url: "https://www.solonohio.gov/129/Building-Department"
-  - name: University Heights
+  - name: "University Heights"
     topic: permits
     url: "https://universityheightsoh.gov/departments/building/"
 ---

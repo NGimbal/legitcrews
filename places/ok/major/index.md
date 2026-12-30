@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://majorcountyok.org"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Major County. The state rules are the same everywhere in Oklahoma.

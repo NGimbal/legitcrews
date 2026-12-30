@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+website: "https://www.landercountynv.org"
+offices:
+  - name: "Lander County"
+    topic: permits
+    url: "https://www.landercountynv.org/departments/building_department/index.php"
+    phone: "775-635-2860"
 ---
 
 The state licenses contractors in nearly every trade in Lander County. The state rules are the same everywhere in Nevada.

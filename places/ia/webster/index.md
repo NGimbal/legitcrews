@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.webstercountyia.gov"
 offices:
-  - name: Webster County
+  - name: "Webster County"
     topic: permits
     url: "https://www.webstercountyia.gov/services/permits/index.php"
 ---

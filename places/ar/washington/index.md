@@ -10,11 +10,19 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://www.washingtoncountyar.gov"
 offices:
-  - name: Lincoln
+  - name: "Washington County"
     topic: permits
-    url: "https://ecode360.com/32100795"
-  - name: Springdale
+    url: "https://www.washingtoncountyar.gov/business/permits-regulations"
+  - name: "Johnson"
+    topic: permits
+    url: "https://www.cityofjohnson.com/page/building-and-safety/"
+  - name: "Lincoln"
+    topic: permits
+    url: "https://www.cityoflincolnar.gov/city-hall/page/building-inspector"
+    phone: "479-824-3453"
+  - name: "Springdale"
     topic: permits
     url: "https://www.springdalear.gov/page/building-department"
 ---

@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.greenecountyva.gov"
 offices:
-  - name: Greene County
+  - name: "Greene County"
     topic: permits
     url: "https://greenecountyva.gov/164/Building-Inspections"
+    phone: "434-985-5204"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Greene County. The state rules are the same everywhere in Virginia.

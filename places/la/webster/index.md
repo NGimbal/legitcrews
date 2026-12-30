@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "http://www.websterparishla.org"
 offices:
-  - name: Springhill
+  - name: "Webster Parish"
+    topic: permits
+    url: "http://www.websterparishla.org/wppjpermits.html"
+    phone: "318-377-7564"
+  - name: "Springhill"
     topic: permits
     url: "https://springhilllouisiana.gov/building-permits-and-inspections"
 ---

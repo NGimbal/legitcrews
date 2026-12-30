@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.bedfordcountypa.org"
 ---
 
 The state registers home improvement contractors in Bedford County. The state rules are the same everywhere in Pennsylvania.

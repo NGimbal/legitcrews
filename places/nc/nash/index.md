@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://nashcountync.gov"
 offices:
-  - name: Nash County
+  - name: "Nash County"
     topic: permits
     url: "https://nashcountync.gov/138/Building-Inspections"
 ---

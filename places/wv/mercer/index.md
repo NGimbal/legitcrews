@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://mercercountywv.com"
 offices:
-  - name: Bluefield
+  - name: "Mercer County"
+    topic: permits
+    url: "https://mercercountywv.com/boards/building-commission/"
+  - name: "Bluefield"
     topic: permits
     url: "https://www.bluefieldwv.gov/code-enforcement"
 ---

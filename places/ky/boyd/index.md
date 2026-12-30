@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://boydcountyky.gov"
 offices:
-  - name: Boyd County
+  - name: "Boyd County"
     topic: permits
     url: "https://boydcountyky.gov/202/Construction-Permits-Inspection"
-  - name: Ashland
+  - name: "Ashland"
     topic: permits
     url: "https://www.ashlandky.gov/departments/community___economic_development/code_enforcement/building_inspection.php"
 ---

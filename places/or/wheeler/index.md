@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://wheelercountyoregon.com"
+offices:
+  - name: "Wheeler County"
+    topic: permits
+    url: "https://wheelercountyoregon.com/planning-dept"
 ---
 
 The state licenses contractors, electricians and plumbers in Wheeler County. The state rules are the same everywhere in Oregon.

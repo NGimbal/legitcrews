@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://www.lyoncountyky.com"
+offices:
+  - name: "Lyon County"
+    topic: permits
+    url: "https://www.lyoncountyky.com/planningzoning"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Lyon County. The state rules are the same everywhere in Kentucky.

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+website: "https://www.nyecountynv.gov"
 offices:
-  - name: Nye County
+  - name: "Nye County"
     topic: permits
     url: "https://www.nyecountynv.gov/322/Building-Department"
 ---

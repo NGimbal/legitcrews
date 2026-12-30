@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://www.crittendencountyky.org"
+offices:
+  - name: "Marion"
+    topic: permits
+    url: "https://marionky.gov/planning-and-zoning/"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Crittenden County. The state rules are the same everywhere in Kentucky.

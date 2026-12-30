@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://tregocountyks.gov"
 ---
 
 The state registers roofers in Trego County. The state rules are the same everywhere in Kansas.

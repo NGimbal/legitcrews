@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.gfcounty.nd.gov"
+offices:
+  - name: "Grand Forks County"
+    topic: permits
+    url: "https://www.gfcounty.nd.gov/government/planning-zoning"
+  - name: "Grand Forks"
+    topic: permits
+    url: "https://www.grandforksgov.com/government/city-departments/building-safety/building-permit-listing"
 ---
 
 The state licenses contractors, electricians and plumbers in Grand Forks County. The state rules are the same everywhere in North Dakota.

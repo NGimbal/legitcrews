@@ -11,20 +11,25 @@ licensed_by: tx
 rules: []
 todo:
   - Check contractor registration in Fort Worth
+website: "https://www.tarrantcountytx.gov"
 offices:
-  - name: Arlington
+  - name: "Arlington"
     topic: permits
     url: "https://www.arlingtontx.gov/Business/Planning-Development/Planning-Development/Permitting-Inspections/Building-Permits-Inspections-FAQs"
-  - name: Benbrook
+  - name: "Benbrook"
     topic: permits
     url: "https://benbrook-tx.gov/200/Building-Permits-and-Inspections"
-  - name: Fort Worth
+  - name: "Crowley"
+    topic: permits
+    url: "https://www.ci.crowley.tx.us/community/page/permitting"
+    phone: "817-297-2201"
+  - name: "Fort Worth"
     topic: licenses
     url: "https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration"
-  - name: Grapevine
+  - name: "Grapevine"
     topic: licenses
     url: "https://www.grapevinetexas.gov/139/Contractor-Registration"
-  - name: Hurst
+  - name: "Hurst"
     topic: permits
     url: "https://www.hursttx.gov/about-us/departments/community-development/building-inspections/frequently-asked-questions"
 ---

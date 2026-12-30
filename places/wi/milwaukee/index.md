@@ -10,20 +10,24 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://milwaukeecountywi.gov"
 offices:
-  - name: Bayside
+  - name: "Bayside"
     topic: permits
     url: "https://www.baysidewi.gov/services/building_inspections/faq.php"
-  - name: Hales Corners
+  - name: "Hales Corners"
     topic: permits
     url: "https://halescornerswi.gov/departments/building-inspection/"
-  - name: Milwaukee
+  - name: "Milwaukee"
     topic: licenses
     url: "https://city.milwaukee.gov/DNS/permits/LicensedContractors"
-  - name: South Milwaukee
+  - name: "Milwaukee"
+    topic: permits
+    url: "https://city.milwaukee.gov/dns/permits"
+  - name: "South Milwaukee"
     topic: permits
     url: "https://ecode360.com/31964961"
-  - name: West Allis
+  - name: "West Allis"
     topic: permits
     url: "https://www.westalliswi.gov/page/building-permits"
 ---

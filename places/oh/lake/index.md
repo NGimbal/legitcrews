@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.lakecountyohio.gov"
+offices:
+  - name: "Lake County"
+    topic: permits
+    url: "https://www.lakecountyohio.gov/building-inspection/"
+    phone: "440-350-2770"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Lake County. The state rules are the same everywhere in Ohio.

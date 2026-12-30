@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://johnsoncounty.ne.gov"
+offices:
+  - name: "Johnson County"
+    topic: permits
+    url: "https://johnsoncounty.ne.gov/zoning-administrator.html"
 ---
 
 The state registers contractors and licenses electricians in Johnson County. The state rules are the same everywhere in Nebraska.

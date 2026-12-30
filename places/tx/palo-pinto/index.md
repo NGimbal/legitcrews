@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.palo-pinto.tx.us"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Palo Pinto County. Texas doesn't license general contractors or roofers at the state level.

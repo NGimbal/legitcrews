@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.pottcounty.org"
+offices:
+  - name: "Pottawatomie County"
+    topic: permits
+    url: "https://www.pottcounty.org/492/Building-Codes"
+    phone: "785-457-3551"
 ---
 
 The state registers roofers in Pottawatomie County. The state rules are the same everywhere in Kansas.

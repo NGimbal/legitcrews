@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://logancounty.ne.gov"
+offices:
+  - name: "Logan County"
+    topic: permits
+    url: "https://logancounty.ne.gov/planning-and-zoning/"
 ---
 
 The state registers contractors and licenses electricians in Logan County. The state rules are the same everywhere in Nebraska.

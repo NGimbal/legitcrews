@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://mcdowellnc.gov"
 offices:
-  - name: McDowell County
+  - name: "McDowell County"
     topic: permits
     url: "https://mcdowellnc.gov/departments/building-inspections"
+  - name: "McDowell County"
+    topic: portal
+    url: "https://co-mcdowell-nc.smartgovcommunity.com/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in McDowell County. The state rules are the same everywhere in North Carolina.

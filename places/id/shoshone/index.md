@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://shoshonecounty.id.gov"
 offices:
-  - name: Shoshone County
+  - name: "Shoshone County"
     topic: permits
     url: "https://shoshonecounty.id.gov/planning-zoning/"
 ---

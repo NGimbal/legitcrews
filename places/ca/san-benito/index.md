@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.sanbenitocountyca.gov"
+offices:
+  - name: "San Benito County"
+    topic: permits
+    url: "https://www.sanbenitocountyca.gov/departments/resource-management-agency/building-services-applications-and-forms"
 ---
 
 The state licenses contractors in San Benito County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

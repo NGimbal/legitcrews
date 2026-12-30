@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://logancountyclerk.ky.gov"
 offices:
-  - name: Russellville
+  - name: "Russellville"
     topic: permits
     url: "https://russellvilleky.gov/index.php/forms-applications-top/permit-applications-top/7-building-permit"
 ---

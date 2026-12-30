@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.clinton-county.org"
+offices:
+  - name: "Clinton County"
+    topic: permits
+    url: "https://www.clinton-county.org/161/Building-Department"
+    phone: "989-224-5181"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Clinton County. The state rules are the same everywhere in Michigan.

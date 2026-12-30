@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://washingtonfl.gov"
+offices:
+  - name: "Washington County"
+    topic: permits
+    url: "https://washingtonfl.com/departments/building-department/"
+  - name: "Chipley"
+    topic: permits
+    url: "https://cityofchipley.com/180/Forms-Permits"
+    phone: "850-638-6350"
 ---
 
 The state licenses most construction trades in Washington County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

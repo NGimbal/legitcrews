@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.co.door.wi.gov"
+offices:
+  - name: "Door County"
+    topic: permits
+    url: "https://www.co.door.wi.gov/273/Permits-Licenses"
+    phone: "920-743-5511"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Door County. The state rules are the same everywhere in Wisconsin.

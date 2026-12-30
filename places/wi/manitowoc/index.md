@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://manitowoccountywi.gov"
 offices:
-  - name: Mishicot
+  - name: "Manitowoc County"
+    topic: permits
+    url: "https://manitowoccountywi.gov/departments/planning-and-zoning/zoning/applications/"
+  - name: "Mishicot"
     topic: permits
     url: "https://ecode360.com/30909580"
 ---

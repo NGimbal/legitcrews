@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://cdplusmobile.marioncountyfl.org"
+offices:
+  - name: "Marion County"
+    topic: permits
+    url: "https://www.marionfl.org/doing-business/building-permits"
+    phone: "352-438-2400"
 ---
 
 The state licenses most construction trades in Marion County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

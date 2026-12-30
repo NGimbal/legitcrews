@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.andersoncountytx.gov"
+offices:
+  - name: "Palestine"
+    topic: permits
+    url: "https://www.cityofpalestinetx.com/181/Permitting"
+    phone: "903-731-8435"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Anderson County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: "Halifax"
+    topic: permits
+    url: "https://www.halifaxnc.com/150/Building-Inspection"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Halifax County. The state rules are the same everywhere in North Carolina.

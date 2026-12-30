@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.whitecounty-il.gov"
 ---
 
 The state licenses roofers and plumbers in White County. The state rules are the same everywhere in Illinois.

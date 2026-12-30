@@ -10,10 +10,18 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://www.lincolncountysd.gov"
 offices:
-  - name: Harrisburg
+  - name: "Lincoln County"
+    topic: permits
+    url: "https://www.lincolncountysd.gov/267/Applications-Permits"
+    phone: "605-764-2938"
+  - name: "Harrisburg"
     topic: permits
     url: "https://sd-harrisburg.civicplus.com/207/Building-Services"
+  - name: "Lennox"
+    topic: permits
+    url: "https://www.cityoflennoxsd.com/page/zoning-building-services/"
 ---
 
 The state licenses electricians and plumbers in Lincoln County. The state rules are the same everywhere in South Dakota.

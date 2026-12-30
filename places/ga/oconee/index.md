@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.oconeecountyga.gov"
 offices:
-  - name: Oconee County
+  - name: "Oconee County"
     topic: permits
     url: "https://www.oconeecountyga.gov/367/Planning-Code-Enforcement"
 ---

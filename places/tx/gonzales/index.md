@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.gonzales.tx.us"
+offices:
+  - name: "Gonzales County"
+    topic: permits
+    url: "https://www.co.gonzales.tx.us/page/gonzales.permits.ossf"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Gonzales County. Texas doesn't license general contractors or roofers at the state level.

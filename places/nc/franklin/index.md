@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.franklincountync.gov"
+offices:
+  - name: "Franklin County"
+    topic: permits
+    url: "https://www.franklincountync.gov/260/Permits"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Franklin County. The state rules are the same everywhere in North Carolina.

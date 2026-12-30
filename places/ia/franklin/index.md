@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.franklincountyia.gov"
+offices:
+  - name: "Franklin County"
+    topic: permits
+    url: "https://www.franklincountyia.gov/departments/environmental_health,_sanitation,_and_zoning/zoning/index.php"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Franklin County. The state rules are the same everywhere in Iowa.

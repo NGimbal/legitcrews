@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.dubuquecountyiowa.gov"
 offices:
-  - name: Dubuque County
+  - name: "Dubuque County"
     topic: permits
     url: "https://www.dubuquecountyiowa.gov/236/Building-Permit"
+    phone: "563-589-1300"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Dubuque County. The state rules are the same everywhere in Iowa.

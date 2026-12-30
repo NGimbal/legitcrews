@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://www.jacksoncountyok.com"
+offices:
+  - name: "Jackson County"
+    topic: permits
+    url: "https://www.jacksoncountyok.com/residents/forms_permits/index.php"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Jackson County. The state rules are the same everywhere in Oklahoma.

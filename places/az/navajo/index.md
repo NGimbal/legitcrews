@@ -10,14 +10,18 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+website: "https://www.navajocountyaz.gov"
 offices:
-  - name: Pinetop-Lakeside
+  - name: "Navajo County"
+    topic: permits
+    url: "https://www.navajocountyaz.gov/340/Permits-Licensing"
+  - name: "Pinetop-Lakeside"
     topic: permits
     url: "https://pinetoplakesideaz.gov/173/Building-Permits"
-  - name: Show Low
+  - name: "Show Low"
     topic: permits
     url: "https://www.showlowaz.gov/page/building-safety"
-  - name: Taylor
+  - name: "Taylor"
     topic: permits
     url: "https://www.tayloraz.gov/departments/building/"
 ---

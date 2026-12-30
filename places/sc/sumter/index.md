@@ -10,13 +10,16 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.sumtercountysc.gov"
 offices:
-  - name: Sumter County
+  - name: "Sumter County"
     topic: permits
     url: "https://www.sumtercountysc.gov/departments/a_-_d/building_inspections/index.php"
-  - name: Sumter
+    phone: "803-774-1660"
+  - name: "Sumter"
     topic: permits
     url: "https://www.sumtersc.gov/permits"
+    phone: "803-774-1600"
 ---
 
 The state licenses commercial and residential contractors in Sumter County. The state rules are the same everywhere in South Carolina.

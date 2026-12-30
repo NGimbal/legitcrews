@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://galliacountyoh.gov"
+offices:
+  - name: "Gallipolis"
+    topic: permits
+    url: "https://cityofgallipolis.com/code-enforcement/"
+    phone: "740-446-1789"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Gallia County. The state rules are the same everywhere in Ohio.

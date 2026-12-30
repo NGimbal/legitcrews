@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.unioncountyga.gov"
 offices:
-  - name: Union County
+  - name: "Union County"
     topic: permits
     url: "https://www.unioncountyga.gov/264/Building-Permits"
+    phone: "706-439-6045"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Union County. The state rules are the same everywhere in Georgia.

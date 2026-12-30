@@ -11,7 +11,11 @@ licensed_by: me
 rules: []
 todo: []
 offices:
-  - name: Hermon
+  - name: "Bangor"
+    topic: permits
+    url: "https://www.bangormaine.gov/549/Building-Permit-PDF"
+    phone: "207-992-4230"
+  - name: "Hermon"
     topic: permits
     url: "https://www.hermonmaine.gov/departments/code-enforcement/"
 ---

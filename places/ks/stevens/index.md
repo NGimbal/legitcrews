@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.stevenscoks.org"
+offices:
+  - name: "Stevens County"
+    topic: permits
+    url: "https://www.stevenscoks.org/departments/planning_zoning.php"
 ---
 
 The state registers roofers in Stevens County. The state rules are the same everywhere in Kansas.

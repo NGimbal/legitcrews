@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://adacounty.id.gov"
 offices:
-  - name: Ada County
+  - name: "Ada County"
     topic: permits
     url: "https://adacounty.id.gov/developmentservices/building-division/"
-  - name: Boise
+  - name: "Boise"
     topic: permits
     url: "https://www.cityofboise.org/departments/planning-and-development-services/building/building-permits?category=all&search=all"
 ---

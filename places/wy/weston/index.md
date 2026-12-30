@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://www.westongov.com"
+offices:
+  - name: "Weston County"
+    topic: permits
+    url: "https://www.westongov.com/growth-and-development/"
 ---
 
 The state licenses electricians in Weston County. The state rules are the same everywhere in Wyoming.

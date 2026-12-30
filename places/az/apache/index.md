@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+website: "https://www.apachecountyaz.gov"
 offices:
-  - name: Apache County
+  - name: "Apache County"
     topic: permits
     url: "https://www.apachecountyaz.gov/building-safety"
-  - name: Springerville
+    phone: "928-337-4364"
+  - name: "Springerville"
     topic: permits
     url: "https://www.springervilleaz.gov/building-department"
 ---

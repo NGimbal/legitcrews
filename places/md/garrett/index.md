@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+website: "https://www.garrettcountymd.gov"
 offices:
-  - name: Garrett County
+  - name: "Garrett County"
     topic: permits
     url: "https://www.garrettcountymd.gov/community-development/permits-inspections"
 ---

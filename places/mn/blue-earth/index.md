@@ -10,8 +10,16 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.blueearthcountymn.gov"
 offices:
-  - name: Mankato
+  - name: "Blue Earth County"
+    topic: permits
+    url: "https://www.blueearthcountymn.gov/830/Building-Permit-Information"
+    phone: "507-304-4025"
+  - name: "Blue Earth County"
+    topic: portal
+    url: "https://cityview.blueearthcountymn.gov/CityViewPortal"
+  - name: "Mankato"
     topic: permits
     url: "https://www.mankatomn.gov/residents/permit-and-license-applications/building-inspections"
 ---

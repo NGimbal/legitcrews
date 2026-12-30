@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+offices:
+  - name: "Williams County"
+    topic: permits
+    url: "https://www.williamsnd.com/building-permits/"
+    phone: "701-577-4567"
 ---
 
 The state licenses contractors, electricians and plumbers in Williams County. The state rules are the same everywhere in North Dakota.

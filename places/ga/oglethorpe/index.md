@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.oglethorpecountyga.gov"
 offices:
-  - name: Oglethorpe County
+  - name: "Oglethorpe County"
     topic: permits
     url: "https://www.oglethorpecountyga.gov/building-inspections"
 ---

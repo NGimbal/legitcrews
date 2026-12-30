@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.hancockcountyga.gov"
+offices:
+  - name: "Hancock County"
+    topic: permits
+    url: "https://www.hancockcountyga.gov/planning-zoning"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Hancock County. The state rules are the same everywhere in Georgia.

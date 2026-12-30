@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.unioncountyohio.gov"
 offices:
-  - name: Union County
+  - name: "Union County"
     topic: permits
     url: "https://www.unioncountyohio.gov/building-regulation-1"
 ---

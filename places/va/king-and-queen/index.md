@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://kingandqueenco.net"
+offices:
+  - name: "King and Queen County"
+    topic: permits
+    url: "https://kingandqueenco.net/building-inspection/"
+    phone: "804-785-5975"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in King and Queen County. The state rules are the same everywhere in Virginia.

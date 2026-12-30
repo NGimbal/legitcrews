@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+offices:
+  - name: "Somerset"
+    topic: permits
+    url: "https://www.cityofsomerset.com/building-inspection/"
+    phone: "606-679-6366"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Pulaski County. The state rules are the same everywhere in Kentucky.

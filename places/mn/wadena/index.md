@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.wadenacounty.gov"
+offices:
+  - name: "Wadena County"
+    topic: permits
+    url: "https://www.wadenacounty.gov/528/Building-Services"
+    phone: "218-631-7791"
+  - name: "Wadena"
+    topic: permits
+    url: "https://wadena.org/page/planning-zoning/"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Wadena County. The state rules are the same everywhere in Minnesota.

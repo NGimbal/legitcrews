@@ -13,11 +13,18 @@ resources:
   - name: Greene County electrician licenses
     url: https://greenecountyny.gov/departments/electrical/licenses/
     description: Read about license classes and the places that share licenses with the county.
+website: "https://greenecountyny.gov"
 offices:
-  - name: Cairo
+  - name: "Greene County"
+    topic: permits
+    url: "https://greenecountyny.gov/departments/electrical/homeowner/"
+  - name: "Cairo"
     topic: permits
     url: "https://townofcairony.gov/government-and-services/departments/building-and-code-enforcement/"
-  - name: Coxsackie
+  - name: "Catskill"
+    topic: permits
+    url: "https://villageofcatskillny.gov/index.asp?SEC=A5D83F6C-46AF-4217-9BC2-EDC5CC258973&DE=84A1563F-EE96-4E75-9EBE-33A97AFC6BAD"
+  - name: "Coxsackie"
     topic: permits
     url: "https://ecode360.com/13874452"
 ---

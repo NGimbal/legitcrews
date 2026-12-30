@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.summitcountyutah.gov"
 offices:
-  - name: Summit County
+  - name: "Summit County"
     topic: permits
     url: "https://www.summitcountyutah.gov/262/Building"
 ---

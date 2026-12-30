@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://rallscountymo.gov"
+offices:
+  - name: "Ralls County"
+    topic: permits
+    url: "https://rallscountymo.gov/planning-zoning/"
+    phone: "573-985-2011"
 ---
 
 The state offers a statewide license to electrical contractors in Ralls County. The state rules are the same everywhere in Missouri.

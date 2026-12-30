@@ -10,8 +10,16 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://www.hindscountyms.com"
 offices:
-  - name: Jackson
+  - name: "Hinds County"
+    topic: permits
+    url: "https://www.hindscountyms.com/departments/planning"
+  - name: "Hinds County"
+    topic: portal
+    url: "https://aca-prod.accela.com/hindsco/welcome.aspx"
+    phone: "601-355-5425"
+  - name: "Jackson"
     topic: permits
     url: "https://jacksonms.gov/government/city-departments/planning-and-development/office-of-code-services/building-permits/"
 ---

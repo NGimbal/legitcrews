@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.warrencountync.com"
+offices:
+  - name: "Warren County"
+    topic: permits
+    url: "https://www.warrencountync.com/806/Permits-Inspections"
+    phone: "252-257-1305"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Warren County. The state rules are the same everywhere in North Carolina.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.pikecoga.gov"
+offices:
+  - name: "Pike County"
+    topic: permits
+    url: "https://www.pikecoga.gov/department/planning-development"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Pike County. The state rules are the same everywhere in Georgia.

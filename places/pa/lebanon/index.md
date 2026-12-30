@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://lebanoncountypa.gov"
 offices:
-  - name: Palmyra
+  - name: "Lebanon County"
+    topic: permits
+    url: "https://lebanoncountypa.gov/departments/planning"
+    phone: "717-228-4444"
+  - name: "Palmyra"
     topic: permits
     url: "https://ecode360.com/14808134"
 ---

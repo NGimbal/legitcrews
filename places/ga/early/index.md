@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.earlycountyga.org"
+offices:
+  - name: "Early County"
+    topic: permits
+    url: "https://www.earlycountyga.gov/formsandpermits"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Early County. The state rules are the same everywhere in Georgia.

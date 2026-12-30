@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://marioncountytn.net"
+offices:
+  - name: "Marion County"
+    topic: permits
+    url: "https://marioncountytn.net/planning-building"
 ---
 
 The state licenses contractors above a set job size in Marion County. The state rules are the same everywhere in Tennessee.

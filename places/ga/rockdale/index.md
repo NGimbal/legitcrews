@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.rockdalecountyga.gov"
+offices:
+  - name: "Rockdale County"
+    topic: permits
+    url: "https://www.rockdalecountyga.gov/permits/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Rockdale County. The state rules are the same everywhere in Georgia.

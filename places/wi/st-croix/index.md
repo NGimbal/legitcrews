@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.sccwi.gov"
 offices:
-  - name: Hudson
+  - name: "St. Croix County"
+    topic: permits
+    url: "https://www.sccwi.gov/332/Land-Use-and-Zoning"
+    phone: "715-386-4680"
+  - name: "Hudson"
     topic: permits
     url: "https://hudsonwi.gov/116/Building-Inspector"
-  - name: New Richmond
+  - name: "New Richmond"
     topic: permits
     url: "https://www.newrichmondwi.gov/departments/building_and_zoning/index.php"
 ---

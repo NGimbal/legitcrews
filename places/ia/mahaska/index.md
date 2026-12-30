@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.mahaskacountyia.gov"
+offices:
+  - name: "Oskaloosa"
+    topic: permits
+    url: "https://www.oskaloosaiowa.org/263/Applications-Permits"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Mahaska County. The state rules are the same everywhere in Iowa.

@@ -10,14 +10,16 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.larimer.gov"
 offices:
-  - name: Larimer County
+  - name: "Larimer County"
     topic: licenses
     url: "https://www.larimer.gov/building/contractor-licensing/contractor-licensing-information"
-  - name: Larimer County
+  - name: "Larimer County"
     topic: permits
     url: "https://www.larimer.gov/building/permits"
-  - name: Fort Collins
+    phone: "970-498-7700"
+  - name: "Fort Collins"
     topic: permits
     url: "https://www.fortcollins.gov/Business/Permits-and-Licensing/Building-Permits"
 ---

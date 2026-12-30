@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.pulaskicounty.org"
+offices:
+  - name: "Pulaski County"
+    topic: permits
+    url: "https://www.pulaskicounty.org/building-department.html"
+    phone: "540-980-7710"
+  - name: "Pulaski"
+    topic: permits
+    url: "https://www.pulaskitown.org/departments/building_department/building___occupancy_permit_information.php"
+    phone: "540-994-8615"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Pulaski County. The state rules are the same everywhere in Virginia.

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://musselshellcounty.gov"
+offices:
+  - name: "Musselshell County"
+    topic: permits
+    url: "https://musselshellcounty.gov/planning-development/"
+    phone: "406-323-1104"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Musselshell County. The state rules are the same everywhere in Montana.

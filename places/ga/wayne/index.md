@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.waynecountyga.us"
+offices:
+  - name: "Wayne County"
+    topic: permits
+    url: "https://www.waynecountyga.us/department/division.php?structureid=42"
+    phone: "912-427-5900"
+  - name: "Jesup"
+    topic: permits
+    url: "https://www.jesupga.gov/165/Permits-Applications"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Wayne County. The state rules are the same everywhere in Georgia.

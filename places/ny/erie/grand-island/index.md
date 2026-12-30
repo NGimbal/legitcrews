@@ -15,7 +15,7 @@ rules:
 todo:
   - Ask the office for a current license list
 offices:
-  - name: Grand Island
+  - name: "Grand Island"
     topic: permits
     url: "https://ecode360.com/13590851"
 ---

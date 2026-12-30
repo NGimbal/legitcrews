@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://jenkinscountyga.com"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Jenkins County. The state rules are the same everywhere in Georgia.

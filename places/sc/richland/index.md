@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.richlandcountysc.gov"
 offices:
-  - name: Richland County
+  - name: "Richland County"
     topic: permits
     url: "https://www.richlandcountysc.gov/Property-Business/Comprehensive-Planning/Land-Development/Permits/Building-Permits"
-  - name: Columbia
+    phone: "803-576-2140"
+  - name: "Richland County"
+    topic: portal
+    url: "https://etrakit.rcgov.us/etrakit/Search/permit.aspx"
+  - name: "Columbia"
     topic: permits
     url: "https://library.municode.com/sc/columbia/codes/code_of_ordinances?nodeId=COOR_CH5BUBURE_ARTIIIBUPE"
 ---

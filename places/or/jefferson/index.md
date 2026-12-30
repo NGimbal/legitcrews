@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://jeffersoncountyor.gov"
 offices:
-  - name: Jefferson County
+  - name: "Jefferson County"
     topic: permits
     url: "https://jeffersoncountyor.gov/cd/page/oregon-e-permitting"
 ---

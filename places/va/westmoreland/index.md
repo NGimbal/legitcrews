@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.westmoreland-county.org"
+offices:
+  - name: "Westmoreland County"
+    topic: permits
+    url: "https://www.westmoreland-county.org/185/Building-Zoning"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Westmoreland County. The state rules are the same everywhere in Virginia.

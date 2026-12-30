@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://clintoncountyin.gov"
+offices:
+  - name: "Frankfort"
+    topic: permits
+    url: "https://frankfort-in.gov/topic/index.php?topicid=46&structureid=18"
 ---
 
 The state licenses plumbers in Clinton County. The state rules are the same everywhere in Indiana.

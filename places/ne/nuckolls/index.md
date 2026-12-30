@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://nuckollscountyne.gov"
+offices:
+  - name: "Nuckolls County"
+    topic: permits
+    url: "https://nuckollscountyne.gov/planning-and-zoning/"
 ---
 
 The state registers contractors and licenses electricians in Nuckolls County. The state rules are the same everywhere in Nebraska.

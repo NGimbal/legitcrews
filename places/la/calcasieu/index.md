@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://www.calcasieu.gov"
+offices:
+  - name: "Lake Charles"
+    topic: permits
+    url: "https://www.cityoflakecharles.com/207/Permit-Center"
 ---
 
 The state licenses contractors and plumbers in Calcasieu Parish. The state rules are the same everywhere in Louisiana.

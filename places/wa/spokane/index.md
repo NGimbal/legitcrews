@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.spokanecounty.gov"
+offices:
+  - name: "Spokane County"
+    topic: permits
+    url: "https://www.spokanecounty.gov/270/Building"
+  - name: "Spokane County"
+    topic: portal
+    url: "https://co-spokane-wa.smartgovcommunity.com/"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Spokane County. The state rules are the same everywhere in Washington.

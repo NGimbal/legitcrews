@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.prowersco.gov"
+offices:
+  - name: "Prowers County"
+    topic: permits
+    url: "https://www.prowersco.gov/departments/landuse/1041regulations-applications-andpermits"
+    phone: "719-336-8988"
 ---
 
 The state licenses electricians and plumbers in Prowers County. The state rules are the same everywhere in Colorado.

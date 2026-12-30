@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+offices:
+  - name: "Bartholomew County"
+    topic: permits
+    url: "https://www.bartholomew.in.gov/code-enforcement"
+    phone: "812-379-1535"
 ---
 
 The state licenses plumbers in Bartholomew County. The state rules are the same everywhere in Indiana.

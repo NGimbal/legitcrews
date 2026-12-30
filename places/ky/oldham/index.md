@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://www.oldhamcountyky.gov"
 offices:
-  - name: Oldham County
+  - name: "Oldham County"
     topic: permits
     url: "https://www.oldhamcountyky.gov/BuildingInfo"
+    phone: "502-222-3967"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Oldham County. The state rules are the same everywhere in Kentucky.

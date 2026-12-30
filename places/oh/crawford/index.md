@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://crawfordcountyohioboe.gov"
+offices:
+  - name: "Bucyrus"
+    topic: permits
+    url: "https://www.cityofbucyrusoh.us/permits-and-applications"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Crawford County. The state rules are the same everywhere in Ohio.

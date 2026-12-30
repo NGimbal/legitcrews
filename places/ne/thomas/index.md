@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://thomascountyne.gov"
+offices:
+  - name: "Thomas County"
+    topic: permits
+    url: "https://thomascountyne.gov/planning-and-zoning/forms-permits-and-regulations/"
 ---
 
 The state registers contractors and licenses electricians in Thomas County. The state rules are the same everywhere in Nebraska.

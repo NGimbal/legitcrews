@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://barber.ks.gov"
+offices:
+  - name: "Kiowa"
+    topic: permits
+    url: "https://www.kiowaks.org/pview.aspx?id=21200&catid=579"
+    phone: "620-825-4127"
 ---
 
 The state registers roofers in Barber County. The state rules are the same everywhere in Kansas.

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://claycoclerkky.gov"
+offices:
+  - name: "Clay County"
+    topic: permits
+    url: "https://claycoclerkky.gov/?page_id=344"
+    phone: "606-598-2544"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Clay County. The state rules are the same everywhere in Kentucky.

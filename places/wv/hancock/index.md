@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://hancockcountywv.org"
+offices:
+  - name: "Weirton"
+    topic: permits
+    url: "https://www.cityofweirton.com/377/Building-Inspections-Code-Enforcement"
 ---
 
 The state licenses contractors, electricians and plumbers in Hancock County. The state rules are the same everywhere in West Virginia.

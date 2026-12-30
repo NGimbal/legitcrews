@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: nj
 rules: []
 todo: []
+website: "https://morriscountynj.gov"
 offices:
-  - name: East Hanover
+  - name: "East Hanover"
     topic: permits
     url: "https://ecode360.com/13425786"
-  - name: Florham Park
+  - name: "Florham Park"
     topic: permits
     url: "https://www.florhamparknj.gov/departments/building"
-  - name: Rockaway
+  - name: "Rockaway"
     topic: permits
     url: "https://ecode360.com/6696936"
 ---

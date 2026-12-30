@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://russellcountyal.gov"
 offices:
-  - name: Phenix City
+  - name: "Russell County"
+    topic: permits
+    url: "https://russellcountyal.gov/services/building_inspection.php"
+  - name: "Phenix City"
     topic: permits
     url: "https://phenixcityal.gov/building-department/"
 ---

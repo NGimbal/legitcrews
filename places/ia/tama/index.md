@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.tamacounty.iowa.gov"
+offices:
+  - name: "Tama County"
+    topic: permits
+    url: "https://www.tamacounty.iowa.gov/zoning/"
+    phone: "641-654-7045"
+  - name: "Tama"
+    topic: permits
+    url: "https://www.tamacityia.gov/government/building_zoning/index.php"
+    phone: "641-654-7052"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Tama County. The state rules are the same everywhere in Iowa.

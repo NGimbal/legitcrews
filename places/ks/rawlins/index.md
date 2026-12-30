@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.rawlinscounty.org"
 ---
 
 The state registers roofers in Rawlins County. The state rules are the same everywhere in Kansas.

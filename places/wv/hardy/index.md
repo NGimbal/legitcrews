@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://hardycounty.com"
+offices:
+  - name: "Hardy County"
+    topic: permits
+    url: "https://hardycounty.com/"
 ---
 
 The state licenses contractors, electricians and plumbers in Hardy County. The state rules are the same everywhere in West Virginia.

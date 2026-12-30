@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.grantcountywa.gov"
 offices:
-  - name: Grant County
+  - name: "Grant County"
     topic: permits
     url: "https://www.grantcountywa.gov/821/Permits"
-  - name: Moses Lake
+    phone: "509-754-2011"
+  - name: "Grant County"
+    topic: portal
+    url: "https://co-grant-wa.smartgovcommunity.com/"
+  - name: "Moses Lake"
     topic: permits
     url: "https://moseslakewa.gov/1255/Building-Permits"
 ---

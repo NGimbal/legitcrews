@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://monroecountymo.gov"
+offices:
+  - name: "Monroe County"
+    topic: permits
+    url: "https://monroecountymo.gov/planning-zoning/"
+  - name: "Monroe City"
+    topic: permits
+    url: "https://www.monroecitymo.org/planning-and-zoning/page/building-permit"
 ---
 
 The state offers a statewide license to electrical contractors in Monroe County. The state rules are the same everywhere in Missouri.

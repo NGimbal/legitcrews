@@ -11,27 +11,30 @@ licensed_by: ma
 rules: []
 todo: []
 offices:
-  - name: Ashburnham
+  - name: "Ashburnham"
     topic: permits
     url: "https://ashburnham-ma.gov/163/Building-Land-Use-Department---Inspectio"
-  - name: Douglas
+  - name: "Douglas"
     topic: permits
     url: "https://douglas-ma.gov/167/Building-Department"
-  - name: Grafton
+  - name: "Grafton"
     topic: permits
     url: "https://grafton-ma.gov/984/Building-Permits"
-  - name: Sterling
+  - name: "Sterling"
     topic: permits
     url: "https://sterling-ma.gov/327/building-department"
-  - name: Webster
+  - name: "Webster"
     topic: permits
     url: "https://webster-ma.gov/153/Building-Department---Permits-Inspection"
-  - name: West Boylston
+  - name: "West Boylston"
     topic: permits
     url: "https://www.westboylston-ma.gov/building-department"
-  - name: Westborough
+  - name: "Westborough"
     topic: permits
     url: "https://westboroughma.gov/172/Building-Department"
+  - name: "Worcester"
+    topic: permits
+    url: "https://www.worcesterma.gov/inspections"
 ---
 
 The state licenses construction supervisors, electricians and plumbers, and registers home improvement contractors in Worcester County. The state rules are the same everywhere in Massachusetts.

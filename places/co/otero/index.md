@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://oterocounty.colorado.gov"
 offices:
-  - name: Otero County
+  - name: "Otero County"
     topic: permits
     url: "https://oterocounty.colorado.gov/building-department"
 ---

@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.stclaircounty.org"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in St. Clair County. The state rules are the same everywhere in Michigan.

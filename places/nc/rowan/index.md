@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.rowancountync.gov"
 offices:
-  - name: Rowan County
+  - name: "Rowan County"
     topic: permits
     url: "https://www.rowancountync.gov/373/Building-Inspections"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://lauderdalecountytn.org"
+offices:
+  - name: "Ripley"
+    topic: permits
+    url: "https://www.cityofripleytn.com/"
 ---
 
 The state licenses contractors above a set job size in Lauderdale County. The state rules are the same everywhere in Tennessee.

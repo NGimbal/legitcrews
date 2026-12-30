@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://bradleycountytn.gov"
 offices:
-  - name: Bradley County
+  - name: "Bradley County"
     topic: permits
     url: "https://bradleycountytn.gov/departments/planning/building-inspections/"
 ---

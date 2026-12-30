@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.alamancecountync.gov"
 offices:
-  - name: Burlington
+  - name: "Alamance County"
+    topic: permits
+    url: "https://apps.alamance-nc.com/Inspections/"
+  - name: "Burlington"
     topic: permits
     url: "https://burlingtonnc.gov/2248/Inspections-Permits"
-  - name: Mebane
+  - name: "Mebane"
     topic: licenses
     url: "https://cityofmebanenc.gov/question/when-is-a-contractor-license-required/"
 ---

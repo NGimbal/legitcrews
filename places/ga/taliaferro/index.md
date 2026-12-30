@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://taliaferrocountyga.org"
+offices:
+  - name: "Taliaferro County"
+    topic: permits
+    url: "https://taliaferrocountyga.org/taliaferro-planning-commission/"
+    phone: "706-456-2229"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Taliaferro County. The state rules are the same everywhere in Georgia.

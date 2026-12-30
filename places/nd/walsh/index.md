@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://walshcountynd.com"
 offices:
-  - name: Grafton
+  - name: "Walsh County"
+    topic: permits
+    url: "https://walshcountynd.com/county_government/county_auditor/planning_zoning_documents.php"
+  - name: "Grafton"
     topic: permits
     url: "https://graftonnd.gov/departments/building_official/building_permit/applications_for_building_permits.php"
 ---

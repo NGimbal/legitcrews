@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://clintonco.illinois.gov"
+offices:
+  - name: "Clinton County"
+    topic: permits
+    url: "https://clintonco.illinois.gov/county-offices/zoning/"
+    phone: "618-594-6655"
 ---
 
 The state licenses roofers and plumbers in Clinton County. The state rules are the same everywhere in Illinois.

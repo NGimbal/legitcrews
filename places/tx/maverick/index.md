@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://co.maverick.tx.us"
+offices:
+  - name: "Maverick County"
+    topic: permits
+    url: "https://co.maverick.tx.us/departments/building-inspector"
+    phone: "830-773-4377"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Maverick County. Texas doesn't license general contractors or roofers at the state level.

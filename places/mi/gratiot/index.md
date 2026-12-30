@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: "Gratiot County"
+    topic: permits
+    url: "https://www.gratiotmi.com/442/Building-Permit-PDF"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Gratiot County. The state rules are the same everywhere in Michigan.

@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+website: "https://www.cochise.az.gov"
 offices:
-  - name: Cochise County
+  - name: "Cochise County"
     topic: permits
     url: "https://www.cochise.az.gov/211/Building-Safety"
-  - name: Benson
+  - name: "Benson"
     topic: permits
     url: "https://www.bensonaz.gov/171/Building-Safety"
-  - name: Sierra Vista
+  - name: "Sierra Vista"
     topic: permits
     url: "https://www.sierravistaaz.gov/our-city/departments/community-development/building-permits"
 ---

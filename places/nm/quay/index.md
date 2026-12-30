@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.quaycounty-nm.gov"
 ---
 
 The state licenses contractors in nearly every trade in Quay County. The state rules are the same everywhere in New Mexico.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.calhouncountyil.gov"
+offices:
+  - name: "Calhoun County"
+    topic: permits
+    url: "https://www.calhouncountyil.gov/departments/building-inspector/"
 ---
 
 The state licenses roofers and plumbers in Calhoun County. The state rules are the same everywhere in Illinois.

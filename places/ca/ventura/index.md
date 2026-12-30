@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://rma.venturacounty.gov"
 offices:
-  - name: Ventura County
+  - name: "Ventura County"
     topic: permits
     url: "https://rma.venturacounty.gov/divisions/building-and-safety/building-permit-information/"
-  - name: Oxnard
+  - name: "Oxnard"
     topic: permits
     url: "https://www.oxnard.gov/city-managers-office/apply-for-a-film-permit"
 ---

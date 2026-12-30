@@ -10,17 +10,21 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.piercecountywa.gov"
 offices:
-  - name: Bonney Lake
+  - name: "Pierce County"
+    topic: permits
+    url: "https://www.piercecountywa.gov/6023/PALS"
+  - name: "Bonney Lake"
     topic: permits
     url: "https://www.bonneylake.gov/279/Building-Permits"
-  - name: Eatonville
+  - name: "Eatonville"
     topic: permits
     url: "https://eatonville-wa.gov/building-dept/"
-  - name: Puyallup
+  - name: "Puyallup"
     topic: permits
     url: "https://www.puyallupwa.gov/242/Building-Permit-Applications"
-  - name: Tacoma
+  - name: "Tacoma"
     topic: permits
     url: "https://tacoma.gov/i-want-to/apply-for-a-permit/"
 ---

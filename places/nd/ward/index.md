@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.co.ward.nd.us"
 offices:
-  - name: Minot
+  - name: "Ward County"
+    topic: permits
+    url: "https://www.co.ward.nd.us/292/Building-Permits"
+    phone: "701-857-6429"
+  - name: "Minot"
     topic: permits
     url: "https://minotnd.gov/163/Inspections"
 ---

@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://carrollcounty.us"
 offices:
-  - name: Berryville
+  - name: "Carroll County"
+    topic: permits
+    url: "https://carrollcountyar.com/relocation-building-a-home.php"
+  - name: "Berryville"
     topic: permits
     url: "https://berryvillear.gov/residents/licenses-permits/building-permits/"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://www.plattecountywyoming.com"
+offices:
+  - name: "Platte County"
+    topic: permits
+    url: "https://www.plattecountywyoming.com/departments/planningandzoning/rules-regulations"
 ---
 
 The state licenses electricians in Platte County. The state rules are the same everywhere in Wyoming.

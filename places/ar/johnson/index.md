@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://johnsoncounty.arkansas.gov"
 offices:
-  - name: Clarksville
+  - name: "Clarksville"
     topic: permits
     url: "https://www.clarksvillear.gov/page/building-inspector"
 ---

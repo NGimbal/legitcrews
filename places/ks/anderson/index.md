@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "http://andersoncountyks.org"
+offices:
+  - name: "Anderson County"
+    topic: permits
+    url: "http://andersoncountyks.org/planning-zoning.html"
 ---
 
 The state registers roofers in Anderson County. The state rules are the same everywhere in Kansas.

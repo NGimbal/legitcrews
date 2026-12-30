@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "http://turnercountygeorgia.com"
+offices:
+  - name: "Turner County"
+    topic: permits
+    url: "http://turnercountygeorgia.com/departments/zoning.html"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Turner County. The state rules are the same everywhere in Georgia.

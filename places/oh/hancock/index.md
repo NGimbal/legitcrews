@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.co.hancock.oh.us"
+offices:
+  - name: "Hancock County"
+    topic: permits
+    url: "https://www.co.hancock.oh.us/162/Permits"
+  - name: "Findlay"
+    topic: permits
+    url: "https://www.findlayohio.gov/government/city-departments/zoning/permit-applications"
+    phone: "419-424-7108"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Hancock County. The state rules are the same everywhere in Ohio.

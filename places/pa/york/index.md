@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://yorkcountypa.gov"
 offices:
-  - name: Spring Grove
+  - name: "Spring Grove"
     topic: permits
     url: "https://ecode360.com/30606580"
+  - name: "York"
+    topic: permits
+    url: "https://yorktownshippa.gov/departments/building-and-zoning"
 ---
 
 The state registers home improvement contractors in York County. The state rules are the same everywhere in Pennsylvania.

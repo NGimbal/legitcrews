@@ -10,17 +10,18 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://www.oklahomacounty.org"
 offices:
-  - name: Oklahoma County
+  - name: "Oklahoma County"
     topic: permits
     url: "https://www.oklahomacounty.org/Pay-or-Apply/Building-Permits-Forms"
-  - name: Del City
+  - name: "Del City"
     topic: permits
     url: "https://cityofdelcity.gov/departments/all-departments/community-development/permits-inspections/"
-  - name: Edmond
+  - name: "Edmond"
     topic: permits
     url: "https://www.edmondok.gov/191/Permit-Submissions"
-  - name: Warr Acres
+  - name: "Warr Acres"
     topic: permits
     url: "https://www.warracres-ok.gov/departments/inspections-building-permits"
 ---

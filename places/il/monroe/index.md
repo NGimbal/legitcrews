@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://monroecountyil.gov"
 offices:
-  - name: Monroe County
+  - name: "Monroe County"
     topic: permits
     url: "https://monroecountyil.gov/departments/zoning-and-building/permits-forms/"
-  - name: Columbia
+    phone: "618-939-8681"
+  - name: "Columbia"
     topic: permits
     url: "https://library.municode.com/il/columbia/codes/code_of_ordinances?nodeId=PTIIUNDERE_TIT55BUPE"
 ---

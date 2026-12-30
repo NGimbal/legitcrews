@@ -16,6 +16,10 @@ resources:
   - name: Know your construction professional
     url: https://www.nyc.gov/site/buildings/property-or-business-owner/know-your-construction-professional.page
     description: See which buildings license each job needs.
+offices:
+  - name: "New York City"
+    topic: permits
+    url: "https://www.nyc.gov/site/buildings/property-or-business-owner/obtaining-a-permit.page"
 ---
 
 New York City handles contractor licensing for all five boroughs. Two departments split the work.

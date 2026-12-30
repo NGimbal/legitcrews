@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.vanwertcountyohio.gov"
+offices:
+  - name: "Van Wert County"
+    topic: permits
+    url: "https://www.vanwertcountyohio.gov/government/engineer_s_office/about/permits_(pdf)_.php"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Van Wert County. The state rules are the same everywhere in Ohio.

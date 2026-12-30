@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.morriscountyks.org"
+offices:
+  - name: "Council Grove"
+    topic: permits
+    url: "https://www.cityofcouncilgrove.com/formsandpermits"
 ---
 
 The state registers roofers in Morris County. The state rules are the same everywhere in Kansas.

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.thomson-mcduffie.gov"
 offices:
-  - name: McDuffie County
+  - name: "McDuffie County"
     topic: permits
     url: "https://www.thomson-mcduffie.gov/280/Building-Permits"
 ---

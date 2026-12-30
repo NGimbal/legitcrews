@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.franklincountypa.gov"
 offices:
-  - name: Greencastle
+  - name: "Franklin County"
+    topic: permits
+    url: "https://www.franklincountypa.gov/departments/planning/"
+    phone: "717-261-3855"
+  - name: "Greencastle"
     topic: permits
     url: "https://greencastlepa.gov/construction/permits-and-zoning/"
 ---

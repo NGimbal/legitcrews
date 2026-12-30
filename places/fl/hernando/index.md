@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.hernandocounty.us"
+offices:
+  - name: "Hernando County"
+    topic: permits
+    url: "https://www.hernandocounty.us/building-development/building/building-permits-applications-and-forms/"
+    phone: "352-754-4050"
 ---
 
 The state licenses most construction trades in Hernando County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

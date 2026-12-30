@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+offices:
+  - name: "Assumption Parish"
+    topic: permits
+    url: "http://assumptionla.com/161/Parish-Permit-Office"
 ---
 
 The state licenses contractors and plumbers in Assumption Parish. The state rules are the same everywhere in Louisiana.

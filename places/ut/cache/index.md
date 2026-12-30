@@ -10,14 +10,16 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.cachecounty.gov"
 offices:
-  - name: Cache County
+  - name: "Cache County"
     topic: permits
     url: "https://cachecounty.gov/building/building-inspections.html"
-  - name: Logan
+    phone: "435-755-1650"
+  - name: "Logan"
     topic: permits
     url: "https://www.loganutah.gov/government/departments/community_development/building_department/faqs.php"
-  - name: North Logan
+  - name: "North Logan"
     topic: permits
     url: "https://northlogancity.gov/building"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://imperialcounty.org"
+offices:
+  - name: "Imperial County"
+    topic: permits
+    url: "https://imperialcounty.org/2026/06/permitting/"
 ---
 
 The state licenses contractors in Imperial County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

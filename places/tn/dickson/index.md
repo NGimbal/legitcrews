@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.dicksoncountytn.gov"
+offices:
+  - name: "Dickson County"
+    topic: permits
+    url: "https://www.dicksoncountytn.gov/links.html"
+  - name: "Dickson"
+    topic: permits
+    url: "https://www.cityofdickson.com/planing-and-zoning"
 ---
 
 The state licenses contractors above a set job size in Dickson County. The state rules are the same everywhere in Tennessee.

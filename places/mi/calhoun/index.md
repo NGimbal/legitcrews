@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.calhouncountymi.gov"
+offices:
+  - name: "Calhoun County"
+    topic: permits
+    url: "https://www.calhouncountymi.gov/departments/water_resources/application_for_permit.php"
+  - name: "Battle Creek"
+    topic: permits
+    url: "https://battlecreekmi.gov/709/Inspections"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Calhoun County. The state rules are the same everywhere in Michigan.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.lakecountymn.gov"
+offices:
+  - name: "Lake County"
+    topic: permits
+    url: "https://www.lakecountymn.gov/479/Permits-Forms"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Lake County. The state rules are the same everywhere in Minnesota.

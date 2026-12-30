@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+website: "https://www.elkocountynv.net"
+offices:
+  - name: "Elko County"
+    topic: permits
+    url: "https://www.elkocountynv.net/new_page/building_and_safety/index.php"
+  - name: "Elko"
+    topic: permits
+    url: "https://www.elkocity.com/departments/building_department/index.php"
+    phone: "775-777-7220"
 ---
 
 The state licenses contractors in nearly every trade in Elko County. The state rules are the same everywhere in Nevada.

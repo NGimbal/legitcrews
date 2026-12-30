@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://roanecountytn.gov"
 offices:
-  - name: Roane County
+  - name: "Roane County"
     topic: permits
-    url: "https://roanecountytn.gov/planning/"
-  - name: Oliver Springs
+    url: "https://roanecountytn.gov/building-codes/"
+  - name: "Roane County"
+    topic: portal
+    url: "https://co-roane-tn.smartgovcommunity.com/"
+    phone: "865-717-4230"
+  - name: "Oliver Springs"
     topic: permits
     url: "https://oliversprings-tn.gov/964/Building-Permits"
 ---

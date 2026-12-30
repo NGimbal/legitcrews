@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+offices:
+  - name: "McIntosh County"
+    topic: permits
+    url: "https://www.mcintoshnd.com/county-offices/zoning/"
 ---
 
 The state licenses contractors, electricians and plumbers in McIntosh County. The state rules are the same everywhere in North Dakota.

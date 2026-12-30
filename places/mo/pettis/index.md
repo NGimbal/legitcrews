@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://pettiscomo.gov"
+offices:
+  - name: "Pettis County"
+    topic: permits
+    url: "https://pettiscomo.gov/planning-zoning/"
+    phone: "660-826-5000"
 ---
 
 The state offers a statewide license to electrical contractors in Pettis County. The state rules are the same everywhere in Missouri.

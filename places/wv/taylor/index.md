@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://www.wvcountytaylor.com"
+offices:
+  - name: "Taylor County"
+    topic: permits
+    url: "https://www.wvcountytaylor.com/building-commission"
 ---
 
 The state licenses contractors, electricians and plumbers in Taylor County. The state rules are the same everywhere in West Virginia.

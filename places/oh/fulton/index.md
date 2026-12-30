@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.fultoncountyoh.com"
+offices:
+  - name: "Fulton County"
+    topic: permits
+    url: "https://www.fultoncountyoh.com/1887/Regional-Planning-Commission"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Fulton County. The state rules are the same everywhere in Ohio.

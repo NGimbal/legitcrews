@@ -11,13 +11,13 @@ licensed_by: nj
 rules: []
 todo: []
 offices:
-  - name: Linden
+  - name: "Linden"
     topic: permits
     url: "https://linden-nj.gov/directory/construction-code/"
-  - name: Plainfield
+  - name: "Plainfield"
     topic: permits
     url: "https://www.plainfieldnj.gov/residents/household/code_enforcement_and_inspections_division/building_division.php"
-  - name: Roselle
+  - name: "Roselle"
     topic: permits
     url: "https://ecode360.com/33683606"
 ---

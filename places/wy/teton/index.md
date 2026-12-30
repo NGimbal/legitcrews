@@ -10,14 +10,18 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://www.tetoncountywy.gov"
 offices:
-  - name: Teton County
+  - name: "Teton County"
     topic: permits
     url: "https://www.tetoncountywy.gov/614/Building-Permit-Fees"
-  - name: Jackson
+  - name: "Teton County"
+    topic: portal
+    url: "https://co-teton-wy.smartgovcommunity.com/"
+  - name: "Jackson"
     topic: licenses
     url: "https://jacksonwy.gov/184"
-  - name: Jackson
+  - name: "Jackson"
     topic: permits
     url: "https://www.jacksonwy.gov/183/Commercial-Building-Permit-Application"
 ---

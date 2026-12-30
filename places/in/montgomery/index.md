@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.montgomerycounty.in.gov"
+offices:
+  - name: "Montgomery County"
+    topic: permits
+    url: "https://www.montgomerycounty.in.gov/1239/Building-Permits"
+    phone: "765-364-6490"
 ---
 
 The state licenses plumbers in Montgomery County. The state rules are the same everywhere in Indiana.

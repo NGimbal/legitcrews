@@ -10,14 +10,18 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.lackawannacounty.org"
 offices:
-  - name: Archbald
+  - name: "Lackawanna County"
+    topic: permits
+    url: "https://www.lackawannacounty.org/government/departments/planning.php"
+  - name: "Archbald"
     topic: permits
     url: "https://ecode360.com/36618021"
-  - name: Moosic
+  - name: "Moosic"
     topic: licenses
     url: "https://ecode360.com/11436993"
-  - name: Scranton
+  - name: "Scranton"
     topic: licenses
     url: "https://scrantonpa.gov/your-government/oecd/code/construction-permits/"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://phillipscounty.colorado.gov"
+offices:
+  - name: "Phillips County"
+    topic: permits
+    url: "https://phillipscounty.colorado.gov/departments/planning-zoning"
 ---
 
 The state licenses electricians and plumbers in Phillips County. The state rules are the same everywhere in Colorado.

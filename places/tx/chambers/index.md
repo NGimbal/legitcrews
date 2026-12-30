@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.chamberscountytx.gov"
+offices:
+  - name: "Chambers County"
+    topic: permits
+    url: "https://www.chamberscountytx.gov/261/Permitting"
+    phone: "409-267-2700"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Chambers County. Texas doesn't license general contractors or roofers at the state level.

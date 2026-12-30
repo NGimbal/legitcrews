@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://www.lccountymt.gov"
 offices:
-  - name: Helena
+  - name: "Lewis and Clark County"
+    topic: permits
+    url: "https://www.lccountymt.gov/Government/Community-Development-and-Planning/Permits"
+  - name: "Helena"
     topic: permits
     url: "https://www.helenamt.gov/Departments/Community-Development/Building/Building-Permitting-Applications/Permit-Types"
 ---

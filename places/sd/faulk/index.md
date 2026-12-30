@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: "Faulkton"
+    topic: permits
+    url: "https://www.faulktonsd.com/city/permits-licenses-and-forms"
 ---
 
 The state licenses electricians and plumbers in Faulk County. The state rules are the same everywhere in South Dakota.

@@ -9,14 +9,16 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+website: "https://www.warrencountyny.gov"
 offices:
-  - name: Warren County
+  - name: "Warren County"
     topic: permits
     url: "https://www.warrencountyny.gov/fpbc"
-  - name: Queensbury
+    phone: "518-761-6355"
+  - name: "Queensbury"
     topic: permits
     url: "https://www.queensburyny.gov/departments/buildings-and-codes/"
-  - name: Warrensburg
+  - name: "Warrensburg"
     topic: permits
     url: "https://warrensburgny.gov/directory/codeenforcment/"
 ---

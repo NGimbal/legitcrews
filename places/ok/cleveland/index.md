@@ -10,8 +10,16 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://www.clevelandcountyok.gov"
 offices:
-  - name: Norman
+  - name: "Moore"
+    topic: permits
+    url: "https://www.cityofmoore.com/departments/planning-development/building-permits-inspections"
+    phone: "405-793-5051"
+  - name: "Noble"
+    topic: permits
+    url: "https://cityofnoble.org/services/bldg-permits/"
+  - name: "Norman"
     topic: permits
     url: "https://www.normanok.gov/line-inspections-and-permits"
 ---

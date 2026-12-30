@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.henrycountyga.gov"
 offices:
-  - name: Henry County
+  - name: "Henry County"
     topic: permits
     url: "https://henrycountyga.gov/263/Building-Plan-Review-Department"
 ---

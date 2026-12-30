@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://emmetcounty.org"
+offices:
+  - name: "Emmet County"
+    topic: permits
+    url: "https://emmetcounty.org/departments/planning___zoning/index.php"
+    phone: "989-619-2443"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Emmet County. The state rules are the same everywhere in Michigan.

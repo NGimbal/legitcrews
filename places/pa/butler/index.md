@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.butlercountypa.gov"
+offices:
+  - name: "Butler County"
+    topic: permits
+    url: "https://www.butlercountypa.gov/802/Development-Planning"
+  - name: "Butler"
+    topic: permits
+    url: "https://cityofbutler.org/building-permits/"
+    phone: "724-285-4124"
 ---
 
 The state registers home improvement contractors in Butler County. The state rules are the same everywhere in Pennsylvania.

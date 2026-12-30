@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.fayettecountypa.org"
+offices:
+  - name: "Fayette County"
+    topic: permits
+    url: "https://www.fayettecountypa.org/259/Zoning-Planning"
 ---
 
 The state registers home improvement contractors in Fayette County. The state rules are the same everywhere in Pennsylvania.

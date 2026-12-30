@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://www.woodfordcountyky.gov"
+offices:
+  - name: "Woodford County"
+    topic: permits
+    url: "https://www.woodfordcountyky.gov/166/Planning-Commission"
+    phone: "859-873-8611"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Woodford County. The state rules are the same everywhere in Kentucky.

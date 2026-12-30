@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://www.ohiocountywv.gov"
 offices:
-  - name: Wheeling
+  - name: "Wheeling"
     topic: permits
     url: "https://www.wheelingwv.gov/departments/buildingandplanning/building-permits"
 ---

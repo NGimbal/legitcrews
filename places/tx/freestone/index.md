@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.freestone.tx.us"
+offices:
+  - name: "Freestone County"
+    topic: permits
+    url: "https://www.co.freestone.tx.us/page/freestone.downloadablepermits"
+    phone: "903-389-3335"
+  - name: "Fairfield"
+    topic: permits
+    url: "https://www.fairfieldtexas.com/home/residents/pages/residential-building-permit"
+    phone: "903-389-2633"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Freestone County. Texas doesn't license general contractors or roofers at the state level.

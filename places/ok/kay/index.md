@@ -11,7 +11,7 @@ licensed_by: ok
 rules: []
 todo: []
 offices:
-  - name: Ponca City
+  - name: "Ponca City"
     topic: permits
     url: "https://poncacityok.gov/705/Building-Services"
 ---

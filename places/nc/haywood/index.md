@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://haywoodcountync.gov"
 offices:
-  - name: Haywood County
+  - name: "Haywood County"
     topic: permits
     url: "http://www.haywoodcountync.gov/155/Building-Inspections"
-  - name: Waynesville
+    phone: "828-456-8647"
+  - name: "Haywood County"
+    topic: portal
+    url: "https://co-haywood-nc.smartgovcommunity.com/"
+  - name: "Waynesville"
     topic: permits
     url: "https://www.waynesvillenc.gov/departments/development-services/building-inspections"
 ---

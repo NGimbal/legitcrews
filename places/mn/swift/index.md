@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://swiftcounty.gov"
 offices:
-  - name: Benson
+  - name: "Swift County"
+    topic: permits
+    url: "https://swiftcounty.gov/ap"
+    phone: "320-843-2356"
+  - name: "Benson"
     topic: permits
     url: "https://cityofbensonmn.gov/buildingpermits"
 ---

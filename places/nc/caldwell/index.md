@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.caldwellcountync.org"
+offices:
+  - name: "Caldwell County"
+    topic: permits
+    url: "https://www.caldwellcountync.org/268/Building-Inspections"
+  - name: "Lenoir"
+    topic: permits
+    url: "https://www.cityoflenoir.com/222/Permit-Applications-Forms-Fees"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Caldwell County. The state rules are the same everywhere in North Carolina.

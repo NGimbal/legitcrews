@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.co.nobles.mn.us"
 offices:
-  - name: Worthington
+  - name: "Nobles County"
+    topic: permits
+    url: "https://www.co.nobles.mn.us/departments/public-works/environmental-services/zoning-ordinance-maps/"
+    phone: "507-295-5200"
+  - name: "Worthington"
     topic: permits
     url: "https://www.worthingtonmn.gov/Departments/Community-Development/Building-Inspections"
 ---

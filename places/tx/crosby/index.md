@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.crosby.tx.us"
 offices:
-  - name: Crosbyton
+  - name: "Crosbyton"
     topic: permits
     url: "https://ecode360.com/40580393"
 ---

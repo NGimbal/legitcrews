@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://co.putnam.in.us"
+offices:
+  - name: "Putnam County"
+    topic: permits
+    url: "https://co.putnam.in.us/building-and-planning"
+    phone: "765-301-9108"
 ---
 
 The state licenses plumbers in Putnam County. The state rules are the same everywhere in Indiana.

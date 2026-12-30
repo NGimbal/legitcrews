@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.allegancounty.org"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Allegan County. The state rules are the same everywhere in Michigan.

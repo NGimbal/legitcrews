@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://www.leflorecounty.ms"
+offices:
+  - name: "Greenwood"
+    topic: permits
+    url: "https://www.greenwoodms.com/business-resources/permits"
 ---
 
 The state licenses commercial and residential contractors in Leflore County. The state rules are the same everywhere in Mississippi.

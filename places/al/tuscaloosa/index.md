@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://www.tuscco.com"
 offices:
-  - name: Lake View
+  - name: "Lake View"
     topic: permits
     url: "https://www.lakeviewalabama.gov/building-zoning"
+  - name: "Tuscaloosa"
+    topic: permits
+    url: "https://www.tuscaloosa.com/building"
+    phone: "205-248-5110"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Tuscaloosa County. The state rules are the same everywhere in Alabama.

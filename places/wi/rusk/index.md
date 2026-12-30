@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://ruskcounty.org"
+offices:
+  - name: "Rusk County"
+    topic: permits
+    url: "https://ruskcounty.org/forms"
+    phone: "715-532-2156"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Rusk County. The state rules are the same everywhere in Wisconsin.

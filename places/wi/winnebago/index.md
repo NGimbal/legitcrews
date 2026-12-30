@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.winnebagocountywi.gov"
 offices:
-  - name: Winnebago County
+  - name: "Winnebago County"
     topic: permits
     url: "https://www.winnebagocountywi.gov/466/Permits"
-  - name: Winneconne
+    phone: "920-232-3344"
+  - name: "Winneconne"
     topic: permits
     url: "http://winneconnewi.gov/services/building_zoning_permits/building_permit___inspection_fees/index.php"
 ---

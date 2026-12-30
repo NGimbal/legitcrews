@@ -10,17 +10,18 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.dentoncounty.gov"
 offices:
-  - name: Denton County
+  - name: "Denton County"
     topic: permits
     url: "https://www.dentoncounty.gov/224/Construction-Operational-Permits"
-  - name: Aubrey
+  - name: "Aubrey"
     topic: permits
     url: "https://aubreytx.gov/165/Building-Permits"
-  - name: Pilot Point
+  - name: "Pilot Point"
     topic: permits
     url: "https://www.pilotpointtx.gov/167/Permits-Inspections"
-  - name: The Colony
+  - name: "The Colony"
     topic: licenses
     url: "https://www.thecolonytx.gov/293/Contractor-Registration"
 ---

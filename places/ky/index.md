@@ -15,6 +15,12 @@ rules:
 todo:
   - Open every state link and look for bulk downloads
   - Check contractor licensing in Louisville and Lexington
+offices:
+  - name: "Kentucky"
+    topic: permits
+    url: "https://dhbc.ky.gov/"
+    phone: "502-573-0365"
+    note: "The state handles commercial building permits in counties with no local inspector."
 ---
 
 Kentucky licenses electricians, plumbers and heating and cooling contractors at the state level. The Department of Housing, Buildings and Construction handles all three trades. The state doesn't license general contractors.

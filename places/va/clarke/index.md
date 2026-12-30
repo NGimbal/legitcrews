@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.clarkecounty.gov"
 offices:
-  - name: Clarke County
+  - name: "Clarke County"
     topic: permits
     url: "https://www.clarkecounty.gov/business/building-department"
+    phone: "540-955-5112"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Clarke County. The state rules are the same everywhere in Virginia.

@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.co.forest.pa.us"
 ---
 
 The state registers home improvement contractors in Forest County. The state rules are the same everywhere in Pennsylvania.

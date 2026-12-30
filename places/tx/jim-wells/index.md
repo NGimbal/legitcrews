@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.jim-wells.tx.us"
+offices:
+  - name: "Jim Wells County"
+    topic: permits
+    url: "https://www.co.jim-wells.tx.us/page/co.county.safety"
+    phone: "361-668-1018"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Jim Wells County. Texas doesn't license general contractors or roofers at the state level.

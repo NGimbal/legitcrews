@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://jenningscounty-in.gov"
 offices:
-  - name: North Vernon
+  - name: "Jennings County"
+    topic: permits
+    url: "https://jenningscounty-in.gov/area-planning-home"
+  - name: "North Vernon"
     topic: permits
     url: "https://www.northvernon-in.gov/how_do_i/applications_permits_and_forms.php"
+    phone: "812-346-5907"
 ---
 
 The state licenses plumbers in Jennings County. The state rules are the same everywhere in Indiana.

@@ -11,7 +11,10 @@ licensed_by: ok
 rules: []
 todo: []
 offices:
-  - name: Nowata
+  - name: "Nowata"
+    topic: licenses
+    url: "https://nowataok.gov/departments/community-development/contractor-registration/"
+  - name: "Nowata"
     topic: permits
     url: "https://nowataok.gov/departments/community-development/building-permits/"
 ---

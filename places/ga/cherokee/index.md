@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.cherokeecountyga.gov"
 offices:
-  - name: Cherokee County
+  - name: "Cherokee County"
     topic: permits
     url: "https://www.cherokeecountyga.gov/Building-Inspections/"
-  - name: Woodstock
+  - name: "Cherokee County"
+    topic: portal
+    url: "https://cityview.cherokeega.com/"
+  - name: "Woodstock"
     topic: permits
     url: "https://www.woodstockga.gov/your_government/departments/community_development/building.php"
 ---

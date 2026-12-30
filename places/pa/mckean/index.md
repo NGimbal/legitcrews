@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.mckeancountypa.gov"
 offices:
-  - name: Bradford
+  - name: "McKean County"
+    topic: permits
+    url: "https://bradfordtwpmckeancnty.jimdofree.com/zoning-building-permits/"
+  - name: "Bradford"
     topic: licenses
     url: "https://ecode360.com/9028615"
 ---

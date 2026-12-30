@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.lunacounty.gov"
+offices:
+  - name: "Luna County"
+    topic: permits
+    url: "https://www.lunacounty.gov/departments/planning_community_development/forms_applications.php"
 ---
 
 The state licenses contractors in nearly every trade in Luna County. The state rules are the same everywhere in New Mexico.

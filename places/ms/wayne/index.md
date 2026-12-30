@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://www.waynecounty.ms"
+offices:
+  - name: "Waynesboro"
+    topic: permits
+    url: "https://www.waynesboroms.us/building.html"
 ---
 
 The state licenses commercial and residential contractors in Wayne County. The state rules are the same everywhere in Mississippi.

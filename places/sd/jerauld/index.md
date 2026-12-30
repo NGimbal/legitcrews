@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://jerauldcountysd.com"
 ---
 
 The state licenses electricians and plumbers in Jerauld County. The state rules are the same everywhere in South Dakota.

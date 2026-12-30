@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.claycountykansas.org"
+offices:
+  - name: "Clay County"
+    topic: permits
+    url: "https://www.claycountykansas.org/242/Zoning"
 ---
 
 The state registers roofers in Clay County. The state rules are the same everywhere in Kansas.

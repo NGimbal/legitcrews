@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+offices:
+  - name: "Sallisaw"
+    topic: permits
+    url: "https://www.sallisawok.org/112/Community-Development"
+    phone: "918-775-6241"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Sequoyah County. The state rules are the same everywhere in Oklahoma.

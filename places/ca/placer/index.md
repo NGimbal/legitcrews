@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.placer.ca.gov"
 offices:
-  - name: Placer County
+  - name: "Placer County"
     topic: permits
     url: "https://www.placer.ca.gov/2190/Building-Permits"
+    phone: "530-745-3584"
 ---
 
 The state licenses contractors in Placer County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://www.hutchinsoncountysd.gov"
 offices:
-  - name: Hutchinson County
+  - name: "Hutchinson County"
     topic: permits
     url: "https://www.hutchinsoncountysd.gov/departments/fees___permits.php"
 ---

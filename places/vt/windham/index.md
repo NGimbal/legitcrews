@@ -11,7 +11,7 @@ licensed_by: vt
 rules: []
 todo: []
 offices:
-  - name: Brattleboro
+  - name: "Brattleboro"
     topic: permits
     url: "https://brattleboro.gov/zoning-permits"
 ---

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.okanogancounty.gov"
 offices:
-  - name: Okanogan County
+  - name: "Okanogan County"
     topic: permits
     url: "https://www.okanogancounty.gov/317/Building-Department"
 ---

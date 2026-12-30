@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://dixoncountyne.gov"
 ---
 
 The state registers contractors and licenses electricians in Dixon County. The state rules are the same everywhere in Nebraska.

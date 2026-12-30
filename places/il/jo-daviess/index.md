@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.jodaviesscountyil.gov"
 offices:
-  - name: Galena
+  - name: "Jo Daviess County"
+    topic: permits
+    url: "https://www.jodaviesscountyil.gov/1248/Planning-Development-Department"
+  - name: "Galena"
     topic: permits
     url: "https://www.cityofgalena.org/government/departments/building/building-department-frequently-asked-questions1/which-contractors-can-work-in-galena-ref-15003"
 ---

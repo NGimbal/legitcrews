@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.roscommoncounty.net"
+offices:
+  - name: "Roscommon"
+    topic: permits
+    url: "https://www.roscommonvillage.com/departments_boards/building___zoning/index.php"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Roscommon County. The state rules are the same everywhere in Michigan.

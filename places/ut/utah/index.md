@@ -10,32 +10,33 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://codev.utahcounty.gov"
 offices:
-  - name: Utah County
+  - name: "Utah County"
     topic: permits
     url: "https://codev.utahcounty.gov/building"
-  - name: Eagle Mountain
+  - name: "Eagle Mountain"
     topic: permits
     url: "https://eaglemountain.gov/government/building/"
-  - name: Highland
+  - name: "Highland"
     topic: permits
     url: "https://highlandut.gov/96/Building"
-  - name: Lehi
+  - name: "Lehi"
     topic: permits
     url: "https://www.lehi-ut.gov/departments/building-and-inspections/"
-  - name: Lindon
+  - name: "Lindon"
     topic: permits
     url: "https://lindon.gov/251/Building-Inspection"
-  - name: Payson
+  - name: "Payson"
     topic: permits
     url: "https://paysonutah.gov/334/Building-Permits-Inspections"
-  - name: Saratoga Springs
+  - name: "Saratoga Springs"
     topic: permits
     url: "https://www.saratogasprings-ut.gov/220/Obtaining-a-Building-Permit"
-  - name: Springville
+  - name: "Springville"
     topic: permits
     url: "https://www.springvilleutah.gov/community-development/building-division/"
-  - name: Woodland Hills
+  - name: "Woodland Hills"
     topic: permits
     url: "https://www.woodlandhills-ut.gov/pages/building-department"
 ---

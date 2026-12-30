@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://richlandcountywi.gov"
 offices:
-  - name: Richland Center
+  - name: "Richland County"
+    topic: permits
+    url: "https://zoning.co.richland.wi.us/portal/"
+    phone: "608-647-2447"
+  - name: "Richland Center"
     topic: permits
     url: "https://www.richlandcenterwi.gov/building-zoning/page/building-permits-0"
 ---

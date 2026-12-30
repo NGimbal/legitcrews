@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.adamscountyil.gov"
 offices:
-  - name: Quincy
+  - name: "Quincy"
     topic: permits
     url: "https://www.quincyil.gov/Government/City-Departments/Inspections/Permits/Building-Permit"
 ---

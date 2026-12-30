@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.florencecountysc.gov"
 offices:
-  - name: Florence
+  - name: "Florence County"
+    topic: permits
+    url: "https://www.florencecountysc.gov/planning/fees/"
+    phone: "843-676-8600"
+  - name: "Florence"
     topic: permits
     url: "https://www.cityofflorencesc.gov/building-department"
-  - name: Lake City
+  - name: "Lake City"
     topic: permits
     url: "http://www.lakecitysc.gov/165/Building-Permits"
 ---

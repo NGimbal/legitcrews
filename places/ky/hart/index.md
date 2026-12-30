@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://hartcountyky.gov"
+offices:
+  - name: "Hart County"
+    topic: permits
+    url: "https://hartcounty.ky.gov/Departments/Pages/building-electrical-inspector.aspx"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Hart County. The state rules are the same everywhere in Kentucky.

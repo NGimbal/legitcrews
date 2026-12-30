@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "http://powellcountyky.us"
 offices:
-  - name: Stanton
+  - name: "Stanton"
     topic: permits
     url: "https://www.stantonky.gov/planning-and-zoning/planning-and-zoning-permits"
 ---

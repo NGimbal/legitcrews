@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.iowacountywi.gov"
 offices:
-  - name: Barneveld
+  - name: "Iowa County"
+    topic: permits
+    url: "https://www.iowacountywi.gov/departments/planningdevelopment/pd-ordinances"
+  - name: "Barneveld"
     topic: permits
     url: "https://ecode360.com/33548696"
 ---

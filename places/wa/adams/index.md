@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.co.adams.wa.gov"
 offices:
-  - name: Adams County
+  - name: "Adams County"
     topic: permits
     url: "https://www.co.adams.wa.gov/382/Building-Division"
-  - name: Othello
+    phone: "509-488-9441"
+  - name: "Othello"
     topic: permits
     url: "https://www.othellowa.gov/departments/BuildingPlanning"
 ---

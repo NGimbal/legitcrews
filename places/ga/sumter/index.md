@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.sumtercountyga.us"
+offices:
+  - name: "Sumter County"
+    topic: permits
+    url: "https://www.sumtercountyga.us/151/Inspections"
+    phone: "229-928-4500"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Sumter County. The state rules are the same everywhere in Georgia.

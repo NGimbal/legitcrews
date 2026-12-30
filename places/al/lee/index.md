@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://www.leecountyal.gov"
 offices:
-  - name: Auburn
+  - name: "Lee County"
+    topic: permits
+    url: "https://www.leecountyal.gov/departments/building_inspection/index.php"
+  - name: "Auburn"
     topic: permits
     url: "https://www.auburnal.gov/inspection-services/services/"
-  - name: Opelika
+  - name: "Opelika"
     topic: permits
     url: "https://www.opelika-al.gov/570/Commercial-Building-Permits"
 ---

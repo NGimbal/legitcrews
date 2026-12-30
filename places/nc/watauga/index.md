@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.wataugacounty.org"
+offices:
+  - name: "Watauga County"
+    topic: permits
+    url: "https://www.wataugacounty.org/App_Pages/Dept/FMEM/FireMarshal/payment.aspx"
+    phone: "828-265-8043"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Watauga County. The state rules are the same everywhere in North Carolina.

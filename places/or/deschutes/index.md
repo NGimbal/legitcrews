@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://deschutescounty.gov"
 offices:
-  - name: Bend
+  - name: "Deschutes County"
+    topic: permits
+    url: "https://webapps.deschutes.org/cddpermits"
+  - name: "Bend"
     topic: permits
     url: "https://bendoregon.gov/departments/community-development/building-safety-division/"
-  - name: Redmond
+  - name: "Redmond"
     topic: permits
     url: "https://www.redmondoregon.gov/how-do-i/frequently-asked-questions/get-a-building-permit"
 ---

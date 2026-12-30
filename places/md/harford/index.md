@@ -10,14 +10,16 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+website: "https://www.harfordcountymd.gov"
 offices:
-  - name: Harford County
+  - name: "Harford County"
     topic: licenses
     url: "https://ecode360.com/9373892"
-  - name: Harford County
+  - name: "Harford County"
     topic: permits
     url: "https://www.harfordcountymd.gov/295/Building-Inspections"
-  - name: Aberdeen
+    phone: "410-638-3122"
+  - name: "Aberdeen"
     topic: permits
     url: "https://aberdeenmd.gov/planning-and-community-development/building-permit-procedure-and-documents"
 ---

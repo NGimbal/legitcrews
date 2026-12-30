@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.kendallcountytx.gov"
 offices:
-  - name: Boerne
+  - name: "Kendall County"
+    topic: permits
+    url: "https://www.kendallcountytx.gov/490/Permits"
+  - name: "Boerne"
     topic: permits
     url: "https://www.ci.boerne.tx.us/247/Permit-Applications"
 ---

@@ -10,14 +10,16 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.beaufortcountysc.gov"
 offices:
-  - name: Beaufort County
+  - name: "Beaufort County"
     topic: permits
-    url: "https://www.beaufortcountysc.gov/code-enforcement/faq.html"
-  - name: Beaufort
+    url: "https://www.beaufortcountysc.gov/building-codes/index.html"
+    phone: "843-255-2078"
+  - name: "Beaufort"
     topic: permits
     url: "https://cityofbeaufort.org/474/Building-Permits"
-  - name: Hilton Head Island
+  - name: "Hilton Head Island"
     topic: licenses
     url: "https://hiltonheadislandsc.gov/services/building/contractor_license.php"
 ---

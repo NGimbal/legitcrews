@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.watonwancountymn.gov"
 offices:
-  - name: Watonwan County
+  - name: "Watonwan County"
     topic: permits
     url: "https://www.watonwancountymn.gov/157/Building-Permits"
 ---

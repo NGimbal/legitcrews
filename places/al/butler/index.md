@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://www.butlercogov.com"
 offices:
-  - name: Greenville
+  - name: "Greenville"
     topic: permits
     url: "https://www.greenvilleal.gov/153/Building-Department"
 ---

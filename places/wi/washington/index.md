@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://washcowisco.gov"
 offices:
-  - name: Richfield
+  - name: "Washington County"
+    topic: permits
+    url: "https://www.washcowisco.gov/departments/natural_resources/permits__applications__and_grants"
+    phone: "262-335-4445"
+  - name: "Richfield"
     topic: permits
     url: "https://richfieldwi.gov/109/Building-Inspections"
-  - name: West Bend
+  - name: "West Bend"
     topic: permits
     url: "https://www.westbendwi.gov/building_inspection/index.php"
 ---

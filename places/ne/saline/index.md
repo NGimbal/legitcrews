@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://salinecountyne.gov"
+offices:
+  - name: "Saline County"
+    topic: permits
+    url: "https://salinecountyne.gov/planning-and-zoning/"
 ---
 
 The state registers contractors and licenses electricians in Saline County. The state rules are the same everywhere in Nebraska.

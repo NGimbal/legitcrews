@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.scottcountyiowa.gov"
 offices:
-  - name: Scott County
+  - name: "Scott County"
     topic: permits
     url: "https://www.scottcountyiowa.gov/planning/building-permits"
-  - name: Davenport
+    phone: "563-326-8643"
+  - name: "Davenport"
     topic: permits
     url: "https://ecode360.com/35576129"
 ---

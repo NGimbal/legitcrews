@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://klamathcounty.org"
+offices:
+  - name: "Klamath County"
+    topic: permits
+    url: "https://klamathcounty.org/174/Building-Division"
 ---
 
 The state licenses contractors, electricians and plumbers in Klamath County. The state rules are the same everywhere in Oregon.

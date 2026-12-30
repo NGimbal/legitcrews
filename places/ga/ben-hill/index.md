@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.benhillcounty-ga.gov"
 offices:
-  - name: Ben Hill County
+  - name: "Ben Hill County"
     topic: permits
     url: "https://www.benhillcounty-ga.gov/business-directory/building-licenses-zoning/"
+  - name: "Fitzgerald"
+    topic: permits
+    url: "https://www.fitzgeraldga.org/building.html"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Ben Hill County. The state rules are the same everywhere in Georgia.

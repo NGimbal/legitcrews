@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.stearnscountymn.gov"
 offices:
-  - name: Stearns County
+  - name: "Stearns County"
     topic: permits
     url: "https://www.stearnscountymn.gov/building-land-related-permits"
+  - name: "Rockville"
+    topic: permits
+    url: "https://rockvillemn.gov/building-permit-applications"
+    phone: "651-322-6626"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Stearns County. The state rules are the same everywhere in Minnesota.

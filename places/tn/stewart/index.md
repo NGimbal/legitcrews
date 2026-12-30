@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.stewartcogov.com"
+offices:
+  - name: "Dover"
+    topic: permits
+    url: "https://www.dovertn.com/codes_planning_zoning.html"
 ---
 
 The state licenses contractors above a set job size in Stewart County. The state rules are the same everywhere in Tennessee.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://wyomingcountypa.gov"
+offices:
+  - name: "Wyoming County"
+    topic: permits
+    url: "https://wyomingcountypa.gov/board/"
 ---
 
 The state registers home improvement contractors in Wyoming County. The state rules are the same everywhere in Pennsylvania.

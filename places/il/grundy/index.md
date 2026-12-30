@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.grundycountyil.gov"
 offices:
-  - name: Coal City
+  - name: "Grundy County"
+    topic: permits
+    url: "https://www.grundycountyil.gov/services/land_use/building_office.php"
+    phone: "815-941-3120"
+  - name: "Coal City"
     topic: permits
     url: "https://coalcity-il.gov/department/building-department/"
 ---

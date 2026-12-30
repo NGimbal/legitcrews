@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://geo-forsythcoga.opendata.arcgis.com"
+offices:
+  - name: "Forsyth County"
+    topic: permits
+    url: "https://geo-forsythcoga.opendata.arcgis.com/datasets/forsythcoga::building-permits/about"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Forsyth County. The state rules are the same everywhere in Georgia.

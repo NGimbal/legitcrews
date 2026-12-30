@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.douglascountyga.gov"
 offices:
-  - name: Douglas County
+  - name: "Douglas County"
     topic: permits
     url: "https://www.douglascountyga.gov/460/Building-Applications"
-  - name: Douglasville
+  - name: "Douglasville"
     topic: permits
     url: "https://www.douglasvillega.gov/Departments/Community-Development/Building-Division/Building-Division-Applications/Building-Permit?oc_lang=es"
 ---

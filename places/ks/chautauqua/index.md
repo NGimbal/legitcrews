@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.chautauquacountyks.com"
+offices:
+  - name: "Chautauqua County"
+    topic: permits
+    url: "https://www.chautauquacountyks.com/permits"
 ---
 
 The state registers roofers in Chautauqua County. The state rules are the same everywhere in Kansas.

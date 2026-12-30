@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.lamarcountyga.gov"
+offices:
+  - name: "Lamar County"
+    topic: permits
+    url: "https://www.lamarcountyga.gov/building-zoning"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Lamar County. The state rules are the same everywhere in Georgia.

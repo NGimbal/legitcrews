@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.heardcountyga.com"
+offices:
+  - name: "Heard County"
+    topic: permits
+    url: "https://www.heardcountyga.com/bzHome.html"
+    phone: "706-675-3821"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Heard County. The state rules are the same everywhere in Georgia.

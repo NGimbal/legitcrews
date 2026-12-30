@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://olivercountynd.org"
+offices:
+  - name: "Oliver County"
+    topic: permits
+    url: "https://olivercountynd.org/index.asp?SEC=486C34D1-DA8D-4AFF-AB40-AED0B7E21361"
+    phone: "701-794-8721"
 ---
 
 The state licenses contractors, electricians and plumbers in Oliver County. The state rules are the same everywhere in North Dakota.

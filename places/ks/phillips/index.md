@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.phillipscountyks.org"
+offices:
+  - name: "Phillips County"
+    topic: permits
+    url: "https://www.phillipscountyks.org/building-regulations-permitting"
+  - name: "Phillipsburg"
+    topic: permits
+    url: "https://cityofphillipsburg.com/150/Building-Permits"
+    phone: "785-543-5234"
 ---
 
 The state registers roofers in Phillips County. The state rules are the same everywhere in Kansas.

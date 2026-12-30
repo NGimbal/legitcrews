@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.schleichercounty.gov"
+offices:
+  - name: "Schleicher County"
+    topic: permits
+    url: "https://www.schleichercounty.gov/page/permits"
+    phone: "325-853-2593"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Schleicher County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.napacounty.gov"
 offices:
-  - name: Calistoga
+  - name: "Napa County"
+    topic: permits
+    url: "https://www.napacounty.gov/3492/Building-Division"
+    phone: "707-253-4417"
+  - name: "Calistoga"
     topic: permits
     url: "https://www.calistogaca.gov/Planning-Building-Department/Building-Division"
 ---

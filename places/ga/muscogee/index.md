@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: "Columbus"
+    topic: permits
+    url: "https://www.columbusga.gov/permits"
+    phone: "706-225-4126"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Muscogee County. The state rules are the same everywhere in Georgia.

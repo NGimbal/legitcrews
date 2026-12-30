@@ -10,13 +10,14 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.geneseecountymi.gov"
 offices:
-  - name: Burton
+  - name: "Burton"
     topic: permits
     url: "https://burtonmi.gov/departments/department_of_public_works/building_division/index.php"
-  - name: Grand Blanc
+  - name: "Grand Blanc"
     topic: permits
-    url: "https://www.cityofgrandblancmi.gov/our_residents/city_departments/administration/building/do_i_need_a_permit_.php"
+    url: "https://www.cityofgrandblancmi.gov/our_residents/city_departments/administration/building/index.php"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Genesee County. The state rules are the same everywhere in Michigan.

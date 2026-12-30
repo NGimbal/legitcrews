@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.madisoncountync.gov"
+offices:
+  - name: "Madison County"
+    topic: permits
+    url: "https://www.madisoncountync.gov/departments/building_inspections_and_permits/index.php"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Madison County. The state rules are the same everywhere in North Carolina.

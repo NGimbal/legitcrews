@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.co.del-norte.ca.us"
+offices:
+  - name: "Del Norte County"
+    topic: permits
+    url: "https://www.co.del-norte.ca.us/departments/buildinginspection"
+    phone: "707-464-7253"
 ---
 
 The state licenses contractors in Del Norte County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

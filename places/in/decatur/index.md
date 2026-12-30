@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://decaturcounty.in.gov"
+offices:
+  - name: "Decatur County"
+    topic: permits
+    url: "https://decaturcounty.in.gov/download/what-you-need-to-get-a-building-permit/"
 ---
 
 The state licenses plumbers in Decatur County. The state rules are the same everywhere in Indiana.

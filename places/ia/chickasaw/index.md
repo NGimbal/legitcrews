@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://chickasawcounty.iowa.gov"
+offices:
+  - name: "Chickasaw County"
+    topic: permits
+    url: "https://chickasawcounty.iowa.gov/land_use/"
+    phone: "641-394-2813"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Chickasaw County. The state rules are the same everywhere in Iowa.

@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.marshallcountyia.gov"
 offices:
-  - name: Marshall County
+  - name: "Marshall County"
     topic: permits
     url: "https://marshallcountyia.gov/planning_and_zoning/applications_permits/"
-  - name: Marshalltown
+  - name: "Marshalltown"
     topic: permits
     url: "https://www.marshalltown-ia.gov/185/Building-Division"
 ---

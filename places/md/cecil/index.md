@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+website: "https://www.cecilcountymd.gov"
 offices:
-  - name: Cecil County
+  - name: "Cecil County"
     topic: licenses
     url: "https://www.cecilcountymd.gov/789/Plumbing-Licensing-Renewals"
-  - name: Cecil County
+  - name: "Cecil County"
     topic: permits
     url: "https://www.cecilcountymd.gov/411"
 ---

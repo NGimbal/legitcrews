@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.bonnercountyid.gov"
 offices:
-  - name: Priest River
+  - name: "Bonner County"
+    topic: permits
+    url: "https://www.bonnercountyid.gov/forms"
+    phone: "208-255-3630"
+  - name: "Priest River"
     topic: permits
     url: "https://priestriver-id.gov/building"
-  - name: Sandpoint
+  - name: "Sandpoint"
     topic: permits
     url: "https://www.sandpointidaho.gov/community-planning-development/page/building-permits"
 ---

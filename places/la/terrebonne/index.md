@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+offices:
+  - name: "Terrebonne Parish"
+    topic: permits
+    url: "https://tpcg.org/Permits/Building"
 ---
 
 The state licenses contractors and plumbers in Terrebonne Parish. The state rules are the same everywhere in Louisiana.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://ottawacorc.com"
+offices:
+  - name: "Ottawa County"
+    topic: permits
+    url: "https://miottawa.org/service-category/permitting-licensing/"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Ottawa County. The state rules are the same everywhere in Michigan.

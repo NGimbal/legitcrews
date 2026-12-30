@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.crawfordcountyga.org"
+offices:
+  - name: "Crawford County"
+    topic: permits
+    url: "https://www.crawfordcountyga.org/bldg-permit/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Crawford County. The state rules are the same everywhere in Georgia.

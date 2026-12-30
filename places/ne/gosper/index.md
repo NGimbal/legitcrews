@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://gospercountyne.gov"
 offices:
-  - name: Gosper County
+  - name: "Gosper County"
     topic: permits
     url: "https://gospercountyne.gov/planning-and-zoning/"
 ---

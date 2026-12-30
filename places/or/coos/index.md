@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://co.coos.or.us"
 offices:
-  - name: Coos Bay
+  - name: "Coos County"
+    topic: permits
+    url: "https://co.coos.or.us/coos-county-community-development-building-department"
+    phone: "541-396-7770"
+  - name: "Coos Bay"
     topic: permits
     url: "https://www.coosbayor.gov/services/documents-permits/building-permits-179"
 ---

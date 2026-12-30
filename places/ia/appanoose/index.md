@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://appanoosecounty.iowa.gov"
+offices:
+  - name: "Appanoose County"
+    topic: permits
+    url: "https://appanoosecounty.iowa.gov/departments/planning-and-zoning/"
+    phone: "641-437-4529"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Appanoose County. The state rules are the same everywhere in Iowa.

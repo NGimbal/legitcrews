@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.duboiscountyin.org"
 ---
 
 The state licenses plumbers in Dubois County. The state rules are the same everywhere in Indiana.

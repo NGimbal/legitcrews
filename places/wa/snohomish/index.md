@@ -10,17 +10,19 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://snohomishcountywa.gov"
 offices:
-  - name: Snohomish County
+  - name: "Snohomish County"
     topic: permits
     url: "https://www.snohomishcountywa.gov/2908/Residential"
-  - name: Edmonds
+    phone: "425-388-3311"
+  - name: "Edmonds"
     topic: permits
     url: "https://www.edmondswa.gov/government/departments/development_services/building_division"
-  - name: Lynnwood
+  - name: "Lynnwood"
     topic: permits
     url: "https://www.lynnwoodwa.gov/Services/Apply-for-a-Permit"
-  - name: Monroe
+  - name: "Monroe"
     topic: permits
     url: "https://monroewa.gov/637/Building"
 ---

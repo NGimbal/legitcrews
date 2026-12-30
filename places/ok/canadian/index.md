@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://www.canadiancounty.org"
 offices:
-  - name: Yukon
+  - name: "Canadian County"
+    topic: permits
+    url: "https://www.canadiancounty.org/1184/a-Permit"
+  - name: "Yukon"
     topic: permits
     url: "https://yukonok.gov/300/Residential-Building-Permits"
 ---

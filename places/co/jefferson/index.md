@@ -10,14 +10,18 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.jeffco.us"
 offices:
-  - name: Arvada
+  - name: "Jefferson County"
+    topic: permits
+    url: "https://www.jeffco.us/2163/Permits"
+  - name: "Arvada"
     topic: licenses
     url: "https://www.arvadaco.gov/1242"
-  - name: Arvada
+  - name: "Arvada"
     topic: permits
     url: "https://www.arvadaco.gov/265/Building-Contractor"
-  - name: Golden
+  - name: "Golden"
     topic: licenses
     url: "https://www.cityofgolden.gov/business/building_construction/contractor_license.php"
 ---

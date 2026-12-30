@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://corsoncountysd.gov"
 ---
 
 The state licenses electricians and plumbers in Corson County. The state rules are the same everywhere in South Dakota.

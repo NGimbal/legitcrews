@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://carrollcountyva.gov"
+offices:
+  - name: "Carroll County"
+    topic: permits
+    url: "https://carrollcountyva.gov/government/building_official/index.php"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Carroll County. The state rules are the same everywhere in Virginia.

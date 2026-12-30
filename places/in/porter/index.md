@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.portercountyin.gov"
 offices:
-  - name: Porter County
+  - name: "Porter County"
     topic: permits
     url: "https://www.portercountyin.gov/133/Building-Department"
-  - name: Burns Harbor
+  - name: "Burns Harbor"
     topic: permits
     url: "https://www.burnsharbor-in.gov/151/Building-Department"
-  - name: Portage
+  - name: "Portage"
     topic: permits
     url: "https://www.portagein.gov/158/Building-Department"
 ---

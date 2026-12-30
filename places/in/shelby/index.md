@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.in.gov"
+offices:
+  - name: "Shelby County"
+    topic: permits
+    url: "https://www.in.gov/counties/shelby/building-inspector/"
 ---
 
 The state licenses plumbers in Shelby County. The state rules are the same everywhere in Indiana.

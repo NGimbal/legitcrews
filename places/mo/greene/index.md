@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://greenecountymo.gov"
 offices:
-  - name: Greene County
+  - name: "Greene County"
     topic: permits
     url: "https://greenecountymo.gov/resource_management/planning_and_zoning/"
-  - name: Springfield
+    phone: "417-868-4015"
+  - name: "Springfield"
     topic: permits
     url: "https://www.springfieldmo.gov/169/Building-Permits-Codes"
 ---

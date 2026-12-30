@@ -11,7 +11,10 @@ licensed_by: md
 rules: []
 todo: []
 offices:
-  - name: Lonaconing
+  - name: "Allegany County"
+    topic: permits
+    url: "https://gov.allconet.org/1799/Building-Permits"
+  - name: "Lonaconing"
     topic: permits
     url: "https://ecode360.com/28705445"
 ---

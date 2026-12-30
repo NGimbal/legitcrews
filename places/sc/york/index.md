@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.yorkcountysc.gov"
+offices:
+  - name: "York County"
+    topic: permits
+    url: "https://www.yorkcountysc.gov/351/Building-Codes"
 ---
 
 The state licenses commercial and residential contractors in York County. The state rules are the same everywhere in South Carolina.

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://blaircountypa.gov"
 offices:
-  - name: Tyrone
+  - name: "Tyrone"
     topic: permits
     url: "https://ecode360.com/16123702"
 ---

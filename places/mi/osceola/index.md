@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://osceolacountymi.gov"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Osceola County. The state rules are the same everywhere in Michigan.

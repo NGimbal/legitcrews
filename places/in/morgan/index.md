@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.morgancounty.in.gov"
+offices:
+  - name: "Morgan County"
+    topic: permits
+    url: "https://www.morgancounty.in.gov/410/Permits"
 ---
 
 The state licenses plumbers in Morgan County. The state rules are the same everywhere in Indiana.

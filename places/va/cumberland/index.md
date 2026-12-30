@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://cumberlandcounty.virginia.gov"
 offices:
-  - name: Cumberland County
+  - name: "Cumberland County"
     topic: permits
     url: "https://cumberlandcounty.virginia.gov/161"
 ---

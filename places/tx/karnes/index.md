@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.karnes.tx.us"
+offices:
+  - name: "Karnes County"
+    topic: permits
+    url: "https://www.co.karnes.tx.us/page/karnes.permits"
+    phone: "830-780-3511"
+  - name: "Kenedy"
+    topic: permits
+    url: "https://www.kenedytx.gov/formsandpermits"
+    phone: "830-583-2230"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Karnes County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,11 +10,19 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.washingtoncountymn.gov"
 offices:
-  - name: Cottage Grove
+  - name: "Washington County"
+    topic: permits
+    url: "https://forms.washingtoncountymn.gov/Forms/Permits/"
+    phone: "651-430-4300"
+  - name: "Cottage Grove"
     topic: licenses
     url: "https://www.cottagegrovemn.gov/210/Contractor-License"
-  - name: Stillwater
+  - name: "Grant"
+    topic: permits
+    url: "https://www.cityofgrant.us/buildpermits"
+  - name: "Stillwater"
     topic: permits
     url: "https://www.stillwatermn.gov/city-government/departments/building-inspections"
 ---

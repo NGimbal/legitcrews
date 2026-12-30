@@ -10,20 +10,25 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.collincountytx.gov"
 offices:
-  - name: Celina
+  - name: "Collin County"
+    topic: permits
+    url: "https://www.collincountytx.gov/services/engineering/development-services/forms-and-documents"
+  - name: "Celina"
     topic: licenses
     url: "https://www.celina-tx.gov/1985/Contractor-Registration"
-  - name: Celina
+  - name: "Celina"
     topic: permits
     url: "https://www.celina-tx.gov/920"
-  - name: Frisco
+    phone: "945-362-9250"
+  - name: "Frisco"
     topic: licenses
     url: "https://www.friscotexas.gov/1521/Contractor-Registration-Information"
-  - name: Frisco
+  - name: "Frisco"
     topic: permits
     url: "https://www.friscotexas.gov/395/Building-Inspections"
-  - name: Plano
+  - name: "Plano"
     topic: permits
     url: "https://www.plano.gov/217/Building-Inspections?contentId=9db0101d-9229-40fd-a627-99c8ee447859"
 ---

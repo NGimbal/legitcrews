@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.browncountytx.gov"
 offices:
-  - name: Brownwood
+  - name: "Brown County"
     topic: permits
-    url: "https://brownwoodtexas.gov/447/Permits-and-Inspections"
+    url: "https://www.browncountytx.gov/page/brown.Permitting"
+  - name: "Brownwood"
+    topic: permits
+    url: "https://www.brownwoodtexas.gov/160/Building-Services"
+    phone: "325-646-5331"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Brown County. Texas doesn't license general contractors or roofers at the state level.

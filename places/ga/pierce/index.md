@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://piercecountyga.gov"
 offices:
-  - name: Pierce County
+  - name: "Pierce County"
     topic: permits
     url: "https://piercecountyga.gov/building-permits/"
 ---

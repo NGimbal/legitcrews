@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.co.pepin.wi.us"
+offices:
+  - name: "Pepin County"
+    topic: permits
+    url: "https://www.co.pepin.wi.us/zoning"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Pepin County. The state rules are the same everywhere in Wisconsin.

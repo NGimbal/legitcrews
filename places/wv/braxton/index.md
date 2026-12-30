@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://www.braxtoncountywv.gov"
 offices:
-  - name: Braxton County
+  - name: "Braxton County"
     topic: permits
     url: "https://www.braxtoncountywv.gov/apply-for-ccw-permit"
 ---

@@ -10,20 +10,22 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://dakotacountymn.gov"
 offices:
-  - name: Dakota County
+  - name: "Dakota County"
     topic: permits
     url: "https://dakotacountymn.gov/businesses/licenses-permits/building-zoning-permits"
-  - name: Farmington
+    phone: "651-437-3191"
+  - name: "Farmington"
     topic: permits
     url: "https://www.farmingtonmn.gov/160/Building-Inspections"
-  - name: Hastings
+  - name: "Hastings"
     topic: permits
     url: "https://www.hastingsmn.gov/home-living/building-and-remodeling/"
-  - name: Lakeville
+  - name: "Lakeville"
     topic: permits
     url: "https://www.lakevillemn.gov/167/Building-Inspections"
-  - name: Mendota Heights
+  - name: "Mendota Heights"
     topic: permits
     url: "https://mendotaheightsmn.gov/444/Building-Permits"
 ---

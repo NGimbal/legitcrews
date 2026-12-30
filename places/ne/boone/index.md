@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://boonecountyne.gov"
+offices:
+  - name: "Boone County"
+    topic: permits
+    url: "https://boonecountyne.gov/planning-and-zoning/forms-permits/"
+    phone: "402-395-2737"
 ---
 
 The state registers contractors and licenses electricians in Boone County. The state rules are the same everywhere in Nebraska.

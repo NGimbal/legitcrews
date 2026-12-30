@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://clarkcountymo.org"
 ---
 
 The state offers a statewide license to electrical contractors in Clark County. The state rules are the same everywhere in Missouri.

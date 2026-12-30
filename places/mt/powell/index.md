@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://www.powellcountymt.gov"
+offices:
+  - name: "Powell County"
+    topic: permits
+    url: "https://www.powellcountymt.gov/221/Permits-Applications"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Powell County. The state rules are the same everywhere in Montana.

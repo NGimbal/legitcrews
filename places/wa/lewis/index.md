@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://lewiscountywa.gov"
+offices:
+  - name: "Lewis County"
+    topic: permits
+    url: "https://lewiscountywa.gov/departments/community-development/"
+  - name: "Lewis County"
+    topic: portal
+    url: "https://co-lewis-wa.smartgovcommunity.com/"
+    phone: "360-740-1146"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Lewis County. The state rules are the same everywhere in Washington.

@@ -10,6 +10,17 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.co.chelan.wa.us"
+offices:
+  - name: "Chelan County"
+    topic: permits
+    url: "https://www.co.chelan.wa.us/community-development/pages/building"
+  - name: "Chelan County"
+    topic: portal
+    url: "https://co-chelan-wa.smartgovcommunity.com/"
+  - name: "Chelan"
+    topic: permits
+    url: "https://www.cityofchelan.gov/169/Building-Department"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Chelan County. The state rules are the same everywhere in Washington.

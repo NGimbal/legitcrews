@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.young.tx.us"
+offices:
+  - name: "Graham"
+    topic: permits
+    url: "https://www.cityofgrahamtexas.com/building-inspection-2/"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Young County. Texas doesn't license general contractors or roofers at the state level.

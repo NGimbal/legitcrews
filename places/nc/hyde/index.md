@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.hydecountync.gov"
 offices:
-  - name: Hyde County
+  - name: "Hyde County"
     topic: permits
     url: "https://hydecountync.gov/departments/click_here_for_downloadable_applications_information_and_forms.php"
 ---

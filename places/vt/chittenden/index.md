@@ -11,10 +11,11 @@ licensed_by: vt
 rules: []
 todo: []
 offices:
-  - name: Burlington
+  - name: "Burlington"
     topic: permits
     url: "https://www.burlingtonvt.gov/276/Permitting-Inspections"
-  - name: Winooski
+    phone: "802-863-9094"
+  - name: "Winooski"
     topic: permits
     url: "https://winooskivt.gov/338/Building-and-Zoning-Permits"
 ---

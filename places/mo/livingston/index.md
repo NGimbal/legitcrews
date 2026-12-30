@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.livingstoncountymo.gov"
+offices:
+  - name: "Livingston County"
+    topic: permits
+    url: "https://www.livingstoncountymo.gov/zoning"
+    phone: "660-646-8000"
+  - name: "Chillicothe"
+    topic: permits
+    url: "https://www.chillicothecity.org/1284/Building-Permit"
+    phone: "660-646-1877"
 ---
 
 The state offers a statewide license to electrical contractors in Livingston County. The state rules are the same everywhere in Missouri.

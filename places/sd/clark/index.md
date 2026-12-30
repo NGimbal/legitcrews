@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: "Clark County"
+    topic: permits
+    url: "https://clark.sdcounties.org/planning-zoning/"
 ---
 
 The state licenses electricians and plumbers in Clark County. The state rules are the same everywhere in South Dakota.

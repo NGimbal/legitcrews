@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.co.ottawa.oh.us"
 offices:
-  - name: Ottawa County
+  - name: "Ottawa County"
     topic: permits
     url: "https://www.co.ottawa.oh.us/199/Building-Inspection"
 ---

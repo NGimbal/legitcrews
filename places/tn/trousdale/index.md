@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.trousdalecountytn.gov"
 offices:
-  - name: Trousdale County
+  - name: "Trousdale County"
     topic: permits
     url: "https://www.trousdalecountytn.gov/government/local_government/building_codes_zoning_and_planning/index.php"
 ---

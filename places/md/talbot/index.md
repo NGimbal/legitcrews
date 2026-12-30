@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+website: "https://www.talbotcountymd.gov"
 offices:
-  - name: Talbot County
+  - name: "Talbot County"
     topic: licenses
     url: "https://ecode360.com/10155284"
-  - name: Talbot County
+  - name: "Talbot County"
     topic: permits
     url: "https://talbotcountymd.gov/permits"
-  - name: Easton
+  - name: "Easton"
     topic: permits
     url: "https://eastonmd.gov/170/Building-Inspection-Division"
 ---

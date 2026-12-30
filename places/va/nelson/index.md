@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.nelsoncounty-va.gov"
 offices:
-  - name: Nelson County
+  - name: "Nelson County"
     topic: permits
     url: "https://www.nelsoncounty-va.gov/departments-offices/building-inspections/"
+    phone: "434-263-7080"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Nelson County. The state rules are the same everywhere in Virginia.

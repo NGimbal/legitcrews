@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.browncountymn.gov"
 offices:
-  - name: Brown County
+  - name: "Brown County"
     topic: permits
     url: "https://www.browncountymn.gov/228/Planning-Zoning"
 ---

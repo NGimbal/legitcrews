@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "http://www.hartcountyga.gov"
 offices:
-  - name: Hart County
+  - name: "Hart County"
     topic: permits
     url: "http://www.hartcountyga.gov/permitting.html"
 ---

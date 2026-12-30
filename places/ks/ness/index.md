@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.nesscountyks.gov"
 ---
 
 The state registers roofers in Ness County. The state rules are the same everywhere in Kansas.

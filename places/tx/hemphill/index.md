@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.hemphill.tx.us"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Hemphill County. Texas doesn't license general contractors or roofers at the state level.

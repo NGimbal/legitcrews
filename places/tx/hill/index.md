@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.hill.tx.us"
+offices:
+  - name: "Hill County"
+    topic: permits
+    url: "https://www.co.hill.tx.us/page/hill.ossfpermits-911signage"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Hill County. Texas doesn't license general contractors or roofers at the state level.

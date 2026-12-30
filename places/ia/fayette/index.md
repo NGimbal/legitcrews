@@ -10,10 +10,18 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://fayettecounty.iowa.gov"
 offices:
-  - name: Fayette County
+  - name: "Fayette County"
     topic: permits
     url: "https://fayettecounty.iowa.gov/departments/planning-and-zoning/"
+  - name: "Fayette"
+    topic: permits
+    url: "https://www.fayetteiowa.com/departments/administration/municipal_concern_suggestion_form.php"
+  - name: "Oelwein"
+    topic: permits
+    url: "https://www.cityofoelwein.org/211/Permits-Required-List"
+    phone: "319-283-5862"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Fayette County. The state rules are the same everywhere in Iowa.

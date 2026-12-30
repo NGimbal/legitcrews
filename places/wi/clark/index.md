@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.clarkcountywi.gov"
 offices:
-  - name: Clark County
+  - name: "Clark County"
     topic: permits
     url: "https://www.clarkcountywi.gov/planning-zoning-land-information"
 ---

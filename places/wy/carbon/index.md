@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://carboncountywy.gov"
 offices:
-  - name: Carbon County
+  - name: "Carbon County"
     topic: permits
     url: "https://carboncountywy.gov/963/Planning-and-Development"
 ---

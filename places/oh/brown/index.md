@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://browncountyohio.gov"
 offices:
-  - name: Brown County
+  - name: "Brown County"
     topic: permits
     url: "https://browncountyohio.gov/index.php/building-department"
 ---

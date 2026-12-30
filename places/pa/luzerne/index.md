@@ -10,16 +10,27 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.luzernecounty.org"
 offices:
-  - name: Harveys Lake
+  - name: "Luzerne County"
+    topic: permits
+    url: "https://www.luzernecounty.org/852/Licenses-Permits"
+  - name: "Conyngham"
+    topic: permits
+    url: "https://www.conytwpluzernepa.gov/formsandpermits"
+    phone: "570-542-2411"
+  - name: "Harveys Lake"
     topic: licenses
     url: "https://ecode360.com/12390583"
-  - name: Larksville
+  - name: "Larksville"
     topic: licenses
     url: "https://ecode360.com/32784636"
-  - name: Pittston
+  - name: "Pittston"
     topic: permits
     url: "https://www.pittstoncity.gov/building-inspector"
+  - name: "Wyoming"
+    topic: permits
+    url: "https://wyomingpa.org/ucc-permit-application/"
 ---
 
 The state registers home improvement contractors in Luzerne County. The state rules are the same everywhere in Pennsylvania.

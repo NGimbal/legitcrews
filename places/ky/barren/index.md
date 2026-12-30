@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://www.barrencounty.net"
 offices:
-  - name: Glasgow
+  - name: "Barren County"
+    topic: permits
+    url: "https://www.barrencounty.net/buildinginspector"
+    phone: "270-651-3921"
+  - name: "Glasgow"
     topic: permits
     url: "https://cityofglasgow.gov/city_departments/building_electrical_inspections/"
 ---

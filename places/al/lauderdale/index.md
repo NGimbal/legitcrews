@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://lauderdalecountyal.gov"
+offices:
+  - name: "Florence"
+    topic: permits
+    url: "https://florenceal.org/building-department/"
+    phone: "256-760-6325"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Lauderdale County. The state rules are the same everywhere in Alabama.

@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://www.natronacounty-wy.gov"
 offices:
-  - name: Casper
+  - name: "Natrona County"
+    topic: permits
+    url: "https://www.natronacounty-wy.gov/170/Building-Inspection"
+    phone: "307-235-9435"
+  - name: "Casper"
     topic: licenses
     url: "https://www.casperwy.gov/services/building_and_inspections/contractor_licensing/index.php"
-  - name: Casper
+  - name: "Casper"
     topic: permits
     url: "https://www.casperwy.gov/services/building_and_inspections/permit_requirements.php"
 ---

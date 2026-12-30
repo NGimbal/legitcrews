@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://boonecounty.in.gov"
+offices:
+  - name: "Boone County"
+    topic: permits
+    url: "https://boonecounty.in.gov/offices/area-plan/schedule-inspection/"
+    phone: "765-482-3821"
 ---
 
 The state licenses plumbers in Boone County. The state rules are the same everywhere in Indiana.

@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.shenandoahcountyva.gov"
 offices:
-  - name: Shenandoah County
+  - name: "Shenandoah County"
     topic: permits
-    url: "https://ecode360.com/9739339"
+    url: "https://www.shenandoahcountyva.gov/172/Building-Inspection"
+    phone: "540-459-6185"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Shenandoah County. The state rules are the same everywhere in Virginia.

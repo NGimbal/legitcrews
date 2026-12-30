@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.lakecountyco.gov"
 offices:
-  - name: Leadville
+  - name: "Lake County"
+    topic: permits
+    url: "https://www.lakecountyco.com/191/Building-Codes"
+    phone: "719-486-2875"
+  - name: "Leadville"
     topic: permits
     url: "https://www.leadville-co.gov/building-department"
 ---

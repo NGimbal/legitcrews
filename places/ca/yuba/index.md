@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://yuba.gov"
+offices:
+  - name: "Yuba County"
+    topic: permits
+    url: "https://yuba.org/departments/community_development/building_department/permit_services.php"
 ---
 
 The state licenses contractors in Yuba County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

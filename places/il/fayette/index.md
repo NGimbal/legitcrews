@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.fayettecountyillinois.gov"
+offices:
+  - name: "Vandalia"
+    topic: permits
+    url: "https://vandaliaillinois.com/page/building-zoning/"
+    phone: "618-283-1152"
 ---
 
 The state licenses roofers and plumbers in Fayette County. The state rules are the same everywhere in Illinois.

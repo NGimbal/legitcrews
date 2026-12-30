@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://boxbuttecountyne.gov"
+offices:
+  - name: "Box Butte County"
+    topic: permits
+    url: "https://boxbuttecountyne.gov/planning-and-zoning/"
+    phone: "308-763-8348"
 ---
 
 The state registers contractors and licenses electricians in Box Butte County. The state rules are the same everywhere in Nebraska.

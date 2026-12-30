@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://alpinecountyca.gov"
 offices:
-  - name: Alpine County
+  - name: "Alpine County"
     topic: permits
     url: "https://alpinecountyca.gov/157/Building-Safety-Division"
 ---

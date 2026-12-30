@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://gilescountytn.gov"
+offices:
+  - name: "Giles County"
+    topic: permits
+    url: "https://gilescountytn.gov/regional-planning-commission/"
 ---
 
 The state licenses contractors above a set job size in Giles County. The state rules are the same everywhere in Tennessee.

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://grantcounty.ky.gov"
+offices:
+  - name: "Grant County"
+    topic: permits
+    url: "https://grantcounty.ky.gov/building-inspector/"
+    phone: "859-824-9608"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Grant County. The state rules are the same everywhere in Kentucky.

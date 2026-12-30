@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://lawrencecountycda.com"
+offices:
+  - name: "Lawrence County"
+    topic: permits
+    url: "https://lawrencecountycda.com/about/"
+    phone: "601-587-3007"
 ---
 
 The state licenses commercial and residential contractors in Lawrence County. The state rules are the same everywhere in Mississippi.

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.sampsoncountync.gov"
 offices:
-  - name: Sampson County
+  - name: "Sampson County"
     topic: permits
     url: "https://www.sampsoncountync.gov/Government/Departments-A-Z/Building-Inspections"
 ---

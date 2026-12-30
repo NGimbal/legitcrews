@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://co.clark.in.us"
+offices:
+  - name: "Clark County"
+    topic: permits
+    url: "https://co.clark.in.us/government/planning-and-zoning"
 ---
 
 The state licenses plumbers in Clark County. The state rules are the same everywhere in Indiana.

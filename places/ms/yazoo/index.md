@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://www.yazoocounty.net"
+offices:
+  - name: "Yazoo City"
+    topic: permits
+    url: "https://cityofyazoocity.org/city-government/departments/code-enforcement-division/"
+    phone: "662-590-6108"
 ---
 
 The state licenses commercial and residential contractors in Yazoo County. The state rules are the same everywhere in Mississippi.

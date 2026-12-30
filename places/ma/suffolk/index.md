@@ -11,10 +11,10 @@ licensed_by: ma
 rules: []
 todo: []
 offices:
-  - name: Boston
+  - name: "Boston"
     topic: licenses
     url: "https://www.boston.gov/departments/inspectional-services/home-improvement-contractor"
-  - name: Boston
+  - name: "Boston"
     topic: permits
     url: "https://www.boston.gov/departments/inspectional-services/inspectional-services-contacts"
 ---

@@ -11,11 +11,12 @@ licensed_by: fl
 rules: []
 todo:
   - Check whether the county still issues local licenses
+website: "https://hcfl.gov"
 offices:
-  - name: Hillsborough County
+  - name: "Hillsborough County"
     topic: licenses
     url: "https://hcfl.gov/businesses/hillsgovhub/contractor-licensing"
-  - name: Hillsborough County
+  - name: "Hillsborough County"
     topic: permits
     url: "https://hcfl.gov/businesses/permits-and-records/permit-fees/building-permit-fees"
 ---

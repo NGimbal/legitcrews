@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://www.monongaliacounty.gov"
 offices:
-  - name: Morgantown
+  - name: "Monongalia County"
+    topic: permits
+    url: "https://www.monongaliacounty.gov/moncpc/about/building_enforcement.php"
+  - name: "Morgantown"
     topic: permits
     url: "https://www.morgantownwv.gov/167/Code-Enforcement"
+    phone: "304-284-7405"
 ---
 
 The state licenses contractors, electricians and plumbers in Monongalia County. The state rules are the same everywhere in West Virginia.

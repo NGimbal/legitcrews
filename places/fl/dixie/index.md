@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.dixiecounty.us"
+offices:
+  - name: "Dixie County"
+    topic: permits
+    url: "https://www.dixiecounty.us/building/"
+    phone: "352-498-1236"
 ---
 
 The state licenses most construction trades in Dixie County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

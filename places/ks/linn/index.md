@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.linncountyks.gov"
 offices:
-  - name: Linn County
+  - name: "Linn County"
     topic: permits
     url: "https://www.linncountyks.gov/220"
 ---

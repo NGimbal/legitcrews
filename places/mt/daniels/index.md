@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://www.danielscountymt.gov"
+offices:
+  - name: "Daniels County"
+    topic: permits
+    url: "https://www.danielscountymt.gov/planning"
+    phone: "406-487-5561"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Daniels County. The state rules are the same everywhere in Montana.

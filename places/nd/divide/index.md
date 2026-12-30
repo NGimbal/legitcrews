@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://dividecountynd.hosted.civiclive.com"
+offices:
+  - name: "Divide County"
+    topic: permits
+    url: "https://dividecountynd.hosted.civiclive.com/cities/city_of_crosby/crosby_building_permits"
 ---
 
 The state licenses contractors, electricians and plumbers in Divide County. The state rules are the same everywhere in North Dakota.

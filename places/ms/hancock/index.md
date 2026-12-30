@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://www.hancockcounty.ms.gov"
 offices:
-  - name: Hancock County
+  - name: "Hancock County"
     topic: permits
-    url: "https://www.hancockcounty.ms.gov/205/Permits-Forms"
+    url: "https://www.hancockcounty.ms.gov/FormCenter/Building-Zoning-Forms-7"
+    phone: "228-467-4157"
 ---
 
 The state licenses commercial and residential contractors in Hancock County. The state rules are the same everywhere in Mississippi.

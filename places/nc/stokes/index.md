@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.co.stokes.nc.us"
+offices:
+  - name: "Stokes County"
+    topic: permits
+    url: "https://www.co.stokes.nc.us/departments/permit_applications.php"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Stokes County. The state rules are the same everywhere in North Carolina.

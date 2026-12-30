@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://antelopecounty.nebraska.gov"
+offices:
+  - name: "Antelope County"
+    topic: permits
+    url: "https://antelopecounty.nebraska.gov/zoning"
 ---
 
 The state registers contractors and licenses electricians in Antelope County. The state rules are the same everywhere in Nebraska.

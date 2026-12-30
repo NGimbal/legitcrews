@@ -11,13 +11,20 @@ licensed_by: ma
 rules: []
 todo: []
 offices:
-  - name: Easthampton
+  - name: "Amherst"
+    topic: permits
+    url: "https://www.amherstma.gov/1192/Permits-Inspections"
+  - name: "Easthampton"
     topic: permits
     url: "https://easthamptonma.gov/161/Building-Inspector"
-  - name: Granby
+  - name: "Granby"
     topic: permits
     url: "https://www.granby-ma.gov/buildingdepartment"
-  - name: Westhampton
+  - name: "Northampton"
+    topic: permits
+    url: "https://www.northamptonma.gov/702/Building"
+    phone: "413-587-1240"
+  - name: "Westhampton"
     topic: permits
     url: "https://westhamptonma.gov/departments/building-inspections/"
 ---

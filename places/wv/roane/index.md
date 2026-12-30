@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+offices:
+  - name: "Roane County"
+    topic: permits
+    url: "https://roanewv.com/government_/boards_and_committees/building_commission.php"
+    phone: "304-927-0078"
 ---
 
 The state licenses contractors, electricians and plumbers in Roane County. The state rules are the same everywhere in West Virginia.

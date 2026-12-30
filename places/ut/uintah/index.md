@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.uintah.gov"
+offices:
+  - name: "Uintah County"
+    topic: permits
+    url: "https://www.uintah.gov/470/Building-Permits"
+    phone: "435-781-5336"
 ---
 
 The state licenses contractors, electricians and plumbers in Uintah County. The state rules are the same everywhere in Utah.

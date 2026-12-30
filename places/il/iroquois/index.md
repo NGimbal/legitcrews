@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://iroquoiscountyil.gov"
+offices:
+  - name: "Iroquois County"
+    topic: permits
+    url: "https://iroquoiscountyil.gov/offices/planning-zoning"
 ---
 
 The state licenses roofers and plumbers in Iroquois County. The state rules are the same everywhere in Illinois.

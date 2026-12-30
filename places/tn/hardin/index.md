@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.hardincogov.com"
+offices:
+  - name: "Savannah"
+    topic: permits
+    url: "https://cityofsavannah.org/community-development/permit-applications/"
 ---
 
 The state licenses contractors above a set job size in Hardin County. The state rules are the same everywhere in Tennessee.

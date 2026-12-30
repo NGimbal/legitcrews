@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://stephenscountyga.gov"
 offices:
-  - name: Stephens County
+  - name: "Stephens County"
     topic: permits
     url: "https://stephenscountyga.gov/building-inspections/"
 ---

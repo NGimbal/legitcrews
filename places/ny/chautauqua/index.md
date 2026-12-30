@@ -10,6 +10,11 @@ reviewed: false
 rules: []
 todo:
   - Check Dunkirk
+website: "https://chautauquacountyny.gov"
+offices:
+  - name: "Chautauqua County"
+    topic: permits
+    url: "https://chautauquacountyny.gov/public-facilities/permit-guide-pdf"
 ---
 
 We found no countywide contractor license in Chautauqua County. Local governments set their own rules, and Jamestown licenses trades.

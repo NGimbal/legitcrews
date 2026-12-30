@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://lewiscountymo.gov"
 ---
 
 The state offers a statewide license to electrical contractors in Lewis County. The state rules are the same everywhere in Missouri.

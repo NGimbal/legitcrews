@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://batescounty.net"
+offices:
+  - name: "Butler"
+    topic: permits
+    url: "https://www.cityofbutlermo.com/866/Building-Permits-Required"
 ---
 
 The state offers a statewide license to electrical contractors in Bates County. The state rules are the same everywhere in Missouri.

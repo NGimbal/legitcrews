@@ -10,14 +10,19 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://lus.sbcounty.gov"
 offices:
-  - name: Adelanto
+  - name: "San Bernardino County"
+    topic: permits
+    url: "https://lus.sbcounty.gov/building-safety-home/"
+    phone: "909-387-8311"
+  - name: "Adelanto"
     topic: permits
     url: "https://adelantoca.gov/services/building_safety/index.php"
-  - name: Ontario
+  - name: "Ontario"
     topic: permits
     url: "https://www.ontarioca.gov/government/community-development/building/apply-residential-reroof-and-solar-permits"
-  - name: San Bernardino
+  - name: "San Bernardino"
     topic: permits
     url: "https://sanbernardino.gov/205/Building-Safety"
 ---

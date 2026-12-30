@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.bannockcounty.gov"
 offices:
-  - name: Bannock County
+  - name: "Bannock County"
     topic: permits
     url: "https://www.bannockcounty.gov/planningo/"
-  - name: Pocatello
+  - name: "Pocatello"
     topic: licenses
     url: "https://pocatello.gov/166/Contractor-Licenses"
-  - name: Pocatello
+  - name: "Pocatello"
     topic: permits
     url: "https://pocatello.gov/871/Building-Permit-Fees"
 ---

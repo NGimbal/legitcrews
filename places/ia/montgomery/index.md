@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.montgomerycountyia.gov"
+offices:
+  - name: "Montgomery County"
+    topic: permits
+    url: "https://www.montgomerycountyia.gov/docview.aspx?docid=50693"
+    phone: "712-623-6625"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Montgomery County. The state rules are the same everywhere in Iowa.

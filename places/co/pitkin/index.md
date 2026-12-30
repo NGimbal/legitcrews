@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://pitkincounty.com"
+offices:
+  - name: "Pitkin County"
+    topic: permits
+    url: "https://pitkincounty.com/192/Building"
 ---
 
 The state licenses electricians and plumbers in Pitkin County. The state rules are the same everywhere in Colorado.

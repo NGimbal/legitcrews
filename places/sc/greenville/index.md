@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.greenvillecounty.org"
+offices:
+  - name: "Greenville County"
+    topic: permits
+    url: "https://www.greenvillecounty.org/buildingsafety/Permits.aspx"
 ---
 
 The state licenses commercial and residential contractors in Greenville County. The state rules are the same everywhere in South Carolina.

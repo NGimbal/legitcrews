@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://sullivancountytn.gov"
 offices:
-  - name: Sullivan County
+  - name: "Sullivan County"
     topic: permits
     url: "https://sullivancountytn.gov/planning-and-codes/"
 ---

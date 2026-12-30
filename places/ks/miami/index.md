@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://miamicountyks.gov"
 offices:
-  - name: Louisburg
+  - name: "Miami County"
+    topic: permits
+    url: "https://miamicountyks.gov/148/Building-Code-Services"
+  - name: "Louisburg"
     topic: permits
     url: "https://louisburgkansas.gov/148/Permits-Licenses"
 ---

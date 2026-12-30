@@ -14,7 +14,7 @@ rules:
 todo:
   - Ask the office for a current license list
 offices:
-  - name: Yonkers
+  - name: "Yonkers"
     topic: permits
     url: "https://www.yonkersny.gov/219/Building-On-Line-Filing"
 ---

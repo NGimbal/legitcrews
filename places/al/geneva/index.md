@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://genevacountyal.gov"
 offices:
-  - name: Geneva
+  - name: "Geneva"
     topic: permits
     url: "https://www.genevaal.gov/building-department"
 ---

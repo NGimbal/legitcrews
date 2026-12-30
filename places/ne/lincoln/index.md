@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://lincolncountyne.gov"
 offices:
-  - name: North Platte
+  - name: "Lincoln County"
+    topic: permits
+    url: "https://lincolncountyne.gov/planning-and-zoning/"
+  - name: "North Platte"
     topic: permits
     url: "https://northplattene.gov/504/Building-Permits-Inspections"
 ---

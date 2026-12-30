@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://fultoncountypa.com"
+offices:
+  - name: "Fulton County"
+    topic: permits
+    url: "https://www.co.fulton.pa.us/planning-services.php"
+    phone: "717-485-3717"
 ---
 
 The state registers home improvement contractors in Fulton County. The state rules are the same everywhere in Pennsylvania.

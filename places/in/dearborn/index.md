@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.dearborncounty.org"
+offices:
+  - name: "Dearborn County"
+    topic: permits
+    url: "https://www.dearborncounty.org/department/index.php?structureid=15"
+    phone: "812-537-8821"
 ---
 
 The state licenses plumbers in Dearborn County. The state rules are the same everywhere in Indiana.

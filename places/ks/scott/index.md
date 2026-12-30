@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: "Scott City"
+    topic: permits
+    url: "https://www.scottcityks.org/pages/building-department"
+    phone: "620-872-5322"
 ---
 
 The state registers roofers in Scott County. The state rules are the same everywhere in Kansas.

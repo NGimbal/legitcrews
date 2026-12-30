@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: "Montgomery City"
+    topic: permits
+    url: "https://www.montgomerycitymo.org/?SEC=D18CCF2F-D792-47E1-A94D-A771B381061E"
+    phone: "573-564-3160"
 ---
 
 The state offers a statewide license to electrical contractors in Montgomery County. The state rules are the same everywhere in Missouri.

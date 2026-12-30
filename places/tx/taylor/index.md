@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.taylorcounty.texas.gov"
 offices:
-  - name: Abilene
+  - name: "Taylor County"
+    topic: permits
+    url: "https://www.taylorcounty.texas.gov/739/Development-Permit"
+  - name: "Abilene"
     topic: licenses
     url: "https://abilenetx.gov/433/Contractor-Information"
-  - name: Abilene
+  - name: "Abilene"
     topic: permits
     url: "https://abilenetx.gov/428/Building-Inspections"
 ---

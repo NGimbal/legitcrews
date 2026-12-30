@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://valverdecounty.texas.gov"
+offices:
+  - name: "Val Verde County"
+    topic: permits
+    url: "https://valverdecounty.texas.gov/334/Permits"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Val Verde County. Texas doesn't license general contractors or roofers at the state level.

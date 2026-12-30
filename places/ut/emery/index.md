@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://emery.utah.gov"
+offices:
+  - name: "Emery County"
+    topic: permits
+    url: "https://emery.utah.gov/home/department-directory/bz/building-permit/"
 ---
 
 The state licenses contractors, electricians and plumbers in Emery County. The state rules are the same everywhere in Utah.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://www.bienvilleparish.org"
+offices:
+  - name: "Bienville Parish"
+    topic: permits
+    url: "https://www.bienvilleparish.org/"
 ---
 
 The state licenses contractors and plumbers in Bienville Parish. The state rules are the same everywhere in Louisiana.

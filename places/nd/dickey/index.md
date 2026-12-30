@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+offices:
+  - name: "Dickey County"
+    topic: permits
+    url: "https://dickeynd.com/zoning-board"
 ---
 
 The state licenses contractors, electricians and plumbers in Dickey County. The state rules are the same everywhere in North Dakota.

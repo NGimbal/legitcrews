@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.carbon.utah.gov"
 offices:
-  - name: Carbon County
+  - name: "Carbon County"
     topic: permits
     url: "https://www.carbon.utah.gov/service/building-permits/"
+    phone: "435-636-3260"
 ---
 
 The state licenses contractors, electricians and plumbers in Carbon County. The state rules are the same everywhere in Utah.

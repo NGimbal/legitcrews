@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.bentcounty.net"
+offices:
+  - name: "Bent County"
+    topic: permits
+    url: "https://bentcounty.colorado.gov/government/land-use-permits"
+    phone: "719-456-2223"
 ---
 
 The state licenses electricians and plumbers in Bent County. The state rules are the same everywhere in Colorado.

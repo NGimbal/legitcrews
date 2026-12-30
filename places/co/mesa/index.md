@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.mesacounty.us"
+offices:
+  - name: "Mesa County"
+    topic: permits
+    url: "https://www.mesacounty.us/departments-and-services/community-development/building/permit-records-1988-current-building"
+    phone: "970-244-1636"
 ---
 
 The state licenses electricians and plumbers in Mesa County. The state rules are the same everywhere in Colorado.

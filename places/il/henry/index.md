@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://henryctyil.gov"
 ---
 
 The state licenses roofers and plumbers in Henry County. The state rules are the same everywhere in Illinois.

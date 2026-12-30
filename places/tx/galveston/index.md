@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.galvestoncountytx.gov"
 offices:
-  - name: Kemah
+  - name: "Galveston"
+    topic: permits
+    url: "https://www.galvestontx.gov/1397/Building-Permits"
+  - name: "Kemah"
     topic: permits
     url: "https://kemahtx.gov/232/Permits-and-Inspections"
-  - name: Texas City
+  - name: "Texas City"
     topic: permits
     url: "https://texascitytx.gov/164/Building"
 ---

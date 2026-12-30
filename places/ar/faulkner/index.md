@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://www.faulknercountyar.gov"
 offices:
-  - name: Conway
+  - name: "Conway"
     topic: permits
     url: "https://conwayarkansas.gov/permits-inspections/commercial-building-permit-guidelines/"
+    phone: "501-450-6107"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Faulkner County. The state rules are the same everywhere in Arkansas.

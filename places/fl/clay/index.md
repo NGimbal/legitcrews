@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.claycountygov.com"
+offices:
+  - name: "Clay County"
+    topic: permits
+    url: "https://www.claycountygov.com/government/building"
 ---
 
 The state licenses most construction trades in Clay County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

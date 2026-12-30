@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.worthcountyboc.com"
+offices:
+  - name: "Worth County"
+    topic: permits
+    url: "https://www.worthcountyboc.com/1535/Permitting-Information"
+    phone: "229-776-8202"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Worth County. The state rules are the same everywhere in Georgia.

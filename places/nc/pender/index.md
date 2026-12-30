@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.pendercountync.gov"
 offices:
-  - name: Surf City
+  - name: "Pender County"
+    topic: permits
+    url: "https://www.pendercountync.gov/254/Inspections-Permitting"
+  - name: "Surf City"
     topic: permits
     url: "https://www.surfcitync.gov/2151/Building-Inspections"
 ---

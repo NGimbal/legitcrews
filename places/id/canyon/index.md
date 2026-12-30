@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.canyoncounty.id.gov"
 offices:
-  - name: Canyon County
+  - name: "Canyon County"
     topic: permits
     url: "https://www.canyoncounty.id.gov/building-department/"
 ---

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.baycountymi.gov"
 offices:
-  - name: Auburn
+  - name: "Auburn"
     topic: permits
     url: "https://auburnmi.gov/building-departments/"
 ---

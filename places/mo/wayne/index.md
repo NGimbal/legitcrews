@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://waynecountymo.gov"
 ---
 
 The state offers a statewide license to electrical contractors in Wayne County. The state rules are the same everywhere in Missouri.

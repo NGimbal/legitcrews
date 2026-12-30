@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.in.gov"
+offices:
+  - name: "Cass County"
+    topic: permits
+    url: "https://www.in.gov/counties/cass/departments/planning-department"
 ---
 
 The state licenses plumbers in Cass County. The state rules are the same everywhere in Indiana.

@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://www.garlandcounty.org"
+offices:
+  - name: "Garland County"
+    topic: permits
+    url: "https://www.garlandcounty.org/143/Applications-Permits"
+    phone: "501-622-3600"
+  - name: "Hot Springs"
+    topic: permits
+    url: "https://www.hotspringsar.gov/561/17587"
+    phone: "501-321-6808"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Garland County. The state rules are the same everywhere in Arkansas.

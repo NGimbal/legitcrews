@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.gulfcounty-fl.gov"
+offices:
+  - name: "Gulf County"
+    topic: permits
+    url: "https://www.gulfcounty-fl.gov/county_government/building_department"
 ---
 
 The state licenses most construction trades in Gulf County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

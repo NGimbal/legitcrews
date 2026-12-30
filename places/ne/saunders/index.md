@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://saunderscounty.ne.gov"
+offices:
+  - name: "Saunders County"
+    topic: permits
+    url: "https://saunderscounty.ne.gov/planning-and-zoning/forms-permits-and-regulations/"
+    phone: "402-443-8136"
 ---
 
 The state registers contractors and licenses electricians in Saunders County. The state rules are the same everywhere in Nebraska.

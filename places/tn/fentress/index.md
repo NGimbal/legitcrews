@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://fentresscountytn.gov"
+offices:
+  - name: "Fentress County"
+    topic: permits
+    url: "https://fentresscountytn.gov/zoning-and-permitting/"
 ---
 
 The state licenses contractors above a set job size in Fentress County. The state rules are the same everywhere in Tennessee.

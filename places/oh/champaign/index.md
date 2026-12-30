@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.co.champaign.oh.us"
+offices:
+  - name: "Champaign County"
+    topic: permits
+    url: "https://www.co.champaign.oh.us/Building-Regulations/index.html"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Champaign County. The state rules are the same everywhere in Ohio.

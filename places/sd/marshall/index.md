@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: "Marshall County"
+    topic: permits
+    url: "https://marshall.sdcounties.org/planningzoning/building-permit-2026/"
+    phone: "605-448-5181"
 ---
 
 The state licenses electricians and plumbers in Marshall County. The state rules are the same everywhere in South Dakota.

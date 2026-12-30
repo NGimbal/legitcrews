@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.huroncounty-oh.gov"
+offices:
+  - name: "Huron County"
+    topic: permits
+    url: "https://www.huroncounty-oh.gov/departments/building_department_.php"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Huron County. The state rules are the same everywhere in Ohio.

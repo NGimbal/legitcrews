@@ -11,7 +11,7 @@ licensed_by: la
 rules: []
 todo: []
 offices:
-  - name: Lafayette
+  - name: "Lafayette"
     topic: permits
     url: "https://www.lafayettela.gov/business-development/building-and-renovating/building-permits/"
 ---

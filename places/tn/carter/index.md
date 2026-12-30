@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.cartercountytn.gov"
+offices:
+  - name: "Carter County"
+    topic: permits
+    url: "https://www.cartercountytn.gov/services/planning___zoning/index.php"
 ---
 
 The state licenses contractors above a set job size in Carter County. The state rules are the same everywhere in Tennessee.

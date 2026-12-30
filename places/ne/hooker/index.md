@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://hookercountyne.gov"
+offices:
+  - name: "Hooker County"
+    topic: permits
+    url: "https://hookercountyne.gov/planning-and-zoning/forms-permits-and-regulations/"
 ---
 
 The state registers contractors and licenses electricians in Hooker County. The state rules are the same everywhere in Nebraska.

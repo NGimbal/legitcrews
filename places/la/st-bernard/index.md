@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://www.sbpg.net"
+offices:
+  - name: "St. Bernard Parish"
+    topic: permits
+    url: "https://www.sbpg.net/155/Safety-Permits-Division"
 ---
 
 The state licenses contractors and plumbers in St. Bernard Parish. The state rules are the same everywhere in Louisiana.

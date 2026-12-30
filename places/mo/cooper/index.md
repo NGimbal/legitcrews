@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.coopercountymo.gov"
+offices:
+  - name: "Boonville"
+    topic: permits
+    url: "https://boonvillemo.org/city-departments/planning-and-zoning/"
 ---
 
 The state offers a statewide license to electrical contractors in Cooper County. The state rules are the same everywhere in Missouri.

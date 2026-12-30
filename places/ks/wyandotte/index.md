@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: "Edwardsville"
+    topic: permits
+    url: "https://www.edwardsvilleks.org/153/Building-Construction-Permit"
+    phone: "913-356-6012"
 ---
 
 The state registers roofers in Wyandotte County. The state rules are the same everywhere in Kansas.

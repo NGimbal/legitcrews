@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.crawfordcountywi.gov"
+offices:
+  - name: "Crawford County"
+    topic: permits
+    url: "https://www.crawfordcountywi.gov/departments/lcpz"
+    phone: "608-326-0270"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Crawford County. The state rules are the same everywhere in Wisconsin.

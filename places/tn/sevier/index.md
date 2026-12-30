@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.seviercountytn.gov"
 offices:
-  - name: Sevier County
+  - name: "Sevier County"
     topic: permits
     url: "https://www.seviercountytn.gov/government/departments/services/building_inspections.php"
+  - name: "Sevierville"
+    topic: permits
+    url: "https://www.seviervilletn.org/442/Building-Permits"
+    phone: "865-453-5504"
 ---
 
 The state licenses contractors above a set job size in Sevier County. The state rules are the same everywhere in Tennessee.

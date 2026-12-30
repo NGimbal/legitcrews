@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://leefl.gov"
 ---
 
 The state licenses most construction trades in Lee County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

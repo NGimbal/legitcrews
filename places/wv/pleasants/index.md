@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://www.pleasantscountywv.gov"
 ---
 
 The state licenses contractors, electricians and plumbers in Pleasants County. The state rules are the same everywhere in West Virginia.

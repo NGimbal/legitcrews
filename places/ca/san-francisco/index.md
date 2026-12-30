@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.sf.gov"
+offices:
+  - name: "San Francisco County"
+    topic: permits
+    url: "https://www.sf.gov/topics--building-permits"
 ---
 
 The state licenses contractors in San Francisco County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

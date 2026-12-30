@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://allencountyohiocsb.gov"
 offices:
-  - name: Lima
+  - name: "Lima"
     topic: permits
     url: "https://www.limaohio.gov/194/Building-Department"
 ---

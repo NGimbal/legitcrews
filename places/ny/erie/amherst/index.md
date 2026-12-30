@@ -13,7 +13,7 @@ rules:
     url: https://www3.erie.gov/consumerprotection/municipal-registration-contractors
 todo: []
 offices:
-  - name: Amherst
+  - name: "Amherst"
     topic: permits
     url: "https://ecode360.com/13369582"
 ---

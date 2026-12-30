@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.crowwing.gov"
 offices:
-  - name: Crow Wing County
+  - name: "Crow Wing County"
     topic: permits
     url: "https://crowwing.gov/217/Permit-Information"
-  - name: Baxter
+  - name: "Baxter"
     topic: permits
     url: "https://www.baxtermn.gov/government/departments/community-development/building-permits-inspections"
 ---

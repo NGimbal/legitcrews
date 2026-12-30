@@ -10,8 +10,16 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.countyofmerced.com"
 offices:
-  - name: Dos Palos
+  - name: "Merced County"
+    topic: permits
+    url: "https://www.countyofmerced.com/639/Building-Safety"
+    phone: "209-385-7434"
+  - name: "Merced County"
+    topic: portal
+    url: "https://accela.permits.countyofmerced.com/CitizenAccess/Cap/CapHome.aspx?module=Building"
+  - name: "Dos Palos"
     topic: permits
     url: "https://dospalos.gov/departments/community/buildings"
 ---

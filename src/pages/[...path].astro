@@ -1,13 +1,14 @@
 ---
 import { Image } from 'astro:assets'
 import { render } from 'astro:content'
+import Offices from '../components/Offices.astro'
 import Section from '../components/Section.astro'
 import Site from '../layouts/Site.astro'
 import { longDate } from '../lib/format'
 import { marketInsights } from '../lib/insights.mjs'
 import { formatNames, tradeList } from '../lib/labels'
 import { placeMap, stateMap } from '../lib/maps.mjs'
-import { capitalize, countyLinks, getPlace, localitiesInCounty, localitiesOf, marketKey, officesFor, parentsOf, places, sourcesFor, stateName, titleFor, type Place } from '../lib/places'
+import { capitalize, countyLinks, getPlace, licenserOf, localitiesInCounty, localitiesOf, marketKey, officesFor, parentsOf, places, sourcesFor, stateName, titleFor, type Place } from '../lib/places'
 import { states } from '../lib/states.mjs'
 
 export function getStaticPaths() {
@@ -22,13 +23,11 @@ const { place } = Astro.props
 const { Content } = await render(place.entry)
 const title = titleFor(place)
 const isState = place.kind === 'state'
-const licensing = place.licensed_by ? getPlace(place.licensed_by) : place
+const licensing = licenserOf(place)
 const governing = [...new Set([place, licensing])]
 const licenses = sourcesFor(licensing).filter(source => source.records === 'licenses')
 const permits = governing.flatMap(sourcesFor).filter(source => source.records === 'permits')
 const rules = governing.flatMap(source => source.rules)
-const permitOffices = officesFor(place, 'permits')
-const licenseOffices = officesFor(place, 'licenses')
 const localities = localitiesOf(place)
 const parents = parentsOf(place)
 const counties = countyLinks(place)
@@ -53,8 +52,10 @@ const where = isState ? place.place : `${place.place}, ${stateName(place)}`
 {place.photo && <figure class="wrap photo"><Image src={place.photo.file} alt={place.photo.alt} width={1216} /><figcaption>Photo by <a href={place.photo.source_url}>{place.photo.author}</a>, <a href={place.photo.license_url}>{place.photo.license}</a></figcaption></figure>}
 {licenses.length > 0 && <Section title="Look up a license"><ul class="posts">{licenses.map(source => <li><h3><a href={source.parent_url ?? source.url}>{source.name}</a></h3><p>{tradeList(source)}</p><p class="date">{formatNames[source.format]}</p></li>)}</ul></Section>}
 {rules.length > 0 && <Section title="Read the rules"><ul class="posts">{rules.map(rule => <li><h3><a href={rule.url}>{tradeList(rule)}</a></h3>{rule.note && <p>{rule.note}</p>}</li>)}</ul></Section>}
-{licenseOffices.length > 0 && <Section title="Local contractor licenses"><ul class="county-links">{licenseOffices.map(office => <li><a href={office.url}>{office.name}</a></li>)}</ul></Section>}
-{permitOffices.length > 0 && <Section title="Get a building permit"><ul class="county-links">{permitOffices.map(office => <li><a href={office.url}>{office.name}</a></li>)}</ul></Section>}
+<Offices title="Local contractor licenses" offices={officesFor(place, 'licenses')} />
+<Offices title="Get a building permit" offices={officesFor(place, 'permits')} />
+<Offices title="Apply or search online" offices={officesFor(place, 'portal')} />
+{place.website && <Section title="Official website"><p><a href={place.website}>{place.place}</a></p></Section>}
 {permits.length > 0 && <Section title="Look up past permits"><ul class="posts">{permits.map(source => <li><h3><a href={source.parent_url ?? source.url}>{source.name}</a></h3><p class="date">{formatNames[source.format]}</p></li>)}</ul></Section>}
 {localities.length > 0 && <Section title="Cities, towns and villages"><ul class="posts">{localities.map(locality => <li><h3><a href={`/${locality.path}/`}>{locality.place}</a></h3><p>{capitalize(locality.kind)}</p></li>)}</ul></Section>}
 {insights && <Section title="Local market"><Fragment set:html={insights} /></Section>}

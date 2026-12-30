@@ -10,17 +10,19 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.marincounty.gov"
 offices:
-  - name: Marin County
+  - name: "Marin County"
     topic: permits
     url: "https://www.marincounty.gov/departments/cda/building-and-safety/how-apply-building-permit/about-building-permits"
-  - name: Novato
+    phone: "415-473-6550"
+  - name: "Novato"
     topic: permits
     url: "https://www.novato.gov/government/community-development/building-division"
-  - name: Ross
+  - name: "Ross"
     topic: permits
     url: "https://www.townofrossca.gov/building/page/building-codes"
-  - name: Tiburon
+  - name: "Tiburon"
     topic: permits
     url: "https://www.townoftiburon.gov/510/Apply-for-a-Building-Permit"
 ---

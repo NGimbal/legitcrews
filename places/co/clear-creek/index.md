@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.clearcreekcounty.us"
 offices:
-  - name: Clear Creek County
+  - name: "Clear Creek County"
     topic: permits
     url: "https://www.co.clear-creek.co.us/index.aspx?NID=95"
 ---

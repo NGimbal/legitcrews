@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://stjamesparishla.gov"
+offices:
+  - name: "St. James Parish"
+    topic: permits
+    url: "https://www.stjamesla.com/442/Planning-Permitting"
+    phone: "225-562-2500"
 ---
 
 The state licenses contractors and plumbers in St. James Parish. The state rules are the same everywhere in Louisiana.

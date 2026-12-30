@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://cannoncountytn.gov"
+offices:
+  - name: "Cannon County"
+    topic: permits
+    url: "https://cannoncountytn.gov/planning-commission/"
+    phone: "615-563-5263"
 ---
 
 The state licenses contractors above a set job size in Cannon County. The state rules are the same everywhere in Tennessee.

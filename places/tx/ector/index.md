@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.ectorcountytx.gov"
 offices:
-  - name: Odessa
+  - name: "Ector County"
+    topic: permits
+    url: "https://www.ectorcountytx.gov/265/Permitting"
+  - name: "Odessa"
     topic: permits
     url: "https://www.odessa-tx.gov/1222/Building-Inspection-Permits"
 ---

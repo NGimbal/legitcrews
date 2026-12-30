@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.clintoncountypa.gov"
 offices:
-  - name: Clinton County
+  - name: "Clinton County"
     topic: permits
-    url: "https://www.clintoncountypa.gov/departments/planning-grants-zoning/request-a-zoning-building-permit"
+    url: "https://www.clintoncountypa.gov/departments/planning-zoning-engineering-grants/building-permit-guidance-issuing-agencies"
+    phone: "717-787-3806"
+  - name: "Lock Haven"
+    topic: permits
+    url: "https://www.lockhavenpa.gov/departments/code-enforcement/building-construction"
 ---
 
 The state registers home improvement contractors in Clinton County. The state rules are the same everywhere in Pennsylvania.

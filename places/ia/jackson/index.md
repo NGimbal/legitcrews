@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://jacksoncounty.iowa.gov"
 offices:
-  - name: Bellevue
+  - name: "Jackson County"
+    topic: permits
+    url: "https://jackson.county.iowa.sites.gmdsolutions.net/planning-and-zoning-office/"
+  - name: "Bellevue"
     topic: permits
     url: "https://www.bellevueia.gov/building_permits.php"
 ---

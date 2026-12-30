@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.barnescounty.us"
+offices:
+  - name: "Barnes County"
+    topic: permits
+    url: "https://www.barnescounty.us/index.php/permits/"
 ---
 
 The state licenses contractors, electricians and plumbers in Barnes County. The state rules are the same everywhere in North Dakota.

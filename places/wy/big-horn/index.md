@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://www.bighorncountywy.gov"
+offices:
+  - name: "Big Horn County"
+    topic: permits
+    url: "https://www.bighorncountywy.gov/departments/land-planning/forms-and-regulations"
+    phone: "307-568-2424"
 ---
 
 The state licenses electricians in Big Horn County. The state rules are the same everywhere in Wyoming.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.jaspercountymo.gov"
+offices:
+  - name: "Carterville"
+    topic: permits
+    url: "https://cartervillemo.com/building-%26-construction"
 ---
 
 The state offers a statewide license to electrical contractors in Jasper County. The state rules are the same everywhere in Missouri.

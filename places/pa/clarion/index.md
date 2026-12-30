@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.co.clarion.pa.us"
+offices:
+  - name: "Clarion County"
+    topic: permits
+    url: "https://www.co.clarion.pa.us/government/departments/planning/index.php"
+    phone: "814-226-4000"
 ---
 
 The state registers home improvement contractors in Clarion County. The state rules are the same everywhere in Pennsylvania.

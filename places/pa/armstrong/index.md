@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.co.armstrong.pa.us"
+offices:
+  - name: "Armstrong County"
+    topic: permits
+    url: "https://www.co.armstrong.pa.us/index.php/county-government-m/planning-and-development-m"
+    phone: "724-548-1414"
 ---
 
 The state registers home improvement contractors in Armstrong County. The state rules are the same everywhere in Pennsylvania.

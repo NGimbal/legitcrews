@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://gilpincounty.colorado.gov"
+offices:
+  - name: "Gilpin County"
+    topic: permits
+    url: "https://gilpincounty.colorado.gov/departments-offices/community-development/building"
+    phone: "303-582-5214"
 ---
 
 The state licenses electricians and plumbers in Gilpin County. The state rules are the same everywhere in Colorado.

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://www.sunflowercounty.ms.gov"
 offices:
-  - name: Indianola
+  - name: "Indianola"
     topic: permits
     url: "https://www.indianolams.gov/inspection-departmentplanning"
 ---

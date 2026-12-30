@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: me
 rules: []
 todo: []
+website: "https://hancockcountymaine.gov"
 offices:
-  - name: Bar Harbor
+  - name: "Bar Harbor"
     topic: permits
     url: "https://barharbormaine.gov/269/Building-Permit-Info"
-  - name: Bucksport
+  - name: "Bucksport"
     topic: permits
     url: "https://www.bucksportmaine.gov/services/code_enforcement/index.php"
-  - name: Ellsworth
+  - name: "Ellsworth"
     topic: permits
     url: "https://www.ellsworthmaine.gov/services/permits/"
 ---

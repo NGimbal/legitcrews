@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://planning.virginiabeach.gov"
 offices:
-  - name: Virginia Beach
+  - name: "Virginia Beach"
     topic: permits
     url: "https://planning.virginiabeach.gov/permits/building/commercial-building-permits"
 ---

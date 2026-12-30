@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://harneycountyor.gov"
 offices:
-  - name: Harney County
+  - name: "Harney County"
     topic: permits
     url: "https://harneycountyor.gov/why-do-i-need-a-building-permit/"
+    phone: "541-573-8195"
 ---
 
 The state licenses contractors, electricians and plumbers in Harney County. The state rules are the same everywhere in Oregon.

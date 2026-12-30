@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.coffeecounty-ga.gov"
 offices:
-  - name: Douglas
+  - name: "Coffee County"
+    topic: permits
+    url: "https://www.coffeecounty-ga.gov/departments/code_enforcement/index.php"
+  - name: "Douglas"
     topic: permits
     url: "https://cityofdouglasga.gov/97/Building-Inspections-Permits"
 ---

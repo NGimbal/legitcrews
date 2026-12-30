@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+offices:
+  - name: "Fort Payne"
+    topic: permits
+    url: "https://fortpayne.org/city-services/inspections/"
+    phone: "256-845-5180"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in DeKalb County. The state rules are the same everywhere in Alabama.

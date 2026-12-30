@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://pearlrivercounty.net"
+offices:
+  - name: "Pearl River County"
+    topic: permits
+    url: "https://pearlrivercounty.net/203/Building-Division"
+    phone: "601-749-7731"
 ---
 
 The state licenses commercial and residential contractors in Pearl River County. The state rules are the same everywhere in Mississippi.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.prebco.org"
+offices:
+  - name: "Preble County"
+    topic: permits
+    url: "https://www.prebco.org/166/Building-Regulations"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Preble County. The state rules are the same everywhere in Ohio.

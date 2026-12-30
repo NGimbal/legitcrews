@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://www.sheridancountymt.gov"
 offices:
-  - name: Sheridan County
+  - name: "Sheridan County"
     topic: permits
     url: "https://www.sheridancountymt.gov/formsandpermits"
+    phone: "406-765-3411"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Sheridan County. The state rules are the same everywhere in Montana.

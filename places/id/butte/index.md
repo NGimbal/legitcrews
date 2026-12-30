@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://buttecountyid.us"
+offices:
+  - name: "Butte County"
+    topic: permits
+    url: "https://buttecountyid.us/departments/p-z/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Butte County. The state rules are the same everywhere in Idaho.

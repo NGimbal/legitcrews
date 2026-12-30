@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://alexandercountync.gov"
 offices:
-  - name: Alexander County
+  - name: "Alexander County"
     topic: permits
     url: "https://alexandercountync.gov/departments/building-inspections/"
+  - name: "Alexander County"
+    topic: portal
+    url: "https://co-alexander-nc.smartgovcommunity.com/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Alexander County. The state rules are the same everywhere in North Carolina.

@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.bakercountyga.com"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Baker County. The state rules are the same everywhere in Georgia.

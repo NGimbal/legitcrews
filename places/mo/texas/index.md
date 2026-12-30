@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.texascountymissouri.gov"
 ---
 
 The state offers a statewide license to electrical contractors in Texas County. The state rules are the same everywhere in Missouri.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.fordcounty.net"
+offices:
+  - name: "Ford County"
+    topic: permits
+    url: "https://www.fordcounty.net/178/Permits"
 ---
 
 The state registers roofers in Ford County. The state rules are the same everywhere in Kansas.

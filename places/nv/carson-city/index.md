@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+website: "https://www.carsoncity.gov"
 offices:
-  - name: Carson City
+  - name: "Carson City"
     topic: permits
     url: "https://www.carsoncity.gov/government/departments-a-f/community-development/building-division"
 ---

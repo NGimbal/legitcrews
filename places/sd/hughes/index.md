@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://hughescounty.org"
 ---
 
 The state licenses electricians and plumbers in Hughes County. The state rules are the same everywhere in South Dakota.

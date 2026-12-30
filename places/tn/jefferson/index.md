@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://jeffersoncountytn.gov"
 offices:
-  - name: Jefferson County
+  - name: "Jefferson County"
     topic: permits
     url: "https://jeffersoncountytn.gov/building-department/"
-  - name: Dandridge
+  - name: "Dandridge"
     topic: permits
     url: "https://dandridgetn.gov/city-services/building-development/building-permits/"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://www.lowndes-al.gov"
+offices:
+  - name: "Lowndes County"
+    topic: permits
+    url: "https://www.lowndes-al.gov/how_do_i/apply_for/permits_for_construction_and_trades.php"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Lowndes County. The state rules are the same everywhere in Alabama.

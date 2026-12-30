@@ -11,7 +11,7 @@ licensed_by: la
 rules: []
 todo: []
 offices:
-  - name: Natchitoches
+  - name: "Natchitoches"
     topic: permits
     url: "https://library.municode.com/la/parish_of_natchitoches/codes/code_of_ordinances?nodeId=PTIIILADECO_CH105BUCOPE"
 ---

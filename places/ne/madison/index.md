@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://madisoncountyne.gov"
 offices:
-  - name: Madison County
+  - name: "Madison County"
     topic: permits
     url: "https://madisoncountyne.gov/planning-and-zoning/"
-  - name: Norfolk
+  - name: "Norfolk"
     topic: permits
     url: "https://norfolkne.gov/citycode/Chapters/Chapter%206.htm"
 ---

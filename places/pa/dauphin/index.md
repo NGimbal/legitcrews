@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.dauphincounty.gov"
+offices:
+  - name: "Harrisburg"
+    topic: permits
+    url: "https://harrisburgpa.gov/services/codes/documents_forms.php"
+    phone: "717-255-3040"
 ---
 
 The state registers home improvement contractors in Dauphin County. The state rules are the same everywhere in Pennsylvania.

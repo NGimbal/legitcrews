@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+offices:
+  - name: "Meridian"
+    topic: permits
+    url: "https://meridianms.org/government/community-development/building-and-inspection/"
 ---
 
 The state licenses commercial and residential contractors in Lauderdale County. The state rules are the same everywhere in Mississippi.

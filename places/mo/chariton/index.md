@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.charitonco.com"
 ---
 
 The state offers a statewide license to electrical contractors in Chariton County. The state rules are the same everywhere in Missouri.

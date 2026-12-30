@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://osceolacountyia.gov"
+offices:
+  - name: "Osceola County"
+    topic: permits
+    url: "https://osceolacountyia.gov/departments/zoning/"
+    phone: "712-754-2303"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Osceola County. The state rules are the same everywhere in Iowa.

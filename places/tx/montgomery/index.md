@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: "Conroe"
+    topic: permits
+    url: "https://www.cityofconroe.org/services/building_inspections_permits/index.php"
+    phone: "936-522-3610"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Montgomery County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://woodwardcounty.gov"
+offices:
+  - name: "Woodward"
+    topic: permits
+    url: "https://www.cityofwoodward-ok.gov/166/Community-Development"
+    phone: "580-254-8515"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Woodward County. The state rules are the same everywhere in Oklahoma.

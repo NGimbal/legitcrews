@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://rutherfordcountytn.gov"
 offices:
-  - name: Rutherford County
+  - name: "Rutherford County"
     topic: permits
     url: "https://rutherfordcountytn.gov/building-faq"
-  - name: La Vergne
+  - name: "La Vergne"
     topic: permits
     url: "https://www.lavergnetn.gov/286/Permits-General-Rules-Ordinances"
-  - name: Murfreesboro
+  - name: "Murfreesboro"
     topic: permits
     url: "https://www.murfreesborotn.gov/2002/Residential-Permits"
 ---

@@ -10,14 +10,20 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.buckscounty.gov"
 offices:
-  - name: Newtown
+  - name: "Bucks County"
     topic: permits
-    url: "https://ecode360.com/30829897"
-  - name: Penndel
+    url: "https://www.middletownbucks.org/building-and-zoning/apply-for-a-permit/"
+    phone: "215-750-3800"
+  - name: "Newtown"
+    topic: permits
+    url: "https://newtownpa.gov/departments/code-enforcement-zoning-planning-department/township-building-permits-related-forms/"
+    phone: "215-968-2800"
+  - name: "Penndel"
     topic: licenses
     url: "https://ecode360.com/14507221"
-  - name: Perkasie
+  - name: "Perkasie"
     topic: permits
     url: "https://ecode360.com/10778592"
 ---

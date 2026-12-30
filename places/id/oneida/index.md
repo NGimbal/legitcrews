@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://oneidaid.us"
+offices:
+  - name: "Oneida County"
+    topic: permits
+    url: "https://oneidaid.us/departments/building_inspector_department/index.php"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Oneida County. The state rules are the same everywhere in Idaho.

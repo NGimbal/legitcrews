@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.meriwethercountyga.gov"
 offices:
-  - name: Meriwether County
+  - name: "Meriwether County"
     topic: permits
     url: "https://www.meriwethercountyga.gov/168/Building-Zoning"
 ---

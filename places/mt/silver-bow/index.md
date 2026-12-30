@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://www.bsbmt.gov"
+offices:
+  - name: "Silver Bow County"
+    topic: permits
+    url: "https://www.bsbmt.gov/131/Building-Code-Enforcement"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Silver Bow County. The state rules are the same everywhere in Montana.

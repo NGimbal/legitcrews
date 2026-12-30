@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://mcdonaldcountymo.gov"
 offices:
-  - name: Goodman
+  - name: "Goodman"
     topic: permits
     url: "https://ecode360.com/28180682"
+  - name: "Pineville"
+    topic: permits
+    url: "https://pinevillemo.us/departments/code-enforcement/"
 ---
 
 The state offers a statewide license to electrical contractors in McDonald County. The state rules are the same everywhere in Missouri.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.henrycounty.in.gov"
+offices:
+  - name: "Henry County"
+    topic: permits
+    url: "https://www.henrycounty.in.gov/166/Building-Department"
 ---
 
 The state licenses plumbers in Henry County. The state rules are the same everywhere in Indiana.

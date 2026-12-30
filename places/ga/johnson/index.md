@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.johnsonco.org"
+offices:
+  - name: "Johnson County"
+    topic: permits
+    url: "https://www.johnsonco.org/building"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Johnson County. The state rules are the same everywhere in Georgia.

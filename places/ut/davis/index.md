@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.daviscountyutah.gov"
 offices:
-  - name: Davis County
+  - name: "Davis County"
     topic: permits
     url: "https://www.daviscountyutah.gov/ced/planning/building-permits"
-  - name: Kaysville
+  - name: "Kaysville"
     topic: permits
     url: "https://kaysville.gov/182/Building-Permits"
-  - name: West Point
+  - name: "West Point"
     topic: permits
     url: "https://westpointutah.gov/162/Building"
 ---

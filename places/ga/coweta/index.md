@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.coweta.ga.us"
+offices:
+  - name: "Coweta County"
+    topic: permits
+    url: "https://www.coweta.ga.us/299/Building-Permits-Inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Coweta County. The state rules are the same everywhere in Georgia.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: "Marion"
+    topic: permits
+    url: "https://marionsc.gov/building-department/"
+    phone: "843-423-3904"
 ---
 
 The state licenses commercial and residential contractors in Marion County. The state rules are the same everywhere in South Carolina.

@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.hardingcounty.org"
 ---
 
 The state licenses contractors in nearly every trade in Harding County. The state rules are the same everywhere in New Mexico.

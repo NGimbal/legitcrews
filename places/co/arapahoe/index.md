@@ -10,26 +10,31 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.arapahoeco.gov"
 offices:
-  - name: Arapahoe County
+  - name: "Arapahoe County"
     topic: licenses
     url: "https://www.arapahoeco.gov/your_county/county_departments/public_works_and_development/divisions/building/contractor_licensing.php"
-  - name: Arapahoe County
+  - name: "Arapahoe County"
     topic: permits
-    url: "https://www.arapahoeco.gov/your_county/county_departments/public_works_and_development/licenses_permits_and_approvals.php"
-  - name: Aurora
+    url: "https://files.arapahoeco.gov/your_county/county_departments/public_works_and_development/divisions/building/building_permit_application_and_fees.php"
+  - name: "Arapahoe County"
+    topic: portal
+    url: "https://aca-prod.accela.com/ARAPAHOE/Default.aspx"
+    phone: "720-874-6600"
+  - name: "Aurora"
     topic: licenses
     url: "https://www.auroragov.org/business_services/building_division/contractor_licensing_and_lookup"
-  - name: Centennial
+  - name: "Centennial"
     topic: licenses
     url: "https://www.centennialco.gov/Online-Services/Apply-or-Renew-a-Contractor-License"
-  - name: Centennial
+  - name: "Centennial"
     topic: permits
     url: "https://www.centennialco.gov/Online-Services/Apply-for-a-Building-Permit"
-  - name: Englewood
+  - name: "Englewood"
     topic: permits
     url: "https://www.englewoodco.gov/government/city-departments/building-division/to-permit-or-not-to-permit"
-  - name: Littleton
+  - name: "Littleton"
     topic: licenses
     url: "https://www.littletonco.gov/Building-Development/Permits-Review-Guides-and-Requirements/Contractor-Licensing-Renewal?oc_lang=ar"
 ---

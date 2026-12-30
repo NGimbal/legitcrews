@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://clermonthealthohio.gov"
+offices:
+  - name: "Clermont County"
+    topic: permits
+    url: "https://permit.clermontcountyohio.gov/"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Clermont County. The state rules are the same everywhere in Ohio.

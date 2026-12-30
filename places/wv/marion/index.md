@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://marioncountywv.gov"
 offices:
-  - name: Fairmont
+  - name: "Fairmont"
     topic: permits
     url: "https://www.fairmontwv.gov/132/Building-Inspection"
+    phone: "304-366-6211"
 ---
 
 The state licenses contractors, electricians and plumbers in Marion County. The state rules are the same everywhere in West Virginia.

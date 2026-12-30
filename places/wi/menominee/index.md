@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.co.menominee.wi.us"
+offices:
+  - name: "Menominee County"
+    topic: permits
+    url: "https://www.co.menominee.wi.us/departments/?department=1101cdbdb756&subdepartment=1f30e4ea241c"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Menominee County. The state rules are the same everywhere in Wisconsin.

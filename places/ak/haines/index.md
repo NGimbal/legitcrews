@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: ak
 rules: []
 todo: []
+website: "https://www.hainesalaska.gov"
 offices:
-  - name: Haines
+  - name: "Haines Borough"
+    topic: permits
+    url: "https://www.hainesalaska.gov/lands-forms"
+    phone: "907-766-6400"
+  - name: "Haines"
     topic: permits
     url: "https://www.hainesalaska.gov/media/90211"
 ---

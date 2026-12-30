@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://jacksoncountyar.com"
+offices:
+  - name: "Newport"
+    topic: permits
+    url: "https://newportarkansas.gov/building-permit"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Jackson County. The state rules are the same everywhere in Arkansas.

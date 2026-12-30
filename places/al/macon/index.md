@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://maconcountyal.com"
+offices:
+  - name: "Tuskegee"
+    topic: permits
+    url: "https://www.tuskegeealabama.gov/departments/buildings-codes-inspections-division"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Macon County. The state rules are the same everywhere in Alabama.

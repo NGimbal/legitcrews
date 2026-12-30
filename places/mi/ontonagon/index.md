@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://ontonagoncounty.org"
+offices:
+  - name: "Ontonagon"
+    topic: permits
+    url: "https://villageofontonagon.org/forms/"
+    phone: "906-884-2305"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Ontonagon County. The state rules are the same everywhere in Michigan.

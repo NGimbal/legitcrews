@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.whitleycounty.in.gov"
 offices:
-  - name: Whitley County
+  - name: "Whitley County"
     topic: permits
     url: "https://www.whitleycounty.in.gov/egov/apps/document/center.egov?id=7877&view=item"
 ---

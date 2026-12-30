@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.starkcountynd.gov"
 offices:
-  - name: Stark County
+  - name: "Stark County"
     topic: permits
-    url: "https://www.starkcountynd.gov/?SEC=CA2AFBB9-C783-4B04-84CC-E435CC20DA1C"
+    url: "https://www.starkcountynd.gov/index.asp?SEC=CA2AFBB9-C783-4B04-84CC-E435CC20DA1C&DE=B58F0E5B-4E64-4CFE-8F84-CE17AF9FEA60"
+    phone: "701-456-7630"
 ---
 
 The state licenses contractors, electricians and plumbers in Stark County. The state rules are the same everywhere in North Dakota.

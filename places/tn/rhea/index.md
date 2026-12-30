@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://rheacountytn.org"
+offices:
+  - name: "Dayton"
+    topic: permits
+    url: "https://www.daytontn.net/departments/zoning_codes_permits/index.php"
+    phone: "423-775-8404"
 ---
 
 The state licenses contractors above a set job size in Rhea County. The state rules are the same everywhere in Tennessee.

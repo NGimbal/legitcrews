@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://franklincountyne.gov"
+offices:
+  - name: "Franklin County"
+    topic: permits
+    url: "https://franklincountyne.gov/planning-and-zoning/forms-permits-and-regulations/"
 ---
 
 The state registers contractors and licenses electricians in Franklin County. The state rules are the same everywhere in Nebraska.

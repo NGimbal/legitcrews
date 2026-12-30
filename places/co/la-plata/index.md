@@ -11,7 +11,11 @@ licensed_by: co
 rules: []
 todo: []
 offices:
-  - name: Durango
+  - name: "La Plata County"
+    topic: portal
+    url: "https://cityview.lpcgov.org/Account/Logon"
+    phone: "970-382-6250"
+  - name: "Durango"
     topic: permits
     url: "https://www.durangoco.gov/311/Applying-for-a-Building-Permit"
 ---

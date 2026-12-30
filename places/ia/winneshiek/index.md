@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://winneshiekcounty.iowa.gov"
+offices:
+  - name: "Winneshiek County"
+    topic: permits
+    url: "https://winneshiekcounty.iowa.gov/departments/planning-zoning/guidelines-to-building"
+    phone: "563-387-4080"
+  - name: "Decorah"
+    topic: permits
+    url: "https://www.decorahia.org/departments/building-code-and-inspections"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Winneshiek County. The state rules are the same everywhere in Iowa.

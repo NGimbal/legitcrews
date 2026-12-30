@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://waynecountyoh.gov"
+offices:
+  - name: "Wayne County"
+    topic: permits
+    url: "https://www.wayneohio.org/agency_department/building-codes/"
+    phone: "330-287-5525"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Wayne County. The state rules are the same everywhere in Ohio.

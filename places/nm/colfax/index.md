@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.co.colfax.nm.us"
 offices:
-  - name: Raton
+  - name: "Raton"
     topic: permits
     url: "https://ratonnm.gov/government/departments/planning___zoning/zoning_permits.php"
 ---

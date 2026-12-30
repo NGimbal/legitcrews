@@ -10,11 +10,12 @@ reviewed: false
 rules: []
 todo:
   - Check Corning
+website: "https://www.steubencountyny.gov"
 offices:
-  - name: Steuben County
+  - name: "Steuben County"
     topic: permits
     url: "https://www.steubencountyny.gov/283/Building-Permit-Applications"
-  - name: Canisteo
+  - name: "Canisteo"
     topic: permits
     url: "https://www.villageofcanisteo.gov/departments/codes/building_permit_application.php"
 ---

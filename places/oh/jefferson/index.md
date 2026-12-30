@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://jeffersoncountyoh.com"
+offices:
+  - name: "Jefferson County"
+    topic: permits
+    url: "https://jeffersoncountyoh.com/regional-planning"
+    phone: "740-283-8568"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Jefferson County. The state rules are the same everywhere in Ohio.

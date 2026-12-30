@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+website: "https://lincolncountynv.org"
+offices:
+  - name: "Lincoln County"
+    topic: permits
+    url: "https://lincolncountynv.org/departments/building-department/"
+    phone: "775-962-8071"
 ---
 
 The state licenses contractors in nearly every trade in Lincoln County. The state rules are the same everywhere in Nevada.

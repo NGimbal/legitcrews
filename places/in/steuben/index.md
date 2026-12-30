@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.co.steuben.in.us"
+offices:
+  - name: "Steuben County"
+    topic: permits
+    url: "https://www.co.steuben.in.us/departments/building_commisison/index.php"
 ---
 
 The state licenses plumbers in Steuben County. The state rules are the same everywhere in Indiana.

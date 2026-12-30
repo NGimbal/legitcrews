@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.co.rock.wi.us"
 offices:
-  - name: Evansville
+  - name: "Rock County"
+    topic: permits
+    url: "https://www.co.rock.wi.us/departments/land-conservation/permit-information-ordinances"
+  - name: "Evansville"
     topic: permits
     url: "https://www.evansvillewi.gov/business/building_permits/"
-  - name: Milton
+  - name: "Milton"
     topic: permits
     url: "https://milton-wi.gov/220/Building-Inspections-Permits"
 ---

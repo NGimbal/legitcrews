@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.cibolacountynm.com"
+offices:
+  - name: "Cibola County"
+    topic: permits
+    url: "https://www.cibolacountynm.com/departments/planning_and_rural_addressing/documents_forms.php"
+    phone: "505-287-9431"
 ---
 
 The state licenses contractors in nearly every trade in Cibola County. The state rules are the same everywhere in New Mexico.

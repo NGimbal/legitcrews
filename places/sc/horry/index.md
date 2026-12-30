@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.horrycountysc.gov"
 offices:
-  - name: Horry County
+  - name: "Horry County"
     topic: permits
     url: "https://www.horrycountysc.gov/departments/code-enforcement/permits/building-permit/cost-of-a-building-permit/"
-  - name: Conway
+  - name: "Conway"
     topic: permits
     url: "https://www.conwaysc.gov/departments/building/index.php"
 ---

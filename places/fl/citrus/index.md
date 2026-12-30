@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.citruscounty.gov"
 offices:
-  - name: Citrus County
+  - name: "Citrus County"
     topic: licenses
     url: "https://www.citruscounty.gov/departments/growth_management/building/contractor_licensing/index.php"
+  - name: "Citrus County"
+    topic: permits
+    url: "https://www.citruscounty.gov/departments/growth_management/building/index.php"
 ---
 
 The state licenses most construction trades in Citrus County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

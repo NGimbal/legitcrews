@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "http://greeleycounty.org"
 ---
 
 The state registers roofers in Greeley County. The state rules are the same everywhere in Kansas.

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.ashecountygov.com"
+offices:
+  - name: "Ashe County"
+    topic: permits
+    url: "https://www.ashecountygov.com/departments/building-inspections"
+    phone: "336-846-5511"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Ashe County. The state rules are the same everywhere in North Carolina.

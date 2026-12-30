@@ -14,7 +14,7 @@ rules:
 todo:
   - Ask the office for a current license list
 offices:
-  - name: Depew
+  - name: "Depew"
     topic: licenses
     url: "https://ecode360.com/13280779"
 ---

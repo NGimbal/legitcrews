@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.carboncountypa.gov"
+offices:
+  - name: "Carbon County"
+    topic: permits
+    url: "https://www.carboncountypa.gov/services/planning___development/index.php"
+    phone: "570-325-3671"
 ---
 
 The state registers home improvement contractors in Carbon County. The state rules are the same everywhere in Pennsylvania.

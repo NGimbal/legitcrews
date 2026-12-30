@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.dallascountyiowa.gov"
 offices:
-  - name: Dallas County
+  - name: "Dallas County"
     topic: permits
     url: "https://www.dallascountyiowa.gov/659/Building-Permit-Application-Process"
-  - name: Adel
+    phone: "515-993-5819"
+  - name: "Adel"
     topic: permits
     url: "https://www.adeliowa.gov/departments/building/inspections.php"
 ---

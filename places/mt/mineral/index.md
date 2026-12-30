@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://co.mineral.mt.us"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Mineral County. The state rules are the same everywhere in Montana.

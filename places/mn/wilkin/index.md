@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://wilkincounty.gov"
 offices:
-  - name: Wilkin County
+  - name: "Wilkin County"
     topic: permits
     url: "https://wilkincounty.gov/zoningpermits"
+  - name: "Breckenridge"
+    topic: permits
+    url: "https://www.breckenridgemn.net/permits-licenses"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Wilkin County. The state rules are the same everywhere in Minnesota.

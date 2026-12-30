@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.flaglercounty.gov"
 offices:
-  - name: Flagler County
+  - name: "Flagler County"
     topic: licenses
     url: "https://www.flaglercounty.gov/Growth-Building/Contractor-Licensing"
-  - name: Palm Coast
+  - name: "Flagler County"
+    topic: permits
+    url: "https://www.flaglercounty.gov/Growth-Building/Building-and-Inspections"
+  - name: "Palm Coast"
     topic: permits
     url: "https://www.palmcoast.gov/building"
 ---

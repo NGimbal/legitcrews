@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://carrollcountyohio.us"
+offices:
+  - name: "Carroll County"
+    topic: permits
+    url: "https://carrollcountyohio.us/RegionalPlanningCommission"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Carroll County. The state rules are the same everywhere in Ohio.

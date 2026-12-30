@@ -10,10 +10,21 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.guadalupetx.gov"
 offices:
-  - name: Cibolo
+  - name: "Guadalupe County"
+    topic: permits
+    url: "https://www.guadalupetx.gov/page/fm.permitting"
+  - name: "Cibolo"
     topic: permits
     url: "https://www.cibolotx.gov/business/building_permits___inspections/new_page.php"
+  - name: "Marion"
+    topic: permits
+    url: "https://www.cityofmariontx.org/departments/permits/index.php"
+    phone: "830-914-2391"
+  - name: "Selma"
+    topic: permits
+    url: "https://www.ci.selma.tx.us/134/1744/Building-Permits-Inspections"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Guadalupe County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://putnamcountytn.gov"
 offices:
-  - name: Putnam County
+  - name: "Putnam County"
     topic: permits
     url: "https://putnamcountytn.gov/building-codes"
-  - name: Cookeville
+  - name: "Cookeville"
     topic: permits
     url: "https://www.cookeville-tn.gov/171/Permit-Information"
 ---

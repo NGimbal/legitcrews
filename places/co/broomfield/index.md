@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+offices:
+  - name: "Broomfield County"
+    topic: permits
+    url: "https://broomfield.org/174/Building"
+  - name: "Broomfield"
+    topic: licenses
+    url: "https://www.broomfield.org/177/Contractor-Licensing-and-Building-Permit"
+  - name: "Broomfield"
+    topic: permits
+    url: "https://broomfield.org/178/Homeowner-Permits-and-Building-Guides"
 ---
 
 The state licenses electricians and plumbers in Broomfield County. The state rules are the same everywhere in Colorado.

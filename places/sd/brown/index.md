@@ -10,8 +10,15 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://www.brown.sd.us"
 offices:
-  - name: Groton
+  - name: "Brown County"
+    topic: permits
+    url: "https://www.brown.sd.us/ordinance/title-4-zoning"
+  - name: "Aberdeen"
+    topic: permits
+    url: "https://aberdeensd.com/doing-business/permits-zoning/"
+  - name: "Groton"
     topic: permits
     url: "https://www.grotonsd.gov/page/building-permits"
 ---

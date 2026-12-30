@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://smithcountykansas.gov"
+offices:
+  - name: "Smith Center"
+    topic: permits
+    url: "https://smithcenterks.com/building-and-fence-permits"
+    phone: "785-282-3249"
 ---
 
 The state registers roofers in Smith County. The state rules are the same everywhere in Kansas.

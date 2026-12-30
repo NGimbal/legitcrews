@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.charlottesville.gov"
 offices:
-  - name: Charlottesville
+  - name: "Charlottesville"
     topic: permits
     url: "https://charlottesville.gov/262/Building-Codes-Inspections"
 ---

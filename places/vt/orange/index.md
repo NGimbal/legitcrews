@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: vt
 rules: []
 todo: []
+website: "https://orangecountyvermont.gov"
 ---
 
 The state registers residential contractors and licenses electricians and plumbers in Orange County. The state rules are the same everywhere in Vermont.

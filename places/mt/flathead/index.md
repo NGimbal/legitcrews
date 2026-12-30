@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://flatheadcounty.gov"
 offices:
-  - name: Flathead County
+  - name: "Flathead County"
     topic: permits
     url: "https://flatheadcounty.gov/department-directory/planning-zoning"
-  - name: Whitefish
+  - name: "Whitefish"
     topic: permits
     url: "https://www.cityofwhitefish.gov/191/Building-Permits-Inspections"
 ---

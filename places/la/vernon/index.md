@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://www.vppjla.com"
+offices:
+  - name: "Vernon Parish"
+    topic: permits
+    url: "https://www.vppjla.com/?page_id=51"
 ---
 
 The state licenses contractors and plumbers in Vernon Parish. The state rules are the same everywhere in Louisiana.

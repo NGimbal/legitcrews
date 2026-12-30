@@ -13,6 +13,11 @@ resources:
   - name: Sullivan County Electrical Licensing Board
     url: https://www.sullivanny.gov/node/170
     description: Find the current list, forms and contact details.
+website: "https://www.sullivanny.gov"
+offices:
+  - name: "Sullivan County"
+    topic: permits
+    url: "https://www.sullivanny.gov/Departments/PlanningEnvironmental/LandUseandZoning"
 ---
 
 A licensed Sullivan County electrician must do electrical work in the county. The county board issues master, limited, special and journeyman licenses.

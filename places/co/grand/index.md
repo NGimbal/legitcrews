@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.co.grand.co.us"
+offices:
+  - name: "Grand County"
+    topic: permits
+    url: "https://www.co.grand.co.us/1115/8809/Permit-Forms-Guidelines"
+    phone: "970-725-3255"
 ---
 
 The state licenses electricians and plumbers in Grand County. The state rules are the same everywhere in Colorado.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.franklincounty.in.gov"
+offices:
+  - name: "Franklin County"
+    topic: permits
+    url: "https://www.franklincounty.in.gov/department/area-planning-zoning-and-building/"
 ---
 
 The state licenses plumbers in Franklin County. The state rules are the same everywhere in Indiana.

@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://sewardcountyne.gov"
 offices:
-  - name: Seward County
+  - name: "Seward County"
     topic: permits
     url: "https://sewardcountyne.gov/zoning"
-  - name: Seward
+  - name: "Seward"
     topic: permits
     url: "https://cityofsewardne.gov/building-inspection/"
 ---

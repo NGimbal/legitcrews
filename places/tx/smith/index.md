@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: "Tyler"
+    topic: permits
+    url: "https://www.cityoftyler.org/City-Government/Development-Planning"
+    phone: "903-531-1151"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Smith County. Texas doesn't license general contractors or roofers at the state level.

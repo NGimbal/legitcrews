@@ -15,9 +15,13 @@ rules:
 todo:
   - Ask the office for a current license list
 offices:
-  - name: Fulton
+  - name: "Fulton"
     topic: licenses
     url: "https://ecode360.com/14876634"
+  - name: "Fulton"
+    topic: permits
+    url: "https://cityoffultonny.gov/permits/"
+    phone: "315-592-5390"
 ---
 
 The City of Fulton licenses plumbers and heating and cooling contractors. We haven't found a public list, so call the building department to check a license.

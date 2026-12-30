@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.hamiltoncounty.in.gov"
 offices:
-  - name: Westfield
+  - name: "Hamilton County"
+    topic: permits
+    url: "https://hamiltoncounty.in.gov/1767/1755"
+    phone: "317-776-8490"
+  - name: "Westfield"
     topic: permits
     url: "http://www.westfieldin.gov/179/Apply-for-a-Permit"
 ---

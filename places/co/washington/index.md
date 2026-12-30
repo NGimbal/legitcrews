@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://colorado.gov"
+offices:
+  - name: "Washington County"
+    topic: permits
+    url: "https://colorado.gov/pacific/washingtoncounty/planning-and-zoning-2"
 ---
 
 The state licenses electricians and plumbers in Washington County. The state rules are the same everywhere in Colorado.

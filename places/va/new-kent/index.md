@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.newkent-va.us"
+offices:
+  - name: "New Kent County"
+    topic: permits
+    url: "https://www.newkent-va.us/396/Permits"
+  - name: "New Kent"
+    topic: permits
+    url: "https://www.newkent-va.us/179/Building-Development"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in New Kent County. The state rules are the same everywhere in Virginia.

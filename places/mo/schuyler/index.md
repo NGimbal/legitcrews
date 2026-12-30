@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: "Lancaster"
+    topic: permits
+    url: "https://lancastermo.com/building-permits-and-inspections"
 ---
 
 The state offers a statewide license to electrical contractors in Schuyler County. The state rules are the same everywhere in Missouri.

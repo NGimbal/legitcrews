@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: vt
 rules: []
 todo: []
+website: "https://www.addisoncounty.com"
 ---
 
 The state registers residential contractors and licenses electricians and plumbers in Addison County. The state rules are the same everywhere in Vermont.

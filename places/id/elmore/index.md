@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://elmorecounty.org"
+offices:
+  - name: "Elmore County"
+    topic: permits
+    url: "https://elmorecounty.org/land-use-and-building-department/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Elmore County. The state rules are the same everywhere in Idaho.

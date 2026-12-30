@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.ocontocountywi.gov"
+offices:
+  - name: "Oconto County"
+    topic: permits
+    url: "https://www.ocontocountywi.gov/509/Building-Inspector"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Oconto County. The state rules are the same everywhere in Wisconsin.

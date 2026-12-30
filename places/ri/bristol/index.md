@@ -11,7 +11,7 @@ licensed_by: ri
 rules: []
 todo: []
 offices:
-  - name: Bristol
+  - name: "Bristol"
     topic: permits
     url: "https://bristolri.gov/163/Building-Inspection"
 ---

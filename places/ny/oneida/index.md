@@ -10,6 +10,12 @@ reviewed: false
 rules: []
 todo:
   - Check Sherrill
+website: "https://oneidacountyny.gov"
+offices:
+  - name: "Oneida County"
+    topic: permits
+    url: "https://oneidacountyny.gov/departments/planning/"
+    phone: "315-798-5700"
 ---
 
 We found no countywide contractor license in Oneida County. Local governments set their own rules, and Rome and Utica license trades.

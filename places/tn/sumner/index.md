@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://sumnercountytn.gov"
 offices:
-  - name: Sumner County
+  - name: "Sumner County"
     topic: permits
     url: "https://sumnercountytn.gov/departments/building-codes/"
-  - name: Gallatin
+  - name: "Gallatin"
     topic: permits
     url: "https://gallatintn.gov/159"
-  - name: Portland
+  - name: "Portland"
     topic: permits
     url: "https://www.cityofportlandtn.gov/157/Building-Codes"
 ---

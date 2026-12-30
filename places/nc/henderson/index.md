@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.hendersoncountync.gov"
 offices:
-  - name: Henderson County
+  - name: "Henderson County"
     topic: permits
     url: "https://www.hendersoncountync.gov/permitcenter"
+  - name: "Henderson County"
+    topic: portal
+    url: "https://co-henderson-nc.smartgovcommunity.com/"
+    phone: "828-697-4830"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Henderson County. The state rules are the same everywhere in North Carolina.

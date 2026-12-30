@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.johnsoncountytn.gov"
+offices:
+  - name: "Mountain City"
+    topic: permits
+    url: "https://www.mountaincitytn.org/services/building_development_services.php"
+    phone: "423-727-9696"
 ---
 
 The state licenses contractors above a set job size in Johnson County. The state rules are the same everywhere in Tennessee.

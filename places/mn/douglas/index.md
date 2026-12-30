@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.douglascountymn.gov"
+offices:
+  - name: "Douglas County"
+    topic: permits
+    url: "https://www.douglascountymn.gov/building-zoning-land-property"
+    phone: "320-762-3884"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Douglas County. The state rules are the same everywhere in Minnesota.

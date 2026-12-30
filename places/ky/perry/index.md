@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://perrycountyky.gov"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Perry County. The state rules are the same everywhere in Kentucky.

@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.warrencountyohio.gov"
+offices:
+  - name: "Warren County"
+    topic: permits
+    url: "https://www.warrencountyohio.gov/bldginsp/"
+    phone: "513-695-1000"
+  - name: "Morrow"
+    topic: permits
+    url: "https://www.morrowoh.com/departments/planning-and-zoning/"
+    phone: "513-899-2821"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Warren County. The state rules are the same everywhere in Ohio.

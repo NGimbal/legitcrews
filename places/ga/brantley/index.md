@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://brantleycounty-ga.gov"
+offices:
+  - name: "Brantley County"
+    topic: permits
+    url: "https://brantleycounty-ga.gov/planning--building"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Brantley County. The state rules are the same everywhere in Georgia.

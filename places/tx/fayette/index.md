@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.fayette.tx.us"
+offices:
+  - name: "Fayette County"
+    topic: permits
+    url: "https://www.co.fayette.tx.us/page/fayette.FormsPermitsApps"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Fayette County. Texas doesn't license general contractors or roofers at the state level.

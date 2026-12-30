@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.sawyercounty.gov"
 offices:
-  - name: Sawyer County
+  - name: "Sawyer County"
     topic: permits
     url: "https://www.sawyercounty.gov/316/Applications-Permits"
 ---
