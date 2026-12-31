@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: nj
 rules: []
 todo: []
+website: "https://capemaycountynj.gov"
 offices:
-  - name: Cape May
+  - name: "Cape May"
     topic: licenses
     url: "https://ecode360.com/6658227"
-  - name: North Wildwood
+  - name: "Cape May"
+    topic: permits
+    url: "https://www.capemaycity.com/onlinepermittingportal"
+    phone: "609-884-9525"
+  - name: "North Wildwood"
     topic: permits
     url: "https://ecode360.com/8051010"
 ---

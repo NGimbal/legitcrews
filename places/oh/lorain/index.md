@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://loraincountyohio.gov"
+offices:
+  - name: "Lorain County"
+    topic: permits
+    url: "https://loraincountyohio.gov/575/Planning-and-Zoning"
+  - name: "Lorain"
+    topic: permits
+    url: "https://www.cityoflorain.org/654/Building-Division"
+    phone: "440-204-2034"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Lorain County. The state rules are the same everywhere in Ohio.

@@ -11,28 +11,28 @@ licensed_by: nh
 rules: []
 todo: []
 offices:
-  - name: Auburn
+  - name: "Auburn"
     topic: permits
     url: "https://auburnnh.gov/207/Building-Inspector"
-  - name: Derry
+  - name: "Derry"
     topic: permits
     url: "https://ecode360.com/7622771"
-  - name: Epping
+  - name: "Epping"
     topic: permits
     url: "https://www.eppingnh.gov/326/Building-Permits"
-  - name: Newmarket
+  - name: "Newmarket"
     topic: permits
     url: "https://newmarketnh.gov/224/Building-Codes"
-  - name: Nottingham
+  - name: "Nottingham"
     topic: permits
     url: "https://www.nottingham-nh.gov/bldg-code-health"
-  - name: Portsmouth
+  - name: "Portsmouth"
     topic: permits
     url: "https://www.portsmouthnh.gov/inspection"
-  - name: Salem
+  - name: "Salem"
     topic: permits
     url: "https://salemnh.gov/321/Inspectional-Services"
-  - name: Windham
+  - name: "Windham"
     topic: permits
     url: "https://windhamnh.gov/187/Building-Safety-Division"
 ---

@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://vanburencountytn.com"
 ---
 
 The state licenses contractors above a set job size in Van Buren County. The state rules are the same everywhere in Tennessee.

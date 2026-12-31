@@ -10,6 +10,7 @@ reviewed: false
 rules: []
 todo:
   - Check Mechanicville
+website: "https://saratogacountyny.gov"
 ---
 
 We found no countywide contractor license in Saratoga County. Local governments set their own rules, and Saratoga Springs licenses trades.

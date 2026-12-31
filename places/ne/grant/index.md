@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://grantcountyne.gov"
 ---
 
 The state registers contractors and licenses electricians in Grant County. The state rules are the same everywhere in Nebraska.

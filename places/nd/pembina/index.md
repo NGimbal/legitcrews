@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.pembinacountynd.gov"
+offices:
+  - name: "Pembina County"
+    topic: permits
+    url: "https://www.pembinacountynd.gov/county/boards/234/"
+    phone: "701-265-4231"
 ---
 
 The state licenses contractors, electricians and plumbers in Pembina County. The state rules are the same everywhere in North Dakota.

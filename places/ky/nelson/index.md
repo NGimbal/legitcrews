@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://nelsoncountyky.gov"
+offices:
+  - name: "Nelson County"
+    topic: permits
+    url: "https://nelsoncountyky.gov/code-enforcement/"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Nelson County. The state rules are the same everywhere in Kentucky.

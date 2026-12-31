@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.gearycounty.gov"
 offices:
-  - name: Junction City
+  - name: "Geary County"
+    topic: permits
+    url: "https://www.gearycounty.gov/1315/Permit-Applications-Forms"
+  - name: "Junction City"
     topic: licenses
     url: "http://www.junctioncity-ks.gov/405/Contractor-License"
-  - name: Junction City
+  - name: "Junction City"
     topic: permits
     url: "https://www.junctioncity-ks.gov/165/Building-Permits"
 ---

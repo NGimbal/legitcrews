@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://dakotacounty.ne.gov"
+offices:
+  - name: "Dakota County"
+    topic: permits
+    url: "https://dakotacounty.ne.gov/planning-and-zoning/forms-permits-and-regulations/"
+    phone: "402-632-5006"
 ---
 
 The state registers contractors and licenses electricians in Dakota County. The state rules are the same everywhere in Nebraska.

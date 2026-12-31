@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://furnascounty.ne.gov"
+offices:
+  - name: "Furnas County"
+    topic: permits
+    url: "https://furnascounty.ne.gov/planning-and-zoning/forms-permits-and-regulations/"
+    phone: "308-268-5088"
 ---
 
 The state registers contractors and licenses electricians in Furnas County. The state rules are the same everywhere in Nebraska.

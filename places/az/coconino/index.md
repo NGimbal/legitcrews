@@ -11,10 +11,13 @@ licensed_by: az
 rules: []
 todo: []
 offices:
-  - name: Sedona
+  - name: "Coconino County"
+    topic: portal
+    url: "https://co-coconino-az.smartgovcommunity.com/"
+  - name: "Sedona"
     topic: permits
     url: "https://www.sedonaaz.gov/your-government/departments/community-development/building-safety"
-  - name: Williams
+  - name: "Williams"
     topic: permits
     url: "https://www.williamsaz.gov/departments_and_services/building_department"
 ---

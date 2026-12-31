@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://wisecountyva.gov"
+offices:
+  - name: "Wise"
+    topic: permits
+    url: "https://www.townofwise.net/1247/Building-Permits"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Wise County. The state rules are the same everywhere in Virginia.

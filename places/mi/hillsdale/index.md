@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://hillsdalecounty.gov"
+offices:
+  - name: "Hillsdale County"
+    topic: permits
+    url: "https://hillsdalecounty.gov/index.php/tm-gov/m-inspection"
+    phone: "517-437-4130"
+  - name: "Jonesville"
+    topic: permits
+    url: "https://jonesvillemi.gov/do-i-need-a-permit/"
+    phone: "517-849-2104"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Hillsdale County. The state rules are the same everywhere in Michigan.

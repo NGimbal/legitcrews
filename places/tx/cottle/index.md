@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://cottlecountytx.gov"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Cottle County. Texas doesn't license general contractors or roofers at the state level.

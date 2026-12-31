@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+offices:
+  - name: "Rio Arriba County"
+    topic: permits
+    url: "https://www.rio-arriba.org/Home/Top-Tasks/PermitsForms"
 ---
 
 The state licenses contractors in nearly every trade in Rio Arriba County. The state rules are the same everywhere in New Mexico.

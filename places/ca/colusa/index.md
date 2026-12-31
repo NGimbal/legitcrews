@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.countyofcolusaca.gov"
+offices:
+  - name: "Colusa County"
+    topic: permits
+    url: "https://www.countyofcolusaca.gov/134/Building-Permits"
+    phone: "530-458-0480"
 ---
 
 The state licenses contractors in Colusa County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

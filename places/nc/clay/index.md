@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.claync.us"
+offices:
+  - name: "Clay County"
+    topic: permits
+    url: "https://www.claync.us/building-department"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Clay County. The state rules are the same everywhere in North Carolina.

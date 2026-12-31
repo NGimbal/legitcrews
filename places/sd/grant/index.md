@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://grantcounty.sd.gov"
+offices:
+  - name: "Grant County"
+    topic: permits
+    url: "https://grantcounty.sd.gov/planning-zoning-office/"
+    phone: "605-432-7580"
 ---
 
 The state licenses electricians and plumbers in Grant County. The state rules are the same everywhere in South Dakota.

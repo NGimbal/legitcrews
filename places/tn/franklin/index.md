@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://franklincotn.us"
+offices:
+  - name: "Franklin County"
+    topic: permits
+    url: "https://franklincotn.us/planning_zoning.html"
 ---
 
 The state licenses contractors above a set job size in Franklin County. The state rules are the same everywhere in Tennessee.

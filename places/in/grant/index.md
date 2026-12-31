@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.in.gov"
+offices:
+  - name: "Grant County"
+    topic: permits
+    url: "http://areaplan.grantcounty27.us/cgi.exe?PAGEID=0019&CALL_PROGRAM=REPORTS&find_group=permit%20reports"
 ---
 
 The state licenses plumbers in Grant County. The state rules are the same everywhere in Indiana.

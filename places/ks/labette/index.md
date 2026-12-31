@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://labettecounty.com"
 offices:
-  - name: Parsons
+  - name: "Labette County"
+    topic: permits
+    url: "https://labettecounty.com/planning-and-zoning"
+  - name: "Parsons"
     topic: licenses
     url: "https://ecode360.com/9672730"
 ---

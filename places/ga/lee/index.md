@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.leecountyga.gov"
 offices:
-  - name: Lee County
+  - name: "Lee County"
     topic: permits
     url: "https://www.leecountyga.gov/departments/building-inspection"
+    phone: "229-759-3326"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Lee County. The state rules are the same everywhere in Georgia.

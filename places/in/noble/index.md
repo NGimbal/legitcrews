@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.in.gov"
+offices:
+  - name: "Noble County"
+    topic: permits
+    url: "https://www.in.gov/counties/noble/offices/building-department/"
 ---
 
 The state licenses plumbers in Noble County. The state rules are the same everywhere in Indiana.

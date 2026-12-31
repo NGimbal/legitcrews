@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://co.atascosa.tx.us"
+offices:
+  - name: "Atascosa County"
+    topic: permits
+    url: "https://co.atascosa.tx.us/permits-and-forms/"
+    phone: "830-769-3093"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Atascosa County. Texas doesn't license general contractors or roofers at the state level.

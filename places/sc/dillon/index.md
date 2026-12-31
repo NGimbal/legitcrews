@@ -10,10 +10,16 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.dilloncountysc.org"
 offices:
-  - name: Dillon
+  - name: "Dillon County"
+    topic: permits
+    url: "https://www.dilloncountysc.org/departments/building_code_enforcement_planning_zoning.php"
+    phone: "843-841-3874"
+  - name: "Dillon"
     topic: permits
     url: "https://www.cityofdillonsc.gov/licensesandpermits"
+    phone: "843-774-0040"
 ---
 
 The state licenses commercial and residential contractors in Dillon County. The state rules are the same everywhere in South Carolina.

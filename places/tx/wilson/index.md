@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.wilsoncountytx.gov"
 offices:
-  - name: Floresville
+  - name: "Wilson County"
+    topic: permits
+    url: "https://www.wilsoncountytx.gov/page/forms"
+    phone: "830-393-8357"
+  - name: "Floresville"
     topic: permits
     url: "https://www.floresvilletx.gov/departments/buildings-permits/"
-  - name: La Vernia
+  - name: "La Vernia"
     topic: permits
     url: "https://www.lavernia-tx.gov/page/PERMITS%20FORMS"
 ---

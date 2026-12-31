@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+offices:
+  - name: "Jasper County"
+    topic: permits
+    url: "https://www.jasperia.org/community_development/building_permits/"
+    phone: "641-792-3084"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Jasper County. The state rules are the same everywhere in Iowa.

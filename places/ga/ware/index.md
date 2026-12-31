@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.warecountyga.gov"
 offices:
-  - name: Waycross
+  - name: "Ware County"
+    topic: permits
+    url: "https://www.warecountyga.gov/department-nodes/planning-codes"
+  - name: "Waycross"
     topic: permits
     url: "https://www.waycrossga.gov/267/Building-Department"
 ---

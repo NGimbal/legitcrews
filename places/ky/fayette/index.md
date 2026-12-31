@@ -11,10 +11,10 @@ licensed_by: ky
 rules: []
 todo: []
 offices:
-  - name: Lexington
+  - name: "Lexington"
     topic: licenses
     url: "https://www.lexingtonky.gov/working/building-permits/electrical-permits-licensing-inspections"
-  - name: Lexington
+  - name: "Lexington"
     topic: permits
     url: "https://www.lexingtonky.gov/government/departments-programs/planning-preservation/building-inspection"
 ---

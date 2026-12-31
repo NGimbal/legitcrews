@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://www.sweetwatercountywy.gov"
+offices:
+  - name: "Sweetwater County"
+    topic: permits
+    url: "https://sweetwatercountywy.granicus.com/MetaViewer.php?view_id=&clip_id=135&meta_id=26498"
+    phone: "307-872-3914"
 ---
 
 The state licenses electricians in Sweetwater County. The state rules are the same everywhere in Wyoming.

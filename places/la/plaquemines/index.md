@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://www.plaqueminesparish.gov"
+offices:
+  - name: "Plaquemines Parish"
+    topic: permits
+    url: "https://www.plaqueminesparish.gov/688/Permits"
 ---
 
 The state licenses contractors and plumbers in Plaquemines Parish. The state rules are the same everywhere in Louisiana.

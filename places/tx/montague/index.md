@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.montague.tx.us"
+offices:
+  - name: "Bowie"
+    topic: permits
+    url: "https://www.cityofbowietx.com/73/Building-Permits-Inspections"
+    phone: "940-872-1114"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Montague County. Texas doesn't license general contractors or roofers at the state level.

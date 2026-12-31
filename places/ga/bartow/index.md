@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.bartowcountyga.gov"
 offices:
-  - name: Bartow County
+  - name: "Bartow County"
     topic: permits
     url: "https://www.bartowcountyga.gov/departments/community_development/building_inspections/index.php"
-  - name: Cartersville
+  - name: "Cartersville"
     topic: permits
     url: "https://www.cartersvillega.gov/177/Building-Department"
 ---

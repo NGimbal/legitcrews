@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://riograndecounty.colorado.gov"
 offices:
-  - name: Rio Grande County
+  - name: "Rio Grande County"
     topic: permits
     url: "https://riograndecounty.colorado.gov/departments/building-department"
+    phone: "719-657-2744"
+  - name: "Monte Vista"
+    topic: permits
+    url: "https://www.montevista.gov/bldgpermits"
 ---
 
 The state licenses electricians and plumbers in Rio Grande County. The state rules are the same everywhere in Colorado.

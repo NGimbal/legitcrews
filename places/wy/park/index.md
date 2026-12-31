@@ -10,14 +10,16 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://parkcounty-wy.gov"
 offices:
-  - name: Park County
+  - name: "Park County"
     topic: permits
     url: "https://parkcounty-wy.gov/planning-and-zoning/"
-  - name: Cody
+    phone: "307-527-8540"
+  - name: "Cody"
     topic: licenses
     url: "https://www.codywy.gov/131/Obtaining-a-Contractors-License"
-  - name: Cody
+  - name: "Cody"
     topic: permits
     url: "https://www.codywy.gov/130/Obtaining-a-Building-Permit"
 ---

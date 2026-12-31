@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://thayercountyne.gov"
+offices:
+  - name: "Thayer County"
+    topic: permits
+    url: "https://thayercountyne.gov/zoning-and-planning/"
 ---
 
 The state registers contractors and licenses electricians in Thayer County. The state rules are the same everywhere in Nebraska.

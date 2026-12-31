@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+offices:
+  - name: "Barrow County"
+    topic: permits
+    url: "https://barrowga.org/484/Permits"
+    phone: "770-307-3000"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Barrow County. The state rules are the same everywhere in Georgia.

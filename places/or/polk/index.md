@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://polkcountyor.gov"
 offices:
-  - name: Polk County
+  - name: "Polk County"
     topic: permits
     url: "https://www.polkcountyor.gov/351/Building"
-  - name: Dallas
+  - name: "Dallas"
     topic: permits
     url: "https://www.dallasor.gov/ecd/page/building-permits-contractors"
-  - name: Independence
+  - name: "Independence"
     topic: permits
     url: "https://www.ci.independence.or.us/building/"
 ---

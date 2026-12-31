@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://macombcountymi.gov"
 offices:
-  - name: Sterling Heights
+  - name: "Sterling Heights"
     topic: permits
     url: "https://www.sterlingheights.gov/1949/Demolition-Permit-Requirements"
 ---

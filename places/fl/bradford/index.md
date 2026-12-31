@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://bradfordcountyfl.gov"
 offices:
-  - name: Bradford County
+  - name: "Bradford County"
     topic: permits
     url: "https://bradfordcountyfl.gov/building-zoning/"
 ---

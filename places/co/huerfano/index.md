@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://huerfano.us"
+offices:
+  - name: "Huerfano County"
+    topic: portal
+    url: "https://co-huerfano-co.smartgovcommunity.com/"
+  - name: "Walsenburg"
+    topic: permits
+    url: "https://www.walsenburg.org/building-department/page/required-building-permits"
+    phone: "719-890-0174"
 ---
 
 The state licenses electricians and plumbers in Huerfano County. The state rules are the same everywhere in Colorado.

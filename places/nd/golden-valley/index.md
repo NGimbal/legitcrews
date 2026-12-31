@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.goldenvalleycounty.org"
+offices:
+  - name: "Golden Valley County"
+    topic: permits
+    url: "https://www.goldenvalleycounty.org/departments/zoning/"
+    phone: "701-872-4673"
 ---
 
 The state licenses contractors, electricians and plumbers in Golden Valley County. The state rules are the same everywhere in North Dakota.

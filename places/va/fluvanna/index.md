@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.fluvannacounty.org"
+offices:
+  - name: "Fluvanna County"
+    topic: permits
+    url: "https://www.fluvannacounty.org/building/page/permit-costs-requirements"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Fluvanna County. The state rules are the same everywhere in Virginia.

@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://www.cascadecountymt.gov"
 offices:
-  - name: Great Falls
+  - name: "Cascade County"
+    topic: permits
+    url: "https://www.cascadecountymt.gov/262/Forms-Permit-Applications"
+  - name: "Great Falls"
     topic: licenses
     url: "https://www.greatfallsmt.gov/877/Hire-a-Registered-Contractor"
 ---

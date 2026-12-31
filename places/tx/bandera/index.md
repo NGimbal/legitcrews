@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.banderacounty.gov"
 offices:
-  - name: Bandera
+  - name: "Bandera"
     topic: permits
     url: "https://www.banderatx.gov/permitting"
 ---

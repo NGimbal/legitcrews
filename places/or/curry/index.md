@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "http://currycountyor.gov"
 offices:
-  - name: Curry County
+  - name: "Curry County"
     topic: permits
-    url: "https://www.currycountyor.gov/departments/community_development_department/building_division.php"
+    url: "https://co.curry.or.us/departments/community_development_department/building_division"
+    phone: "541-247-3304"
 ---
 
 The state licenses contractors, electricians and plumbers in Curry County. The state rules are the same everywhere in Oregon.

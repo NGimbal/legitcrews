@@ -10,20 +10,22 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.hamiltontn.gov"
 offices:
-  - name: Hamilton County
+  - name: "Hamilton County"
     topic: permits
     url: "https://www.hamiltontn.gov/BuildingInspection_BuildingPermits.aspx"
-  - name: Chattanooga
+    phone: "423-209-7860"
+  - name: "Chattanooga"
     topic: permits
     url: "https://chattanooga.gov/pay-and-apply/permits-applications/commercial-building-permit"
-  - name: East Ridge
+  - name: "East Ridge"
     topic: permits
     url: "https://www.eastridgetn.gov/building_codes.html"
-  - name: Red Bank
+  - name: "Red Bank"
     topic: permits
     url: "https://redbanktn.gov/263/Building-Department"
-  - name: Signal Mountain
+  - name: "Signal Mountain"
     topic: permits
     url: "https://www.signalmountaintn.gov/departments/building___codes/"
 ---

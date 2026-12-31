@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.greenecountyohio.gov"
 offices:
-  - name: Greene County
+  - name: "Greene County"
     topic: permits
     url: "https://www.greenecountyohio.gov/139/Building-Regulation"
+    phone: "937-562-7420"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Greene County. The state rules are the same everywhere in Ohio.

@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.navarro.tx.us"
+offices:
+  - name: "Navarro County"
+    topic: permits
+    url: "https://www.co.navarro.tx.us/page/planning.development"
+  - name: "Corsicana"
+    topic: permits
+    url: "https://www.cityofcorsicana.com/373/Permits-Inspections"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Navarro County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.kossuthcounty.iowa.gov"
 offices:
-  - name: Algona
+  - name: "Kossuth County"
+    topic: permits
+    url: "https://www.kossuthcounty.iowa.gov/zoning/"
+    phone: "515-295-3813"
+  - name: "Algona"
     topic: permits
     url: "https://www.algonaiowa.gov/12626/permits-and-inspections"
 ---

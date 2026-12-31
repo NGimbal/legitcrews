@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.polkcountywi.gov"
 offices:
-  - name: Balsam Lake
+  - name: "Polk County"
+    topic: permits
+    url: "https://www.polkcountywi.gov/government/divisions_and_departments/environmental_services_division/zoning/permits,_applications,_and_forms_.php"
+  - name: "Balsam Lake"
     topic: permits
     url: "https://ecode360.com/9032291"
 ---

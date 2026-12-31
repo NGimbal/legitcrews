@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://siouxcountyne.gov"
+offices:
+  - name: "Sioux County"
+    topic: permits
+    url: "https://siouxcountyne.gov/planning-and-zoning/forms-permits-and-regulations/"
+    phone: "308-668-2443"
 ---
 
 The state registers contractors and licenses electricians in Sioux County. The state rules are the same everywhere in Nebraska.

@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.leecountysc.org"
+offices:
+  - name: "Lee County"
+    topic: permits
+    url: "https://www.leecountysc.org/directory/departments___elected_officials/planning_and_zoning.php"
+  - name: "Lee County"
+    topic: portal
+    url: "https://evolve-public.infovisionsoftware.com/leecounty/"
 ---
 
 The state licenses commercial and residential contractors in Lee County. The state rules are the same everywhere in South Carolina.

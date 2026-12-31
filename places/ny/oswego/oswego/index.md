@@ -10,7 +10,7 @@ reviewed: false
 rules: []
 todo: []
 offices:
-  - name: Oswego
+  - name: "Oswego"
     topic: licenses
     url: "https://ecode360.com/7720448"
 ---

@@ -10,10 +10,16 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://www.livingstonparishla.gov"
 offices:
-  - name: Livingston Parish
+  - name: "Livingston Parish"
     topic: permits
-    url: "https://www.livingstonparishla.gov/permits"
+    url: "https://www.livingstonparishla.gov/buildingpermitapplication"
+    phone: "225-686-2266"
+  - name: "Livingston"
+    topic: permits
+    url: "https://www.townoflivingston.com/buildingPermits"
+    phone: "225-686-7153"
 ---
 
 The state licenses contractors and plumbers in Livingston Parish. The state rules are the same everywhere in Louisiana.

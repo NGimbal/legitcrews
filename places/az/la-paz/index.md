@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+website: "https://www.lapaz.gov"
 offices:
-  - name: La Paz County
+  - name: "La Paz County"
     topic: permits
     url: "https://www.lapaz.gov/589/BUILDING-SAFETY-PERMITS"
 ---

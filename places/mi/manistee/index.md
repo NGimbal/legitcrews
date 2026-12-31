@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.manisteecountymi.gov"
 offices:
-  - name: Manistee County
+  - name: "Manistee County"
     topic: permits
     url: "https://www.manisteecountymi.gov/513/Permits"
-  - name: Manistee
+  - name: "Manistee"
     topic: permits
     url: "https://manisteemi.gov/449/building-constructionrenovation-permits"
 ---

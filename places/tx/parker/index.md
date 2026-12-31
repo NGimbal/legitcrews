@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.parkercountytx.gov"
+offices:
+  - name: "Parker County"
+    topic: permits
+    url: "https://www.parkercountytx.gov/130/Permitting"
+    phone: "817-523-7598"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Parker County. Texas doesn't license general contractors or roofers at the state level.

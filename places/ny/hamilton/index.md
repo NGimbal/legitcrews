@@ -10,6 +10,7 @@ reviewed: false
 rules: []
 todo:
   - Check the towns by phone
+website: "https://hamiltoncountyny.gov"
 ---
 
 We haven't confirmed the contractor license rules in Hamilton County yet. Call the local building department before you hire or start work.

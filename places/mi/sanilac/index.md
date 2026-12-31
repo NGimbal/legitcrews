@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.sanilaccounty.gov"
+offices:
+  - name: "Sanilac County"
+    topic: permits
+    url: "https://forms.sanilaccounty.gov/interview?i=docassemble.SanilacPermits:data/questions/building.yml"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Sanilac County. The state rules are the same everywhere in Michigan.

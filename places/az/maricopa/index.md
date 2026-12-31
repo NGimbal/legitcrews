@@ -10,29 +10,31 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+website: "https://www.maricopa.gov"
 offices:
-  - name: Maricopa County
+  - name: "Maricopa County"
     topic: permits
     url: "https://www.maricopa.gov/2384/Obtain-a-Building-Permit"
-  - name: Chandler
+    phone: "602-506-3301"
+  - name: "Chandler"
     topic: permits
     url: "https://www.chandleraz.gov/government/departments/development-services/building-safety-plan-review-permits-and-inspections"
-  - name: Gilbert
+  - name: "Gilbert"
     topic: permits
     url: "https://www.gilbertaz.gov/home/showdocument?id=33757"
-  - name: Glendale
+  - name: "Glendale"
     topic: permits
     url: "https://glendaleaz.gov/work/building-safety-codes-services/building-permits"
-  - name: Mesa
+  - name: "Mesa"
     topic: permits
     url: "https://data.mesaaz.gov/Development-Services/Building-Permits-RETIRED-/2gkz-7z4f"
-  - name: Phoenix
+  - name: "Phoenix"
     topic: permits
     url: "https://www.phoenix.gov/residents/residential-building-permits.html"
-  - name: Scottsdale
+  - name: "Scottsdale"
     topic: permits
     url: "https://www.scottsdaleaz.gov/planning-development/permit-services"
-  - name: Tempe
+  - name: "Tempe"
     topic: permits
     url: "https://www.tempe.gov/government/community-development/building-safety"
 ---

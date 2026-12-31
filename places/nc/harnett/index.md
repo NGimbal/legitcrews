@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://harnettcountync.gov"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Harnett County. The state rules are the same everywhere in North Carolina.

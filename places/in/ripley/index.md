@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://ripleycounty.in.gov"
 offices:
-  - name: Ripley County
+  - name: "Ripley County"
     topic: permits
     url: "https://ripleycounty.in.gov/area-planning/building-permit-requirements/"
 ---

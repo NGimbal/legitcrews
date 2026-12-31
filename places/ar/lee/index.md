@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://leecountyar.gov"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Lee County. The state rules are the same everywhere in Arkansas.

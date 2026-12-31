@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.colletoncounty.org"
+offices:
+  - name: "Colleton County"
+    topic: permits
+    url: "https://ssl.sc.gov/checkout/ColletonCounty/PlanningDevelopment.html"
+    phone: "843-549-1709"
 ---
 
 The state licenses commercial and residential contractors in Colleton County. The state rules are the same everywhere in South Carolina.

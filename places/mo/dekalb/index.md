@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://dekalbcountymo.gov"
 ---
 
 The state offers a statewide license to electrical contractors in DeKalb County. The state rules are the same everywhere in Missouri.

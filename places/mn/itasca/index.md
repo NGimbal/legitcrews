@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.itascacountymn.gov"
+offices:
+  - name: "Itasca County"
+    topic: permits
+    url: "https://www.itascacountymn.gov/541/Permits"
+    phone: "218-327-2857"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Itasca County. The state rules are the same everywhere in Minnesota.

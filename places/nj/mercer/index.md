@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: nj
 rules: []
 todo: []
+website: "https://mernjpros.gov"
 offices:
-  - name: Pennington
+  - name: "Pennington"
     topic: permits
     url: "https://ecode360.com/10459329"
-  - name: Princeton
+  - name: "Princeton"
     topic: permits
     url: "https://www.princetonnj.gov/185/Building-Construction"
-  - name: Robbinsville
+  - name: "Robbinsville"
     topic: permits
     url: "https://ecode360.com/6354001"
 ---

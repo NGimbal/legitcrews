@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.rabuncounty.ga.gov"
+offices:
+  - name: "Rabun County"
+    topic: permits
+    url: "https://www.rabuncounty.ga.gov/countymarshal/page/building-permits"
+    phone: "706-782-1579"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Rabun County. The state rules are the same everywhere in Georgia.

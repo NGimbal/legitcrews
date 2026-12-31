@@ -10,19 +10,31 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://www.jccal.org"
 offices:
-  - name: Birmingham
+  - name: "Jefferson County"
+    topic: permits
+    url: "https://www.jccal.org/358/Building-Division"
+  - name: "Birmingham"
     topic: permits
     url: "https://www.birminghamal.gov/government/city-departments/pep"
-  - name: Gardendale
+  - name: "Clay"
+    topic: permits
+    url: "https://cityofclayal.gov/building-and-inspections"
+    phone: "205-680-1223"
+  - name: "Gardendale"
     topic: permits
     url: "https://www.gardendale.gov/inspections-permitting"
-  - name: Hoover
+  - name: "Hoover"
     topic: permits
     url: "https://hooveralabama.gov/325/Property-Development-Building-Permits"
-  - name: Hueytown
+  - name: "Hueytown"
     topic: permits
     url: "https://www.hueytownal.gov/1179/Building-Zoning-Department"
+    phone: "205-497-0578"
+  - name: "Kimberly"
+    topic: permits
+    url: "https://www.kimberlyal.gov/180/Permits"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Jefferson County. The state rules are the same everywhere in Alabama.

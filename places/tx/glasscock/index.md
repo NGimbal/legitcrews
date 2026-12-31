@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.glasscock.tx.us"
+offices:
+  - name: "Glasscock County"
+    topic: permits
+    url: "https://www.co.glasscock.tx.us/page/Permits"
+    phone: "432-354-2639"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Glasscock County. Texas doesn't license general contractors or roofers at the state level.

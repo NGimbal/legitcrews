@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.co.fulton.in.us"
+offices:
+  - name: "Fulton County"
+    topic: permits
+    url: "https://www.co.fulton.in.us/161/Online-Permitting-and-Board-Applications"
+  - name: "Rochester"
+    topic: permits
+    url: "https://rochester.in.us/government/planning-and-zoning-commission/"
 ---
 
 The state licenses plumbers in Fulton County. The state rules are the same everywhere in Indiana.

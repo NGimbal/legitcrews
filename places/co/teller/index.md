@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.tellercounty.gov"
 offices:
-  - name: Teller County
+  - name: "Teller County"
     topic: permits
     url: "https://www.tellercounty.gov/539/County-Building-Code-PDF"
 ---

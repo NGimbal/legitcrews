@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.casscountymn.gov"
+offices:
+  - name: "Cass County"
+    topic: permits
+    url: "https://www.casscountymn.gov/1298/Permits-Forms"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Cass County. The state rules are the same everywhere in Minnesota.

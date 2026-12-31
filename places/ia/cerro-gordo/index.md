@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://cerrogordo.gov"
+offices:
+  - name: "Cerro Gordo County"
+    topic: permits
+    url: "https://cerrogordo.gov/planning_and_zoning/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Cerro Gordo County. The state rules are the same everywhere in Iowa.

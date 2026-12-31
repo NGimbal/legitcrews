@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.faribaultcountymn.gov"
+offices:
+  - name: "Faribault County"
+    topic: permits
+    url: "https://www.faribaultcountymn.gov/1305/Permits"
+    phone: "507-526-6225"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Faribault County. The state rules are the same everywhere in Minnesota.

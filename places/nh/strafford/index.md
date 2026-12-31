@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: nh
 rules: []
 todo: []
+website: "https://www.straffordcounty.gov"
 offices:
-  - name: Dover
+  - name: "Dover"
     topic: permits
     url: "https://ecode360.com/33404095"
-  - name: Rochester
+  - name: "Rochester"
     topic: permits
     url: "https://ecode360.com/31233570"
 ---

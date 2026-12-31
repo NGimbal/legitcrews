@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.harrisoncountytexas.gov"
+offices:
+  - name: "Marshall"
+    topic: permits
+    url: "https://www.marshalltexas.net/228/Permits-Inspections"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Harrison County. Texas doesn't license general contractors or roofers at the state level.

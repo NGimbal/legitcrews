@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.countyofupshur.com"
+offices:
+  - name: "Gilmer"
+    topic: permits
+    url: "https://www.gilmer-tx.com/permits-forms"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Upshur County. Texas doesn't license general contractors or roofers at the state level.

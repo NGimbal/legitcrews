@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.wapellocounty.org"
+offices:
+  - name: "Wapello County"
+    topic: permits
+    url: "https://www.wapellocounty.org/planning_and_zoning/"
+    phone: "641-684-5425"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Wapello County. The state rules are the same everywhere in Iowa.

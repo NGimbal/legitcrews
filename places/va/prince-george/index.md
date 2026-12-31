@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.princegeorgecountyva.gov"
 offices:
-  - name: Prince George County
+  - name: "Prince George County"
     topic: permits
     url: "https://www.princegeorgecountyva.gov/community_development/building_inspections/index.php"
 ---

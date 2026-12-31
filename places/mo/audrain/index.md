@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.audraincounty.org"
+offices:
+  - name: "Mexico"
+    topic: permits
+    url: "https://www.mexicomissouri.net/100/Building-Codes"
+    phone: "573-581-2100"
 ---
 
 The state offers a statewide license to electrical contractors in Audrain County. The state rules are the same everywhere in Missouri.

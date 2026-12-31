@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.madisoncounty.in.gov"
+offices:
+  - name: "Madison County"
+    topic: permits
+    url: "https://www.madisoncounty.in.gov/departments/planning-commission"
 ---
 
 The state licenses plumbers in Madison County. The state rules are the same everywhere in Indiana.

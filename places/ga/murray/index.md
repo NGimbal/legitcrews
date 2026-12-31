@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.murraycountyga.org"
 offices:
-  - name: Chatsworth
+  - name: "Murray County"
+    topic: permits
+    url: "https://www.murraycountyga.org/130/Building-Inspections"
+  - name: "Chatsworth"
     topic: permits
     url: "https://www.chatsworthga.gov/departments/building___zoning.php"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.piercecountynd.gov"
+offices:
+  - name: "Pierce County"
+    topic: permits
+    url: "https://www.piercecountynd.gov/boards/planning-and-zoning-board/"
 ---
 
 The state licenses contractors, electricians and plumbers in Pierce County. The state rules are the same everywhere in North Dakota.

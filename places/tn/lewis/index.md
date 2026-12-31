@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.lewiscountytn.com"
+offices:
+  - name: "Lewis County"
+    topic: permits
+    url: "https://www.lewiscountytn.com/zoning"
 ---
 
 The state licenses contractors above a set job size in Lewis County. The state rules are the same everywhere in Tennessee.

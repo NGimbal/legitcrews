@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.paulding.gov"
+offices:
+  - name: "Paulding County"
+    topic: permits
+    url: "https://www.paulding.gov/105/Building-Permitting-Division"
+    phone: "770-505-1398"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Paulding County. The state rules are the same everywhere in Georgia.

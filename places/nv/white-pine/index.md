@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+website: "https://www.whitepinecounty.net"
+offices:
+  - name: "White Pine County"
+    topic: permits
+    url: "https://www.whitepinecounty.net/134/Building-Permit-Procedures-Applications"
+    phone: "775-289-6500"
 ---
 
 The state licenses contractors in nearly every trade in White Pine County. The state rules are the same everywhere in Nevada.

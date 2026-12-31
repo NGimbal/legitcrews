@@ -10,23 +10,25 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.cobbcounty.gov"
 offices:
-  - name: Cobb County
+  - name: "Cobb County"
     topic: permits
     url: "https://www.cobbcounty.gov/community-development/building-development/permitting"
-  - name: Acworth
+    phone: "678-776-4744"
+  - name: "Acworth"
     topic: permits
     url: "https://acworth-ga.gov/development/building-department/"
-  - name: Mableton
+  - name: "Mableton"
     topic: permits
     url: "https://www.mableton.gov/1425/How-to-Apply-for-Building-Permits"
-  - name: Marietta
+  - name: "Marietta"
     topic: permits
     url: "https://www.mariettaga.gov/443/Building-Permits"
-  - name: Powder Springs
+  - name: "Powder Springs"
     topic: permits
     url: "https://powderspringsga.gov/617/Permitting-Inspections"
-  - name: Smyrna
+  - name: "Smyrna"
     topic: permits
     url: "https://smyrnaga.gov/business/community-development/building-division"
 ---

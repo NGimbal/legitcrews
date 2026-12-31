@@ -10,17 +10,19 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://adamscountyco.gov"
 offices:
-  - name: Adams County
+  - name: "Adams County"
     topic: permits
     url: "https://adamscountyco.gov/service/apply-for-a-building-permit/"
-  - name: Brighton
+    phone: "303-659-2120"
+  - name: "Brighton"
     topic: licenses
     url: "https://www.brightonco.gov/2951/ContractorLicensing"
-  - name: Thornton
+  - name: "Thornton"
     topic: licenses
     url: "https://www.thorntonco.gov/media/file/contractor-license-packet"
-  - name: Thornton
+  - name: "Thornton"
     topic: permits
     url: "https://www.thorntonco.gov/business-development/city-development/building-permits-inspections"
 ---

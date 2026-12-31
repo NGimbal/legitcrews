@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.in.gov"
+offices:
+  - name: "Spencer County"
+    topic: permits
+    url: "https://www.in.gov/counties/spencer/departments/plan-commission-and-building-inspector/building-permits/"
+    phone: "812-649-6010"
 ---
 
 The state licenses plumbers in Spencer County. The state rules are the same everywhere in Indiana.

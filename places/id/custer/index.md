@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://custercountyidaho.org"
+offices:
+  - name: "Custer County"
+    topic: permits
+    url: "https://custercountyidaho.org/departments/planning-and-zoning/know-before-you-build/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Custer County. The state rules are the same everywhere in Idaho.

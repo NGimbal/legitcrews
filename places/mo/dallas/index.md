@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://dallascounty.works"
 offices:
-  - name: Buffalo
+  - name: "Buffalo"
     topic: permits
     url: "https://www.cityofbuffalomo.gov/1206/Building-Department"
+    phone: "417-345-2701"
 ---
 
 The state offers a statewide license to electrical contractors in Dallas County. The state rules are the same everywhere in Missouri.

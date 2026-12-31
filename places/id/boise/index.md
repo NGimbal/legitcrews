@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.boisecounty.us"
+offices:
+  - name: "Boise County"
+    topic: permits
+    url: "https://www.boisecounty.us/services/planning-and-zoning/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Boise County. The state rules are the same everywhere in Idaho.

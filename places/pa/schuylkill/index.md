@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://schuylkillcountypa.gov"
 offices:
-  - name: Orwigsburg
+  - name: "Schuylkill County"
+    topic: permits
+    url: "https://schuylkillcountypa.gov/departments/planning___zoning/index.php"
+    phone: "570-628-1415"
+  - name: "Orwigsburg"
     topic: permits
     url: "https://orwigsburg.gov/government/building-zoning/"
 ---

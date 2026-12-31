@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+website: "https://www.douglascountynv.gov"
 offices:
-  - name: Douglas County
+  - name: "Douglas County"
     topic: permits
     url: "https://www.douglascountynv.gov/workspaces/One.aspx?objectId=12595143&contextId=12595143"
 ---

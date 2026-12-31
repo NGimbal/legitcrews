@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.yadkincountync.gov"
 offices:
-  - name: Yadkin County
+  - name: "Yadkin County"
     topic: permits
     url: "https://www.yadkincountync.gov/134/Central-Permitting"
 ---

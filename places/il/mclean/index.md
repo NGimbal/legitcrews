@@ -10,14 +10,16 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.mcleancountyil.gov"
 offices:
-  - name: McLean County
+  - name: "McLean County"
     topic: permits
     url: "https://www.mcleancountyil.gov/78/Building-Zoning"
-  - name: Bloomington
+    phone: "309-888-5160"
+  - name: "Bloomington"
     topic: licenses
     url: "https://www.bloomingtonil.gov/business/contractor-registration"
-  - name: Bloomington
+  - name: "Bloomington"
     topic: permits
     url: "https://www.bloomingtonil.gov/departments/development-services/building-safety/plan-reviews-and-building-permits"
 ---

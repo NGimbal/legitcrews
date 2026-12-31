@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://ashleycountyar.com"
+offices:
+  - name: "Hamburg"
+    topic: permits
+    url: "https://cityofhamburg.com/building-permits-and-inspections"
+    phone: "870-853-5300"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Ashley County. The state rules are the same everywhere in Arkansas.

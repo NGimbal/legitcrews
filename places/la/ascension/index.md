@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://www.ascensionparish.net"
+offices:
+  - name: "Ascension Parish"
+    topic: permits
+    url: "https://www.ascensionparish.net/departments/building"
+    phone: "225-450-1002"
 ---
 
 The state licenses contractors and plumbers in Ascension Parish. The state rules are the same everywhere in Louisiana.

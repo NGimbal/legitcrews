@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: "Edmunds County"
+    topic: permits
+    url: "https://edmunds.sdcounties.org/planning-zoning/"
 ---
 
 The state licenses electricians and plumbers in Edmunds County. The state rules are the same everywhere in South Dakota.

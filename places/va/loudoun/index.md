@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.loudoun.gov"
 offices:
-  - name: Loudoun County
+  - name: "Loudoun County"
     topic: permits
     url: "https://www.loudoun.gov/2904/Building-and-Zoning-Permit-Application-F"
+    phone: "703-777-0220"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Loudoun County. The state rules are the same everywhere in Virginia.

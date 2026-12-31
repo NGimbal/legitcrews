@@ -10,38 +10,43 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.weld.gov"
 offices:
-  - name: Weld County
+  - name: "Weld County"
     topic: permits
     url: "https://www.weld.gov/Government/Departments/Planning-and-Development-Services/Building/Building-Permit-Applications-and-Inspections"
-  - name: Dacono
+  - name: "Weld County"
+    topic: portal
+    url: "https://aca-prod.accela.com/WELD/Cap/CapHome.aspx?module=Building&TabName=Home"
+    phone: "970-400-4000"
+  - name: "Dacono"
     topic: permits
     url: "https://daconoco.gov/875/Building-Codes-Permits"
-  - name: Erie
+  - name: "Erie"
     topic: licenses
     url: "https://www.erieco.gov/120/Contractor-Licensing"
-  - name: Evans
+  - name: "Evans"
     topic: permits
     url: "https://www.evanscolorado.gov/building-business-development/building-and-renovating/building-permit-applications/"
-  - name: Firestone
+  - name: "Firestone"
     topic: licenses
     url: "https://www.firestoneco.gov/98/Contractor-Licenses"
-  - name: Frederick
+  - name: "Frederick"
     topic: licenses
     url: "https://www.frederickco.gov/904/Contractor-License"
-  - name: Greeley
+  - name: "Greeley"
     topic: permits
     url: "https://greeleyco.gov/business/construction-and-growth/building-permits-and-inspections/"
-  - name: Hudson
+  - name: "Hudson"
     topic: permits
     url: "https://hudsonco.gov/166/Building-Inspection-Code-Enforcement"
-  - name: Johnstown
+  - name: "Johnstown"
     topic: permits
     url: "https://johnstownco.gov/212/Building-Permits"
-  - name: Milliken
+  - name: "Milliken"
     topic: licenses
     url: "https://www.millikenco.gov/162/Contractor-Licenses"
-  - name: Severance
+  - name: "Severance"
     topic: permits
     url: "https://co-severance.civicplus.com/173/Building-Permits"
 ---

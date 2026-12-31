@@ -10,14 +10,16 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.summitcountyco.gov"
 offices:
-  - name: Summit County
+  - name: "Summit County"
     topic: licenses
     url: "https://www.summitcountyco.gov/services/community_development/building_inspection/contractor_registrations/index.php"
-  - name: Summit County
+  - name: "Summit County"
     topic: permits
     url: "https://www.summitcountyco.gov/services/community_development/building_inspection/index.php"
-  - name: Keystone
+    phone: "970-668-3170"
+  - name: "Keystone"
     topic: permits
     url: "https://www.keystoneco.gov/building-permit"
 ---

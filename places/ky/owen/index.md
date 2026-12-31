@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://www.owencountyky.us"
+offices:
+  - name: "Owenton"
+    topic: permits
+    url: "https://cityofowentonky.us/"
+    phone: "502-484-2313"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Owen County. The state rules are the same everywhere in Kentucky.

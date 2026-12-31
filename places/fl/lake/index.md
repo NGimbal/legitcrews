@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.lakecountyfl.gov"
 offices:
-  - name: Clermont
+  - name: "Lake County"
+    topic: permits
+    url: "https://mcdplus.lakecountyfl.gov/oprs_PT/"
+    phone: "352-343-9653"
+  - name: "Clermont"
     topic: permits
     url: "https://clermontfl.gov/508/building-services"
 ---

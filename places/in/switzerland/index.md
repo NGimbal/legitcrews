@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://in.gov"
+offices:
+  - name: "Switzerland County"
+    topic: permits
+    url: "https://in.gov/counties/switzerland/departments-a-e/building-inspector-planning-and-zoning"
+    phone: "812-427-4445"
 ---
 
 The state licenses plumbers in Switzerland County. The state rules are the same everywhere in Indiana.

@@ -10,6 +10,12 @@ reviewed: false
 rules: []
 todo:
   - Check Hudson Falls and Fort Edward
+website: "https://www.washingtoncountyny.gov"
+offices:
+  - name: "Washington County"
+    topic: permits
+    url: "https://www.washingtoncountyny.gov/447/Building-Permit-Application-PDF"
+    phone: "518-746-2150"
 ---
 
 We haven't confirmed the contractor license rules in Washington County yet. Call the local building department before you hire or start work.

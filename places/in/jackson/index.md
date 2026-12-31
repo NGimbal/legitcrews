@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.jacksoncounty.in.gov"
+offices:
+  - name: "Jackson County"
+    topic: permits
+    url: "https://www.jacksoncounty.in.gov/government/departments_i-z/planning_and_zoning/issued_permits.php"
 ---
 
 The state licenses plumbers in Jackson County. The state rules are the same everywhere in Indiana.

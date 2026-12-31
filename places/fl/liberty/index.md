@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://libertycountyfl.org"
+offices:
+  - name: "Liberty County"
+    topic: permits
+    url: "https://libertycountyfl.org/growth-management/building-department/"
+    phone: "850-643-2215"
 ---
 
 The state licenses most construction trades in Liberty County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

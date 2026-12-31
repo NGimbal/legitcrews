@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.nortonva.gov"
+offices:
+  - name: "Norton"
+    topic: permits
+    url: "https://www.nortonva.gov/71/Building-Inspection-Zoning"
+    phone: "276-679-1160"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Norton. The state rules are the same everywhere in Virginia.

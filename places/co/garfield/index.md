@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.garfieldcountyco.gov"
+offices:
+  - name: "Garfield County"
+    topic: permits
+    url: "https://www.garfieldcountyco.gov/community-development/building-division/"
 ---
 
 The state licenses electricians and plumbers in Garfield County. The state rules are the same everywhere in Colorado.

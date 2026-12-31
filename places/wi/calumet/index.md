@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.calumetcounty.org"
+offices:
+  - name: "Calumet County"
+    topic: permits
+    url: "https://www.co.calumet.wi.us/724/Permits-Licenses"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Calumet County. The state rules are the same everywhere in Wisconsin.

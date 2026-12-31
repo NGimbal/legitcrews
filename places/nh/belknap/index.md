@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: nh
 rules: []
 todo: []
+website: "https://belknapcounty.gov"
 offices:
-  - name: Belmont
+  - name: "Belmont"
     topic: permits
     url: "https://belmontnh.gov/departments/building-department/"
-  - name: Gilford
+  - name: "Gilford"
     topic: permits
     url: "https://www.gilfordnh.gov/building_permits_subdivisions_site_plans"
-  - name: Laconia
+  - name: "Laconia"
     topic: permits
     url: "https://ecode360.com/15046084"
 ---

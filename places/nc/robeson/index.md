@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.robesoncountync.gov"
+offices:
+  - name: "Robeson County"
+    topic: permits
+    url: "https://www.robesoncountync.gov/single-post/how-to-apply-for-building-permits-for-home-renovations"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Robeson County. The state rules are the same everywhere in North Carolina.

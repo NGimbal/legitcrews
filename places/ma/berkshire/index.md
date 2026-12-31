@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: ma
 rules: []
 todo: []
+offices:
+  - name: "Great Barrington"
+    topic: permits
+    url: "https://www.townofgbma.gov/241/Online-Permitting-Program"
+  - name: "Pittsfield"
+    topic: permits
+    url: "https://www.pittsfieldma.gov/224/Online-Permitting"
+    phone: "413-499-9440"
 ---
 
 The state licenses construction supervisors, electricians and plumbers, and registers home improvement contractors in Berkshire County. The state rules are the same everywhere in Massachusetts.

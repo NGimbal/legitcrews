@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://greggcounty.texas.gov"
+offices:
+  - name: "Longview"
+    topic: permits
+    url: "https://www.longviewtexas.gov/2172/Building-Inspection"
+    phone: "903-239-5598"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Gregg County. Texas doesn't license general contractors or roofers at the state level.

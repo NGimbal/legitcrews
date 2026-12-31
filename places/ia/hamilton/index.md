@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.hamiltoncounty.iowa.gov"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Hamilton County. The state rules are the same everywhere in Iowa.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.logancountyco.gov"
+offices:
+  - name: "Logan County"
+    topic: permits
+    url: "https://www.logancountyco.gov/166/Planning-Zoning-Building-Department"
 ---
 
 The state licenses electricians and plumbers in Logan County. The state rules are the same everywhere in Colorado.

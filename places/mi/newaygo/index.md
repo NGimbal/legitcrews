@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.newaygocountymi.gov"
+offices:
+  - name: "Newaygo County"
+    topic: permits
+    url: "https://www.newaygocountymi.gov/download-category/building-permits/"
+    phone: "231-689-7216"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Newaygo County. The state rules are the same everywhere in Michigan.

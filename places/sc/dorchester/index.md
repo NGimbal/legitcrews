@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.dorchestercountysc.gov"
 offices:
-  - name: Dorchester County
+  - name: "Dorchester County"
     topic: permits
     url: "https://www.dorchestercountysc.gov/government/building-services"
-  - name: Summerville
+    phone: "843-832-0011"
+  - name: "Summerville"
     topic: permits
     url: "https://summervillesc.gov/170/Building-Department"
 ---

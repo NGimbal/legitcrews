@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://www.yorkcounty.ne.gov"
+offices:
+  - name: "York County"
+    topic: permits
+    url: "https://www.yorkcounty.ne.gov/zoning.html"
+    phone: "402-366-8706"
 ---
 
 The state registers contractors and licenses electricians in York County. The state rules are the same everywhere in Nebraska.

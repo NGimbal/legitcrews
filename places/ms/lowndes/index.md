@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://www.lowndescountyms.com"
+offices:
+  - name: "Lowndes County"
+    topic: permits
+    url: "https://www.lowndescountyms.com/159/Building-Inspection"
+    phone: "662-328-2424"
 ---
 
 The state licenses commercial and residential contractors in Lowndes County. The state rules are the same everywhere in Mississippi.

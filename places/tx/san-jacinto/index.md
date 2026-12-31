@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.san-jacinto.tx.us"
+offices:
+  - name: "San Jacinto County"
+    topic: permits
+    url: "https://www.co.san-jacinto.tx.us/page/sanjacinto.PermitDepartment"
+    phone: "936-653-3823"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in San Jacinto County. Texas doesn't license general contractors or roofers at the state level.

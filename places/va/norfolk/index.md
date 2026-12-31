@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.norfolk.gov"
 offices:
-  - name: Norfolk
+  - name: "Norfolk"
     topic: permits
-    url: "https://www.norfolk.gov/6539/Trade-Permits"
+    url: "https://www.norfolk.gov/6538/72747/Building-Permits?activeLiveTab=widgets"
+    phone: "757-664-4752"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Norfolk. The state rules are the same everywhere in Virginia.

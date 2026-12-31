@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.dimmitcounty.org"
+offices:
+  - name: "Dimmit County"
+    topic: permits
+    url: "https://www.dimmitcounty.org/government/departments/grants_and_planning.php"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Dimmit County. Texas doesn't license general contractors or roofers at the state level.

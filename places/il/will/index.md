@@ -10,17 +10,25 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://willcounty.gov"
 offices:
-  - name: Will County
+  - name: "Will County"
     topic: licenses
     url: "https://willcounty.gov/County-Offices/Economic-Development/Land-Use/Building-Division/FileId/3092"
-  - name: Will County
+  - name: "Will County"
     topic: permits
-    url: "https://willcounty.gov/Residents/Permits-Licenses-and-Records"
-  - name: Joliet
+    url: "https://willcounty.gov/County-Offices/Economic-Development/Land-Use/Building-Division/FileId/1989"
+    phone: "815-727-8634"
+  - name: "Will County"
+    topic: portal
+    url: "https://co-will-il.smartgovcommunity.com/"
+  - name: "Frankfort"
+    topic: permits
+    url: "https://www.frankfortil.org/departments/building/permits_inspections.php"
+  - name: "Joliet"
     topic: licenses
     url: "https://www.joliet.gov/government/departments/community-development/building-inspectional-services-division/building-code-information"
-  - name: Joliet
+  - name: "Joliet"
     topic: permits
     url: "https://www.joliet.gov/government/departments/community-development/building-inspectional-services-division/building-permit-forms"
 ---

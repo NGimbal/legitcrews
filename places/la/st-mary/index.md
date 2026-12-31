@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://www.stmaryparishla.gov"
+offices:
+  - name: "St. Mary Parish"
+    topic: permits
+    url: "https://www.stmaryparishla.gov/planning-zoning-department/"
+  - name: "Franklin"
+    topic: permits
+    url: "https://www.franklin-la.com/topic/index.php?topicid=12&structureid=12"
 ---
 
 The state licenses contractors and plumbers in St. Mary Parish. The state rules are the same everywhere in Louisiana.

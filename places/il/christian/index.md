@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://christiancountyil.com"
+offices:
+  - name: "Christian County"
+    topic: permits
+    url: "https://christiancountyil.com/zoning/"
+  - name: "Taylorville"
+    topic: permits
+    url: "https://taylorville.net/building-zoning/"
+    phone: "217-824-8713"
 ---
 
 The state licenses roofers and plumbers in Christian County. The state rules are the same everywhere in Illinois.

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://moffatcounty.colorado.gov"
 offices:
-  - name: Moffat County
+  - name: "Moffat County"
     topic: permits
     url: "https://moffatcounty.colorado.gov/government/departments/building-department"
 ---

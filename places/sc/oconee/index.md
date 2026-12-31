@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: "Oconee County"
+    topic: permits
+    url: "https://oconeesc.com/building-codes-home"
+    phone: "864-718-1005"
 ---
 
 The state licenses commercial and residential contractors in Oconee County. The state rules are the same everywhere in South Carolina.

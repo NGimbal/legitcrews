@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.douglascountywi.gov"
 offices:
-  - name: Superior
+  - name: "Douglas County"
+    topic: permits
+    url: "https://www.douglascountywi.gov/289/Permit-Applications"
+    phone: "715-395-1341"
+  - name: "Superior"
     topic: permits
     url: "https://www.superiorwi.gov/325/Building-Permits"
 ---

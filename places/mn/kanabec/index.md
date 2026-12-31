@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.kanabeccounty.org"
+offices:
+  - name: "Kanabec County"
+    topic: permits
+    url: "https://www.kanabeccounty.org/departments/licenses_and_permits.php"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Kanabec County. The state rules are the same everywhere in Minnesota.

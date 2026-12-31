@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.bentoncomo.com"
 offices:
-  - name: Cole Camp
+  - name: "Cole Camp"
     topic: permits
     url: "https://ecode360.com/29956952"
-  - name: Warsaw
+  - name: "Lincoln"
+    topic: permits
+    url: "https://www.lincolnmissouri.com/services/permits"
+    phone: "660-547-2718"
+  - name: "Warsaw"
     topic: permits
     url: "https://www.warsawmo.gov/buildingpermits"
 ---

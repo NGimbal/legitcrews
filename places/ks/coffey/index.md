@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.coffeycountyks.org"
+offices:
+  - name: "Coffey County"
+    topic: permits
+    url: "https://coffeycountyks.org/254/Planning-Zoning"
+  - name: "Burlington"
+    topic: permits
+    url: "https://burlingtonkansas.gov/city-departments-services/building-permits-and-fees/"
 ---
 
 The state registers roofers in Coffey County. The state rules are the same everywhere in Kansas.

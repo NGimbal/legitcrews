@@ -10,8 +10,17 @@ reviewed: false
 rules: []
 todo:
   - Check Geneva and Canandaigua
+website: "https://www.ontariocountyny.gov"
 offices:
-  - name: Victor
+  - name: "Ontario County"
+    topic: permits
+    url: "https://www.ontariocountyny.gov/829/Forms-Permits-Documents"
+    phone: "585-396-4000"
+  - name: "Canandaigua"
+    topic: permits
+    url: "https://www.canandaiguanewyork.gov/188/Fees-Permits"
+    phone: "585-396-5000"
+  - name: "Victor"
     topic: permits
     url: "https://www.townofvictorny.gov/158/Building-Permit-Forms-Applications"
 ---

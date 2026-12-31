@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: "Dickenson County"
+    topic: permits
+    url: "https://dickensonva.org/101/Building-Department"
+    phone: "276-926-1673"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Dickenson County. The state rules are the same everywhere in Virginia.

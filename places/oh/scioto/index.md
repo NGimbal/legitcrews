@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://sciotocountyoh.com"
+offices:
+  - name: "Portsmouth"
+    topic: permits
+    url: "https://portsmouthohio.org/departments/engineering-department/building-department/"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Scioto County. The state rules are the same everywhere in Ohio.

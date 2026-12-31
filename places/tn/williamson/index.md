@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://williamsoncounty-tn.gov"
 offices:
-  - name: Williamson County
+  - name: "Williamson County"
     topic: permits
     url: "https://williamsoncounty-tn.gov/393"
+    phone: "615-790-5718"
+  - name: "Franklin"
+    topic: permits
+    url: "https://www.franklintn.gov/services/development-building-services/development-building-services/permits"
 ---
 
 The state licenses contractors above a set job size in Williamson County. The state rules are the same everywhere in Tennessee.

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://www.mineralwv.gov"
+offices:
+  - name: "Mineral County"
+    topic: permits
+    url: "https://www.mineralwv.gov/planning-commission-building-permits/"
+    phone: "304-788-1321"
 ---
 
 The state licenses contractors, electricians and plumbers in Mineral County. The state rules are the same everywhere in West Virginia.

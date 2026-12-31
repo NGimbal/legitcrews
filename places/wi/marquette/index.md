@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.marquettecountywi.gov"
 offices:
-  - name: Marquette County
+  - name: "Marquette County"
     topic: permits
     url: "https://www.marquettecountywi.gov/zoning/"
+  - name: "Westfield"
+    topic: permits
+    url: "https://www.townofwestfieldsaukwi.gov/forms-permits/"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Marquette County. The state rules are the same everywhere in Wisconsin.

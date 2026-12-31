@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.owencounty.in.gov"
+offices:
+  - name: "Owen County"
+    topic: permits
+    url: "https://www.owencounty.in.gov/departments/building/"
 ---
 
 The state licenses plumbers in Owen County. The state rules are the same everywhere in Indiana.

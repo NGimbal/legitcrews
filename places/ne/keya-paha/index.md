@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://keyapahacountyne.gov"
+offices:
+  - name: "Keya Paha County"
+    topic: permits
+    url: "https://keyapahacountyne.gov/planning-and-zoning/forms-permits-and-regulations/"
 ---
 
 The state registers contractors and licenses electricians in Keya Paha County. The state rules are the same everywhere in Nebraska.

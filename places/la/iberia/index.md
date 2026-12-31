@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://iberiaparishgovernment.com"
+offices:
+  - name: "Iberia Parish"
+    topic: permits
+    url: "https://iberiaparishgovernment.com/permits/"
+    phone: "337-369-4438"
 ---
 
 The state licenses contractors and plumbers in Iberia Parish. The state rules are the same everywhere in Louisiana.

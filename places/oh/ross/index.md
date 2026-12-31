@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.rosscountyohio.gov"
+offices:
+  - name: "Ross County"
+    topic: permits
+    url: "https://rosscountybuilding.com/building-permits.html"
+    phone: "740-773-7200"
+  - name: "Chillicothe"
+    topic: permits
+    url: "https://www.chillicotheoh.gov/departments/building/index.php"
+    phone: "740-773-8955"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Ross County. The state rules are the same everywhere in Ohio.

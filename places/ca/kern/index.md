@@ -11,7 +11,11 @@ licensed_by: ca
 rules: []
 todo: []
 offices:
-  - name: California City
+  - name: "Kern County"
+    topic: permits
+    url: "https://www.kernpublicworks.com/services/development/building-inspection"
+    phone: "661-862-5100"
+  - name: "California City"
     topic: permits
     url: "https://www.californiacity-ca.gov/CC/index.php/building"
 ---

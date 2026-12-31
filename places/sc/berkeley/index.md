@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://berkeleycountysc.gov"
 offices:
-  - name: Berkeley County
+  - name: "Berkeley County"
     topic: permits
-    url: "https://berkeleycountysc.gov/dept/planning/"
-  - name: Goose Creek
+    url: "https://berkeleycountysc.gov/dept/codes/"
+  - name: "Goose Creek"
     topic: permits
     url: "https://www.goosecreeksc.gov/government/departments/administration/building-permits/residential-permits"
-  - name: Moncks Corner
+  - name: "Moncks Corner"
     topic: permits
     url: "https://monckscornersc.gov/government/community-development/building-permits-inspections"
 ---

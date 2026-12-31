@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.ward.tx.us"
+offices:
+  - name: "Monahans"
+    topic: permits
+    url: "https://www.cityofmonahans.org/217/Permits-Licensing"
+    phone: "432-943-4343"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Ward County. Texas doesn't license general contractors or roofers at the state level.

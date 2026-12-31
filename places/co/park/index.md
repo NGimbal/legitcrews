@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.parkcountyco.gov"
 offices:
-  - name: Park County
+  - name: "Park County"
     topic: permits
     url: "https://www.parkcountyco.gov/75/Building"
+    phone: "719-836-2771"
 ---
 
 The state licenses electricians and plumbers in Park County. The state rules are the same everywhere in Colorado.

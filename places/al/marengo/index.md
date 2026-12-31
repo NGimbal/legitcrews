@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://www.marengocountyal.com"
+offices:
+  - name: "Demopolis"
+    topic: permits
+    url: "https://demopolisal.gov/building-permits/"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Marengo County. The state rules are the same everywhere in Alabama.

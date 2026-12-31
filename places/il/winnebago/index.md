@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://wincoil.gov"
 offices:
-  - name: Rockford
+  - name: "Winnebago County"
+    topic: permits
+    url: "https://wincoil.gov/departments/community-development/building-division"
+  - name: "Rockford"
     topic: permits
     url: "https://www.rockfordil.gov/442/Building-Permits"
 ---

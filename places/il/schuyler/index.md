@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.schuylercounty.org"
 ---
 
 The state licenses roofers and plumbers in Schuyler County. The state rules are the same everywhere in Illinois.

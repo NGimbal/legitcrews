@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+offices:
+  - name: "Berkeley County"
+    topic: permits
+    url: "https://www.berkeleywv.org/580/Building-Permit-Process"
+  - name: "Martinsburg"
+    topic: permits
+    url: "https://www.cityofmartinsburg.org/residents/city-services/apply-for-a-building-permit"
+    phone: "304-264-2131"
 ---
 
 The state licenses contractors, electricians and plumbers in Berkeley County. The state rules are the same everywhere in West Virginia.

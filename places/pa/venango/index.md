@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.venangocountypa.gov"
+offices:
+  - name: "Venango County"
+    topic: permits
+    url: "https://www.venangocountypa.gov/departments/planning_commission/municipal_services.php"
+    phone: "814-432-9689"
 ---
 
 The state registers home improvement contractors in Venango County. The state rules are the same everywhere in Pennsylvania.

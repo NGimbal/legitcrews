@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://shermancounty.nebraska.gov"
+offices:
+  - name: "Sherman County"
+    topic: permits
+    url: "https://shermancounty.nebraska.gov/sherman-county-planning-and-zoning"
 ---
 
 The state registers contractors and licenses electricians in Sherman County. The state rules are the same everywhere in Nebraska.

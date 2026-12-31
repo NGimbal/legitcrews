@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://www.kentoncountyky.gov"
+offices:
+  - name: "Kenton County"
+    topic: permits
+    url: "https://www.kentoncountyky.gov/238/Zoning-Permit"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Kenton County. The state rules are the same everywhere in Kentucky.

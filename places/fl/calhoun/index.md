@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.calhouncountyfl.gov"
 offices:
-  - name: Calhoun County
+  - name: "Calhoun County"
     topic: permits
     url: "https://www.calhouncountyfl.gov/building-department/"
 ---

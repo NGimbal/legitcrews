@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.co.mckinley.nm.us"
 offices:
-  - name: Gallup
+  - name: "McKinley County"
+    topic: permits
+    url: "https://www.co.mckinley.nm.us/243/Land-Use"
+    phone: "505-863-1400"
+  - name: "Gallup"
     topic: permits
     url: "https://gallupnm.gov/779/Building-Permits"
 ---

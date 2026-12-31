@@ -10,8 +10,17 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.eatoncounty.org"
 offices:
-  - name: Charlotte
+  - name: "Eaton County"
+    topic: licenses
+    url: "https://www.eatoncounty.org/292/Contractor-Applications-Registration-For"
+    phone: "517-543-3004"
+  - name: "Eaton County"
+    topic: permits
+    url: "https://www.eatoncounty.org/294/Homeowner-Permit-Applications"
+    phone: "517-543-3004"
+  - name: "Charlotte"
     topic: permits
     url: "https://www.charlottemi.gov/315/Building-Planning"
 ---

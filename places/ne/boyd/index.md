@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://boydcounty.ne.gov"
+offices:
+  - name: "Boyd County"
+    topic: permits
+    url: "https://boydcounty.ne.gov/planning-and-zoning/forms-permits-and-regulations/"
 ---
 
 The state registers contractors and licenses electricians in Boyd County. The state rules are the same everywhere in Nebraska.

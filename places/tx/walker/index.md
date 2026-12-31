@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.walker.tx.us"
+offices:
+  - name: "Walker County"
+    topic: permits
+    url: "https://www.co.walker.tx.us/department/division.php?structureid=199"
+    phone: "936-436-4939"
+  - name: "Huntsville"
+    topic: permits
+    url: "https://www.huntsvilletx.gov/159/Building-Permits"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Walker County. Texas doesn't license general contractors or roofers at the state level.

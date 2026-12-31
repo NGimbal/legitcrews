@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.wilkinsoncounty.net"
+offices:
+  - name: "Wilkinson County"
+    topic: permits
+    url: "https://www.wilkinsoncounty.net/permit-applications/"
+    phone: "478-946-2236"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Wilkinson County. The state rules are the same everywhere in Georgia.

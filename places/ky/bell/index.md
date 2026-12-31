@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://bellcountyclerk.ky.gov"
+offices:
+  - name: "Middlesboro"
+    topic: permits
+    url: "https://middlesboroky.com/zoning-planning"
+    phone: "606-248-5670"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Bell County. The state rules are the same everywhere in Kentucky.

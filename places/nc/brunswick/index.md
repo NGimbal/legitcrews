@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.brunswickcountync.gov"
 offices:
-  - name: Brunswick County
+  - name: "Brunswick County"
     topic: permits
     url: "https://www.brunswickcountync.gov/184/Do-I-Need-a-Permit"
+    phone: "910-253-2021"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Brunswick County. The state rules are the same everywhere in North Carolina.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.co.mountrail.nd.us"
+offices:
+  - name: "Mountrail County"
+    topic: permits
+    url: "https://www.co.mountrail.nd.us/pages/planning-and-zoning"
 ---
 
 The state licenses contractors, electricians and plumbers in Mountrail County. The state rules are the same everywhere in North Dakota.

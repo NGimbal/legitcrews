@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+website: "https://www.santacruzcountyaz.gov"
+offices:
+  - name: "Santa Cruz County"
+    topic: permits
+    url: "https://www.santacruzcountyaz.gov/440/Building-Department"
+    phone: "520-375-7800"
 ---
 
 The state licenses contractors in nearly every trade in Santa Cruz County. The state rules are the same everywhere in Arizona.

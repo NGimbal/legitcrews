@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://harrisoncountyms.gov"
 offices:
-  - name: Harrison County
+  - name: "Harrison County"
     topic: permits
     url: "https://harrisoncountyms.gov/how_do_i_/obtain/a_building_permit.php"
 ---

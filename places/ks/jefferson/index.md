@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.jfcountyks.com"
+offices:
+  - name: "Jefferson County"
+    topic: permits
+    url: "https://www.jfcountyks.com/963/Building-Permits"
 ---
 
 The state registers roofers in Jefferson County. The state rules are the same everywhere in Kansas.

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://yanceycountync.gov"
 offices:
-  - name: Yancey County
+  - name: "Yancey County"
     topic: permits
     url: "https://yanceycountync.gov/163/Building-Inspections"
 ---

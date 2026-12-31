@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+website: "https://www.yumacountyaz.gov"
 offices:
-  - name: San Luis
+  - name: "Yuma County"
+    topic: permits
+    url: "https://www.yumacountyaz.gov/Departments/Development-Services/Building-Safety-Division"
+  - name: "San Luis"
     topic: permits
     url: "https://www.sanluisaz.gov/departments/development_services/building_safety/building_permits.php"
-  - name: Yuma
+  - name: "Yuma"
     topic: permits
     url: "https://www.yumaaz.gov/residents/building-permits"
 ---

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.dadecounty-ga.gov"
 offices:
-  - name: Dade County
+  - name: "Dade County"
     topic: permits
     url: "https://www.dadecounty-ga.gov/198/Licenses-Permits"
 ---

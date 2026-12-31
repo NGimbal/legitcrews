@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://lickingcounty.gov"
+offices:
+  - name: "Licking County"
+    topic: permits
+    url: "https://lickingcounty.gov/depts/building/"
+    phone: "740-349-6671"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Licking County. The state rules are the same everywhere in Ohio.

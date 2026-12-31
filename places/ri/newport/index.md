@@ -11,16 +11,16 @@ licensed_by: ri
 rules: []
 todo: []
 offices:
-  - name: Jamestown
+  - name: "Jamestown"
     topic: permits
     url: "https://www.jamestownri.gov/buuildingzoning"
-  - name: Middletown
+  - name: "Middletown"
     topic: permits
     url: "https://middletownri.gov/158/Building-Zoning-Department"
-  - name: Newport
+  - name: "Newport"
     topic: permits
     url: "https://newportri.gov/en-us/i-want-to/apply-for/a-position-on-a-board-or-commission-(1)"
-  - name: Portsmouth
+  - name: "Portsmouth"
     topic: permits
     url: "https://www.portsmouthri.gov/138/Building-Inspection"
 ---

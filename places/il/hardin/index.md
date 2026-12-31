@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://hardincountyil.gov"
 ---
 
 The state licenses roofers and plumbers in Hardin County. The state rules are the same everywhere in Illinois.

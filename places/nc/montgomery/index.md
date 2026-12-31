@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.montgomerycountync.gov"
+offices:
+  - name: "Montgomery County"
+    topic: permits
+    url: "https://www.montgomerycountync.gov/218/Inspections-Department"
+    phone: "910-572-3304"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Montgomery County. The state rules are the same everywhere in North Carolina.

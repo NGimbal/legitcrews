@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.co.alleghany.va.us"
+offices:
+  - name: "Alleghany County"
+    topic: permits
+    url: "https://www.co.alleghany.va.us/public-works/building-inspections/"
+    phone: "540-863-6654"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Alleghany County. The state rules are the same everywhere in Virginia.

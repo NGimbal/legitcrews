@@ -10,13 +10,16 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.sandovalcountynm.gov"
 offices:
-  - name: Sandoval County
+  - name: "Sandoval County"
     topic: permits
     url: "https://www.sandovalcountynm.gov/departments/planning-zoning/"
-  - name: Rio Rancho
+    phone: "505-867-7500"
+  - name: "Rio Rancho"
     topic: permits
-    url: "https://ecode360.com/50563243"
+    url: "https://rrnm.gov/4344/Get-a-Permit"
+    phone: "505-891-5005"
 ---
 
 The state licenses contractors in nearly every trade in Sandoval County. The state rules are the same everywhere in New Mexico.

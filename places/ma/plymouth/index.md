@@ -10,23 +10,28 @@ reviewed: false
 licensed_by: ma
 rules: []
 todo: []
+website: "https://plymouthcountyma.gov"
 offices:
-  - name: Abington
+  - name: "Abington"
     topic: permits
     url: "https://www.abingtonma.gov/article/1788347"
-  - name: Hanover
+  - name: "Hanover"
     topic: permits
     url: "https://www.hanover-ma.gov/building-and-inspectional-services"
-  - name: Hanson
+  - name: "Hanson"
     topic: permits
     url: "https://www.hanson-ma.gov/hanson-building-department"
-  - name: Hingham
+  - name: "Hingham"
     topic: permits
     url: "https://hingham-ma.gov/207/Building"
-  - name: Marshfield
+  - name: "Marshfield"
     topic: permits
     url: "https://www.marshfield-ma.gov/departments/town_hall/building/apply_for_permits.php"
-  - name: Whitman
+  - name: "Plymouth"
+    topic: permits
+    url: "https://www.plymouth-ma.gov/349/Inspectional-Services"
+    phone: "508-747-1620"
+  - name: "Whitman"
     topic: permits
     url: "https://whitman-ma.gov/127/Building"
 ---

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://www.calhouncountyar.com"
 offices:
-  - name: Hampton
+  - name: "Hampton"
     topic: permits
     url: "https://cityofhamptonar.gov/building-permits-and-inspections"
 ---

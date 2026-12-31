@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://custercountyne.gov"
+offices:
+  - name: "Custer County"
+    topic: permits
+    url: "https://custercountyne.gov/planning-and-zoning/forms-permits-and-regulations/"
 ---
 
 The state registers contractors and licenses electricians in Custer County. The state rules are the same everywhere in Nebraska.

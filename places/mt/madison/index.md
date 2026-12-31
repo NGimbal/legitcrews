@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://madisoncountymt.gov"
+offices:
+  - name: "Madison County"
+    topic: permits
+    url: "https://madisoncountymt.gov/307/Planning"
+    phone: "406-898-4331"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Madison County. The state rules are the same everywhere in Montana.

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://etowahcounty.org"
+offices:
+  - name: "Gadsden"
+    topic: permits
+    url: "https://www.cityofgadsden.com/93/Building-Department"
+    phone: "256-549-4500"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Etowah County. The state rules are the same everywhere in Alabama.

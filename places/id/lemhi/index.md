@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.lemhicountyidaho.org"
+offices:
+  - name: "Lemhi County"
+    topic: permits
+    url: "https://www.lemhicountyidaho.org/256/Building-Department-Forms"
+    phone: "208-742-1703"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Lemhi County. The state rules are the same everywhere in Idaho.

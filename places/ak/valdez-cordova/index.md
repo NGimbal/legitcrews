@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ak
 rules: []
 todo: []
+offices:
+  - name: "Valdez"
+    topic: permits
+    url: "https://www.valdezak.gov/924/Forms-Permits-Applications"
 ---
 
 The state registers contractors and certifies electricians and plumbers in Valdez-Cordova Census Area. The state rules are the same everywhere in Alaska.

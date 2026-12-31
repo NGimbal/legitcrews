@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.isanticountymn.gov"
 offices:
-  - name: Braham
+  - name: "Isanti County"
+    topic: permits
+    url: "https://www.isanticountymn.gov/720/Apply-for-Specific-Permits"
+    phone: "763-689-3859"
+  - name: "Braham"
     topic: permits
     url: "https://brahammn.gov/building-permits"
 ---

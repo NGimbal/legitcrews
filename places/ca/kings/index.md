@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.countyofkingsca.gov"
+offices:
+  - name: "Kings County"
+    topic: permits
+    url: "https://www.countyofkingsca.gov/departments/community-development-agency/information/building-ordinance"
+    phone: "559-852-2670"
 ---
 
 The state licenses contractors in Kings County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

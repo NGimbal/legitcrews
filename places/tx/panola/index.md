@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.panola.tx.us"
+offices:
+  - name: "Carthage"
+    topic: permits
+    url: "https://www.carthagetexas.com/departments/inspection_code_enforcement/index.php"
+    phone: "903-693-3868"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Panola County. Texas doesn't license general contractors or roofers at the state level.

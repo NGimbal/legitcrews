@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.dyercounty.com"
 offices:
-  - name: Dyersburg
+  - name: "Dyer County"
+    topic: permits
+    url: "https://www.dyercounty.com/building-and-zoning-office"
+  - name: "Dyersburg"
     topic: permits
     url: "https://www.dyersburgtn.gov/214/Permit-Application"
+    phone: "731-288-7612"
 ---
 
 The state licenses contractors above a set job size in Dyer County. The state rules are the same everywhere in Tennessee.

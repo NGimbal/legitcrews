@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://grantcountyoregon.net"
+offices:
+  - name: "Grant County"
+    topic: permits
+    url: "https://grantcountyoregon.net/250/Building-Permits"
 ---
 
 The state licenses contractors, electricians and plumbers in Grant County. The state rules are the same everywhere in Oregon.

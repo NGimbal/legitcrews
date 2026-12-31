@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://lasallecountyil.gov"
+offices:
+  - name: "LaSalle County"
+    topic: permits
+    url: "https://lasallecountyil.gov/388/Land-Use-Department"
 ---
 
 The state licenses roofers and plumbers in LaSalle County. The state rules are the same everywhere in Illinois.

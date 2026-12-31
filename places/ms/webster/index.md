@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "http://www.webstercountyms.org"
 offices:
-  - name: Eupora
+  - name: "Eupora"
     topic: permits
     url: "https://cityofeuporams.gov/building-department"
 ---

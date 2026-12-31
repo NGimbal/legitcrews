@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://wichitacountytx.com"
+offices:
+  - name: "Wichita Falls"
+    topic: permits
+    url: "https://www.wichitafallstx.gov/745/Building-Inspections"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Wichita County. Texas doesn't license general contractors or roofers at the state level.

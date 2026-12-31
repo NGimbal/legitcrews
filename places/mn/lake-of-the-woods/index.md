@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://lotwcounty.gov"
+offices:
+  - name: "Lake of the Woods County"
+    topic: permits
+    url: "http://files.dnr.state.mn.us/rlp/permits/water/LOTW_water_permit_contacts.html"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Lake of the Woods County. The state rules are the same everywhere in Minnesota.

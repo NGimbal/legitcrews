@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://caddo.gov"
 offices:
-  - name: Shreveport
+  - name: "Bossier City"
+    topic: permits
+    url: "https://www.bossiercity.org/157/Permits-Inspections-Division"
+    phone: "318-562-3030"
+  - name: "Shreveport"
     topic: permits
     url: "https://www.shreveportla.gov/817/Building-Permits"
 ---

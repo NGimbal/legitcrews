@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://sheridancounty.ne.gov"
+offices:
+  - name: "Sheridan County"
+    topic: permits
+    url: "https://sheridancounty.ne.gov/webpages/planning_zoning/planning_zoning.html"
 ---
 
 The state registers contractors and licenses electricians in Sheridan County. The state rules are the same everywhere in Nebraska.

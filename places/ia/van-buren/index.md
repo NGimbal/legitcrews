@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.vanburencounty.iowa.gov"
+offices:
+  - name: "Van Buren County"
+    topic: permits
+    url: "https://www.vanburencounty.iowa.gov/how_do_i_/apply_for_a_permit/index.php"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Van Buren County. The state rules are the same everywhere in Iowa.

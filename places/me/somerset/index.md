@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: me
 rules: []
 todo: []
+website: "https://somersetcountyme.gov"
+offices:
+  - name: "Skowhegan"
+    topic: permits
+    url: "https://www.skowhegan.org/97/Permit-Applications"
 ---
 
 The state licenses electricians, plumbers and fuel technicians in Somerset County. The state rules are the same everywhere in Maine.

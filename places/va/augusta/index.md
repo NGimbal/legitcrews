@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.co.augusta.va.us"
+offices:
+  - name: "Augusta County"
+    topic: permits
+    url: "https://www.co.augusta.va.us/government/departments-and-offices/building-inspection"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Augusta County. The state rules are the same everywhere in Virginia.

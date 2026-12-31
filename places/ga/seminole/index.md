@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.seminolecountyga.com"
+offices:
+  - name: "Seminole County"
+    topic: permits
+    url: "https://www.seminolecountyga.com/189/Planning-Development"
+    phone: "229-524-2878"
+  - name: "Donalsonville"
+    topic: permits
+    url: "https://www.donalsonvillega.org/docs-form/license-and-permit-forms"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Seminole County. The state rules are the same everywhere in Georgia.

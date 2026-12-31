@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.jcgov.us"
 offices:
-  - name: Rigby
+  - name: "Jefferson County"
+    topic: permits
+    url: "https://www.jcgov.us/"
+    phone: "208-745-7756"
+  - name: "Rigby"
     topic: permits
     url: "https://cityofrigby.gov/building-department/"
 ---

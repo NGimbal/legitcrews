@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.fremontcountyid.gov"
 offices:
-  - name: Fremont County
+  - name: "Fremont County"
     topic: permits
     url: "https://www.fremontcountyid.gov/197/Building"
 ---

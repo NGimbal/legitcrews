@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.sanjuancountyut.gov"
+offices:
+  - name: "San Juan County"
+    topic: permits
+    url: "https://www.sanjuancountyut.gov/294/Building-Codes-Being-Used"
+    phone: "435-587-3829"
 ---
 
 The state licenses contractors, electricians and plumbers in San Juan County. The state rules are the same everywhere in Utah.

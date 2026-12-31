@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+offices:
+  - name: "Edmonson County"
+    topic: permits
+    url: "https://www.ecplanningcommission.com/"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Edmonson County. The state rules are the same everywhere in Kentucky.

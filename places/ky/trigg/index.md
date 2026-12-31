@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://triggcounty.ky.gov"
+offices:
+  - name: "Trigg County"
+    topic: permits
+    url: "http://ctcplanning.com/commercial/"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Trigg County. The state rules are the same everywhere in Kentucky.

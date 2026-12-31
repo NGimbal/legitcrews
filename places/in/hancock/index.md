@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.hancockin.gov"
+offices:
+  - name: "Hancock County"
+    topic: permits
+    url: "https://hancockin.gov/311/Permits"
+    phone: "317-477-1125"
 ---
 
 The state licenses plumbers in Hancock County. The state rules are the same everywhere in Indiana.

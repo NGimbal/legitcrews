@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.zapata.tx.us"
+offices:
+  - name: "Zapata County"
+    topic: permits
+    url: "https://www.co.zapata.tx.us/page/zapata.code.enforcement"
+    phone: "956-765-6201"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Zapata County. Texas doesn't license general contractors or roofers at the state level.

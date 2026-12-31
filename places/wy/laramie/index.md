@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://www.laramiecountywy.gov"
 offices:
-  - name: Laramie County
+  - name: "Laramie County"
     topic: permits
     url: "https://www.laramiecountywy.gov/County-Government/County-Departments/Planning-Development"
+  - name: "Laramie County"
+    topic: portal
+    url: "https://co-laramie-wy.smartgovcommunity.com/Public/Home"
 ---
 
 The state licenses electricians in Laramie County. The state rules are the same everywhere in Wyoming.

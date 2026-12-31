@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://warrencountyva.gov"
+offices:
+  - name: "Warren County"
+    topic: permits
+    url: "https://warrencountyva.gov/157/Building-Inspections-Permits"
+    phone: "540-636-9973"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Warren County. The state rules are the same everywhere in Virginia.

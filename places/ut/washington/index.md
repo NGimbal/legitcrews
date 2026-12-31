@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.washco.utah.gov"
 offices:
-  - name: Washington
+  - name: "Washington County"
+    topic: permits
+    url: "https://www.washco.utah.gov/departments/community-development/request-for-inspections/"
+    phone: "435-301-7250"
+  - name: "Washington"
     topic: permits
     url: "https://washingtonutah.gov/development/building"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.torrancecountynm.org"
+offices:
+  - name: "Torrance County"
+    topic: permits
+    url: "https://www.torrancecountynm.org/departments/planning-zoning"
 ---
 
 The state licenses contractors in nearly every trade in Torrance County. The state rules are the same everywhere in New Mexico.

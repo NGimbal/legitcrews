@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.lunenburgva.gov"
+offices:
+  - name: "Lunenburg County"
+    topic: permits
+    url: "https://www.lunenburgva.gov/services/building_inspection/permit_applications.php"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Lunenburg County. The state rules are the same everywhere in Virginia.

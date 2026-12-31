@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://webstercounty.ne.gov"
+offices:
+  - name: "Webster County"
+    topic: permits
+    url: "https://webstercounty.ne.gov/webpages/planning_zoning/planning_zoning.html"
+    phone: "402-746-2717"
 ---
 
 The state registers contractors and licenses electricians in Webster County. The state rules are the same everywhere in Nebraska.

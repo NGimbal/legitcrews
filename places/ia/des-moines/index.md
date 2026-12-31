@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://desmoinescounty.iowa.gov"
+offices:
+  - name: "Des Moines County"
+    topic: permits
+    url: "https://desmoinescounty.iowa.gov/land_use/"
+    phone: "319-753-4313"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Des Moines County. The state rules are the same everywhere in Iowa.

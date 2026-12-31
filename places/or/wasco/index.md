@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://wascocountyor.gov"
+offices:
+  - name: "Wasco County"
+    topic: permits
+    url: "https://wascocountyor.gov/departments/planning/zoning_and_permits.php"
 ---
 
 The state licenses contractors, electricians and plumbers in Wasco County. The state rules are the same everywhere in Oregon.

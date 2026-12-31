@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://henrycounty.iowa.gov"
+offices:
+  - name: "Henry County"
+    topic: permits
+    url: "https://henrycounty.iowa.gov/planning-and-zoning/"
+  - name: "Mount Pleasant"
+    topic: permits
+    url: "https://cityofmountpleasantiowa.org/building-zoning/permits-fees/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Henry County. The state rules are the same everywhere in Iowa.

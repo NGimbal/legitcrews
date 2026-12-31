@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://masoncountyil.gov"
+offices:
+  - name: "Mason County"
+    topic: permits
+    url: "https://masoncountyil.gov/zoning/"
+    phone: "309-543-3759"
 ---
 
 The state licenses roofers and plumbers in Mason County. The state rules are the same everywhere in Illinois.

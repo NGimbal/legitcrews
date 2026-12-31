@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://fillmorecountyne.gov"
+offices:
+  - name: "Fillmore County"
+    topic: permits
+    url: "https://fillmorecountyne.gov/planning-and-zoning/forms-permits-and-regulations/"
 ---
 
 The state registers contractors and licenses electricians in Fillmore County. The state rules are the same everywhere in Nebraska.

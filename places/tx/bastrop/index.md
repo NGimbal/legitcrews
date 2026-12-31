@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.bastropcounty.gov"
+offices:
+  - name: "Bastrop County"
+    topic: permits
+    url: "https://www.bastropcounty.gov/page/ds.home"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Bastrop County. Texas doesn't license general contractors or roofers at the state level.

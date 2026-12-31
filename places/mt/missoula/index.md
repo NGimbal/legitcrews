@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://www.missoulacounty.gov"
 offices:
-  - name: Missoula County
+  - name: "Missoula County"
     topic: permits
     url: "https://www.missoulacounty.gov/departments/public-works/building-permits-inspections"
 ---

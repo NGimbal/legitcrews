@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.whitmancounty.gov"
 offices:
-  - name: Whitman County
+  - name: "Whitman County"
     topic: permits
     url: "https://www.whitmancounty.gov/268/Building-Development-Division"
 ---

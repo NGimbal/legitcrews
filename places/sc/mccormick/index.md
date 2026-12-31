@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.mccormickcountysc.org"
+offices:
+  - name: "McCormick County"
+    topic: permits
+    url: "https://www.mccormickcountysc.org/departments/building_department.php"
+    phone: "864-852-2231"
 ---
 
 The state licenses commercial and residential contractors in McCormick County. The state rules are the same everywhere in South Carolina.

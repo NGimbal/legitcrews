@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.leon.tx.us"
+offices:
+  - name: "Leon County"
+    topic: permits
+    url: "https://www.co.leon.tx.us/page/leon.permits"
+    phone: "903-536-2331"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Leon County. Texas doesn't license general contractors or roofers at the state level.

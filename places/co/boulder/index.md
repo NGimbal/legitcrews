@@ -10,29 +10,30 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://bouldercounty.gov"
 offices:
-  - name: Boulder County
+  - name: "Boulder County"
     topic: licenses
     url: "https://bouldercounty.gov/property-and-land/land-use/building/contractor-licensing/"
-  - name: Boulder County
+  - name: "Boulder County"
     topic: permits
     url: "https://bouldercounty.gov/property-and-land/land-use/building/building-permits/"
-  - name: Boulder
+  - name: "Boulder"
     topic: licenses
     url: "https://bouldercolorado.gov/contractor-license-guide"
-  - name: Boulder
+  - name: "Boulder"
     topic: permits
     url: "https://bouldercolorado.gov/services/building-permits-and-inspections"
-  - name: Lafayette
+  - name: "Lafayette"
     topic: licenses
     url: "https://www.lafayetteco.gov/363/Contractor-License-Information"
-  - name: Lafayette
+  - name: "Lafayette"
     topic: permits
     url: "https://www.lafayetteco.gov/362/Apply-for-Building-Permits"
-  - name: Longmont
+  - name: "Longmont"
     topic: licenses
     url: "https://longmontcolorado.gov/building-inspection/contractors-information-and-resources/"
-  - name: Superior
+  - name: "Superior"
     topic: permits
     url: "https://www.superiorcolorado.gov/Government/Departments/Planning-Building/Permit-Guidance"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://letchercountyclerk.ky.gov"
+offices:
+  - name: "Letcher County"
+    topic: permits
+    url: "https://letchercountyclerk.ky.gov/motor/permits-tags/"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Letcher County. The state rules are the same everywhere in Kentucky.

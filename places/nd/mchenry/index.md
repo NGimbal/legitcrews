@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.mchenrycountynd.gov"
+offices:
+  - name: "McHenry County"
+    topic: permits
+    url: "https://www.mchenrycountynd.gov/boards/county-planning-commission-zoning/"
 ---
 
 The state licenses contractors, electricians and plumbers in McHenry County. The state rules are the same everywhere in North Dakota.

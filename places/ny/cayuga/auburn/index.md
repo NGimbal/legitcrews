@@ -15,10 +15,10 @@ rules:
 todo:
   - Ask the office for a current license list
 offices:
-  - name: Auburn
+  - name: "Auburn"
     topic: licenses
     url: "https://ecode360.com/8968126"
-  - name: Auburn
+  - name: "Auburn"
     topic: permits
     url: "https://www.auburnny.gov/761/code-enforcement-office"
 ---

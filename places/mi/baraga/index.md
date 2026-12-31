@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://baragacounty.gov"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Baraga County. The state rules are the same everywhere in Michigan.

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.thomascountyks.gov"
 offices:
-  - name: Colby
+  - name: "Colby"
     topic: permits
     url: "https://www.cityofcolbyks.gov/3/Building-Department"
 ---

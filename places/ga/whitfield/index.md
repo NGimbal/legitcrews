@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.whitfieldcountyga.com"
+offices:
+  - name: "Whitfield County"
+    topic: permits
+    url: "https://www.whitfieldcountyga.com/government/departments/building_inspection/index.php"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Whitfield County. The state rules are the same everywhere in Georgia.

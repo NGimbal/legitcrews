@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.in.gov"
+offices:
+  - name: "Floyd County"
+    topic: permits
+    url: "https://www.in.gov/counties/floyd/department/building-and-development-services/building-permit-processes"
 ---
 
 The state licenses plumbers in Floyd County. The state rules are the same everywhere in Indiana.

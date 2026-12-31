@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.madisoncountyil.gov"
 offices:
-  - name: Madison County
+  - name: "Madison County"
     topic: permits
     url: "https://www.madisoncountyil.gov/departments/planning_and_development/building_permits.php"
 ---

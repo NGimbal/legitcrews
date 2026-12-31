@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://madisoncounty.iowa.gov"
 offices:
-  - name: Winterset
+  - name: "Madison County"
+    topic: permits
+    url: "https://madisoncounty.iowa.gov/offices/zoning/"
+  - name: "Winterset"
     topic: permits
     url: "https://winterset.gov/179/Building-Zoning-Department"
 ---

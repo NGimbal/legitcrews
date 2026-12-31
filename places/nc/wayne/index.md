@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: "Wayne County"
+    topic: permits
+    url: "https://www.waynegov.com/QuickLinks.aspx?CID=45"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Wayne County. The state rules are the same everywhere in North Carolina.

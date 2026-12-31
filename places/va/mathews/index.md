@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.mathewscountyva.gov"
 offices:
-  - name: Mathews County
+  - name: "Mathews County"
     topic: permits
-    url: "https://ecode360.com/8426280"
+    url: "https://www.mathewscountyva.gov/169/Building-Permit-Fees"
+    phone: "804-725-7172"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Mathews County. The state rules are the same everywhere in Virginia.

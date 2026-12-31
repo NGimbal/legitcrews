@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://www.wagonercounty.ok.gov"
 offices:
-  - name: Wagoner County
+  - name: "Wagoner County"
     topic: permits
-    url: "https://www.wagonercounty.ok.gov/222/Permitting"
-  - name: Coweta
+    url: "https://www.wagonercounty.ok.gov/218/Required-Building-Permit-Documents"
+  - name: "Coweta"
     topic: permits
     url: "https://cityofcoweta-ok.gov/216/Building-Inspections"
 ---

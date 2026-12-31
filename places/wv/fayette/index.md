@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://fayettecounty.wv.gov"
 offices:
-  - name: Oak Hill
+  - name: "Oak Hill"
     topic: permits
     url: "https://oakhillwv.gov/building-construction-permits/"
 ---

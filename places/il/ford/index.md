@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://fordcounty.illinois.gov"
+offices:
+  - name: "Ford County"
+    topic: permits
+    url: "https://fordcounty.illinois.gov/zoning/forms/"
+    phone: "217-379-9400"
 ---
 
 The state licenses roofers and plumbers in Ford County. The state rules are the same everywhere in Illinois.

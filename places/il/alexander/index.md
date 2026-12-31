@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://alexandercounty.illinois.gov"
+offices:
+  - name: "Alexander County"
+    topic: permits
+    url: "https://alexandercounty.illinois.gov/departments/alexander-county-building-commission/"
 ---
 
 The state licenses roofers and plumbers in Alexander County. The state rules are the same everywhere in Illinois.

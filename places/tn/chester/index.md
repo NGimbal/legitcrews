@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://chestercountytn.org"
+offices:
+  - name: "Chester County"
+    topic: permits
+    url: "https://chestercountytn.org/bldg_zoning.html"
+  - name: "Henderson"
+    topic: permits
+    url: "https://www.hendersontn.gov/building_zoning.html"
 ---
 
 The state licenses contractors above a set job size in Chester County. The state rules are the same everywhere in Tennessee.

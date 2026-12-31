@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.darenc.gov"
 offices:
-  - name: Dare County
+  - name: "Dare County"
     topic: permits
     url: "https://www.darenc.gov/departments/planning/building-permits-inspections"
-  - name: Kitty Hawk
+  - name: "Kitty Hawk"
     topic: permits
     url: "https://www.kittyhawknc.gov/departments-and-services/planning-and-inspections/"
-  - name: Manteo
+  - name: "Manteo"
     topic: permits
     url: "https://www.manteonc.gov/departments/planning-and-zoning/building-inspections"
 ---

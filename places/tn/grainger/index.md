@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://graingercountytn.com"
+offices:
+  - name: "Grainger County"
+    topic: permits
+    url: "https://graingercountytn.com/planning-commission/"
 ---
 
 The state licenses contractors above a set job size in Grainger County. The state rules are the same everywhere in Tennessee.

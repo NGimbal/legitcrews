@@ -10,6 +10,11 @@ reviewed: false
 rules: []
 todo:
   - Check Cobleskill
+website: "https://www.schohariecounty-ny.gov"
+offices:
+  - name: "Schoharie County"
+    topic: permits
+    url: "https://www.schohariecounty-ny.gov/villages/village_of_cobleskill/services/planning_environment_codes/building_permits.php"
 ---
 
 We haven't confirmed the contractor license rules in Schoharie County yet. Call the local building department before you hire or start work.

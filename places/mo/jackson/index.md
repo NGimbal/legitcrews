@@ -11,10 +11,14 @@ licensed_by: mo
 rules: []
 todo: []
 offices:
-  - name: Blue Springs
+  - name: "Jackson County"
+    topic: permits
+    url: "https://www.jacksongov.org/Services/Permits"
+    phone: "816-881-4649"
+  - name: "Blue Springs"
     topic: permits
     url: "https://ecode360.com/28249536"
-  - name: Independence
+  - name: "Independence"
     topic: permits
     url: "https://www.independencemo.gov/government/city-departments/community-development/building-inspections-division"
 ---

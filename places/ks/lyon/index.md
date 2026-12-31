@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.lyoncountyks.gov"
 offices:
-  - name: Lyon County
+  - name: "Lyon County"
     topic: permits
     url: "https://www.lyoncountyks.gov/197/Planning-Zoning"
+  - name: "Emporia"
+    topic: permits
+    url: "https://www.emporiaks.gov/1542/Permit-Reports"
 ---
 
 The state registers roofers in Lyon County. The state rules are the same everywhere in Kansas.

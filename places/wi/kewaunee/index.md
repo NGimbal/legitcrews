@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.kewauneeco.org"
 offices:
-  - name: Kewaunee
+  - name: "Kewaunee"
     topic: permits
     url: "https://cityofkewauneewi.gov/departments/building-inspection/"
 ---

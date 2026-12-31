@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://morgancountywv.gov"
+offices:
+  - name: "Morgan County"
+    topic: permits
+    url: "https://morgancountywv.gov/planning-commission/"
 ---
 
 The state licenses contractors, electricians and plumbers in Morgan County. The state rules are the same everywhere in West Virginia.

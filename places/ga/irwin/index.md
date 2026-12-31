@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://irwincounty-ga.gov"
+offices:
+  - name: "Irwin County"
+    topic: permits
+    url: "https://irwincounty-ga.gov/business-directory/565/building-inspector/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Irwin County. The state rules are the same everywhere in Georgia.

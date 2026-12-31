@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+website: "https://www.lyon-county.org"
+offices:
+  - name: "Lyon County"
+    topic: permits
+    url: "https://www.lyon-county.org/153/Building"
+    phone: "775-463-6591"
 ---
 
 The state licenses contractors in nearly every trade in Lyon County. The state rules are the same everywhere in Nevada.

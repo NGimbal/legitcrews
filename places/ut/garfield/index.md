@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.garfield.utah.gov"
 offices:
-  - name: Garfield County
+  - name: "Garfield County"
     topic: permits
     url: "https://www.garfield.utah.gov/Departments/Building"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.hockley.tx.us"
+offices:
+  - name: "Levelland"
+    topic: permits
+    url: "https://www.levellandtexas.org/1683/BUILDING-PERMIT-PROCESS"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Hockley County. Texas doesn't license general contractors or roofers at the state level.

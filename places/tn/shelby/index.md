@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://shelbycountytn.gov"
 offices:
-  - name: Collierville
+  - name: "Collierville"
     topic: permits
     url: "https://www.colliervilletn.gov/government/town-departments/fire-and-rescue/fire-prevention/permits"
 ---

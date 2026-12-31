@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.newtoncountymo.com"
 offices:
-  - name: Granby
+  - name: "Granby"
     topic: licenses
     url: "https://ecode360.com/49241772"
-  - name: Seneca
+  - name: "Seneca"
     topic: permits
     url: "https://ecode360.com/29640584"
 ---

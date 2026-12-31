@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://frontiercounty.ne.gov"
+offices:
+  - name: "Frontier County"
+    topic: permits
+    url: "https://frontiercounty.ne.gov/planning-and-zoning/forms-permits-and-regulations/"
 ---
 
 The state registers contractors and licenses electricians in Frontier County. The state rules are the same everywhere in Nebraska.

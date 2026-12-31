@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.claytoncountyia.gov"
+offices:
+  - name: "Clayton County"
+    topic: permits
+    url: "https://www.claytoncountyia.gov/health_zoning/fees/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Clayton County. The state rules are the same everywhere in Iowa.

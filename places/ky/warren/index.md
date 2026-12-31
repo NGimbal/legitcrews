@@ -10,10 +10,16 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://www.warrencountyky.gov"
 offices:
-  - name: Warren County
+  - name: "Warren County"
     topic: permits
     url: "https://www.warrencountyky.gov/departments/public-works/building-services/"
+    phone: "270-647-1345"
+  - name: "Warren County"
+    topic: portal
+    url: "https://co-warren-ky.smartgovcommunity.com/Public/Home"
+    phone: "270-843-5360"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Warren County. The state rules are the same everywhere in Kentucky.

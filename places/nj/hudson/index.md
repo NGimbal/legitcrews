@@ -11,7 +11,7 @@ licensed_by: nj
 rules: []
 todo: []
 offices:
-  - name: Jersey City
+  - name: "Jersey City"
     topic: permits
     url: "https://www.jerseycitynj.gov/construction"
 ---

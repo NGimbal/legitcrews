@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://gatescountync.gov"
+offices:
+  - name: "Gates County"
+    topic: permits
+    url: "https://gatescountync.gov/building-inspections"
+    phone: "252-357-2411"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Gates County. The state rules are the same everywhere in North Carolina.

@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://clatsopcounty.gov"
 offices:
-  - name: Astoria
+  - name: "Clatsop County"
+    topic: permits
+    url: "https://clatsopcounty.gov/building"
+  - name: "Astoria"
     topic: permits
     url: "https://www.astoria.gov/building_permit_application.aspx"
 ---

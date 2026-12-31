@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.co.hendricks.in.us"
+offices:
+  - name: "Hendricks County"
+    topic: permits
+    url: "https://www.co.hendricks.in.us/department/division.php?structureid=78"
 ---
 
 The state licenses plumbers in Hendricks County. The state rules are the same everywhere in Indiana.

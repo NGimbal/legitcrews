@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://burtcountyne.gov"
 offices:
-  - name: Burt County
+  - name: "Burt County"
     topic: permits
     url: "https://burtcountyne.gov/planning-and-zoning/"
 ---

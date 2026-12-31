@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://unioncountypa.org"
+offices:
+  - name: "Union County"
+    topic: permits
+    url: "https://unioncountypa.org/conservation-district/general-permits-forms/"
+    phone: "570-524-3860"
 ---
 
 The state registers home improvement contractors in Union County. The state rules are the same everywhere in Pennsylvania.

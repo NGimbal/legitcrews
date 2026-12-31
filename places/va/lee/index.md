@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.leecova.com"
+offices:
+  - name: "Lee County"
+    topic: permits
+    url: "http://www.leecova.org/BuildingInspec.html"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Lee County. The state rules are the same everywhere in Virginia.

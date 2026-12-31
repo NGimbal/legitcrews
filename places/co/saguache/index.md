@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://saguachecounty.colorado.gov"
+offices:
+  - name: "Saguache County"
+    topic: permits
+    url: "https://saguachecounty.colorado.gov/land-use"
+    phone: "719-221-0547"
 ---
 
 The state licenses electricians and plumbers in Saguache County. The state rules are the same everywhere in Colorado.

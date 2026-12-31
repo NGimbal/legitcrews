@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://dunncountynd.gov"
 offices:
-  - name: Dunn County
+  - name: "Dunn County"
     topic: permits
     url: "https://dunncountynd.gov/permits"
 ---

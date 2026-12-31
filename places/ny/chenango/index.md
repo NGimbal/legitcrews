@@ -9,11 +9,12 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+website: "https://www.chenangocountyny.gov"
 offices:
-  - name: Chenango County
+  - name: "Chenango County"
     topic: permits
     url: "https://www.chenangocountyny.gov/208/Code-Enforcement"
-  - name: Greene
+  - name: "Greene"
     topic: permits
     url: "https://www.nygreene.gov/code-enforcement.html"
 ---

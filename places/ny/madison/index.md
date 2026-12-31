@@ -10,6 +10,15 @@ reviewed: false
 rules: []
 todo:
   - Check the City of Oneida
+website: "https://www.madisoncounty.ny.gov"
+offices:
+  - name: "Madison County"
+    topic: permits
+    url: "https://www.madisoncounty.ny.gov/2779/Permits-and-Fees"
+  - name: "Oneida"
+    topic: permits
+    url: "https://www.oneidacityny.gov/departments/codes/forms_applications.php"
+    phone: "315-363-8460"
 ---
 
 We haven't confirmed the contractor license rules in Madison County yet. Call the local building department before you hire or start work.

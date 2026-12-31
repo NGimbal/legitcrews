@@ -11,7 +11,7 @@ licensed_by: mo
 rules: []
 todo: []
 offices:
-  - name: Jackson
+  - name: "Jackson"
     topic: licenses
     url: "https://www.cityofjacksonmo.gov/197/Contractor-Licenses"
 ---

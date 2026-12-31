@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.scurry.tx.us"
 offices:
-  - name: Snyder
+  - name: "Snyder"
     topic: permits
     url: "https://snydertx.gov/74/Building-Permits-Inspections"
 ---

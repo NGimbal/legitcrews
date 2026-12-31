@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.arlingtonva.us"
+offices:
+  - name: "Arlington County"
+    topic: permits
+    url: "https://www.arlingtonva.us/Government/Programs/Building/Permits"
+  - name: "Arlington"
+    topic: permits
+    url: "https://www.arlingtonva.us/Government/Programs/Building/Review-Processes/Residential"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Arlington County. The state rules are the same everywhere in Virginia.

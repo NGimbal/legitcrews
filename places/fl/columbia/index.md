@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.columbiacountyfla.com"
+offices:
+  - name: "Columbia County"
+    topic: permits
+    url: "https://www.columbiacountyfla.com/BuildingDepartment.aspx"
 ---
 
 The state licenses most construction trades in Columbia County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

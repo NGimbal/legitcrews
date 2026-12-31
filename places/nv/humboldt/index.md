@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+website: "https://www.humboldtcountynv.gov"
+offices:
+  - name: "Humboldt County"
+    topic: permits
+    url: "https://www.humboldtcountynv.gov/161/Building-Department"
 ---
 
 The state licenses contractors in nearly every trade in Humboldt County. The state rules are the same everywhere in Nevada.

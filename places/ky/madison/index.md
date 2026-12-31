@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://madisoncountyky.gov"
 offices:
-  - name: Richmond
+  - name: "Madison County"
+    topic: permits
+    url: "https://madisoncountyky.gov/planning/applications-regulations/"
+    phone: "859-624-4780"
+  - name: "Richmond"
     topic: permits
     url: "https://richmondky.gov/departments/building_inspections/index.php"
 ---

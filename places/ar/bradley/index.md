@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+offices:
+  - name: "Warren"
+    topic: permits
+    url: "https://warrenar.gov/building-and-codes-department"
+    phone: "870-226-5860"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Bradley County. The state rules are the same everywhere in Arkansas.

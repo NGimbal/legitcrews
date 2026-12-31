@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.ci.staunton.va.us"
+offices:
+  - name: "Staunton"
+    topic: permits
+    url: "https://www.ci.staunton.va.us/departments/building-services-divison"
+    phone: "540-332-3800"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Staunton. The state rules are the same everywhere in Virginia.

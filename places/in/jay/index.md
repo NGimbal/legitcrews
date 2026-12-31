@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://jaycounty.net"
+offices:
+  - name: "Jay County"
+    topic: permits
+    url: "https://www.in.gov/counties/jay/departments/building-and-planning"
+    phone: "260-726-6904"
 ---
 
 The state licenses plumbers in Jay County. The state rules are the same everywhere in Indiana.

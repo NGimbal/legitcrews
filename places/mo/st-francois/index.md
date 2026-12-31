@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://stfrancoiscounty.gov"
 offices:
-  - name: Farmington
+  - name: "Farmington"
     topic: permits
     url: "https://www.farmington-mo.gov/buildings-and-permits"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://jeffdaviscountyga.gov"
+offices:
+  - name: "Jeff Davis County"
+    topic: permits
+    url: "https://jeffdaviscountyga.gov/code-enforcement"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Jeff Davis County. The state rules are the same everywhere in Georgia.

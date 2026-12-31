@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://stancounty.gov"
+offices:
+  - name: "Modesto"
+    topic: permits
+    url: "https://www.modestogov.com/1280/Building-Inspections"
+    phone: "209-577-5232"
 ---
 
 The state licenses contractors in Stanislaus County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

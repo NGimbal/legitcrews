@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.grantcountynd.com"
+offices:
+  - name: "Grant County"
+    topic: permits
+    url: "https://www.grantcountynd.com/departments/planning___zoning/index.php"
 ---
 
 The state licenses contractors, electricians and plumbers in Grant County. The state rules are the same everywhere in North Dakota.

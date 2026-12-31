@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.elbertcounty-co.gov"
 offices:
-  - name: Elbert County
+  - name: "Elbert County"
     topic: permits
     url: "https://elbertcounty-co.gov/569/Permits"
 ---

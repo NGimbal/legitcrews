@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.mcminncountytn.gov"
+offices:
+  - name: "Etowah"
+    topic: permits
+    url: "https://www.cityofetowahtn.com/2222/Etowah-Codes-and-Building-Permits"
 ---
 
 The state licenses contractors above a set job size in McMinn County. The state rules are the same everywhere in Tennessee.

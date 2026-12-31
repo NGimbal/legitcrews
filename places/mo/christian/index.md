@@ -10,8 +10,17 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.christiancountymo.gov"
 offices:
-  - name: Sparta
+  - name: "Christian County"
+    topic: permits
+    url: "https://www.christiancountymo.gov/building-regulations/"
+    phone: "417-581-6064"
+  - name: "Ozark"
+    topic: permits
+    url: "https://ozarkmissouri.com/106/Building-Permits-Reports"
+    phone: "417-581-5976"
+  - name: "Sparta"
     topic: permits
     url: "https://www.spartamo.gov/building-department/"
 ---

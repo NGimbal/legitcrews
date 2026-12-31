@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.alexandriava.gov"
+offices:
+  - name: "Alexandria"
+    topic: permits
+    url: "https://www.alexandriava.gov/CheckPermit"
+    phone: "703-746-4200"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Alexandria. The state rules are the same everywhere in Virginia.

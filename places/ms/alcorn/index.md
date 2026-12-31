@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://www.alcorncounty.org"
+offices:
+  - name: "Corinth"
+    topic: permits
+    url: "https://www.corinthms.gov/permits"
 ---
 
 The state licenses commercial and residential contractors in Alcorn County. The state rules are the same everywhere in Mississippi.

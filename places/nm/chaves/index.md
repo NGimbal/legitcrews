@@ -10,10 +10,16 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.chavescounty.gov"
 offices:
-  - name: Roswell
+  - name: "Chaves County"
+    topic: permits
+    url: "https://www.chavescounty.gov/departments/planning_zoning_department/building_electrical_permit_forms.php"
+    phone: "575-624-6600"
+  - name: "Roswell"
     topic: permits
     url: "https://roswell-nm.gov/1279/Building-Inspection"
+    phone: "575-637-6280"
 ---
 
 The state licenses contractors in nearly every trade in Chaves County. The state rules are the same everywhere in New Mexico.

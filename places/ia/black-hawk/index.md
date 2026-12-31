@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.blackhawkcounty.iowa.gov"
+offices:
+  - name: "Black Hawk County"
+    topic: permits
+    url: "https://www.blackhawkcounty.iowa.gov/232/Online-Permit-Forms"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Black Hawk County. The state rules are the same everywhere in Iowa.

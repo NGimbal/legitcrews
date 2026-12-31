@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.lassencounty.gov"
+offices:
+  - name: "Lassen County"
+    topic: permits
+    url: "https://www.lassencounty.gov/336/Planning-Building-Services"
+  - name: "Lassen County"
+    topic: portal
+    url: "https://co-lassen-ca.smartgovcommunity.com/"
+    phone: "530-251-8269"
 ---
 
 The state licenses contractors in Lassen County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

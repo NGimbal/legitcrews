@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.randallcounty.gov"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Randall County. Texas doesn't license general contractors or roofers at the state level.

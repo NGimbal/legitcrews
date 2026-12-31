@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+offices:
+  - name: "Beadle County"
+    topic: permits
+    url: "https://www.beadlesd.org/164/Planning-Zoning"
 ---
 
 The state licenses electricians and plumbers in Beadle County. The state rules are the same everywhere in South Dakota.

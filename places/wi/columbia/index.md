@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.co.columbia.wi.us"
 offices:
-  - name: Portage
+  - name: "Columbia County"
+    topic: permits
+    url: "https://www.co.columbia.wi.us/columbiacounty/planningzoning/Planning-Zoning/Permit-Applications-Info/Other-Applications-Information"
+    phone: "608-742-9660"
+  - name: "Portage"
     topic: permits
     url: "https://portagewi.gov/building-permits-and-inspections"
-  - name: Poynette
+  - name: "Poynette"
     topic: permits
     url: "https://www.poynette-wi.gov/building"
 ---

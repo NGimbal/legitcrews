@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://clarkecountyal.com"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Clarke County. The state rules are the same everywhere in Alabama.

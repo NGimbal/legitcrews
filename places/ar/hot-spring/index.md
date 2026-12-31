@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://hotspringcounty.org"
 offices:
-  - name: Malvern
+  - name: "Malvern"
     topic: permits
     url: "https://malvernar.gov/179/building"
 ---

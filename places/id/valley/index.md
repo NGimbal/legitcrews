@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.valleycountyid.gov"
 offices:
-  - name: Valley County
+  - name: "Valley County"
     topic: permits
     url: "https://co.valley.id.us/BuildingFees"
+  - name: "Valley County"
+    topic: portal
+    url: "https://us.cloudpermit.com/valley-county-id/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Valley County. The state rules are the same everywhere in Idaho.

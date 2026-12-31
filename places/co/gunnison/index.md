@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.gunnisoncounty.org"
+offices:
+  - name: "Gunnison County"
+    topic: permits
+    url: "https://www.gunnisoncounty.org/411/Building-Permit"
+    phone: "970-641-8151"
 ---
 
 The state licenses electricians and plumbers in Gunnison County. The state rules are the same everywhere in Colorado.

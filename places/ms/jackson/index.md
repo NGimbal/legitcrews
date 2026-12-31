@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://www.co.jackson.ms.us"
 offices:
-  - name: Gautier
+  - name: "Jackson County"
+    topic: permits
+    url: "https://www.co.jackson.ms.us/542/Building-Department"
+    phone: "228-769-3056"
+  - name: "Gautier"
     topic: permits
     url: "https://www.gautier-ms.gov/166/Planning-and-Building-Department"
-  - name: Ocean Springs
+  - name: "Ocean Springs"
     topic: permits
     url: "https://oceansprings-ms.gov/162/Building-Department"
 ---

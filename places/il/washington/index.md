@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://washingtonco.illinois.gov"
+offices:
+  - name: "Washington County"
+    topic: permits
+    url: "https://washingtonco.illinois.gov/zoning/"
 ---
 
 The state licenses roofers and plumbers in Washington County. The state rules are the same everywhere in Illinois.

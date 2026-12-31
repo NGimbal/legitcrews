@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://iredellcountync.gov"
 offices:
-  - name: Iredell County
+  - name: "Iredell County"
     topic: permits
     url: "https://www.iredellcountync.gov/237/Fee-Schedule-PDF"
-  - name: Mooresville
+  - name: "Mooresville"
     topic: permits
     url: "https://mooresvillenc.gov/government/departments/building_permitting___inspections/index.php"
 ---

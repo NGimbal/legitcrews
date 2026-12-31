@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://coffeecounty.us"
+offices:
+  - name: "Enterprise"
+    topic: permits
+    url: "https://www.enterpriseal.gov/services/engineering/construction.php"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Coffee County. The state rules are the same everywhere in Alabama.

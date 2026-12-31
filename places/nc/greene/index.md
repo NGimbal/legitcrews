@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://greenecountync.gov"
 offices:
-  - name: Greene County
+  - name: "Greene County"
     topic: permits
     url: "https://greenecountync.gov/departments/planning-and-inspections/building-inspections/"
+    phone: "252-747-4019"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Greene County. The state rules are the same everywhere in North Carolina.

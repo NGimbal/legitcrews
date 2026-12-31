@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://miner.sdcounty.gov"
+offices:
+  - name: "Miner County"
+    topic: permits
+    url: "https://miner.sdcounty.gov/departments/zoning/"
+    phone: "605-772-4241"
 ---
 
 The state licenses electricians and plumbers in Miner County. The state rules are the same everywhere in South Dakota.

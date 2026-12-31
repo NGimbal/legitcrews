@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.burnettcountywi.gov"
 offices:
-  - name: Grantsburg
+  - name: "Burnett County"
+    topic: permits
+    url: "https://burnettcountywi.gov/1254/Permit-Information"
+  - name: "Grantsburg"
     topic: permits
     url: "https://www.villageofgrantsburg.gov/forms-permits/"
 ---

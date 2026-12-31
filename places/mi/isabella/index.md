@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.isabellacounty.org"
+offices:
+  - name: "Isabella County"
+    topic: permits
+    url: "https://www.isabellacounty.org/departments/community-development/inspections-permits/building/"
+    phone: "989-317-4061"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Isabella County. The state rules are the same everywhere in Michigan.

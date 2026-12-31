@@ -10,8 +10,12 @@ reviewed: false
 rules: []
 todo:
   - Check Salamanca
+website: "https://www.cattco.gov"
 offices:
-  - name: Little Valley
+  - name: "Cattaraugus County"
+    topic: permits
+    url: "https://www.cattco.gov/planning"
+  - name: "Little Valley"
     topic: permits
     url: "https://ecode360.com/16070289"
 ---

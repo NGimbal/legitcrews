@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.allencounty.org"
+offices:
+  - name: "Allen County"
+    topic: permits
+    url: "https://www.allencounty.org/planning-and-zoning"
+    phone: "620-228-1621"
 ---
 
 The state registers roofers in Allen County. The state rules are the same everywhere in Kansas.

@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.adamscountynd.com"
 ---
 
 The state licenses contractors, electricians and plumbers in Adams County. The state rules are the same everywhere in North Dakota.

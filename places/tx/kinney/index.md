@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.kinney.tx.us"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Kinney County. Texas doesn't license general contractors or roofers at the state level.

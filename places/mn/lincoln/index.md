@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://lincolncountymn.gov"
+offices:
+  - name: "Lincoln County"
+    topic: permits
+    url: "https://lincolncountymn.gov/departments_agencies/environmental/document_center.php"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Lincoln County. The state rules are the same everywhere in Minnesota.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.williamsoncountyil.gov"
+offices:
+  - name: "Marion"
+    topic: permits
+    url: "https://cityofmarionil.gov/forms-permits/"
 ---
 
 The state licenses roofers and plumbers in Williamson County. The state rules are the same everywhere in Illinois.

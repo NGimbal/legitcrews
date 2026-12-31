@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.halifaxcountyva.gov"
+offices:
+  - name: "Halifax County"
+    topic: permits
+    url: "https://www.halifaxcountyva.gov/174/Building-Code-Enforcement"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Halifax County. The state rules are the same everywhere in Virginia.

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.lqpcomn.gov"
 offices:
-  - name: Lac qui Parle County
+  - name: "Lac qui Parle County"
     topic: permits
     url: "https://lqpcomn.gov/236/Planning-Zoning"
 ---

@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: me
 rules: []
 todo: []
+website: "https://washingtoncountymaine.gov"
 ---
 
 The state licenses electricians, plumbers and fuel technicians in Washington County. The state rules are the same everywhere in Maine.

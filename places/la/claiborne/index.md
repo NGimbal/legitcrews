@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://www.claiborneparish.org"
+offices:
+  - name: "Claiborne Parish"
+    topic: permits
+    url: "https://www.claiborneparish.org/permits.php"
+    phone: "318-927-2222"
+  - name: "Homer"
+    topic: permits
+    url: "http://www.townofhomer.com/inspections"
 ---
 
 The state licenses contractors and plumbers in Claiborne Parish. The state rules are the same everywhere in Louisiana.

@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.lincolncomo.gov"
 offices:
-  - name: Moscow Mills
+  - name: "Lincoln County"
+    topic: permits
+    url: "https://www.lincolncomo.gov/planning-and-zoning"
+  - name: "Moscow Mills"
     topic: permits
     url: "https://ecode360.com/36186841"
 ---

@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.maderacounty.com"
 offices:
-  - name: Madera
+  - name: "Madera County"
+    topic: permits
+    url: "https://www.maderacounty.com/government/community-economic-development-department/divisions/building-division"
+    phone: "559-675-7703"
+  - name: "Madera"
     topic: permits
     url: "https://www.madera.gov/business-building-development/building-development/"
 ---

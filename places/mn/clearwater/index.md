@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://clearwatercountymn.gov"
+offices:
+  - name: "Clearwater County"
+    topic: permits
+    url: "https://clearwatercountymn.gov/applications"
+    phone: "218-694-6520"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Clearwater County. The state rules are the same everywhere in Minnesota.

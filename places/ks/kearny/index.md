@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.kearnycountykansas.com"
+offices:
+  - name: "Kearny County"
+    topic: permits
+    url: "https://www.kearnycountykansas.com/building-zoning"
 ---
 
 The state registers roofers in Kearny County. The state rules are the same everywhere in Kansas.

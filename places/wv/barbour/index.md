@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://barbourcountywv.gov"
 offices:
-  - name: Barbour County
+  - name: "Barbour County"
     topic: permits
     url: "https://barbourcountywv.gov/county-building-permits/"
 ---

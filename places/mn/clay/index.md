@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://claycountymn.gov"
 offices:
-  - name: Clay County
+  - name: "Clay County"
     topic: permits
     url: "https://claycountymn.gov/323/Planning-Zoning"
-  - name: Moorhead
+    phone: "218-299-5005"
+  - name: "Moorhead"
     topic: permits
     url: "https://www.moorheadmn.gov/property-services/building-and-home-improvement/building-permits/"
 ---

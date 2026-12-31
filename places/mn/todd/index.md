@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.toddcountymn.gov"
+offices:
+  - name: "Todd County"
+    topic: permits
+    url: "https://www.co.todd.mn.us/divisions/soil-water-conservation-and-development/planning-zoning/"
+    phone: "320-732-6447"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Todd County. The state rules are the same everywhere in Minnesota.

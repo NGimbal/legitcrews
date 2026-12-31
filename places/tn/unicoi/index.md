@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://unicoicountytn.com"
+offices:
+  - name: "Unicoi County"
+    topic: permits
+    url: "https://unicoicountytn.com/planning-and-development/"
+    phone: "423-743-9391"
+  - name: "Unicoi"
+    topic: permits
+    url: "https://unicoitn.net/permit-applications"
+    phone: "423-743-7162"
 ---
 
 The state licenses contractors above a set job size in Unicoi County. The state rules are the same everywhere in Tennessee.

@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.poseycountyin.gov"
 offices:
-  - name: Posey County
+  - name: "Posey County"
     topic: permits
     url: "https://www.poseycountyin.gov/county-offices/building-commissioner/"
+    phone: "812-838-1324"
 ---
 
 The state licenses plumbers in Posey County. The state rules are the same everywhere in Indiana.

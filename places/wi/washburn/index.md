@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://co.washburn.wi.us"
+offices:
+  - name: "Washburn County"
+    topic: permits
+    url: "https://co.washburn.wi.us/departments/zoning/"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Washburn County. The state rules are the same everywhere in Wisconsin.

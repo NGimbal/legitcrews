@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://owyheecounty.net"
+offices:
+  - name: "Owyhee County"
+    topic: permits
+    url: "https://owyheecounty.net/building-department/"
+    phone: "208-495-2095"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Owyhee County. The state rules are the same everywhere in Idaho.

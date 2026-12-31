@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.marathoncounty.gov"
 offices:
-  - name: Stratford
+  - name: "Marathon County"
+    topic: permits
+    url: "https://www.marathoncounty.gov/services/licenses-permits"
+    phone: "715-261-6000"
+  - name: "Stratford"
     topic: permits
     url: "https://ecode360.com/13547674"
-  - name: Weston
+  - name: "Weston"
     topic: permits
     url: "https://westonwi.gov/384/Permit-Applications"
 ---

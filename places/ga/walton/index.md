@@ -10,6 +10,17 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.waltoncountyga.gov"
+offices:
+  - name: "Walton County"
+    topic: permits
+    url: "https://www.waltoncountyga.gov/233/Planning-Development"
+  - name: "Loganville"
+    topic: permits
+    url: "https://www.loganville-ga.gov/business/permits.php"
+  - name: "Monroe"
+    topic: permits
+    url: "https://www.monroega.com/forms"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Walton County. The state rules are the same everywhere in Georgia.

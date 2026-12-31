@@ -10,14 +10,18 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "http://www.brevardfl.gov"
 offices:
-  - name: Brevard County
+  - name: "Brevard County"
     topic: licenses
     url: "https://www.brevardfl.gov/PlanningAndDevelopment/ContractorLicensing/LicensedTrades"
-  - name: Palm Bay
+  - name: "Brevard County"
+    topic: permits
+    url: "http://www.brevardfl.gov/PlanningAndDevelopment/BuildingPermits/PermitSearch"
+  - name: "Palm Bay"
     topic: permits
     url: "https://www.palmbayfl.gov/government/city-departments-a-to-e/building-permits-inspections/building-permits-faqs"
-  - name: Satellite Beach
+  - name: "Satellite Beach"
     topic: permits
     url: "https://www.satellitebeach.gov/departments/community-development/permit-information/"
 ---

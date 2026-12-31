@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "http://lymancounty.org"
 ---
 
 The state licenses electricians and plumbers in Lyman County. The state rules are the same everywhere in South Dakota.

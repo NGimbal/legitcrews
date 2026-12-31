@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.stutsmancounty.gov"
 offices:
-  - name: Jamestown
+  - name: "Stutsman County"
+    topic: permits
+    url: "https://www.stutsmancounty.gov/departments/zoning/"
+    phone: "701-252-9032"
+  - name: "Jamestown"
     topic: permits
     url: "https://www.jamestownnd.gov/180/Building"
 ---

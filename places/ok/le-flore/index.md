@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+offices:
+  - name: "Poteau"
+    topic: permits
+    url: "https://www.poteau-ok.com/departments/building_inspections.php"
+    phone: "918-647-4191"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Le Flore County. The state rules are the same everywhere in Oklahoma.

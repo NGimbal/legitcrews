@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://humalertca.gov"
+offices:
+  - name: "Humboldt County"
+    topic: permits
+    url: "https://humboldtgov.org/3159/Permitting"
+    phone: "707-445-7245"
 ---
 
 The state licenses contractors in Humboldt County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

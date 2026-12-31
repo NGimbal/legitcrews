@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.stevenscountymn.gov"
+offices:
+  - name: "Stevens County"
+    topic: permits
+    url: "https://www.stevenscountymn.gov/980/Permits"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Stevens County. The state rules are the same everywhere in Minnesota.

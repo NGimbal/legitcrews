@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.hallcounty.org"
+offices:
+  - name: "Hall County"
+    topic: permits
+    url: "https://www.hallcounty.org/212/Building-InspectionsFrequently-Asked-Que"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Hall County. The state rules are the same everywhere in Georgia.

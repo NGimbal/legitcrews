@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.caldwell.tx.us"
+offices:
+  - name: "Caldwell County"
+    topic: permits
+    url: "https://www.co.caldwell.tx.us/page/Building"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Caldwell County. Texas doesn't license general contractors or roofers at the state level.

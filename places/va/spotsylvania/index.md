@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.spotsylvania.va.us"
+offices:
+  - name: "Spotsylvania County"
+    topic: permits
+    url: "https://www.spotsylvania.va.us/219/Building"
+  - name: "Spotsylvania County"
+    topic: portal
+    url: "https://etrakit.spotsylvania.va.us/etrakit/Search/permit.aspx"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Spotsylvania County. The state rules are the same everywhere in Virginia.

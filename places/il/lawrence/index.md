@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://lawrencecounty.illinois.gov"
 ---
 
 The state licenses roofers and plumbers in Lawrence County. The state rules are the same everywhere in Illinois.

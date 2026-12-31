@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.colquittcountyga.gov"
+offices:
+  - name: "Colquitt County"
+    topic: permits
+    url: "https://www.colquittcountyga.gov/departments/zoning/index.php"
+  - name: "Moultrie"
+    topic: permits
+    url: "https://www.moultriega.com/departments/planning-community-development/building-permitting-and-inspections/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Colquitt County. The state rules are the same everywhere in Georgia.

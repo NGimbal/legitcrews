@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.moore.tx.us"
 offices:
-  - name: Dumas
+  - name: "Dumas"
     topic: permits
     url: "https://www.dumastx.gov/government/departments/building_inspections/index.php"
+    phone: "806-935-4707"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Moore County. Texas doesn't license general contractors or roofers at the state level.

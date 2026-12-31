@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://jaspercountyga.org"
+offices:
+  - name: "Jasper County"
+    topic: permits
+    url: "https://jaspercountyga.org/jasper-county-building-permit-application-checklist-2/"
+    phone: "706-468-4900"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Jasper County. The state rules are the same everywhere in Georgia.

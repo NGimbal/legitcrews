@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://mellette.sdcounty.gov"
+offices:
+  - name: "Mellette County"
+    topic: permits
+    url: "https://mellette.sdcounty.gov/departments/zoning/"
 ---
 
 The state licenses electricians and plumbers in Mellette County. The state rules are the same everywhere in South Dakota.

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.hocomn.gov"
 offices:
-  - name: Houston County
+  - name: "Houston County"
     topic: permits
     url: "https://www.hocomn.gov/departments/zoning_planning/permits.php"
 ---

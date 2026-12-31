@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.powercounty.gov"
 offices:
-  - name: Power County
+  - name: "Power County"
     topic: permits
-    url: "https://www.powercounty.gov/195/Building-Administrator-Planning-and-Zoni"
+    url: "https://www.powercounty.gov/204/Building-Permits"
+    phone: "208-226-7625"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Power County. The state rules are the same everywhere in Idaho.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.tuolumnecounty.ca.gov"
+offices:
+  - name: "Tuolumne County"
+    topic: permits
+    url: "https://www.tuolumnecounty.ca.gov/171/Building-Division"
 ---
 
 The state licenses contractors in Tuolumne County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

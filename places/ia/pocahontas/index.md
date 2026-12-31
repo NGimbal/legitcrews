@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://pocahontascounty.iowa.gov"
+offices:
+  - name: "Pocahontas County"
+    topic: permits
+    url: "https://pocahontascounty.iowa.gov/zoning/"
+    phone: "712-335-3188"
+  - name: "Pocahontas"
+    topic: permits
+    url: "https://pocahontasiowa.com/government/building-permits/"
+    phone: "712-335-4841"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Pocahontas County. The state rules are the same everywhere in Iowa.

@@ -10,10 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.carrollcountyiowa.gov"
 offices:
-  - name: Carroll County
+  - name: "Carroll County"
     topic: permits
-    url: "https://www.carrollcountyiowa.gov/pview.aspx?id=20966&catid=0"
+    url: "https://www.carrollcountyiowa.gov/docview.aspx?docid=31732"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Carroll County. The state rules are the same everywhere in Iowa.

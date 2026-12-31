@@ -10,20 +10,21 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.outagamie.gov"
 offices:
-  - name: Outagamie County
+  - name: "Outagamie County"
     topic: permits
     url: "https://www.outagamie.gov/Our-County/Highway/Permit-Information"
-  - name: Appleton
+  - name: "Appleton"
     topic: permits
     url: "https://appletonwi.gov/government/departments/community_development/building_inspections/index.php"
-  - name: Combined Locks
+  - name: "Combined Locks"
     topic: permits
     url: "https://ecode360.com/37027799"
-  - name: Kaukauna
+  - name: "Kaukauna"
     topic: permits
     url: "https://www.kaukauna.gov/building-permits/"
-  - name: Kimberly
+  - name: "Kimberly"
     topic: permits
     url: "https://www.vokimberlywi.gov/departments/building-inspections/"
 ---

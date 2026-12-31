@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.mcphersoncountyks.us"
+offices:
+  - name: "McPherson County"
+    topic: permits
+    url: "https://www.mcphersoncountyks.us/615/About-the-Department"
 ---
 
 The state registers roofers in McPherson County. The state rules are the same everywhere in Kansas.

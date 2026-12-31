@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://kearneycounty.ne.gov"
+offices:
+  - name: "Kearney County"
+    topic: permits
+    url: "https://kearneycounty.ne.gov/planning-and-zoning/forms-permits-and-regulations/"
 ---
 
 The state registers contractors and licenses electricians in Kearney County. The state rules are the same everywhere in Nebraska.

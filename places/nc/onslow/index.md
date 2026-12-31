@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.onslowcountync.gov"
+offices:
+  - name: "Onslow County"
+    topic: permits
+    url: "https://www.onslowcountync.gov/172/Building"
+    phone: "910-455-3661"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Onslow County. The state rules are the same everywhere in North Carolina.

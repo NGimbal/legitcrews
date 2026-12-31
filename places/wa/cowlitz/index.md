@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.co.cowlitz.wa.us"
+offices:
+  - name: "Cowlitz County"
+    topic: permits
+    url: "https://www.co.cowlitz.wa.us/586/Forms"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Cowlitz County. The state rules are the same everywhere in Washington.

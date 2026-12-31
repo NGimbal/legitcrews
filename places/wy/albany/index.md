@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://www.albanycountywy.gov"
+offices:
+  - name: "Albany County"
+    topic: permits
+    url: "https://www.albanycountywy.gov/253/Planning"
+  - name: "Laramie"
+    topic: permits
+    url: "https://cityoflaramie.org/432/Building-Permits-and-Informational-Bulle"
 ---
 
 The state licenses electricians in Albany County. The state rules are the same everywhere in Wyoming.

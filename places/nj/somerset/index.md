@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nj
 rules: []
 todo: []
+website: "https://soconj.gov"
 offices:
-  - name: Bridgewater
+  - name: "Bridgewater"
     topic: permits
     url: "https://www.bridgewaternj.gov/departments/code-enforcement"
 ---

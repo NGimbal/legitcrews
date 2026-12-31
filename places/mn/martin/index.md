@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.co.martin.mn.us"
+offices:
+  - name: "Martin County"
+    topic: permits
+    url: "https://www.co.martin.mn.us/your_government/departments/planning___zoning/index.php"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Martin County. The state rules are the same everywhere in Minnesota.

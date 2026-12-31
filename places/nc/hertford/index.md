@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.hertfordcountync.gov"
+offices:
+  - name: "Hertford County"
+    topic: permits
+    url: "https://www.hertfordcountync.gov/departments/public_safety/inspections/index.php"
+    phone: "252-358-7813"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Hertford County. The state rules are the same everywhere in North Carolina.

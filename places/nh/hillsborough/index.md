@@ -10,17 +10,18 @@ reviewed: false
 licensed_by: nh
 rules: []
 todo: []
+website: "https://hcnh.gov"
 offices:
-  - name: Bedford
+  - name: "Bedford"
     topic: permits
     url: "https://ecode360.com/14328846"
-  - name: Litchfield
+  - name: "Litchfield"
     topic: permits
     url: "https://litchfieldnh.gov/159/Building-Department"
-  - name: Manchester
+  - name: "Manchester"
     topic: permits
     url: "https://www.manchesternh.gov/Departments/Planning-and-Comm-Dev/Building/Permit-Applications"
-  - name: Nashua
+  - name: "Nashua"
     topic: permits
     url: "https://nashuanh.gov/275"
 ---

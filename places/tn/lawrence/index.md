@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://lawrencecountytn.gov"
+offices:
+  - name: "Lawrence County"
+    topic: permits
+    url: "https://lawrencecountytn.gov/county-services/licenses-permits/"
 ---
 
 The state licenses contractors above a set job size in Lawrence County. The state rules are the same everywhere in Tennessee.

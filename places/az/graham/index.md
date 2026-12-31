@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+website: "https://graham.az.gov"
+offices:
+  - name: "Graham County"
+    topic: permits
+    url: "https://www.graham.az.gov/663/Ordinances-and-Permits"
+    phone: "928-428-0410"
 ---
 
 The state licenses contractors in nearly every trade in Graham County. The state rules are the same everywhere in Arizona.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://lawrencecountypa.gov"
+offices:
+  - name: "Lawrence County"
+    topic: permits
+    url: "https://lawrencecountypa.gov/departments/planning-community-development/subdivision-and-land-development"
 ---
 
 The state registers home improvement contractors in Lawrence County. The state rules are the same everywhere in Pennsylvania.

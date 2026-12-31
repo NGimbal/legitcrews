@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.jonescountyga.org"
+offices:
+  - name: "Jones County"
+    topic: permits
+    url: "https://www.jonescountyga.org/2022/01/11/notice-pz-new-online-permitting-portal/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Jones County. The state rules are the same everywhere in Georgia.

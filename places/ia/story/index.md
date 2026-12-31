@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.storycountyiowa.gov"
 offices:
-  - name: Story County
+  - name: "Story County"
     topic: permits
     url: "https://www.storycountyiowa.gov/425/Applications-and-Permits"
 ---

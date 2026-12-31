@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.slocounty.ca.gov"
+offices:
+  - name: "San Luis Obispo County"
+    topic: permits
+    url: "https://www.slocounty.ca.gov/departments/planning-building"
 ---
 
 The state licenses contractors in San Luis Obispo County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

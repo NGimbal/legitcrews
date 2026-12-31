@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://www.claycountysd.org"
+offices:
+  - name: "Clay County"
+    topic: permits
+    url: "https://www.claycountysd.org/zoningcounty.cfm"
 ---
 
 The state licenses electricians and plumbers in Clay County. The state rules are the same everywhere in South Dakota.

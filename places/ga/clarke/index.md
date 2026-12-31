@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.accgov.com"
+offices:
+  - name: "Clarke County"
+    topic: permits
+    url: "https://www.accgov.com/11110/Building-Permit"
+    phone: "706-613-3527"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Clarke County. The state rules are the same everywhere in Georgia.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://osagecountyindustrialauthority-ok.gov"
+offices:
+  - name: "Osage County"
+    topic: permits
+    url: "https://osage.okcounties.org/offices/planning-and-zoning"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Osage County. The state rules are the same everywhere in Oklahoma.

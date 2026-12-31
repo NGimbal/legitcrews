@@ -10,8 +10,16 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.kaufmancounty.net"
 offices:
-  - name: Terrell
+  - name: "Kaufman County"
+    topic: permits
+    url: "https://www.kaufmancounty.net/374/Building-Permits"
+    phone: "469-376-4122"
+  - name: "Kaufman"
+    topic: permits
+    url: "https://www.kaufmantx.org/2214/PermitsFormsChecklists"
+  - name: "Terrell"
     topic: permits
     url: "https://www.terrelltx.gov/177/Building-Permits-and-Inspections"
 ---

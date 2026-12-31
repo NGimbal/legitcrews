@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.clarkcountyil.org"
+offices:
+  - name: "Clark County"
+    topic: permits
+    url: "https://www.clarkcountyil.org/permits"
+  - name: "Marshall"
+    topic: permits
+    url: "https://marshall-il.com/planning-and-zoning/"
 ---
 
 The state licenses roofers and plumbers in Clark County. The state rules are the same everywhere in Illinois.

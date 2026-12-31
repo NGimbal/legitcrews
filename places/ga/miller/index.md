@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.millercountyga.gov"
+offices:
+  - name: "Miller County"
+    topic: permits
+    url: "https://www.millercountyga.gov/government/county_departments/building_and_planning.php"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Miller County. The state rules are the same everywhere in Georgia.

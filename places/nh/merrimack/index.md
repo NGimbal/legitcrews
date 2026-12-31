@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nh
 rules: []
 todo: []
+offices:
+  - name: "Concord"
+    topic: permits
+    url: "https://www.concordnh.gov/963/Permits-Fees"
+    phone: "603-225-8610"
 ---
 
 The state licenses electricians, plumbers and fuel gas fitters in Merrimack County. The state rules are the same everywhere in New Hampshire.

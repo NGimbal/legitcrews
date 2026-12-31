@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.inyocounty.us"
+offices:
+  - name: "Inyo County"
+    topic: permits
+    url: "https://www.inyocounty.us/services/planning-department/planning-applications/building-safety-applications"
 ---
 
 The state licenses contractors in Inyo County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

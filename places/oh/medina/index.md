@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.medinaco.org"
+offices:
+  - name: "Medina County"
+    topic: permits
+    url: "https://building.medinaco.org/permits/"
+  - name: "Medina"
+    topic: licenses
+    url: "https://medinaoh.org/city-hall/building/applications-permits-notices/"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Medina County. The state rules are the same everywhere in Ohio.

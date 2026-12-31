@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://www.pulaskicounty.net"
 offices:
-  - name: Jacksonville
+  - name: "Pulaski County"
+    topic: permits
+    url: "https://www.pulaskicounty.net/planning-development"
+    phone: "501-340-8260"
+  - name: "Jacksonville"
     topic: permits
     url: "https://www.jacksonvillear.gov/299/Building-Permit-PDF"
-  - name: Little Rock
+  - name: "Little Rock"
     topic: permits
     url: "https://littlerock.gov/business/little-rock-business-portal/additional-requirements-and-permits/"
 ---

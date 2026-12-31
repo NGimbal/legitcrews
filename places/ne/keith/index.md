@@ -10,10 +10,16 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://www.keithcountyne.gov"
 offices:
-  - name: Keith County
+  - name: "Keith County"
     topic: permits
     url: "https://www.keithcountyne.gov/residents/planning_and_zoning_department.php"
+    phone: "308-284-4726"
+  - name: "Ogallala"
+    topic: permits
+    url: "https://www.ogallala-ne.gov/permits_and_licenses/index.php"
+    phone: "308-284-6723"
 ---
 
 The state registers contractors and licenses electricians in Keith County. The state rules are the same everywhere in Nebraska.

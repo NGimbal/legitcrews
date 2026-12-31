@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://pottercountypa.gov"
+offices:
+  - name: "Potter County"
+    topic: permits
+    url: "https://pottercountypa.gov/departments/gis_planning_community_development/planning.php"
 ---
 
 The state registers home improvement contractors in Potter County. The state rules are the same everywhere in Pennsylvania.

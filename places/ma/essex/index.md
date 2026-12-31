@@ -11,40 +11,40 @@ licensed_by: ma
 rules: []
 todo: []
 offices:
-  - name: Amesbury
+  - name: "Amesbury"
     topic: permits
     url: "https://www.amesburyma.gov/203/Inspectional-Services"
-  - name: Danvers
+  - name: "Danvers"
     topic: permits
     url: "https://www.danversma.gov/321/Inspectional-Services"
-  - name: Gloucester
+  - name: "Gloucester"
     topic: permits
     url: "https://www.gloucester-ma.gov/230/Inspectional-Services"
-  - name: Haverhill
+  - name: "Haverhill"
     topic: permits
     url: "https://ecode360.com/6260745"
-  - name: Lynn
+  - name: "Lynn"
     topic: permits
     url: "https://www.lynnma.gov/city_government/departments/isd"
-  - name: Lynnfield
+  - name: "Lynnfield"
     topic: permits
     url: "https://www.lynnfieldma.gov/233/Building-Department"
-  - name: Marblehead
+  - name: "Marblehead"
     topic: permits
     url: "https://marbleheadma.gov/building-permits-fees/"
-  - name: Middleton
+  - name: "Middleton"
     topic: permits
     url: "https://middletonma.gov/221/Inspectional-Services"
-  - name: North Andover
+  - name: "North Andover"
     topic: permits
     url: "https://www.northandoverma.gov/232/Building-Department"
-  - name: Peabody
+  - name: "Peabody"
     topic: permits
     url: "https://www.peabody-ma.gov/inspectors.html"
-  - name: Salisbury
+  - name: "Salisbury"
     topic: permits
     url: "https://ecode360.com/10444617"
-  - name: Topsfield
+  - name: "Topsfield"
     topic: permits
     url: "https://www.topsfield-ma.gov/1219/Inspectional-Services"
 ---

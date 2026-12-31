@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://perrycountyohio.gov"
+offices:
+  - name: "New Lexington"
+    topic: permits
+    url: "https://www.newlexingtonohio.gov/page/residential-zoningbuilding-permit-application/"
+    phone: "740-343-4667"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Perry County. The state rules are the same everywhere in Ohio.

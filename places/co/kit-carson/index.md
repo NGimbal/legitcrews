@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://kitcarsoncounty.colorado.gov"
+offices:
+  - name: "Kit Carson County"
+    topic: permits
+    url: "https://kitcarsoncounty.colorado.gov/departments/land-use"
 ---
 
 The state licenses electricians and plumbers in Kit Carson County. The state rules are the same everywhere in Colorado.

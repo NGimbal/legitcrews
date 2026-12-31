@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.hawkinscountytn.gov"
+offices:
+  - name: "Hawkins County"
+    topic: permits
+    url: "https://www.hawkinscountytn.gov/"
+    phone: "423-272-7359"
 ---
 
 The state licenses contractors above a set job size in Hawkins County. The state rules are the same everywhere in Tennessee.

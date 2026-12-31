@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://kingmancoks.org"
+offices:
+  - name: "Kingman County"
+    topic: permits
+    url: "https://kingmancoks.org/2172/Planning-Zoning"
+  - name: "Kingman"
+    topic: permits
+    url: "https://www.cityofkingman.com/page/building-zoning/"
 ---
 
 The state registers roofers in Kingman County. The state rules are the same everywhere in Kansas.

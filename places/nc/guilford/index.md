@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.guilfordcountync.gov"
+offices:
+  - name: "Guilford County"
+    topic: permits
+    url: "https://www.guilfordcountync.gov/government/departments-and-agencies/inspections"
+    phone: "336-641-3707"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Guilford County. The state rules are the same everywhere in North Carolina.

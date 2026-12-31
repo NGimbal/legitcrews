@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://jbcountymt.gov"
 offices:
-  - name: Judith Basin County
+  - name: "Judith Basin County"
     topic: permits
     url: "https://jbcountymt.gov/permits/"
 ---

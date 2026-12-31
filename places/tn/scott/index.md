@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "http://scottcounty.com"
+offices:
+  - name: "Scott County"
+    topic: permits
+    url: "http://scottcounty.com/building_permit_application/"
 ---
 
 The state licenses contractors above a set job size in Scott County. The state rules are the same everywhere in Tennessee.

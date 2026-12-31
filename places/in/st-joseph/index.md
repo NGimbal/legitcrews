@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.sjcindiana.gov"
 offices:
-  - name: St. Joseph County
+  - name: "St. Joseph County"
     topic: permits
     url: "https://www.sjcindiana.gov/1085/Building-Department"
-  - name: South Bend
+  - name: "South Bend"
     topic: licenses
     url: "https://southbendin.gov/department/building/building-permits"
-  - name: South Bend
+  - name: "South Bend"
     topic: permits
     url: "https://southbendin.gov/kba/residential-building-permits"
 ---

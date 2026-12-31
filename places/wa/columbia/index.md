@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.columbiaco.com"
+offices:
+  - name: "Columbia County"
+    topic: permits
+    url: "https://www.columbiaco.com/511/Building-Permit-Applications"
+  - name: "Dayton"
+    topic: permits
+    url: "https://www.daytonwa.com/229/Building-Permits"
+    phone: "509-382-2361"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Columbia County. The state rules are the same everywhere in Washington.

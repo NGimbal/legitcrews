@@ -1,0 +1,13 @@
+---
+import Section from './Section.astro'
+import type { Place } from '../lib/places'
+
+interface Props {
+  title: string
+  offices: Place['offices']
+}
+
+const { title, offices } = Astro.props
+---
+
+{offices.length > 0 && <Section {title}><ul class="county-links">{offices.map(office => <li><a href={office.url}>{office.name}</a>{office.note && <p class="date">{office.note}</p>}{office.phone && <p class="date"><a href={`tel:${office.phone}`}>{office.phone}</a></p>}</li>)}</ul></Section>}

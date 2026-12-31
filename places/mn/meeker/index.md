@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.meekercountymn.gov"
+offices:
+  - name: "Meeker County"
+    topic: permits
+    url: "https://www.meekercountymn.gov/540/Permits-and-Forms"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Meeker County. The state rules are the same everywhere in Minnesota.

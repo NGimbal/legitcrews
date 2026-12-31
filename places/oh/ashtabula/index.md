@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.ashtabulacounty.gov"
+offices:
+  - name: "Ashtabula County"
+    topic: permits
+    url: "https://www.ashtabulacounty.gov/181/Building"
+    phone: "440-576-9090"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Ashtabula County. The state rules are the same everywhere in Ohio.

@@ -10,17 +10,21 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.oaklandcountymi.gov"
 offices:
-  - name: Bloomfield Hills
+  - name: "Oakland County"
+    topic: permits
+    url: "https://www.oaklandcountymi.gov/government/water-resources-commissioner/services/permitting"
+  - name: "Bloomfield Hills"
     topic: permits
     url: "https://www.bloomfieldhills.gov/211/Permits-Forms"
-  - name: Madison Heights
+  - name: "Madison Heights"
     topic: permits
     url: "https://www.madisonheightsmi.gov/190/Permits"
-  - name: Rochester
+  - name: "Rochester"
     topic: permits
     url: "https://www.ci.rochester.mi.us/141/Building-Department"
-  - name: Troy
+  - name: "Troy"
     topic: permits
     url: "https://troymi.gov/departments/building_inspections/index.php"
 ---

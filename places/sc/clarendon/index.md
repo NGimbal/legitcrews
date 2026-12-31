@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.clarendoncountysc.gov"
+offices:
+  - name: "Clarendon County"
+    topic: permits
+    url: "https://www.clarendoncountysc.gov/business-and-development/planning-and-zoning/"
+    phone: "803-435-8672"
 ---
 
 The state licenses commercial and residential contractors in Clarendon County. The state rules are the same everywhere in South Carolina.

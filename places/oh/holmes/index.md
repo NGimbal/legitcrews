@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.co.holmes.oh.us"
+offices:
+  - name: "Holmes County"
+    topic: permits
+    url: "https://www.co.holmes.oh.us/planning-commission-overview"
+    phone: "330-674-8625"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Holmes County. The state rules are the same everywhere in Ohio.

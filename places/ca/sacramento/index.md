@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.saccounty.gov"
 offices:
-  - name: Elk Grove
+  - name: "Sacramento County"
+    topic: permits
+    url: "https://development.saccounty.gov/content/cd/us/en/building-permits-inspection.html"
+    phone: "916-874-6544"
+  - name: "Elk Grove"
     topic: permits
     url: "https://elkgrove.gov/building-permit-forms/commercial-building-permits"
 ---

@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: de
 rules: []
 todo: []
+website: "https://www.kentcountyde.gov"
 offices:
-  - name: Harrington
+  - name: "Kent County"
+    topic: permits
+    url: "https://www.kentcountyde.gov/Residents/Permits/Building-Permits"
+  - name: "Harrington"
     topic: permits
     url: "https://harringtondelaware.gov/building-in-harrington/"
 ---

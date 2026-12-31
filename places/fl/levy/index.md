@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.levycounty.org"
+offices:
+  - name: "Levy County"
+    topic: permits
+    url: "https://www.levycounty.org/161/Building-Permit"
+    phone: "352-486-5198"
 ---
 
 The state licenses most construction trades in Levy County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

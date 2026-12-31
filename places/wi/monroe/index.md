@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.co.monroe.wi.us"
+offices:
+  - name: "Monroe County"
+    topic: permits
+    url: "https://www.co.monroe.wi.us/i-want-to/file/permits"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Monroe County. The state rules are the same everywhere in Wisconsin.

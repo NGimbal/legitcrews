@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.gadsdencountyfl.gov"
+offices:
+  - name: "Gadsden County"
+    topic: permits
+    url: "https://www.gadsdencountyfl.gov/departments/building-department"
 ---
 
 The state licenses most construction trades in Gadsden County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

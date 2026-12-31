@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://maconcountymo.gov"
+offices:
+  - name: "Macon"
+    topic: permits
+    url: "https://www.cityofmacon-mo.gov/building"
+    phone: "660-395-2632"
 ---
 
 The state offers a statewide license to electrical contractors in Macon County. The state rules are the same everywhere in Missouri.

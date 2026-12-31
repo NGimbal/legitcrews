@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.rains.tx.us"
+offices:
+  - name: "Rains County"
+    topic: permits
+    url: "https://www.co.rains.tx.us/page/rains.PermitsandRegulations"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Rains County. Texas doesn't license general contractors or roofers at the state level.

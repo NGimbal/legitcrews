@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://putnamcountyohio.gov"
+offices:
+  - name: "Ottawa"
+    topic: permits
+    url: "https://www.ottawaohio.us/2205/Permits-Documents"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Putnam County. The state rules are the same everywhere in Ohio.

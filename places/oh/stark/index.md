@@ -10,20 +10,21 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.starkcountyohio.gov"
 offices:
-  - name: Stark County
+  - name: "Stark County"
     topic: permits
-    url: "https://www.starkcountyohio.gov/building-inspection"
-  - name: Canton
+    url: "https://www.starkcountyohio.gov/government/offices/building_inspection/resources/forms.php"
+  - name: "Canton"
     topic: permits
     url: "https://cantonohio.gov/161"
-  - name: Louisville
+  - name: "Louisville"
     topic: licenses
     url: "https://www.louisvilleohio.gov/219"
-  - name: Massillon
+  - name: "Massillon"
     topic: permits
     url: "https://massillonohio.gov/development/building-department/"
-  - name: North Canton
+  - name: "North Canton"
     topic: permits
     url: "https://northcantonohio.gov/467/Building-and-Permits"
 ---

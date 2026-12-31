@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://calhouncounty.sc.gov"
 offices:
-  - name: Calhoun County
+  - name: "Calhoun County"
     topic: permits
     url: "https://calhouncounty.sc.gov/departments/building-and-planning"
+    phone: "803-874-4201"
 ---
 
 The state licenses commercial and residential contractors in Calhoun County. The state rules are the same everywhere in South Carolina.

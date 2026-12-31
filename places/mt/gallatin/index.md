@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://www.gallatinmt.gov"
 offices:
-  - name: Bozeman
+  - name: "Gallatin County"
+    topic: permits
+    url: "https://www.gallatinmt.gov/634/Permit-Applications"
+  - name: "Bozeman"
     topic: permits
     url: "https://bozemanmt.gov/business/building-inspections"
 ---

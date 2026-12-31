@@ -11,9 +11,13 @@ licensed_by: in
 rules: []
 todo: []
 offices:
-  - name: Marion County
+  - name: "Marion County"
     topic: licenses
     url: "https://library.municode.com/in/indianapolis_-_marion_county/codes/code_of_ordinances?nodeId=TITIVBUCORELI_CH875COSKTR_ARTIIILIREHECOCO"
+  - name: "Lawrence"
+    topic: permits
+    url: "http://www.cityoflawrence.org/building-department"
+    phone: "317-545-8787"
 ---
 
 The state licenses plumbers in Marion County. The state rules are the same everywhere in Indiana.

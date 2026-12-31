@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.gray.tx.us"
+offices:
+  - name: "Pampa"
+    topic: permits
+    url: "https://www.cityofpampa.org/departments/public_works/code_enforcement/building_department/index.php"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Gray County. Texas doesn't license general contractors or roofers at the state level.

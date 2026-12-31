@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://rushcountykansas.gov"
 ---
 
 The state registers roofers in Rush County. The state rules are the same everywhere in Kansas.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://plymouthcountyiowa.gov"
+offices:
+  - name: "Plymouth County"
+    topic: permits
+    url: "https://plymouthcountyiowa.gov/departments/planning-zoning/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Plymouth County. The state rules are the same everywhere in Iowa.

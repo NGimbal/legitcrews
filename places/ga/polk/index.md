@@ -11,7 +11,11 @@ licensed_by: ga
 rules: []
 todo: []
 offices:
-  - name: Rockmart
+  - name: "Polk County"
+    topic: permits
+    url: "https://www.polkga.org/departments/building_inspection/index.php"
+    phone: "770-749-2104"
+  - name: "Rockmart"
     topic: permits
     url: "https://rockmart-ga.gov/BuildingPermits.aspx"
 ---

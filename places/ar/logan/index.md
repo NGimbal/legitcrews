@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://logancountyark.org"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Logan County. The state rules are the same everywhere in Arkansas.

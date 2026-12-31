@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://howardcounty-mo.gov"
 offices:
-  - name: Glasgow
+  - name: "Glasgow"
     topic: permits
     url: "https://ecode360.com/33497929"
 ---

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://henrycounty.ky.gov"
+offices:
+  - name: "Henry County"
+    topic: permits
+    url: "https://henrycounty.ky.gov/Departments/Pages/Planning-Zoning.aspx"
+    phone: "502-845-5707"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Henry County. The state rules are the same everywhere in Kentucky.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.rappahannockcountyva.gov"
+offices:
+  - name: "Rappahannock County"
+    topic: permits
+    url: "https://www.rappahannockcountyva.gov/government/departments/building_office.php"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Rappahannock County. The state rules are the same everywhere in Virginia.

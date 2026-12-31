@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.morgancountyutah.gov"
 offices:
-  - name: Morgan County
+  - name: "Morgan County"
     topic: permits
     url: "https://www.morgancountyutah.gov/building-in-morgan"
 ---

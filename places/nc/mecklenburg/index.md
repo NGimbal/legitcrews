@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://code.mecknc.gov"
+offices:
+  - name: "Mecklenburg County"
+    topic: permits
+    url: "https://code.mecknc.gov/permitting"
+    phone: "704-336-8000"
+  - name: "Davidson"
+    topic: permits
+    url: "https://www.townofdavidson.org/70/Submit-a-Permit"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Mecklenburg County. The state rules are the same everywhere in North Carolina.

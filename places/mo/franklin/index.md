@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.franklinmo.gov"
 offices:
-  - name: Union
+  - name: "Franklin County"
+    topic: permits
+    url: "https://www.franklinmo.gov/169/Building"
+  - name: "Union"
     topic: permits
     url: "https://www.unionmissouri.gov/government/departments/engineering_building/permits.php"
 ---

@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.fannin.tx.us"
+offices:
+  - name: "Fannin County"
+    topic: permits
+    url: "https://www.co.fannin.tx.us/page/fannin.developmentservices"
+    phone: "903-449-4220"
+  - name: "Bonham"
+    topic: permits
+    url: "https://www.cityofbonham.org/488/Building-Permits-Applications"
+    phone: "903-583-7555"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Fannin County. Texas doesn't license general contractors or roofers at the state level.

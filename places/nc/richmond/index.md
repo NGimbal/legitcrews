@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "http://www.richmondcountync.org"
+offices:
+  - name: "Richmond County"
+    topic: permits
+    url: "http://www.richmondcountync.org/673/Building-Inspection-Applications"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Richmond County. The state rules are the same everywhere in North Carolina.

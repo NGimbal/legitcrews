@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://gilmercounty-ga.gov"
 offices:
-  - name: Gilmer County
+  - name: "Gilmer County"
     topic: permits
     url: "https://gilmercounty-ga.gov/planning-zoning/"
+  - name: "Ellijay"
+    topic: permits
+    url: "https://ellijay-ga.gov/departments/code-enforcement/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Gilmer County. The state rules are the same everywhere in Georgia.

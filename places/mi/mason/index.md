@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.masoncounty.net"
+offices:
+  - name: "Mason County"
+    topic: permits
+    url: "https://www.masoncounty.net/departments/building/permits.php"
+    phone: "517-676-9155"
+  - name: "Ludington"
+    topic: permits
+    url: "https://www.ludington.mi.us/171/Permit-Applications"
+    phone: "231-757-9345"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Mason County. The state rules are the same everywhere in Michigan.

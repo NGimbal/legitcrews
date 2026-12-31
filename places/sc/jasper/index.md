@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.jaspercountysc.gov"
 offices:
-  - name: Hardeeville
+  - name: "Jasper County"
+    topic: permits
+    url: "https://www.jaspercountysc.gov/services/planning-and-building/forms-links/"
+  - name: "Hardeeville"
     topic: permits
     url: "https://www.hardeevillesc.gov/2650/Building-Permits"
 ---

@@ -10,17 +10,18 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://maconcounty.illinois.gov"
 offices:
-  - name: Macon County
+  - name: "Macon County"
     topic: permits
     url: "https://maconcounty.illinois.gov/departments/planning-zoning/"
-  - name: Blue Mound
+  - name: "Blue Mound"
     topic: permits
     url: "https://bluemoundil.gov/building-permits-and-inspections"
-  - name: Forsyth
+  - name: "Forsyth"
     topic: permits
     url: "https://www.forsyth-il.gov/page/building-permits/"
-  - name: Harristown
+  - name: "Harristown"
     topic: permits
     url: "https://ecode360.com/14904136"
 ---

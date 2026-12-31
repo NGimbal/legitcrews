@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://delawarecounty.in.gov"
+offices:
+  - name: "Delaware County"
+    topic: permits
+    url: "https://delawarecounty.in.gov/apply-for-building-permit/"
 ---
 
 The state licenses plumbers in Delaware County. The state rules are the same everywhere in Indiana.

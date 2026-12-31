@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+offices:
+  - name: "Lewiston"
+    topic: permits
+    url: "https://www.cityoflewiston.org/254/Permits-Needed"
+    phone: "208-746-3671"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Nez Perce County. The state rules are the same everywhere in Idaho.

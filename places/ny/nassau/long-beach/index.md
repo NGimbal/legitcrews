@@ -9,6 +9,10 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+offices:
+  - name: "Long Beach"
+    topic: permits
+    url: "https://www.longbeachny.gov/building"
 ---
 
 The City of Long Beach licenses electricians, plumbers, home improvement contractors, landscapers and general contractors. Use the list below to check a name, and call the city office if you can't find it.

@@ -10,29 +10,41 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://co.lancaster.pa.us"
 offices:
-  - name: Adamstown
+  - name: "Lancaster County"
+    topic: permits
+    url: "https://co.lancaster.pa.us/589/Licenses-Permits"
+    phone: "717-299-8000"
+  - name: "Adamstown"
     topic: permits
     url: "https://ecode360.com/31731612"
-  - name: Denver
+  - name: "Columbia"
+    topic: permits
+    url: "https://www.columbiapa.net/departments/planning/permit_applications.php"
+    phone: "570-389-9146"
+  - name: "Denver"
     topic: permits
     url: "https://ecode360.com/10715608"
-  - name: Lancaster
+  - name: "Lancaster"
     topic: licenses
     url: "https://ecode360.com/8117247"
-  - name: Lititz
+  - name: "Lancaster"
+    topic: permits
+    url: "https://www.cityoflancasterpa.gov/services/permits-licensing/building-permits/"
+  - name: "Lititz"
     topic: permits
     url: "https://ecode360.com/12416236"
-  - name: Marietta
+  - name: "Marietta"
     topic: permits
     url: "https://ecode360.com/12331458"
-  - name: Millersville
+  - name: "Millersville"
     topic: permits
     url: "https://ecode360.com/9652945"
-  - name: Mount Joy
+  - name: "Mount Joy"
     topic: permits
     url: "https://ecode360.com/15434612"
-  - name: Quarryville
+  - name: "Quarryville"
     topic: permits
     url: "https://ecode360.com/13348721"
 ---

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.monroecoga.org"
+offices:
+  - name: "Monroe County"
+    topic: permits
+    url: "https://www.monroecoga.org/department/building-inspections/"
+    phone: "478-994-7618"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Monroe County. The state rules are the same everywhere in Georgia.

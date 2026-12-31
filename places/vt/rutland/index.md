@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: vt
 rules: []
 todo: []
+offices:
+  - name: "Rutland"
+    topic: permits
+    url: "https://www.rutlandcity.org/departments/building-department/"
+    phone: "802-773-1800"
 ---
 
 The state registers residential contractors and licenses electricians and plumbers in Rutland County. The state rules are the same everywhere in Vermont.

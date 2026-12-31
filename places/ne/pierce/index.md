@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://piercecountyne.gov"
+offices:
+  - name: "Pierce"
+    topic: permits
+    url: "https://piercenebraska.com/government/planning-zoning/"
 ---
 
 The state registers contractors and licenses electricians in Pierce County. The state rules are the same everywhere in Nebraska.

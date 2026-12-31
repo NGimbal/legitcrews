@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://chestercountysc.gov"
 offices:
-  - name: Chester County
+  - name: "Chester County"
     topic: permits
     url: "https://chestercountysc.gov/departments/business-departments/building-and-zoning/"
+    phone: "803-581-0942"
+  - name: "Chester County"
+    topic: portal
+    url: "https://evolvepublic.infovisionsoftware.com/chester/"
 ---
 
 The state licenses commercial and residential contractors in Chester County. The state rules are the same everywhere in South Carolina.

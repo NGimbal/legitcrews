@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://otoecountyne.gov"
 offices:
-  - name: Nebraska City
+  - name: "Otoe County"
+    topic: permits
+    url: "https://otoecountyne.gov/departments/planning_zoning/index.php"
+    phone: "402-873-9548"
+  - name: "Nebraska City"
     topic: permits
     url: "https://nebraskacityne.gov/departments/building_zoning/index.php"
 ---

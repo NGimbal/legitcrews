@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://stcharlesparish-la.gov"
 offices:
-  - name: St. Charles Parish
+  - name: "St. Charles Parish"
     topic: permits
     url: "https://www.stcharlesparish.gov/departments/planning-and-zoning/permits-and-applications"
 ---

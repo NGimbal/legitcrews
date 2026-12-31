@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.lampasas.tx.us"
+offices:
+  - name: "Lampasas"
+    topic: permits
+    url: "https://www.lampasas.org/118/Building-Planning"
+    phone: "512-556-6831"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Lampasas County. Texas doesn't license general contractors or roofers at the state level.

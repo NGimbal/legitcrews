@@ -10,6 +10,12 @@ reviewed: false
 rules: []
 todo:
   - Check Johnstown
+website: "https://www.fultoncountyny.gov"
+offices:
+  - name: "Fulton County"
+    topic: permits
+    url: "https://www.fultoncountyny.gov/planning-department"
+    phone: "518-736-5660"
 ---
 
 We found no countywide contractor license in Fulton County. Local governments set their own rules, and Gloversville licenses trades.

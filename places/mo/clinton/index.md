@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://clintoncomo.org"
+offices:
+  - name: "Clinton County"
+    topic: permits
+    url: "https://clintoncomo.org/government/courthouse/planning-and-zoning/ordinances-forms/"
 ---
 
 The state offers a statewide license to electrical contractors in Clinton County. The state rules are the same everywhere in Missouri.

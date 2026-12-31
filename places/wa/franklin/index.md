@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.franklincountywa.gov"
 offices:
-  - name: Pasco
+  - name: "Franklin County"
+    topic: permits
+    url: "https://www.franklincountywa.gov/268/Building"
+    phone: "509-545-3521"
+  - name: "Pasco"
     topic: permits
     url: "https://www.pasco-wa.gov/1410/Building-Division"
 ---

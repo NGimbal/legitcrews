@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://co.shelby.oh.us"
+offices:
+  - name: "Shelby County"
+    topic: permits
+    url: "https://co.shelby.oh.us/168/Building-Department"
+    phone: "937-658-6220"
+  - name: "Sidney"
+    topic: permits
+    url: "https://www.sidneyoh.com/190/Online-Portal-and-Permit-Information"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Shelby County. The state rules are the same everywhere in Ohio.

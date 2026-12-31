@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.dewittcountyil.gov"
+offices:
+  - name: "De Witt County"
+    topic: permits
+    url: "https://www.dewittcountyil.gov/departments/planning_and_zoning/index.php"
 ---
 
 The state licenses roofers and plumbers in De Witt County. The state rules are the same everywhere in Illinois.

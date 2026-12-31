@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.miamicountyohio.gov"
 offices:
-  - name: Miami County
+  - name: "Miami County"
     topic: permits
     url: "https://www.miamicountyohio.gov/building-regulations/"
 ---

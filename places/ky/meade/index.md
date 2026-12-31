@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://www.meadeky.gov"
 offices:
-  - name: Meade County
+  - name: "Meade County"
     topic: permits
-    url: "https://www.meadeky.gov/192/Planning-Zoning-Permits"
+    url: "https://www.meadeky.gov/m/newsflash/Archive/Item/192?arcId=274"
+    phone: "270-422-4676"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Meade County. The state rules are the same everywhere in Kentucky.

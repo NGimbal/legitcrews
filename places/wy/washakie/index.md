@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://www.washakiecountywy.gov"
 ---
 
 The state licenses electricians in Washakie County. The state rules are the same everywhere in Wyoming.

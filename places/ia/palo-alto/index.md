@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://paloaltocounty.iowa.gov"
+offices:
+  - name: "Palo Alto County"
+    topic: permits
+    url: "https://paloaltocounty.iowa.gov/departments/zoning-and-solid-waste/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Palo Alto County. The state rules are the same everywhere in Iowa.

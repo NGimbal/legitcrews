@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://marshall-county.com"
+offices:
+  - name: "Marshall County"
+    topic: permits
+    url: "https://marshall-county.com/zoning-planning-building-department"
+  - name: "Byhalia"
+    topic: permits
+    url: "https://byhalia-ms.com/zoning-and-building-dept"
 ---
 
 The state licenses commercial and residential contractors in Marshall County. The state rules are the same everywhere in Mississippi.

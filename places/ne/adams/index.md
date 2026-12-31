@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://adamscountyne.gov"
+offices:
+  - name: "Adams County"
+    topic: permits
+    url: "https://adamscountyne.gov/planning-zoning"
 ---
 
 The state registers contractors and licenses electricians in Adams County. The state rules are the same everywhere in Nebraska.

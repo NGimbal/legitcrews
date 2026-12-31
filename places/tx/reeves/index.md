@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.reevescounty.org"
+offices:
+  - name: "Pecos"
+    topic: permits
+    url: "https://www.pecostx.gov/175/Permits"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Reeves County. Texas doesn't license general contractors or roofers at the state level.

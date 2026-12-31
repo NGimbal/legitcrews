@@ -11,34 +11,34 @@ licensed_by: ct
 rules: []
 todo: []
 offices:
-  - name: Bethel
+  - name: "Bethel"
     topic: permits
     url: "https://ecode360.com/8463051"
-  - name: Bridgeport
+  - name: "Bridgeport"
     topic: permits
     url: "https://www.bridgeportct.gov/government/departments/building-department/building-permit"
-  - name: Darien
+  - name: "Darien"
     topic: permits
     url: "https://www.darienct.gov/157/Building-Department"
-  - name: Fairfield
+  - name: "Fairfield"
     topic: permits
     url: "http://fairfieldct.gov/service/building_department/building_permits/index.php"
-  - name: Newtown
+  - name: "Newtown"
     topic: permits
     url: "https://www.newtown-ct.gov/building-department"
-  - name: Ridgefield
+  - name: "Ridgefield"
     topic: permits
     url: "https://ridgefieldct.gov/departments/building_department.php"
-  - name: Stamford
+  - name: "Stamford"
     topic: permits
     url: "https://www.stamfordct.gov/government/operations/building-department"
-  - name: Trumbull
+  - name: "Trumbull"
     topic: permits
     url: "https://trumbull-ct.gov/155"
-  - name: Westport
+  - name: "Westport"
     topic: permits
     url: "https://www.westportct.gov/government/departments-a-z/building-department"
-  - name: Wilton
+  - name: "Wilton"
     topic: permits
     url: "https://www.wiltonct.gov/building-department"
 ---

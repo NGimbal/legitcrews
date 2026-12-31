@@ -10,13 +10,15 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://branchcounty.gov"
 offices:
-  - name: Branch County
+  - name: "Branch County"
     topic: permits
     url: "https://branchcounty.gov/departments/building/"
-  - name: Coldwater
+  - name: "Coldwater"
     topic: permits
-    url: "https://ecode360.com/28076091"
+    url: "https://www.coldwater.org/560/Building-Permits-Inspections"
+    phone: "517-279-9531"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Branch County. The state rules are the same everywhere in Michigan.

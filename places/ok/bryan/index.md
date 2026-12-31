@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+offices:
+  - name: "Durant"
+    topic: permits
+    url: "https://www.durant.org/790/License-and-Permit-Portal"
+    phone: "580-931-6600"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Bryan County. The state rules are the same everywhere in Oklahoma.

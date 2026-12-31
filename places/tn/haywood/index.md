@@ -10,10 +10,16 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://haywoodtn.gov"
 offices:
-  - name: Haywood County
+  - name: "Haywood County"
     topic: permits
     url: "https://haywoodtn.gov/haywood-county-code-enforcement-building-inspector/"
+    phone: "731-772-0432"
+  - name: "Brownsville"
+    topic: permits
+    url: "https://www.brownsvilletn.gov/building-permit/"
+    phone: "731-772-1212"
 ---
 
 The state licenses contractors above a set job size in Haywood County. The state rules are the same everywhere in Tennessee.

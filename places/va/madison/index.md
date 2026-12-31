@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.madisonco.virginia.gov"
 offices:
-  - name: Madison County
+  - name: "Madison County"
     topic: permits
     url: "https://www.madisonco.virginia.gov/346/Building-Permits"
+    phone: "540-948-6102"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Madison County. The state rules are the same everywhere in Virginia.

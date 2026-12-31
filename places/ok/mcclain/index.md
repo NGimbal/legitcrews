@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://mcclain-co-ok.us"
+offices:
+  - name: "McClain County"
+    topic: permits
+    url: "https://mcclain-co-ok.us/permits/"
+    phone: "405-527-3117"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in McClain County. The state rules are the same everywhere in Oklahoma.

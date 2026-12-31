@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.scgov.net"
+offices:
+  - name: "Sarasota County"
+    topic: permits
+    url: "https://www.scgov.net/government/planning-and-development-services/online-permitting"
+    phone: "941-861-5000"
 ---
 
 The state licenses most construction trades in Sarasota County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

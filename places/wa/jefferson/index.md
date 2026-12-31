@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.co.jefferson.wa.us"
+offices:
+  - name: "Jefferson County"
+    topic: permits
+    url: "https://www.co.jefferson.wa.us/283/Building-Permits"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Jefferson County. The state rules are the same everywhere in Washington.

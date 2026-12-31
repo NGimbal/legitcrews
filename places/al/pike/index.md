@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://www.pikecommission.com"
+offices:
+  - name: "Troy"
+    topic: permits
+    url: "https://www.troyal.gov/content/6205/6229/6370/default.aspx"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Pike County. The state rules are the same everywhere in Alabama.

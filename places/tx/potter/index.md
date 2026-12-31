@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.potter.tx.us"
+offices:
+  - name: "Amarillo"
+    topic: permits
+    url: "https://www.amarillo.gov/building-safety/"
+    phone: "806-378-4238"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Potter County. Texas doesn't license general contractors or roofers at the state level.

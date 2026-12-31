@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://leecountync.gov"
+offices:
+  - name: "Lee County"
+    topic: permits
+    url: "https://leecountync.gov/departments/fire_marshall/plan_review_submittal.php"
+  - name: "Sanford"
+    topic: permits
+    url: "https://www.sanfordnc.net/210/Inspections-Division"
+    phone: "919-718-4654"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Lee County. The state rules are the same everywhere in North Carolina.

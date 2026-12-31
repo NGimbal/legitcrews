@@ -10,10 +10,18 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://planningandcodes.loudoncounty-tn.gov"
 offices:
-  - name: Lenoir City
+  - name: "Loudon County"
+    topic: permits
+    url: "https://planningandcodes.loudoncounty-tn.gov/buildingCodes.php"
+  - name: "Lenoir City"
     topic: permits
     url: "https://www.lenoircitytn.gov/building-inspection-permits/"
+  - name: "Loudon"
+    topic: permits
+    url: "https://www.cityofloudontn.org/departments/building__code_enforcement_/building_inspection.php"
+    phone: "865-458-7520"
 ---
 
 The state licenses contractors above a set job size in Loudon County. The state rules are the same everywhere in Tennessee.

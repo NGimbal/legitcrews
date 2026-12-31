@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.bentoncountymn.gov"
 offices:
-  - name: Benton County
+  - name: "Benton County"
     topic: permits
     url: "https://www.bentoncountymn.gov/559/Building-Permit-Information"
+    phone: "320-968-5070"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Benton County. The state rules are the same everywhere in Minnesota.

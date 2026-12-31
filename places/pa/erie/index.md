@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://eriecountypa.gov"
 offices:
-  - name: Erie
+  - name: "Erie County"
+    topic: permits
+    url: "https://www.erie.pa.us/community/residential_building_permits.php"
+    phone: "814-870-1155"
+  - name: "Erie"
     topic: licenses
     url: "https://ecode360.com/40593696"
 ---

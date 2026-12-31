@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: "Rolla"
+    topic: permits
+    url: "https://www.rollacity.org/departments/community_development/building_permits.php"
 ---
 
 The state offers a statewide license to electrical contractors in Phelps County. The state rules are the same everywhere in Missouri.

@@ -10,14 +10,16 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.blainecountyid.gov"
 offices:
-  - name: Blaine County
+  - name: "Blaine County"
     topic: permits
     url: "https://www.blainecountyid.gov/172/Building-Services"
-  - name: Bellevue
+    phone: "208-727-7221"
+  - name: "Bellevue"
     topic: permits
     url: "https://bellevueidaho.gov/city-departments/bellevue-building-dept/"
-  - name: Ketchum
+  - name: "Ketchum"
     topic: permits
     url: "https://ketchumidaho.gov/223"
 ---

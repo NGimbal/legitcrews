@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://crookcountyor.gov"
 offices:
-  - name: Crook County
+  - name: "Crook County"
     topic: permits
     url: "https://crookcountyor.gov/1313/Building-Department"
 ---

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.putnamcountyga.us"
+offices:
+  - name: "Putnam County"
+    topic: permits
+    url: "https://www.putnamcountyga.us/288/Permit-Portal"
+    phone: "478-247-9536"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Putnam County. The state rules are the same everywhere in Georgia.

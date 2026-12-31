@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.harrisoncountyohio.gov"
+offices:
+  - name: "Harrison County"
+    topic: permits
+    url: "https://www.harrisoncountyohio.gov/zoning"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Harrison County. The state rules are the same everywhere in Ohio.

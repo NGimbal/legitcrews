@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://dca.georgia.gov"
+offices:
+  - name: "Alamo"
+    topic: permits
+    url: "https://www.cityofalamo.us/BuildingInspectionsCodeEnforcement.aspx"
+    phone: "912-568-7153"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Wheeler County. The state rules are the same everywhere in Georgia.

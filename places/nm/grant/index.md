@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://grantcountynm.gov"
 offices:
-  - name: Grant County
+  - name: "Grant County"
     topic: permits
     url: "https://www.grantcountynm.gov/204/Building-Permits"
 ---

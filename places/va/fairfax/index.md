@@ -10,14 +10,19 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.fairfaxcounty.gov"
 offices:
-  - name: Fairfax County
+  - name: "Fairfax County"
     topic: permits
-    url: "https://www.fairfaxcounty.gov/plan2build/how-become-contractor-fairfax-county"
-  - name: Herndon
+    url: "https://www.fairfaxcounty.gov/landdevelopment/building-permits-101-3"
+  - name: "Fairfax"
+    topic: permits
+    url: "https://www.fairfaxva.gov/Property-Business/Permit-License-Hub/Permit-Applications/Building-Permit-Commercial"
+    phone: "571-546-5115"
+  - name: "Herndon"
     topic: permits
     url: "https://www.herndon-va.gov/residents/town-services/building-inspections"
-  - name: Vienna
+  - name: "Vienna"
     topic: permits
     url: "https://www.viennava.gov/Town-Departments/Planning-Zoning/Permits-Applications"
 ---

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://gasconadecounty.org"
 offices:
-  - name: Hermann
+  - name: "Hermann"
     topic: permits
     url: "https://ecode360.com/28609882"
 ---

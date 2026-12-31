@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.beaver.utah.gov"
+offices:
+  - name: "Beaver County"
+    topic: permits
+    url: "https://www.beaver.utah.gov/204/Building-Permit-Requirements"
+    phone: "435-438-6484"
 ---
 
 The state licenses contractors, electricians and plumbers in Beaver County. The state rules are the same everywhere in Utah.

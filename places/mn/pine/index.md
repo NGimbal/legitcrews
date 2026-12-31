@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.pinecountymn.gov"
 offices:
-  - name: Pine County
+  - name: "Pine County"
     topic: permits
     url: "https://www.pinecountymn.gov/departments/planning_and_zoning/building_site_permits.php"
-  - name: Hinckley
+  - name: "Hinckley"
     topic: permits
     url: "https://hinckleymn.gov/departments/forms/building_zoning.php"
 ---

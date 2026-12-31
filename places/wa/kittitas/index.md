@@ -10,8 +10,15 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.co.kittitas.wa.us"
 offices:
-  - name: Ellensburg
+  - name: "Kittitas County"
+    topic: permits
+    url: "https://www.co.kittitas.wa.us/cds/forms.aspx"
+  - name: "Kittitas County"
+    topic: portal
+    url: "https://co-kittitas-wa.smartgovcommunity.com/"
+  - name: "Ellensburg"
     topic: permits
     url: "https://www.ellensburgwa.gov/792/Building-Division"
 ---

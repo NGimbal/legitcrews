@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://covington.va.us"
+offices:
+  - name: "Covington"
+    topic: permits
+    url: "https://covington.va.us/covington-departments-and-services/development-services.html"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Covington. The state rules are the same everywhere in Virginia.

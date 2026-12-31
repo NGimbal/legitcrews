@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.casscounty.com"
 offices:
-  - name: Lake Winnebago
+  - name: "Lake Winnebago"
     topic: licenses
     url: "https://ecode360.com/28350251"
 ---

@@ -10,14 +10,16 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+website: "https://www.gilacountyaz.gov"
 offices:
-  - name: Gila County
+  - name: "Gila County"
     topic: permits
     url: "https://www.gilacountyaz.gov/government/community_development/building_safety/manufactured_home_permits.php"
-  - name: Globe
+    phone: "928-425-3231"
+  - name: "Globe"
     topic: permits
     url: "https://www.globeaz.gov/page/building-safety-department"
-  - name: Payson
+  - name: "Payson"
     topic: permits
     url: "https://www.paysonaz.gov/departments/community-development/building-division"
 ---

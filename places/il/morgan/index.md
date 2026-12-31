@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://morgancounty-il.com"
+offices:
+  - name: "Morgan County"
+    topic: permits
+    url: "https://morgancounty-il.com/wp/departments/regional-planning-commission/"
+    phone: "217-243-9404"
+  - name: "Jacksonville"
+    topic: permits
+    url: "https://www.jacksonvilleil.com/services/community_development/permits___licenses.php"
 ---
 
 The state licenses roofers and plumbers in Morgan County. The state rules are the same everywhere in Illinois.

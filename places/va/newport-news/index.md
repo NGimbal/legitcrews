@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.nnva.gov"
+offices:
+  - name: "Newport News"
+    topic: permits
+    url: "https://www.nnva.gov/453/Permits"
+    phone: "757-933-2311"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Newport News. The state rules are the same everywhere in Virginia.

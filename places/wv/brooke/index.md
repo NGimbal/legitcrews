@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://www.brookecountywv.gov"
 ---
 
 The state licenses contractors, electricians and plumbers in Brooke County. The state rules are the same everywhere in West Virginia.

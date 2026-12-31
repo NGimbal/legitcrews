@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://monroecountyal.gov"
+offices:
+  - name: "Monroeville"
+    topic: permits
+    url: "https://www.monroevilleal.gov/home/departments/building-department/"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Monroe County. The state rules are the same everywhere in Alabama.

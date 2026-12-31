@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://www.lancaster.ne.gov"
+offices:
+  - name: "Lancaster County"
+    topic: permits
+    url: "https://www.lancaster.ne.gov/218/Permits"
 ---
 
 The state registers contractors and licenses electricians in Lancaster County. The state rules are the same everywhere in Nebraska.

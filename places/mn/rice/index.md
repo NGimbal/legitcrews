@@ -10,10 +10,11 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.ricecountymn.gov"
 offices:
-  - name: Rice County
+  - name: "Rice County"
     topic: permits
-    url: "https://www.ricecountymn.gov/182/Planning-Zoning"
+    url: "https://www.ricecountymn.gov/160/Building-Division"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Rice County. The state rules are the same everywhere in Minnesota.

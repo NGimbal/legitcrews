@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://www.comanchecountyok.gov"
+offices:
+  - name: "Comanche County"
+    topic: permits
+    url: "https://www.comanchecountyok.gov/299/Zoning-Permitting-Information"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Comanche County. The state rules are the same everywhere in Oklahoma.

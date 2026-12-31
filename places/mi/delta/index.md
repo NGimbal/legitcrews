@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://deltacountymi.gov"
+offices:
+  - name: "Delta County"
+    topic: permits
+    url: "https://deltacountymi.gov/building-zoning/"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Delta County. The state rules are the same everywhere in Michigan.

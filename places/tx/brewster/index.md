@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.brewstercounty.gov"
+offices:
+  - name: "Brewster County"
+    topic: permits
+    url: "https://www.brewstercounty.gov/page/permits.procedures"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Brewster County. Texas doesn't license general contractors or roofers at the state level.

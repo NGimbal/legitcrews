@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://mccrackencountyky.gov"
 offices:
-  - name: McCracken County
+  - name: "McCracken County"
     topic: permits
     url: "https://mccrackencountyky.gov/inspection-department-2/"
-  - name: Paducah
+  - name: "Paducah"
     topic: permits
     url: "https://paducahky.gov/permitting-and-licensing-guide"
 ---

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.hardemancounty.org"
+offices:
+  - name: "Hardeman County"
+    topic: permits
+    url: "https://www.hardemancounty.org/departments-services/zoning-permits/"
+    phone: "731-658-3266"
 ---
 
 The state licenses contractors above a set job size in Hardeman County. The state rules are the same everywhere in Tennessee.

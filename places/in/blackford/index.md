@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.blackfordcounty.com"
+offices:
+  - name: "Blackford County"
+    topic: permits
+    url: "https://www.blackfordcounty.com/198/Planning-Zoning"
 ---
 
 The state licenses plumbers in Blackford County. The state rules are the same everywhere in Indiana.

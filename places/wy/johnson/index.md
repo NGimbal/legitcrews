@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://www.johnsoncowy.gov"
+offices:
+  - name: "Johnson County"
+    topic: permits
+    url: "https://www.johnsoncowy.gov/departments/planning-zoning"
+    phone: "307-684-1907"
 ---
 
 The state licenses electricians in Johnson County. The state rules are the same everywhere in Wyoming.

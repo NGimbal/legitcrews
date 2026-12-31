@@ -10,8 +10,13 @@ reviewed: false
 rules: []
 todo:
   - Check Ogdensburg, Massena and Potsdam
+website: "https://www.stlawco.gov"
 offices:
-  - name: Potsdam
+  - name: "St. Lawrence County"
+    topic: permits
+    url: "https://www.stlawco.gov/Departments/CountyClerk/PermitsLicenses"
+    phone: "315-379-2237"
+  - name: "Potsdam"
     topic: permits
     url: "https://villageofpotsdamny.gov/code-enforcement-office/"
 ---

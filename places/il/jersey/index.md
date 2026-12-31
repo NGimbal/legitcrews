@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://jerseycounty-il.gov"
 offices:
-  - name: Jersey County
+  - name: "Jersey County"
     topic: permits
     url: "https://jerseycounty-il.gov/code-administrator/building-permits/"
 ---

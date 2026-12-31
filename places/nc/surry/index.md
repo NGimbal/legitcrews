@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.co.surry.nc.us"
+offices:
+  - name: "Surry County"
+    topic: permits
+    url: "https://www.co.surry.nc.us/links_of_interest/apply_for/building_and_zoning_permits.php"
+    phone: "336-401-8300"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Surry County. The state rules are the same everywhere in North Carolina.

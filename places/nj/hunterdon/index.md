@@ -11,7 +11,7 @@ licensed_by: nj
 rules: []
 todo: []
 offices:
-  - name: Clinton
+  - name: "Clinton"
     topic: permits
     url: "https://ecode360.com/12167047"
 ---

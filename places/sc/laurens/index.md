@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.laurenscountysc.gov"
 offices:
-  - name: Laurens County
+  - name: "Laurens County"
     topic: permits
     url: "https://laurenscountysc.gov/departments/building_codes/.php"
+    phone: "864-984-6659"
 ---
 
 The state licenses commercial and residential contractors in Laurens County. The state rules are the same everywhere in South Carolina.

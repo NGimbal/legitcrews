@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.clintoncounty-ia.gov"
 offices:
-  - name: Clinton County
+  - name: "Clinton County"
     topic: permits
     url: "https://www.clintoncounty-ia.gov/zoning/permits/"
-  - name: Clinton
+    phone: "563-244-3423"
+  - name: "Clinton"
     topic: permits
     url: "https://www.cityofclintoniowa.gov/182/Building-Permits"
 ---

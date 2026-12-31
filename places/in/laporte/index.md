@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://laporteco.in.gov"
 offices:
-  - name: LaPorte County
+  - name: "LaPorte County"
     topic: permits
     url: "https://laporteco.in.gov/boards-commissions/planning-commission/building-inspections/"
-  - name: Michigan City
+    phone: "219-326-6808"
+  - name: "LaPorte County"
+    topic: portal
+    url: "https://app.govwell.com/laporte"
+  - name: "Michigan City"
     topic: permits
     url: "https://michigancityin.gov/city-departments/building-inspections/"
 ---

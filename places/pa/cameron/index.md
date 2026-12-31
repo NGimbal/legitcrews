@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.cameroncountypa.com"
+offices:
+  - name: "Cameron County"
+    topic: permits
+    url: "https://www.cameroncountypa.com/resident/planning_commission.php"
 ---
 
 The state registers home improvement contractors in Cameron County. The state rules are the same everywhere in Pennsylvania.

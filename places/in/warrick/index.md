@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.warrickcounty.gov"
 offices:
-  - name: Warrick County
+  - name: "Warrick County"
     topic: permits
     url: "https://www.warrickcounty.gov/building-department"
 ---

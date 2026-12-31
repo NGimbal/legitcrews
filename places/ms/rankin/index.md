@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://www.rankincounty.org"
+offices:
+  - name: "Rankin County"
+    topic: permits
+    url: "https://www.rankincounty.org/egov/apps/services/index.egov?view=detail;id=15"
 ---
 
 The state licenses commercial and residential contractors in Rankin County. The state rules are the same everywhere in Mississippi.

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.sullivan.mo.us"
+offices:
+  - name: "Sullivan County"
+    topic: permits
+    url: "https://www.sullivan.mo.us/forms/building_permits/index.php"
+    phone: "573-468-8965"
 ---
 
 The state offers a statewide license to electrical contractors in Sullivan County. The state rules are the same everywhere in Missouri.

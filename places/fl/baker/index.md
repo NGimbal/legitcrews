@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.bakercountyfl.org"
+offices:
+  - name: "Baker County"
+    topic: permits
+    url: "https://permits.bakercountyfl.org/permits/"
 ---
 
 The state licenses most construction trades in Baker County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

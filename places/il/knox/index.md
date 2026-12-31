@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.knoxcountyil.gov"
 offices:
-  - name: Knox County
+  - name: "Knox County"
     topic: permits
     url: "https://www.knoxcountyil.gov/departments/zoning_department/zoning_permits.php"
+    phone: "309-343-3121"
 ---
 
 The state licenses roofers and plumbers in Knox County. The state rules are the same everywhere in Illinois.

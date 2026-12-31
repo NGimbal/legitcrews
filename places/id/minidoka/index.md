@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.minidoka.id.us"
+offices:
+  - name: "Minidoka County"
+    topic: permits
+    url: "https://www.minidoka.id.us/185/Building-Permits"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Minidoka County. The state rules are the same everywhere in Idaho.

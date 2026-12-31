@@ -11,7 +11,7 @@ licensed_by: tx
 rules: []
 todo: []
 offices:
-  - name: Dalhart
+  - name: "Dalhart"
     topic: licenses
     url: "https://www.dalharttx.gov/219/Registered-Contractors"
 ---

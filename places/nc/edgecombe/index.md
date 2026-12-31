@@ -10,8 +10,16 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.edgecombecountync.gov"
 offices:
-  - name: Rocky Mount
+  - name: "Edgecombe County"
+    topic: permits
+    url: "https://www.edgecombecountync.gov/departments/planning_inspections_and_e-911/inspections.php"
+  - name: "Pinetops"
+    topic: permits
+    url: "https://townofpinetopsnc.com/building-permits-and-inspections"
+    phone: "252-641-7808"
+  - name: "Rocky Mount"
     topic: permits
     url: "https://www.rockymountnc.gov/526/Building-Trades-Permitting"
 ---

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://berriencountygeorgia.com"
+offices:
+  - name: "Berrien County"
+    topic: permits
+    url: "https://berriencountygeorgia.com/planning-and-zoning/"
+    phone: "229-686-2149"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Berrien County. The state rules are the same everywhere in Georgia.

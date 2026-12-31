@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://juabcounty.gov"
+offices:
+  - name: "Juab County"
+    topic: permits
+    url: "https://juabcounty.gov/business/building-permits/"
 ---
 
 The state licenses contractors, electricians and plumbers in Juab County. The state rules are the same everywhere in Utah.

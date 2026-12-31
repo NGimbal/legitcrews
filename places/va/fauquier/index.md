@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.fauquiercounty.gov"
 offices:
-  - name: Fauquier County
+  - name: "Fauquier County"
     topic: permits
     url: "https://www.fauquiercounty.gov/government/departments-a-g/community-development/building-permitting-inspections"
 ---

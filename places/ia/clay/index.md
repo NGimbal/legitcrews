@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://claycounty.iowa.gov"
+offices:
+  - name: "Clay County"
+    topic: permits
+    url: "https://claycounty.iowa.gov/zoning/"
+    phone: "712-262-8165"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Clay County. The state rules are the same everywhere in Iowa.

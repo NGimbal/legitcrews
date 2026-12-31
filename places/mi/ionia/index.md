@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://ioniacounty.org"
+offices:
+  - name: "Ionia County"
+    topic: permits
+    url: "https://ioniacounty.org/economic-development/building/forms/"
+    phone: "616-527-5374"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Ionia County. The state rules are the same everywhere in Michigan.

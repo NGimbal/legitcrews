@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://lacledecountymissouri.org"
+offices:
+  - name: "Lebanon"
+    topic: permits
+    url: "https://www.lebanonmissouri.org/397/Building-Permits"
 ---
 
 The state offers a statewide license to electrical contractors in Laclede County. The state rules are the same everywhere in Missouri.

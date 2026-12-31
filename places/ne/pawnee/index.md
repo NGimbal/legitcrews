@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://pawneecountyne.gov"
+offices:
+  - name: "Pawnee County"
+    topic: permits
+    url: "https://pawneecountyne.gov/planning-and-zoning/forms-permits-and-regulations/"
+    phone: "402-852-2234"
+  - name: "Pawnee City"
+    topic: permits
+    url: "https://pawneecitynebraska.com/building-permits-and-inspections"
 ---
 
 The state registers contractors and licenses electricians in Pawnee County. The state rules are the same everywhere in Nebraska.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+offices:
+  - name: "Portales"
+    topic: permits
+    url: "https://www.portalesnm.gov/services/departments_g-z/planning___zoning/permits.php"
 ---
 
 The state licenses contractors in nearly every trade in Roosevelt County. The state rules are the same everywhere in New Mexico.

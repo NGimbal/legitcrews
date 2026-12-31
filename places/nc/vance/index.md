@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: "Vance County"
+    topic: portal
+    url: "https://app.govwell.com/vance-nc"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Vance County. The state rules are the same everywhere in North Carolina.

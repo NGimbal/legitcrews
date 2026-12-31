@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://brookscountyga.gov"
+offices:
+  - name: "Brooks County"
+    topic: permits
+    url: "https://brookscountyga.gov/applications-permits"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Brooks County. The state rules are the same everywhere in Georgia.

@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.westmorelandcountypa.gov"
 offices:
-  - name: Monessen
+  - name: "Westmoreland County"
+    topic: permits
+    url: "https://www.westmorelandcountypa.gov/851/Licenses-Permits"
+  - name: "Monessen"
     topic: permits
     url: "https://ecode360.com/13059695"
-  - name: Trafford
+  - name: "Trafford"
     topic: permits
     url: "https://ecode360.com/11638473"
 ---

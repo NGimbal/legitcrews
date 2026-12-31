@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://macoupincountyil.gov"
 offices:
-  - name: Macoupin County
+  - name: "Macoupin County"
     topic: permits
     url: "https://macoupincountyil.gov/whats-happening-now/licenses-permits-zoning-information/"
 ---

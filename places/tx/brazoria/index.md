@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.brazoriacountytx.gov"
 offices:
-  - name: Clute
+  - name: "Clute"
     topic: permits
     url: "https://clutetexas.gov/new/city-departments/building-inspections/building-permits/"
-  - name: Lake Jackson
+  - name: "Lake Jackson"
     topic: permits
     url: "https://www.lakejackson-tx.gov/146/Building-Permits-Services"
-  - name: Richwood
+  - name: "Richwood"
     topic: permits
     url: "https://richwoodtx.gov/public-works/building-permit-applications/"
 ---

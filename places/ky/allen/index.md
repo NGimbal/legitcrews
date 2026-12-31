@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://www.allencountykentucky.com"
+offices:
+  - name: "Allen County"
+    topic: permits
+    url: "https://scottsvillegrowth.com/regulations-permits/"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Allen County. The state rules are the same everywhere in Kentucky.

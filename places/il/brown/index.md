@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://browncountyil.org"
+offices:
+  - name: "Brown County"
+    topic: permits
+    url: "https://browncountyil.org/permits-and-forms/"
 ---
 
 The state licenses roofers and plumbers in Brown County. The state rules are the same everywhere in Illinois.

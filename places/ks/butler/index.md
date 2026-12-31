@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.bucoks.gov"
 offices:
-  - name: Andover
+  - name: "Butler County"
+    topic: permits
+    url: "https://www.bucoks.gov/398/Apply-for-Permits"
+  - name: "Andover"
     topic: permits
     url: "https://www.andoverks.gov/20/Building-Inspections-Department"
 ---

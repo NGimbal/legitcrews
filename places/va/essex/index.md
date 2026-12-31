@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.essexva.gov"
+offices:
+  - name: "Essex County"
+    topic: permits
+    url: "https://www.essexva.gov/1250"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Essex County. The state rules are the same everywhere in Virginia.

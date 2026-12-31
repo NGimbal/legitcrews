@@ -10,16 +10,22 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.harveycounty.gov"
 offices:
-  - name: Harvey County
+  - name: "Harvey County"
     topic: permits
     url: "https://www.harveycounty.gov/permitfeesandapplications"
-  - name: Halstead
+    phone: "316-284-6800"
+  - name: "Halstead"
     topic: permits
     url: "https://www.halsteadks.gov/page/licenses-permits"
-  - name: Hesston
+  - name: "Hesston"
     topic: permits
     url: "https://www.hesstonks.gov/how_do_i/permits_licenses_and_fees/building_permits_and_fees.php"
+  - name: "Newton"
+    topic: permits
+    url: "https://www.newtonkansas.com/Departments/Public-Works/Engineering/Building-Zoning-Planning/Apply-for-a-Permit"
+    phone: "316-284-6020"
 ---
 
 The state registers roofers in Harvey County. The state rules are the same everywhere in Kansas.

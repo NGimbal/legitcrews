@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.waupacacounty-wi.gov"
 offices:
-  - name: Clintonville
+  - name: "Waupaca County"
+    topic: permits
+    url: "https://www.waupacacounty-wi.gov/departments/planning_and_zoning/building_inspection/index.php"
+    phone: "715-258-6496"
+  - name: "Clintonville"
     topic: permits
     url: "https://www.clintonvillewi.gov/economic-development/page/building-permits-and-inspections"
 ---

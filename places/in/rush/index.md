@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://rushcounty.in.gov"
+offices:
+  - name: "Rush County"
+    topic: permits
+    url: "https://rushcounty.in.gov/planning-and-zoning/"
+    phone: "765-932-3090"
 ---
 
 The state licenses plumbers in Rush County. The state rules are the same everywhere in Indiana.

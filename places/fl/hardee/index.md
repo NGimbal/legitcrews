@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.hardeecountyfl.gov"
+offices:
+  - name: "Hardee County"
+    topic: permits
+    url: "https://www.hardeecountyfl.gov/departments-services/community-development/building/"
 ---
 
 The state licenses most construction trades in Hardee County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

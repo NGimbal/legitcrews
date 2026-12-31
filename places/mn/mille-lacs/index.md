@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.millelacs.mn.gov"
 offices:
-  - name: Mille Lacs County
+  - name: "Mille Lacs County"
     topic: permits
     url: "https://www.millelacs.mn.gov/2868/Building-Permits"
 ---

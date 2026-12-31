@@ -10,17 +10,18 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+website: "https://www.clarkcountynv.gov"
 offices:
-  - name: Clark County
+  - name: "Clark County"
     topic: permits
     url: "https://www.clarkcountynv.gov/government/departments/building___fire_prevention/main-office"
-  - name: Henderson
+  - name: "Henderson"
     topic: permits
     url: "https://www.cityofhenderson.com/government/departments/building-and-fire-safety"
-  - name: Las Vegas
+  - name: "Las Vegas"
     topic: permits
     url: "https://www.lasvegasnevada.gov/Business/Permits-Licenses/Building-Permits/Online-Building-Permits"
-  - name: Mesquite
+  - name: "Mesquite"
     topic: permits
     url: "https://www.mesquitenv.gov/docs/commercial-building-permit"
 ---

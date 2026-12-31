@@ -10,17 +10,21 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.co.walworth.wi.us"
 offices:
-  - name: Darien
+  - name: "Walworth County"
+    topic: permits
+    url: "https://www.co.walworth.wi.us/336/Permits-Fees"
+  - name: "Darien"
     topic: permits
     url: "https://ecode360.com/28544604"
-  - name: East Troy
+  - name: "East Troy"
     topic: permits
     url: "https://easttroywi.gov/inspector"
-  - name: Elkhorn
+  - name: "Elkhorn"
     topic: permits
     url: "https://www.cityofelkhorn.gov/building/page/zoning-administration-and-permits"
-  - name: Lake Geneva
+  - name: "Lake Geneva"
     topic: permits
     url: "https://www.cityoflakegeneva.gov/183/Building-Zoning-Department"
 ---

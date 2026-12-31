@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.edwardscountyks.org"
+offices:
+  - name: "Kinsley"
+    topic: permits
+    url: "https://www.cityofkinsley.org/departments/zoning/business_planning_construction.php"
+    phone: "620-659-3611"
 ---
 
 The state registers roofers in Edwards County. The state rules are the same everywhere in Kansas.

@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://franklincounty.ky.gov"
 offices:
-  - name: Franklin County
+  - name: "Franklin County"
     topic: permits
     url: "https://franklincounty.ky.gov/building-permits/"
+    phone: "502-875-8701"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Franklin County. The state rules are the same everywhere in Kentucky.

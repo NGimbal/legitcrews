@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://camascounty.id.gov"
 offices:
-  - name: Camas County
+  - name: "Camas County"
     topic: permits
     url: "https://camascounty.id.gov/departments-2/planning-and-zoning/building-department/"
+    phone: "208-764-2242"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Camas County. The state rules are the same everywhere in Idaho.

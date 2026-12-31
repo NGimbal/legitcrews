@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.sullivancounty.in.gov"
+offices:
+  - name: "Sullivan County"
+    topic: permits
+    url: "https://www.sullivancounty.in.gov/council-administration/applications-licenses-and-permits/"
 ---
 
 The state licenses plumbers in Sullivan County. The state rules are the same everywhere in Indiana.

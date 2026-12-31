@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://richardsoncounty.ne.gov"
+offices:
+  - name: "Richardson County"
+    topic: permits
+    url: "https://richardsoncounty.ne.gov/planning-and-zoning/forms-permits-and-regulations/"
+    phone: "402-245-2911"
 ---
 
 The state registers contractors and licenses electricians in Richardson County. The state rules are the same everywhere in Nebraska.

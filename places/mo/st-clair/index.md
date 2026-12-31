@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://stclairmo.us"
+offices:
+  - name: "St. Clair County"
+    topic: permits
+    url: "https://stclairmo.us/government/forms_permits_applications.php"
 ---
 
 The state offers a statewide license to electrical contractors in St. Clair County. The state rules are the same everywhere in Missouri.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.hardincountytx.gov"
+offices:
+  - name: "Hardin County"
+    topic: permits
+    url: "https://hardintexas.com/permits-and-inspections"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Hardin County. Texas doesn't license general contractors or roofers at the state level.

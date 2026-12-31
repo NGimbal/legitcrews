@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.lincolncountynm.gov"
 ---
 
 The state licenses contractors in nearly every trade in Lincoln County. The state rules are the same everywhere in New Mexico.

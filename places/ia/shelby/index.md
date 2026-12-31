@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://shelbycounty.iowa.gov"
 offices:
-  - name: Shelby County
+  - name: "Shelby County"
     topic: permits
     url: "https://shelbycounty.iowa.gov/planning_zoning/"
 ---

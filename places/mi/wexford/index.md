@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://wexfordcounty.org"
+offices:
+  - name: "Wexford County"
+    topic: permits
+    url: "https://wexfordcounty.org/?page_id=186"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Wexford County. The state rules are the same everywhere in Michigan.

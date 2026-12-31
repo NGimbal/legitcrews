@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+website: "https://www.charlescountymd.gov"
+offices:
+  - name: "Charles County"
+    topic: permits
+    url: "https://www.charlescountymd.gov/i-want-to/apply-for-a-permit-or-plan-review"
+    phone: "301-645-0692"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Charles County. The state rules are the same everywhere in Maryland.

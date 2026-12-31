@@ -11,9 +11,13 @@ licensed_by: ok
 rules: []
 todo: []
 offices:
-  - name: Muskogee
+  - name: "Haskell"
+    topic: permits
+    url: "https://www.haskellok.org/forms-permits"
+  - name: "Muskogee"
     topic: permits
     url: "https://www.muskogeeok.gov/departments/planning/permit_process.php"
+    phone: "918-682-6602"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Muskogee County. The state rules are the same everywhere in Oklahoma.

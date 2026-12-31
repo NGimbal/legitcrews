@@ -11,10 +11,14 @@ licensed_by: ga
 rules: []
 todo: []
 offices:
-  - name: Augusta
+  - name: "Augusta"
     topic: permits
     url: "https://www.augustaga.gov/2101/Building-Permits"
-  - name: Hephzibah
+    phone: "706-312-5050"
+  - name: "Augusta"
+    topic: portal
+    url: "https://cityview.augustaga.gov/cityviewportal"
+  - name: "Hephzibah"
     topic: permits
     url: "https://hephzibahga.gov/index.php/i-want-to/apply-for-a-building-permit"
 ---

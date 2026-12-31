@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://coryellcountytx.gov"
+offices:
+  - name: "Coryell County"
+    topic: permits
+    url: "https://coryellcountytx.gov/development-permitting-department/"
+  - name: "Gatesville"
+    topic: permits
+    url: "https://gatesvilletx.com/departments/development_services/permits_inspections/index.php"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Coryell County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.co.fairfield.oh.us"
 offices:
-  - name: Lancaster
+  - name: "Fairfield County"
+    topic: permits
+    url: "https://www.co.fairfield.oh.us/building-department/"
+  - name: "Lancaster"
     topic: licenses
     url: "https://lancasterohio.gov/903/Contractor-Information"
-  - name: Lancaster
+  - name: "Lancaster"
     topic: permits
     url: "https://www.lancasterohio.gov/345/Certified-Building-Department"
 ---

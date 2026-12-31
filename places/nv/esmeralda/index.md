@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+website: "https://esmeraldacountynv.gov"
 ---
 
 The state licenses contractors in nearly every trade in Esmeralda County. The state rules are the same everywhere in Nevada.

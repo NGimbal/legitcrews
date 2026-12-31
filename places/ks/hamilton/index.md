@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://hamiltoncountyks.org"
+offices:
+  - name: "Hamilton County"
+    topic: permits
+    url: "https://hamiltoncountyks.org/200/Zoning"
+  - name: "Syracuse"
+    topic: permits
+    url: "https://syracuseks.gov/zoning-permits-and-inspections"
 ---
 
 The state registers roofers in Hamilton County. The state rules are the same everywhere in Kansas.

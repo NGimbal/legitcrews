@@ -10,14 +10,18 @@ reviewed: false
 rules: []
 todo:
   - Check Newark
+website: "https://www.waynecountyny.gov"
 offices:
-  - name: Clyde
+  - name: "Wayne County"
+    topic: permits
+    url: "https://www.waynecountyny.gov/414/Permits-Forms"
+  - name: "Clyde"
     topic: permits
     url: "https://ecode360.com/12355664"
-  - name: Lyons
+  - name: "Lyons"
     topic: permits
     url: "https://ecode360.com/33566147"
-  - name: Marion
+  - name: "Marion"
     topic: permits
     url: "https://marionny.gov/departments/code-enforcement-building-department"
 ---

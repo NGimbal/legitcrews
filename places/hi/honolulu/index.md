@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: hi
 rules: []
 todo: []
+website: "https://resilientoahu.gov"
 offices:
-  - name: Honolulu
+  - name: "Honolulu"
     topic: permits
     url: "https://www.honolulu.gov/dpp/building-permit"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+website: "https://www.eurekacountynv.gov"
+offices:
+  - name: "Eureka County"
+    topic: permits
+    url: "https://www.eurekacountynv.gov/business-development/eureka-county-planning-commission/"
 ---
 
 The state licenses contractors in nearly every trade in Eureka County. The state rules are the same everywhere in Nevada.

@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.mywaltonfl.gov"
 offices:
-  - name: Walton County
+  - name: "Walton County"
     topic: licenses
     url: "https://mywaltonfl.gov/78/Contractors-License"
-  - name: Walton County
+  - name: "Walton County"
     topic: permits
     url: "https://www.mywaltonfl.gov/74/Building-Division"
 ---

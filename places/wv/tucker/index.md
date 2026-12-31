@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://tuckercountycommission.com"
+offices:
+  - name: "Tucker County"
+    topic: permits
+    url: "https://tuckercountycommission.com/tucker-county-building-commission"
+    phone: "304-478-2866"
 ---
 
 The state licenses contractors, electricians and plumbers in Tucker County. The state rules are the same everywhere in West Virginia.

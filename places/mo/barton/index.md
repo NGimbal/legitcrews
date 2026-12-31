@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://countyofbarton.gov"
+offices:
+  - name: "Barton County"
+    topic: permits
+    url: "https://countyofbarton.com/forms-permits/"
+    phone: "417-682-3529"
 ---
 
 The state offers a statewide license to electrical contractors in Barton County. The state rules are the same everywhere in Missouri.

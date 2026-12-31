@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://dconc.gov"
 offices:
-  - name: Durham County
+  - name: "Durham County"
     topic: permits
     url: "https://dconc.gov/PublicSite/Departments/CityCountyBuildingandSafety"
-  - name: Durham
+  - name: "Durham"
     topic: permits
     url: "https://www.durhamnc.gov/293/City-County-Building-Safety"
 ---

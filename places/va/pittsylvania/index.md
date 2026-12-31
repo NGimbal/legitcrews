@@ -10,13 +10,15 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.pittsylvaniacountyva.gov"
 offices:
-  - name: Pittsylvania County
+  - name: "Pittsylvania County"
     topic: licenses
     url: "https://www.pittsylvaniacountyva.gov/239"
-  - name: Pittsylvania County
+  - name: "Pittsylvania County"
     topic: permits
     url: "https://www.pittsylvaniacountyva.gov/242"
+    phone: "434-432-7755"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Pittsylvania County. The state rules are the same everywhere in Virginia.

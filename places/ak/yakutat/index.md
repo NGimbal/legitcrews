@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ak
 rules: []
 todo: []
+website: "https://www.yakutatak.us"
+offices:
+  - name: "Yakutat City and Borough"
+    topic: permits
+    url: "https://www.yakutatak.us/planning-zoning"
 ---
 
 The state registers contractors and certifies electricians and plumbers in Yakutat City and Borough. The state rules are the same everywhere in Alaska.

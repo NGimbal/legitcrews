@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.graysharbor.gov"
 offices:
-  - name: Aberdeen
+  - name: "Grays Harbor County"
+    topic: permits
+    url: "https://www.graysharbor.gov/departments/planning-building/permitting-process/"
+  - name: "Aberdeen"
     topic: permits
     url: "https://aberdeenwa.gov/323/Building-Division"
 ---

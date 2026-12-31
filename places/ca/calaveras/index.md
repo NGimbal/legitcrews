@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.calaverascounty.gov"
+offices:
+  - name: "Calaveras County"
+    topic: permits
+    url: "https://www.calaverascounty.gov/building/"
 ---
 
 The state licenses contractors in Calaveras County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

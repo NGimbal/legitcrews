@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.madisoncountyid.gov"
 offices:
-  - name: Sugar City
+  - name: "Madison County"
+    topic: permits
+    url: "https://www.madisoncountyid.gov/departments/building_department/index.php"
+    phone: "208-359-6200"
+  - name: "Sugar City"
     topic: permits
     url: "https://sugarcityidaho.gov/building-permit/"
 ---

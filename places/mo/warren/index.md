@@ -10,8 +10,16 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://warrencountymo.org"
 offices:
-  - name: Wright City
+  - name: "Warren County"
+    topic: permits
+    url: "https://warrencountymo.org/planning-and-zoning/"
+    phone: "636-456-3044"
+  - name: "Warrenton"
+    topic: permits
+    url: "https://www.warrenton-mo.org/building-department/permits-fees/"
+  - name: "Wright City"
     topic: permits
     url: "https://ecode360.com/28067186"
 ---

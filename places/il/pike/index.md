@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.pikecountyil.org"
+offices:
+  - name: "Pike County"
+    topic: permits
+    url: "https://www.pikecountyil.org/building-permit-application-information/"
+    phone: "217-285-4013"
 ---
 
 The state licenses roofers and plumbers in Pike County. The state rules are the same everywhere in Illinois.

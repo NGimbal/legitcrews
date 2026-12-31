@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.mendocinocounty.gov"
+offices:
+  - name: "Mendocino County"
+    topic: permits
+    url: "https://www.mendocinocounty.gov/Permits-and-Licenses/Planning-Building-Permits"
+  - name: "Mendocino County"
+    topic: portal
+    url: "http://etrakit.mendocinocounty.org/eTRAKiT3/"
+    phone: "707-234-6650"
 ---
 
 The state licenses contractors in Mendocino County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

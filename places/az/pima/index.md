@@ -10,14 +10,16 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+website: "https://www.pima.gov"
 offices:
-  - name: Pima County
+  - name: "Pima County"
     topic: permits
     url: "https://www.pima.gov/coverage-by-building-permit"
-  - name: Oro Valley
+    phone: "520-724-9000"
+  - name: "Oro Valley"
     topic: permits
     url: "https://www.orovalleyaz.gov/Services/Apply-for-Permits"
-  - name: Tucson
+  - name: "Tucson"
     topic: permits
     url: "https://www.tucsonaz.gov/Business/Commercial-Building-Permits?oc_lang=pt"
 ---

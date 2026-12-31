@@ -10,8 +10,17 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.co.shawano.wi.us"
 offices:
-  - name: Wittenberg
+  - name: "Shawano County"
+    topic: permits
+    url: "https://www.co.shawano.wi.us/departments/planning-and-development/permit-records/"
+    phone: "715-526-9135"
+  - name: "Shawano"
+    topic: permits
+    url: "https://www.cityofshawano.com/170/Building-Information"
+    phone: "715-526-6138"
+  - name: "Wittenberg"
     topic: permits
     url: "https://ecode360.com/47784078"
 ---

@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://abbevillecountysc.com"
+offices:
+  - name: "Abbeville County"
+    topic: permits
+    url: "https://abbevillecountysc.com/building-codes/"
+    phone: "864-366-2400"
+  - name: "Abbeville County"
+    topic: portal
+    url: "https://permitting.schneidergis.com/jurisdiction/f739844c-3a6b-4b54-906b-d8ccc00457b2"
 ---
 
 The state licenses commercial and residential contractors in Abbeville County. The state rules are the same everywhere in South Carolina.

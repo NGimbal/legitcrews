@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://decaturcountytn.gov"
 ---
 
 The state licenses contractors above a set job size in Decatur County. The state rules are the same everywhere in Tennessee.

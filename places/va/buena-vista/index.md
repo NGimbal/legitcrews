@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://buenavistava.gov"
+offices:
+  - name: "Buena Vista"
+    topic: permits
+    url: "https://buenavistava.gov/government/departments/community-development/building-inspections/"
+    phone: "540-261-8600"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Buena Vista. The state rules are the same everywhere in Virginia.

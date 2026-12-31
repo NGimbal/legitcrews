@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.in.gov"
+offices:
+  - name: "Monroe County"
+    topic: permits
+    url: "https://www.in.gov/counties/monroe/infrastructure/building-department/"
 ---
 
 The state licenses plumbers in Monroe County. The state rules are the same everywhere in Indiana.

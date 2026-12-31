@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.co.prince-edward.va.us"
+offices:
+  - name: "Prince Edward County"
+    topic: permits
+    url: "https://www.co.prince-edward.va.us/Departments/Community-Development/Building-Office"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Prince Edward County. The state rules are the same everywhere in Virginia.

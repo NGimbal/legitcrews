@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://www.johnsoncoky.com"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Johnson County. The state rules are the same everywhere in Kentucky.

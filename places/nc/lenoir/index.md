@@ -10,10 +10,16 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://lenoircountync.gov"
 offices:
-  - name: Lenoir County
+  - name: "Lenoir County"
     topic: permits
     url: "https://lenoircountync.gov/planning-inspections-department/"
+    phone: "252-559-2260"
+  - name: "Kinston"
+    topic: permits
+    url: "https://www.kinstonnc.gov/153/Permits-Zoning-Code-Enforcement"
+    phone: "252-939-3271"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Lenoir County. The state rules are the same everywhere in North Carolina.

@@ -10,23 +10,27 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "http://www.delcopa.gov"
 offices:
-  - name: Chester
+  - name: "Delaware County"
+    topic: permits
+    url: "http://www.delcopa.gov/health/license-permits-inspections"
+  - name: "Chester"
     topic: licenses
     url: "https://ecode360.com/45944052"
-  - name: Colwyn
+  - name: "Colwyn"
     topic: licenses
     url: "https://ecode360.com/16017108"
-  - name: Glenolden
+  - name: "Glenolden"
     topic: licenses
     url: "https://ecode360.com/10760832"
-  - name: Marcus Hook
+  - name: "Marcus Hook"
     topic: permits
     url: "https://ecode360.com/13047278"
-  - name: Radnor
+  - name: "Radnor"
     topic: permits
     url: "https://ecode360.com/10836587"
-  - name: Trainer
+  - name: "Trainer"
     topic: permits
     url: "https://ecode360.com/15979304"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://republic-county.cichosting.com"
+offices:
+  - name: "Belleville"
+    topic: permits
+    url: "https://www.cityofbellevillekansas.com/permits-licenses"
 ---
 
 The state registers roofers in Republic County. The state rules are the same everywhere in Kansas.

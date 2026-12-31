@@ -11,26 +11,32 @@ licensed_by: tx
 rules: []
 todo:
   - Check contractor registration in Dallas
+website: "https://www.dallascounty.org"
 offices:
-  - name: Dallas County
+  - name: "Dallas County"
     topic: permits
     url: "https://www.dallascounty.org/departments/fire/permit_app_process.php"
-  - name: Balch Springs
+    phone: "214-653-6565"
+  - name: "Balch Springs"
     topic: permits
     url: "https://www.balchspringstx.gov/556/Permits-and-Inspections"
-  - name: Duncanville
+  - name: "Duncanville"
     topic: permits
     url: "https://www.duncanvilletx.gov/residents/household_services/permit_and_inspection_services"
-  - name: Farmers Branch
+  - name: "Farmers Branch"
     topic: permits
     url: "https://farmersbranchtx.gov/781/Building-Permitting"
-  - name: Garland
+  - name: "Garland"
     topic: permits
     url: "https://www.garlandtx.gov/2152/Building-Permit"
-  - name: Glenn Heights
+  - name: "Glenn Heights"
     topic: permits
     url: "https://glennheightstx.gov/178/Building-Permits-Inspections"
-  - name: Irving
+  - name: "Hutchins"
+    topic: permits
+    url: "https://www.cityofhutchinstx.gov/building-inspections"
+    phone: "972-225-6121"
+  - name: "Irving"
     topic: permits
     url: "https://irvingtx.gov/building-inspections"
 ---

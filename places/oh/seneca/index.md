@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://senecacountyohio.gov"
 offices:
-  - name: Seneca County
+  - name: "Seneca County"
     topic: permits
     url: "https://senecacountyohio.gov/building-department-forms/"
-  - name: Tiffin
+  - name: "Tiffin"
     topic: licenses
     url: "https://www.tiffinohio.gov/departments/city-administrator/general-contractor-license"
 ---

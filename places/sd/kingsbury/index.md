@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://kingsbury.sdcounty.gov"
+offices:
+  - name: "Kingsbury County"
+    topic: permits
+    url: "https://kingsbury.sdcounty.gov/departments/zoning-planning/"
+    phone: "605-203-0522"
 ---
 
 The state licenses electricians and plumbers in Kingsbury County. The state rules are the same everywhere in South Dakota.

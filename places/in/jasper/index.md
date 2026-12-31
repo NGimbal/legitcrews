@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.jaspercountyin.gov"
+offices:
+  - name: "Jasper County"
+    topic: permits
+    url: "https://www.jaspercountyin.gov/resident/permits-procedures"
 ---
 
 The state licenses plumbers in Jasper County. The state rules are the same everywhere in Indiana.

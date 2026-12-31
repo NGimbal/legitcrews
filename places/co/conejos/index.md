@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://conejoscounty.colorado.gov"
+offices:
+  - name: "Conejos County"
+    topic: permits
+    url: "https://conejoscounty.colorado.gov/departments/building-department"
+    phone: "719-376-2014"
 ---
 
 The state licenses electricians and plumbers in Conejos County. The state rules are the same everywhere in Colorado.

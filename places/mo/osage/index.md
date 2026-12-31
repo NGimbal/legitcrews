@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://osagecountygov.com"
+offices:
+  - name: "Osage County"
+    topic: permits
+    url: "https://osagecountygov.com/county_offices/county_commission/osage_county_zoning_information.php"
 ---
 
 The state offers a statewide license to electrical contractors in Osage County. The state rules are the same everywhere in Missouri.

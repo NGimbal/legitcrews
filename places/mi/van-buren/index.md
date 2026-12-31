@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://vanburencountymi.gov"
 offices:
-  - name: South Haven
+  - name: "Van Buren County"
+    topic: permits
+    url: "https://vanburencountymi.gov/building-zoning/"
+    phone: "269-657-8200"
+  - name: "South Haven"
     topic: permits
     url: "https://www.southhavenmi.gov/building_services/building_inspections.php"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+offices:
+  - name: "Washington County"
+    topic: portal
+    url: "https://aca-prod.accela.com/WASHCOMD"
+    phone: "240-313-2460"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Washington County. The state rules are the same everywhere in Maryland.

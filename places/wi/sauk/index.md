@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.co.sauk.wi.us"
 offices:
-  - name: Reedsburg
+  - name: "Sauk County"
+    topic: permits
+    url: "https://www.co.sauk.wi.us/cpz/permit-applications-forms-instructions-and-affidavits"
+  - name: "Reedsburg"
     topic: permits
     url: "https://www.reedsburgwi.gov/buildingsafety"
 ---

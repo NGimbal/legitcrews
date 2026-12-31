@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://personcountync.gov"
+offices:
+  - name: "Person County"
+    topic: permits
+    url: "https://personcountync.gov/residents/permits"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Person County. The state rules are the same everywhere in North Carolina.

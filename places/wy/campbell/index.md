@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://www.campbellcountywy.gov"
 offices:
-  - name: Campbell County
+  - name: "Campbell County"
     topic: permits
-    url: "https://www.campbellcountywy.gov/192/Concealed-Weapons-Permits"
-  - name: Gillette
+    url: "https://www.campbellcountywy.gov/286/Building-Division"
+    phone: "307-682-1970"
+  - name: "Gillette"
     topic: permits
     url: "https://www.gillettewy.gov/Departments/Development-Services/Building-Division"
 ---

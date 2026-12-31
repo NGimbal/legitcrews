@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.nhcgov.com"
 offices:
-  - name: Carolina Beach
+  - name: "New Hanover County"
+    topic: permits
+    url: "https://www.nhcgov.com/847/Permits-Inspections"
+    phone: "910-798-7311"
+  - name: "Carolina Beach"
     topic: permits
     url: "https://www.carolinabeach.gov/256/Building-Zoning-Permits"
 ---

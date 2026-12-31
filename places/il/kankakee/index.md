@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://kankakeecountyil.gov"
+offices:
+  - name: "Kankakee County"
+    topic: portal
+    url: "https://co-kankakee-il.smartgovcommunity.com/"
 ---
 
 The state licenses roofers and plumbers in Kankakee County. The state rules are the same everywhere in Illinois.

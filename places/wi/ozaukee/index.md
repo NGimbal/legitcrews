@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.ozaukeecounty.gov"
 offices:
-  - name: Grafton
+  - name: "Ozaukee County"
+    topic: permits
+    url: "https://www.ozaukeecounty.gov/551/Planning-Division"
+  - name: "Grafton"
     topic: permits
     url: "https://www.villageofgraftonwi.gov/103/Permits-Inspections"
-  - name: Saukville
+  - name: "Saukville"
     topic: permits
     url: "https://ecode360.com/9825797"
 ---

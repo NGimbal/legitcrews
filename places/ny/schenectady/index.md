@@ -9,6 +9,11 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+website: "https://www.schenectadycountyny.gov"
+offices:
+  - name: "Schenectady County"
+    topic: permits
+    url: "https://www.schenectadycountyny.gov/permits"
 ---
 
 We found no countywide contractor license in Schenectady County. Local governments set their own rules, and Schenectady licenses trades.

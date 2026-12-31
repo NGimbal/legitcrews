@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://simpsoncountyky.gov"
+offices:
+  - name: "Simpson County"
+    topic: permits
+    url: "https://simpsoncountyky.gov/permits-and-forms/"
+    phone: "270-586-3356"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Simpson County. The state rules are the same everywhere in Kentucky.

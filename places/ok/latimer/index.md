@@ -11,7 +11,7 @@ licensed_by: ok
 rules: []
 todo: []
 offices:
-  - name: Wilburton
+  - name: "Wilburton"
     topic: permits
     url: "https://www.wilburton.gov/Government/Other-Departments/Building-Inspector"
 ---

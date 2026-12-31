@@ -10,11 +10,22 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.roanokecountyva.gov"
 offices:
-  - name: Roanoke
+  - name: "Roanoke County"
+    topic: permits
+    url: "https://www.roanokecountyva.gov/301/Building-Safety"
+    phone: "540-772-2065"
+  - name: "Roanoke"
     topic: licenses
     url: "https://www.roanokeva.gov/2689/Contractor-License-Requirements"
-  - name: Vinton
+  - name: "Roanoke"
+    topic: permits
+    url: "https://www.roanokeva.gov/712/Permits"
+  - name: "Roanoke"
+    topic: portal
+    url: "https://trakit.roanokeva.gov/eTrakit/"
+  - name: "Vinton"
     topic: permits
     url: "https://vintonva.gov/174/Permits-Inspections"
 ---

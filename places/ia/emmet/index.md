@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://emmetcountyia.gov"
+offices:
+  - name: "Emmet County"
+    topic: permits
+    url: "https://emmetcountyia.gov/county-offices/zoning/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Emmet County. The state rules are the same everywhere in Iowa.

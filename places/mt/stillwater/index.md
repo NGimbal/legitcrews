@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://stillwatercountymt.gov"
+offices:
+  - name: "Stillwater County"
+    topic: permits
+    url: "https://stillwatercountymt.gov/244/Planning"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Stillwater County. The state rules are the same everywhere in Montana.

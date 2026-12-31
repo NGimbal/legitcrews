@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.co.dekalb.in.us"
 offices:
-  - name: DeKalb County
+  - name: "DeKalb County"
     topic: permits
     url: "https://www.co.dekalb.in.us/topic/index.php?topicid=17&structureid=137"
 ---

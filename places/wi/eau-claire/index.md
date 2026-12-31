@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.eauclairecounty.gov"
 offices:
-  - name: Altoona
+  - name: "Eau Claire County"
+    topic: permits
+    url: "https://www.eauclairecounty.gov/departments/planning_and_development/departments/land_use_division/building_permits"
+  - name: "Altoona"
     topic: permits
     url: "https://altoonawi.gov/services/building_inspector/index.php"
 ---

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://www.lincolncountywy.gov"
+offices:
+  - name: "Lincoln County"
+    topic: permits
+    url: "https://www.lincolncountywy.gov/government/planning_development/index.php"
+    phone: "307-877-9056"
 ---
 
 The state licenses electricians in Lincoln County. The state rules are the same everywhere in Wyoming.

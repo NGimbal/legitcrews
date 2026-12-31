@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.lumpkincounty.gov"
 offices:
-  - name: Lumpkin County
+  - name: "Lumpkin County"
     topic: permits
     url: "https://www.lumpkincounty.gov/524/Building-Permits-Inspections"
 ---

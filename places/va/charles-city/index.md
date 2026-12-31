@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: "Charles City"
+    topic: permits
+    url: "https://www.charlescityva.us/QuickLinks.aspx?CID=11"
+    phone: "804-652-4727"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Charles City County. The state rules are the same everywhere in Virginia.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.hamptoncountysc.org"
+offices:
+  - name: "Hampton County"
+    topic: permits
+    url: "https://hamptoncountysc.org/1858/Building-Department"
 ---
 
 The state licenses commercial and residential contractors in Hampton County. The state rules are the same everywhere in South Carolina.

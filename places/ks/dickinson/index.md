@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.dkcoks.gov"
 offices:
-  - name: Dickinson County
+  - name: "Dickinson County"
     topic: permits
     url: "https://www.dkcoks.gov/Zoning-Permits"
 ---

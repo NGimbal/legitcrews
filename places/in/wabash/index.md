@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.in.gov"
+offices:
+  - name: "Wabash County"
+    topic: permits
+    url: "https://www.in.gov/counties/wabash/departments/advisory-plan-commission/"
+  - name: "Wabash"
+    topic: permits
+    url: "https://www.cityofwabash.com/department/index.php?structureid=15"
 ---
 
 The state licenses plumbers in Wabash County. The state rules are the same everywhere in Indiana.

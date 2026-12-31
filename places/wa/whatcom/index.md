@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.whatcomcounty.us"
+offices:
+  - name: "Whatcom County"
+    topic: permits
+    url: "https://www.whatcomcounty.us/517/Building-Services-Permit-Center"
+    phone: "360-778-5900"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Whatcom County. The state rules are the same everywhere in Washington.

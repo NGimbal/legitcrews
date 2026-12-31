@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://chasecounty.nebraska.gov"
+offices:
+  - name: "Chase County"
+    topic: permits
+    url: "https://chasecounty.nebraska.gov/about/chase-county-planning-and-zoning"
+    phone: "308-882-7503"
 ---
 
 The state registers contractors and licenses electricians in Chase County. The state rules are the same everywhere in Nebraska.

@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.claytoncountyga.gov"
 offices:
-  - name: Clayton County
+  - name: "Clayton County"
     topic: permits
     url: "https://www.claytoncountyga.gov/government/community-development/building-permits"
-  - name: Forest Park
+  - name: "Forest Park"
     topic: permits
     url: "https://www.forestparkga.gov/departments/planning_and_community_development/building_permits_inspections.php"
 ---

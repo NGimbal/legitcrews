@@ -9,26 +9,37 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+website: "https://www.orangecountyny.gov"
 offices:
-  - name: Orange County
+  - name: "Orange County"
     topic: licenses
     url: "https://www.orangecountyny.gov/877/Licensed-Electricians-PDF"
-  - name: Chester
+  - name: "Orange County"
+    topic: permits
+    url: "https://www.orangecountyny.gov/824/Licenses-Permits"
+    phone: "845-291-4000"
+  - name: "Chester"
     topic: permits
     url: "https://chester-ny.gov/town-departments/building-department/"
-  - name: Cornwall
+  - name: "Cornwall"
     topic: permits
     url: "https://cornwallny.gov/Town-Hall/Departments/Building-Department"
-  - name: Goshen
+  - name: "Goshen"
     topic: permits
     url: "https://townofgoshenny.gov/building-zoning/"
-  - name: Monroe
+  - name: "Middletown"
+    topic: permits
+    url: "https://www.townofmiddletowndelcony.gov/building-zoning"
+  - name: "Monroe"
     topic: permits
     url: "https://ecode360.com/6415251"
-  - name: Wallkill
+  - name: "Montgomery"
+    topic: permits
+    url: "https://townofmontgomeryny.gov/Departments/Building-Inspector"
+  - name: "Wallkill"
     topic: permits
     url: "https://townofwallkill.gov/departments/building.html"
-  - name: Warwick
+  - name: "Warwick"
     topic: permits
     url: "https://townofwarwickny.gov/building-department/"
 ---

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://tallaco.com"
 offices:
-  - name: Alexander City
+  - name: "Alexander City"
     topic: permits
     url: "https://www.alexandercityal.gov/building"
 ---

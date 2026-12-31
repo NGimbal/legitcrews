@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.bentoncountyia.gov"
+offices:
+  - name: "Benton County"
+    topic: permits
+    url: "https://www.bentoncountyia.gov/board_of_supervisors/applications_and_permits/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Benton County. The state rules are the same everywhere in Iowa.

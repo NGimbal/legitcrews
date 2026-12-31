@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.bensoncountynd.com"
+offices:
+  - name: "Benson County"
+    topic: permits
+    url: "https://www.bensoncountynd.com/zoning-board"
 ---
 
 The state licenses contractors, electricians and plumbers in Benson County. The state rules are the same everywhere in North Dakota.

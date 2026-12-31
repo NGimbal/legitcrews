@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.woodburycountyiowa.gov"
 offices:
-  - name: Woodbury County
+  - name: "Woodbury County"
     topic: permits
-    url: "https://www.woodburycountyiowa.gov/community_economic_development/"
+    url: "https://www.woodburycountyiowa.gov/community_economic_development/building_permit_application/"
+    phone: "712-873-3215"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Woodbury County. The state rules are the same everywhere in Iowa.

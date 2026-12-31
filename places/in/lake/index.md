@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://lakecountyin.gov"
 offices:
-  - name: Cedar Lake
+  - name: "Lake County"
+    topic: permits
+    url: "https://lakecountyin.gov/departments/planning-commission/building-department-forms-c/forms/"
+    phone: "219-755-3700"
+  - name: "Cedar Lake"
     topic: permits
     url: "https://cedarlakein.gov/departments/planning-zoning-building-department/"
-  - name: Gary
+  - name: "Gary"
     topic: permits
     url: "https://www.gary.gov/building"
 ---

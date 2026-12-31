@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://smithcotn.com"
+offices:
+  - name: "Smith County"
+    topic: permits
+    url: "https://smithcotn.com/planning-office/"
 ---
 
 The state licenses contractors above a set job size in Smith County. The state rules are the same everywhere in Tennessee.

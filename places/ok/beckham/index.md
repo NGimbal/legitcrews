@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+offices:
+  - name: "Beckham County"
+    topic: permits
+    url: "https://beckham.okcounties.org/permits"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Beckham County. The state rules are the same everywhere in Oklahoma.

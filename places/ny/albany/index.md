@@ -10,17 +10,22 @@ reviewed: false
 rules: []
 todo:
   - Check Cohoes, Watervliet and Colonie
+website: "https://www.albanycountyny.gov"
 offices:
-  - name: Altamont
+  - name: "Albany County"
+    topic: permits
+    url: "https://www.albanycountyny.gov/dpw-permits"
+    phone: "518-765-2055"
+  - name: "Altamont"
     topic: permits
     url: "https://www.altamontvillageny.gov/building-department"
-  - name: Cohoes
+  - name: "Cohoes"
     topic: permits
     url: "https://www.cohoes-ny.gov/185/Building-Code"
-  - name: Colonie
+  - name: "Colonie"
     topic: permits
     url: "https://colonievillage.gov/building-department/"
-  - name: Menands
+  - name: "Menands"
     topic: permits
     url: "https://menandsny.gov/departments/building-department/"
 ---

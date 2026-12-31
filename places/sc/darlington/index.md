@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.darcosc.com"
+offices:
+  - name: "Darlington County"
+    topic: permits
+    url: "https://www.darcosc.com/"
+  - name: "Darlington"
+    topic: permits
+    url: "https://www.cityofdarlington.com/codes-enforcement/"
 ---
 
 The state licenses commercial and residential contractors in Darlington County. The state rules are the same everywhere in South Carolina.

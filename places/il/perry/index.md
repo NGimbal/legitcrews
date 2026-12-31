@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://perrycountyil.gov"
 offices:
-  - name: Perry County
+  - name: "Perry County"
     topic: permits
     url: "https://perrycountyil.gov/building-permits/"
 ---

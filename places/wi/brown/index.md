@@ -10,23 +10,28 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.browncountywi.gov"
 offices:
-  - name: Allouez
+  - name: "Brown County"
+    topic: permits
+    url: "https://www.browncountywi.gov/services/permits/"
+    phone: "920-448-6480"
+  - name: "Allouez"
     topic: permits
     url: "https://www.villageofallouezwi.gov/depts/community-development/building-and-zoning-permits/"
-  - name: Bellevue
+  - name: "Bellevue"
     topic: permits
     url: "https://www.villageofbellevuewi.gov/departments/community_development/building_inspection_and_permits"
-  - name: De Pere
+  - name: "De Pere"
     topic: permits
     url: "https://www.deperewi.gov/topic/index.php?topicid=506&structureid=133"
-  - name: Denmark
+  - name: "Denmark"
     topic: permits
     url: "https://ecode360.com/31703365"
-  - name: Green Bay
+  - name: "Green Bay"
     topic: permits
     url: "https://www.greenbaywi.gov/322/Residential-Permits"
-  - name: Wrightstown
+  - name: "Wrightstown"
     topic: permits
     url: "https://ecode360.com/9845163"
 ---

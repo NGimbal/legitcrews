@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.coffeecountytn.gov"
+offices:
+  - name: "Coffee County"
+    topic: permits
+    url: "https://www.coffeecountytn.gov/157/Codes-Compliance"
+    phone: "931-723-4841"
 ---
 
 The state licenses contractors above a set job size in Coffee County. The state rules are the same everywhere in Tennessee.

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://lincolncounty.colorado.gov"
+offices:
+  - name: "Lincoln County"
+    topic: permits
+    url: "https://lincolncounty.colorado.gov/county-land-use"
+    phone: "719-743-2337"
 ---
 
 The state licenses electricians and plumbers in Lincoln County. The state rules are the same everywhere in Colorado.

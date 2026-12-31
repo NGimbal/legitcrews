@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://dalecountyal.org"
+offices:
+  - name: "Ozark"
+    topic: permits
+    url: "https://www.ozarkal.gov/inspection-department"
+    phone: "334-774-9190"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Dale County. The state rules are the same everywhere in Alabama.

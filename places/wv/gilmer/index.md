@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "http://www.gilmercountywv.gov"
 ---
 
 The state licenses contractors, electricians and plumbers in Gilmer County. The state rules are the same everywhere in West Virginia.

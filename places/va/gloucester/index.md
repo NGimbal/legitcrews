@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://gloucesterva.gov"
 offices:
-  - name: Gloucester County
+  - name: "Gloucester County"
     topic: permits
     url: "https://gloucesterva.gov/building-inspection"
 ---

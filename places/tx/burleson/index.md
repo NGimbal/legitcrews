@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.burlesoncountytx.gov"
+offices:
+  - name: "Burleson County"
+    topic: permits
+    url: "https://www.burlesoncountytx.gov/page/living.permits"
+  - name: "Caldwell"
+    topic: permits
+    url: "https://www.caldwelltx.gov/business-building-and-development/building-and-permits/"
+    phone: "979-567-3271"
+  - name: "Somerville"
+    topic: permits
+    url: "https://somervilletx.gov/services/permits.php"
+    phone: "979-596-1122"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Burleson County. Texas doesn't license general contractors or roofers at the state level.

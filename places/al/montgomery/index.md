@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://www.montgomerycountyal.gov"
 offices:
-  - name: Montgomery
+  - name: "Montgomery County"
+    topic: permits
+    url: "https://www.montgomerycountyal.gov/business/building-permits"
+  - name: "Montgomery"
     topic: permits
     url: "https://www.montgomeryal.gov/how-do-i/apply-for/building-inspections"
 ---

@@ -10,10 +10,11 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.gtcountymi.gov"
 offices:
-  - name: Grand Traverse County
+  - name: "Grand Traverse County"
     topic: permits
-    url: "https://gtcountymi.gov/879/Construction-Code-Office"
+    url: "https://www.gtcountymi.gov/898/Building-Permit-Process"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Grand Traverse County. The state rules are the same everywhere in Michigan.

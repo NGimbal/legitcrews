@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.shelbycounty-il.gov"
+offices:
+  - name: "Shelby County"
+    topic: permits
+    url: "https://www.shelbycounty-il.gov/cozone.aspx"
+    phone: "217-774-5797"
 ---
 
 The state licenses roofers and plumbers in Shelby County. The state rules are the same everywhere in Illinois.

@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.in.gov"
 ---
 
 The state licenses plumbers in Howard County. The state rules are the same everywhere in Indiana.

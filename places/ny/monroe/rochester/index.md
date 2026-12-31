@@ -17,10 +17,10 @@ rules:
 todo:
   - Ask the office for a current license list
 offices:
-  - name: Rochester
+  - name: "Rochester"
     topic: licenses
     url: "https://www.cityofrochester.gov/departments/neighborhood-and-business-development/examining-board-plumbers"
-  - name: Rochester
+  - name: "Rochester"
     topic: permits
     url: "https://www.cityofrochester.gov/departments/neighborhood-and-business-development/building-permits"
 ---

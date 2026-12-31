@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+offices:
+  - name: "Macomb"
+    topic: permits
+    url: "https://cityofmacomb.com/permits/"
+    phone: "309-833-4944"
 ---
 
 The state licenses roofers and plumbers in McDonough County. The state rules are the same everywhere in Illinois.

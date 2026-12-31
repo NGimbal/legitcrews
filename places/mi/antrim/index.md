@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.antrimcountymi.gov"
 offices:
-  - name: Antrim County
+  - name: "Antrim County"
     topic: permits
     url: "https://www.antrimcountymi.gov/departments___services_/construction_code/index.php"
 ---

@@ -10,26 +10,30 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.wilcotx.gov"
 offices:
-  - name: Cedar Park
+  - name: "Williamson County"
+    topic: permits
+    url: "https://www.wilcotx.gov/422/Permit-Fee-Calculator"
+  - name: "Cedar Park"
     topic: permits
     url: "https://www.cedarparktexas.gov/163/Building-Permits-Inspections"
-  - name: Georgetown
+  - name: "Georgetown"
     topic: licenses
     url: "https://georgetowntexas.gov/development_services/permits/information/contractor_registration.php"
-  - name: Georgetown
+  - name: "Georgetown"
     topic: permits
     url: "https://georgetowntexas.gov/development_services/permits/commercial_permits/"
-  - name: Leander
+  - name: "Leander"
     topic: permits
     url: "https://www.leandertx.gov/325/Permits-Building-Inspection"
-  - name: Liberty Hill
+  - name: "Liberty Hill"
     topic: permits
     url: "https://www.libertyhilltx.gov/486/Building-Permits-Inspections"
-  - name: Round Rock
+  - name: "Round Rock"
     topic: permits
     url: "https://www.roundrocktexas.gov/city-departments/planning-and-development-services/building-inspection/"
-  - name: Taylor
+  - name: "Taylor"
     topic: permits
     url: "https://taylortx.gov/898/Building-Permits"
 ---

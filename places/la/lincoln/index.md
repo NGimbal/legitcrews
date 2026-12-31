@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://www.lincolnparish.gov"
 offices:
-  - name: Lincoln Parish
+  - name: "Lincoln Parish"
     topic: permits
     url: "https://www.lincolnparish.gov/gis/page/lincoln-parish-building-permit-fees"
+    phone: "318-513-6200"
 ---
 
 The state licenses contractors and plumbers in Lincoln Parish. The state rules are the same everywhere in Louisiana.

@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://www.columbiacountyar.com"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Columbia County. The state rules are the same everywhere in Arkansas.

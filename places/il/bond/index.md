@@ -10,6 +10,18 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://bondcountyil.gov"
+offices:
+  - name: "Bond County"
+    topic: permits
+    url: "https://bondcountyil.gov/zoning/"
+  - name: "Bond County"
+    topic: portal
+    url: "https://co-bond-il.smartgovcommunity.com/"
+    phone: "618-237-9737"
+  - name: "Greenville"
+    topic: permits
+    url: "https://www.greenvilleillinois.com/buildingpermits"
 ---
 
 The state licenses roofers and plumbers in Bond County. The state rules are the same everywhere in Illinois.

@@ -10,8 +10,15 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.kitsap.gov"
 offices:
-  - name: Poulsbo
+  - name: "Kitsap County"
+    topic: permits
+    url: "https://www.kitsap.gov/dcd/Pages/permit.aspx"
+  - name: "Kitsap County"
+    topic: portal
+    url: "https://co-kitsap-wa.smartgovcommunity.com/"
+  - name: "Poulsbo"
     topic: permits
     url: "https://poulsbo.gov/building-department/"
 ---

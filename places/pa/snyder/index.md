@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.snydercounty.org"
+offices:
+  - name: "Snyder County"
+    topic: permits
+    url: "https://www.snydercounty.org/departments/planning-commission/"
 ---
 
 The state registers home improvement contractors in Snyder County. The state rules are the same everywhere in Pennsylvania.

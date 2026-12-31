@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ak
 rules: []
 todo: []
+offices:
+  - name: "Wrangell"
+    topic: permits
+    url: "https://www.wrangell.com/capital-facilities/building-permit-information"
 ---
 
 The state registers contractors and certifies electricians and plumbers in Wrangell City and Borough. The state rules are the same everywhere in Alaska.

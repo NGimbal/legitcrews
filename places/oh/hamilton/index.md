@@ -10,20 +10,25 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.hamiltoncountyohio.gov"
 offices:
-  - name: Hamilton County
+  - name: "Hamilton County"
     topic: permits
     url: "https://www.hamiltoncountyohio.gov/government/departments/planning_and_development/buildings_and_inspections/building_permit_guides.php"
-  - name: Deer Park
+  - name: "Deer Park"
     topic: permits
     url: "https://www.deerpark-oh.gov/departments/building-permits-and-inspections/building-permits-and-inspections/"
-  - name: Norwood
+  - name: "Harrison"
+    topic: permits
+    url: "https://www.harrisonohio.gov/155/Building-Zoning"
+  - name: "Norwood"
     topic: permits
     url: "https://www.norwoodohio.gov/162/Building-Department"
-  - name: Springdale
+    phone: "513-458-4510"
+  - name: "Springdale"
     topic: permits
     url: "https://springdaleohio.gov/departments/building_inspection/general_permits/index.php"
-  - name: Wyoming
+  - name: "Wyoming"
     topic: permits
     url: "https://wyomingohio.gov/159/Permit-Information"
 ---

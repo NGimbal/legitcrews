@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://hidalgocounty.org"
+offices:
+  - name: "Hidalgo County"
+    topic: permits
+    url: "https://hidalgocounty.org/notices/zoning-permitting/"
+    phone: "575-542-9428"
 ---
 
 The state licenses contractors in nearly every trade in Hidalgo County. The state rules are the same everywhere in New Mexico.

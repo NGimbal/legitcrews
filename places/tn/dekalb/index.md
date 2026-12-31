@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+offices:
+  - name: "DeKalb County"
+    topic: permits
+    url: "https://www.dekalbtennessee.com/building-department.html"
 ---
 
 The state licenses contractors above a set job size in DeKalb County. The state rules are the same everywhere in Tennessee.

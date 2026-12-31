@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://ellsworthcountyks.gov"
+offices:
+  - name: "Ellsworth"
+    topic: permits
+    url: "https://www.ellsworthks.net/forms.aspx?fid=564"
+    phone: "785-531-9752"
 ---
 
 The state registers roofers in Ellsworth County. The state rules are the same everywhere in Kansas.

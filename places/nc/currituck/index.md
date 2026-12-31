@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://currituckcountync.gov"
 offices:
-  - name: Currituck County
+  - name: "Currituck County"
     topic: permits
     url: "https://currituckcountync.gov/permits-inspections/"
+    phone: "252-232-3378"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Currituck County. The state rules are the same everywhere in North Carolina.

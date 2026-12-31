@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.in.gov"
+offices:
+  - name: "Harrison County"
+    topic: permits
+    url: "https://www.in.gov/counties/harrison/departments/plan-commission/building-permits/"
 ---
 
 The state licenses plumbers in Harrison County. The state rules are the same everywhere in Indiana.

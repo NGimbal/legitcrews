@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+website: "https://www.carrollcountymd.gov"
 offices:
-  - name: Carroll County
+  - name: "Carroll County"
     topic: permits
     url: "https://www.carrollcountymd.gov/government/directory/public-works/permits-inspections/"
-  - name: Mount Airy
+  - name: "Mount Airy"
     topic: permits
     url: "https://www.mountairymd.gov/175/Building-Permits"
 ---

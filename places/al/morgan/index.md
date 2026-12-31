@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://morgancounty-al.gov"
+offices:
+  - name: "Decatur"
+    topic: permits
+    url: "https://www.decatur-al.gov/government/departments/building_department/index.php"
+    phone: "256-341-4574"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Morgan County. The state rules are the same everywhere in Alabama.

@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.co.marshall.in.us"
 offices:
-  - name: Marshall County
+  - name: "Marshall County"
     topic: permits
     url: "https://www.co.marshall.in.us/department/index.php?structureid=14"
-  - name: Plymouth
+    phone: "574-935-8531"
+  - name: "Plymouth"
     topic: permits
     url: "https://ecode360.com/47737218"
 ---

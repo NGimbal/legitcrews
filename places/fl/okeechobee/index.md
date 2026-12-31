@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.okeechobeecountyfl.gov"
+offices:
+  - name: "Okeechobee County"
+    topic: permits
+    url: "https://www.okeechobeecountyfl.gov/business/building-permits"
 ---
 
 The state licenses most construction trades in Okeechobee County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

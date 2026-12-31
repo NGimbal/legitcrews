@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.greenlakecountywi.gov"
 offices:
-  - name: Green Lake County
+  - name: "Green Lake County"
     topic: permits
     url: "https://www.greenlakecountywi.gov/departments/land-use-planning-zoning/"
-  - name: Markesan
+  - name: "Green Lake"
+    topic: permits
+    url: "https://townofgreenlake.gov/licenses-permits/"
+    phone: "920-229-6360"
+  - name: "Markesan"
     topic: permits
     url: "https://www.markesanwi.gov/building-inspector"
 ---

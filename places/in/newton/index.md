@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.newtoncounty.in.gov"
 offices:
-  - name: Newton County
+  - name: "Newton County"
     topic: permits
     url: "https://www.newtoncounty.in.gov/department/"
 ---

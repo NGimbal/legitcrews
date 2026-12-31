@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.decaturcountyga.gov"
 offices:
-  - name: Decatur County
+  - name: "Decatur County"
     topic: permits
     url: "https://www.decaturcountyga.gov/planning-department/"
 ---

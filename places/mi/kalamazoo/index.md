@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.kalcounty.gov"
 offices:
-  - name: Portage
+  - name: "Kalamazoo County"
+    topic: permits
+    url: "https://www.kalcounty.gov/769/Development-Permitting"
+    phone: "269-384-8117"
+  - name: "Portage"
     topic: permits
     url: "https://portagemi.gov/178/Permits"
 ---

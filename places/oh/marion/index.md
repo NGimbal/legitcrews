@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.co.marion.oh.us"
+offices:
+  - name: "Marion"
+    topic: permits
+    url: "https://www.marionohio.us/263/Commercial-Building-Department"
+    phone: "740-387-2020"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Marion County. The state rules are the same everywhere in Ohio.

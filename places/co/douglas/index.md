@@ -10,14 +10,16 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.douglasco.gov"
 offices:
-  - name: Douglas County
+  - name: "Douglas County"
     topic: permits
     url: "https://www.douglasco.gov/building-division/permits/"
-  - name: Castle Pines
+    phone: "303-660-7497"
+  - name: "Castle Pines"
     topic: licenses
     url: "https://www.castlepinesco.gov/city-services/city-departments/community-development/building-division/contractor-licensing/"
-  - name: Castle Pines
+  - name: "Castle Pines"
     topic: permits
     url: "https://www.castlepinesco.gov/city-services/city-departments/community-development/building-division/"
 ---

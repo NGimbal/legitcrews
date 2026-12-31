@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://co.richmond.va.us"
+offices:
+  - name: "Richmond"
+    topic: permits
+    url: "https://www.rva.gov/planning-development-review/permits-and-inspections"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Richmond County. The state rules are the same everywhere in Virginia.

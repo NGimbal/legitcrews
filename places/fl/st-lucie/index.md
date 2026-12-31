@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.stlucieco.gov"
+offices:
+  - name: "St. Lucie County"
+    topic: permits
+    url: "https://www.stlucieco.gov/departments-and-services/building-inspections"
 ---
 
 The state licenses most construction trades in St. Lucie County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

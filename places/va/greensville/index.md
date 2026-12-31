@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.greensvillecountyva.gov"
 offices:
-  - name: Greensville County
+  - name: "Greensville County"
     topic: permits
     url: "https://www.greensvillecountyva.gov/departments/adminstrative_building/building_inspections.php"
+    phone: "434-348-4205"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Greensville County. The state rules are the same everywhere in Virginia.

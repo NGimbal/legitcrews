@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.bernco.gov"
+offices:
+  - name: "Bernalillo County"
+    topic: permits
+    url: "https://www.bernco.gov/planning/building-services/"
 ---
 
 The state licenses contractors in nearly every trade in Bernalillo County. The state rules are the same everywhere in New Mexico.

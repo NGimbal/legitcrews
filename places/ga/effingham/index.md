@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.effinghamcounty.org"
+offices:
+  - name: "Effingham County"
+    topic: permits
+    url: "https://www.effinghamcounty.org/408/Building-Application-Requirements"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Effingham County. The state rules are the same everywhere in Georgia.

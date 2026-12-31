@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://unioncountysd.gov"
+offices:
+  - name: "Union County"
+    topic: permits
+    url: "https://unioncountysd.gov/planning-zoning/building-permit-application-2/"
 ---
 
 The state licenses electricians and plumbers in Union County. The state rules are the same everywhere in South Dakota.

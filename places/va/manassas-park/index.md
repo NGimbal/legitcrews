@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.manassasparkva.gov"
+offices:
+  - name: "Manassas Park"
+    topic: permits
+    url: "https://www.manassasparkva.gov/page/building-permits-and-inspections/"
+    phone: "703-335-8800"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Manassas Park. The state rules are the same everywhere in Virginia.

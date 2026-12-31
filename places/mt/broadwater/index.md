@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://www.broadwatercountymt.gov"
+offices:
+  - name: "Broadwater County"
+    topic: permits
+    url: "https://www.broadwatercountymt.gov/departments/government/community_development_planning/forms_documents.php"
+    phone: "406-266-9211"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Broadwater County. The state rules are the same everywhere in Montana.

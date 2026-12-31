@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.bayfieldcounty.wi.gov"
+offices:
+  - name: "Bayfield County"
+    topic: permits
+    url: "https://www.bayfieldcounty.wi.gov/226/Issued-Permits"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Bayfield County. The state rules are the same everywhere in Wisconsin.

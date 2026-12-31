@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://www.morrillcountyne.gov"
+offices:
+  - name: "Morrill County"
+    topic: permits
+    url: "https://www.morrillcountyne.gov/zoning.html"
 ---
 
 The state registers contractors and licenses electricians in Morrill County. The state rules are the same everywhere in Nebraska.

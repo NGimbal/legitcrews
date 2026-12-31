@@ -10,6 +10,19 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://www.cabellcounty.org"
+offices:
+  - name: "Cabell County"
+    topic: permits
+    url: "https://www.cabellcounty.org/government/county_commission/permits.php"
+    phone: "304-526-9704"
+  - name: "Cabell County"
+    topic: portal
+    url: "https://app.govwell.com/cabell-county"
+  - name: "Huntington"
+    topic: permits
+    url: "https://www.cityofhuntington.com/city-government/city-departments/inspections-permits/"
+    phone: "304-696-5540"
 ---
 
 The state licenses contractors, electricians and plumbers in Cabell County. The state rules are the same everywhere in West Virginia.

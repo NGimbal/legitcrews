@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.renvillecountynd.org"
+offices:
+  - name: "Renville County"
+    topic: permits
+    url: "https://www.renvillecountynd.org/how-do-i/apply-for/building-permits/"
 ---
 
 The state licenses contractors, electricians and plumbers in Renville County. The state rules are the same everywhere in North Dakota.

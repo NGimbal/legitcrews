@@ -15,10 +15,10 @@ todo:
   - Plumbing chapter found; confirm the license rule
   - Ask the office for a current license list
 offices:
-  - name: Glen Cove
+  - name: "Glen Cove"
     topic: licenses
     url: "https://ecode360.com/11768312"
-  - name: Glen Cove
+  - name: "Glen Cove"
     topic: permits
     url: "https://glencoveny.gov/building-department"
 ---

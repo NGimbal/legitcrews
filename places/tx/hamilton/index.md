@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.hamiltoncountytx.gov"
+offices:
+  - name: "Hamilton County"
+    topic: permits
+    url: "https://www.hamiltoncountytx.gov/194/Permits-Applications-Regulations"
+  - name: "Hamilton"
+    topic: permits
+    url: "https://www.hamiltontexas.com/151/Permits-Applications"
+    phone: "254-386-8116"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Hamilton County. Texas doesn't license general contractors or roofers at the state level.

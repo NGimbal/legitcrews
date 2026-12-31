@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://www.hendersoncountyky.gov"
 offices:
-  - name: Henderson County
+  - name: "Henderson County"
     topic: permits
     url: "https://www.hendersoncountyky.gov/150/Electrical-Permits"
-  - name: Henderson
+  - name: "Henderson"
     topic: permits
     url: "https://www.hendersonky.gov/96/Building-Codes-Permits"
 ---

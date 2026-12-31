@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://leakecountyms.org"
+offices:
+  - name: "Walnut Grove"
+    topic: permits
+    url: "https://walnutgrove-ms.com/building-permits-and-inspections"
+    phone: "601-253-2321"
 ---
 
 The state licenses commercial and residential contractors in Leake County. The state rules are the same everywhere in Mississippi.

@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://andersoncountytn.gov"
 offices:
-  - name: Oak Ridge
+  - name: "Anderson County"
+    topic: permits
+    url: "https://andersoncountyplanning.com/building-and-codes/"
+    phone: "865-457-6244"
+  - name: "Oak Ridge"
     topic: permits
     url: "https://portal.oakridgetn.gov/Portal/Permit/EstimateFees"
 ---

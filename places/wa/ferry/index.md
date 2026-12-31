@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.ferrycounty.gov"
+offices:
+  - name: "Ferry County"
+    topic: permits
+    url: "https://www.ferrycounty.gov/departments/planning___building/building_applications.php"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Ferry County. The state rules are the same everywhere in Washington.

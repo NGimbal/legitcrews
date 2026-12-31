@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.dawsoncountyga.gov"
 offices:
-  - name: Dawson County
+  - name: "Dawson County"
     topic: permits
     url: "https://www.dawsoncountyga.gov/343/Building-Permits"
 ---

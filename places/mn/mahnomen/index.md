@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.mahnomencounty.gov"
+offices:
+  - name: "Mahnomen County"
+    topic: permits
+    url: "https://files.dnr.state.mn.us/rlp/permits/water/MAHN_water_permit_contacts.html"
+  - name: "Mahnomen"
+    topic: permits
+    url: "https://www.mahnomenmn.org/permits-applications"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Mahnomen County. The state rules are the same everywhere in Minnesota.

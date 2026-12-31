@@ -10,38 +10,39 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://dpw.lacounty.gov"
 offices:
-  - name: Los Angeles County
+  - name: "Los Angeles County"
     topic: permits
     url: "https://pw.lacounty.gov/building-and-safety/business"
-  - name: Covina
+  - name: "Covina"
     topic: permits
     url: "https://covinaca.gov/city-departments/community-development/building-safety/building-safety-apply-for-a-permit/"
-  - name: Culver City
+  - name: "Culver City"
     topic: permits
     url: "https://www.culvercity.gov/Services/7-Required-Building-Safety-Permits"
-  - name: El Segundo
+  - name: "El Segundo"
     topic: permits
     url: "https://www.elsegundo.gov/government/departments/community-development/building-and-safety-division/apply-for-a-permit"
-  - name: Lakewood
+  - name: "Lakewood"
     topic: permits
     url: "https://www.lakewoodca.gov/Development-Services/Building/Who-can-apply-for-a-building-permit"
-  - name: Long Beach
+  - name: "Long Beach"
     topic: permits
     url: "https://www.longbeach.gov/lbcd/building/permit-center/building-permits"
-  - name: Paramount
+  - name: "Paramount"
     topic: permits
     url: "https://www.paramountcity.gov/government/departments/planning-and-building/building-and-safety/"
-  - name: Santa Fe Springs
+  - name: "Santa Fe Springs"
     topic: permits
     url: "https://www.santafesprings.gov/594/Building"
-  - name: Torrance
+  - name: "Torrance"
     topic: permits
     url: "https://www.torranceca.gov/How-Do-I/Apply-For/Building-and-Safety-Permit"
-  - name: Walnut
+  - name: "Walnut"
     topic: permits
     url: "https://www.walnutca.gov/For-Residents/Departments/Community-Development/Building-Safety-Division"
-  - name: West Covina
+  - name: "West Covina"
     topic: permits
     url: "https://www.westcovina.gov/228/Building-Division"
 ---

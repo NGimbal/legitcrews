@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: hi
 rules: []
 todo: []
+website: "https://www.kauai.gov"
 offices:
-  - name: Kauai County
+  - name: "Kauai County"
     topic: permits
     url: "https://www.kauai.gov/Government/Departments-Agencies/Public-Works/Building-Division"
 ---

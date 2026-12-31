@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://crawfordcountypa.net"
 offices:
-  - name: Crawford County
+  - name: "Crawford County"
     topic: permits
-    url: "https://venangotwpcrawfordcounty.gov/building-department/"
-  - name: Meadville
+    url: "https://crawfordcountypa.net/government/licenses-and-permits/"
+  - name: "Meadville"
     topic: licenses
     url: "https://ecode360.com/42389946"
-  - name: Meadville
+  - name: "Meadville"
     topic: permits
     url: "https://ecode360.com/42389881"
 ---

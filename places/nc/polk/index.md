@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.polknc.gov"
+offices:
+  - name: "Polk County"
+    topic: permits
+    url: "https://www.polknc.gov/building_and_fire_inspections.php"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Polk County. The state rules are the same everywhere in North Carolina.

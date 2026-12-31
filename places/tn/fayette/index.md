@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://fayettetn.us"
+offices:
+  - name: "Fayette County"
+    topic: permits
+    url: "https://fayettetn.us/departments/planning-development/"
+    phone: "901-465-5250"
 ---
 
 The state licenses contractors above a set job size in Fayette County. The state rules are the same everywhere in Tennessee.

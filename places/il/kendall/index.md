@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.kendallcountyil.gov"
 offices:
-  - name: Kendall County
+  - name: "Kendall County"
     topic: permits
     url: "https://www.kendallcountyil.gov/departments/planning-building-zoning"
+    phone: "630-553-4141"
 ---
 
 The state licenses roofers and plumbers in Kendall County. The state rules are the same everywhere in Illinois.

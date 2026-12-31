@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://www.henrycomo.com"
 offices:
-  - name: Clinton
+  - name: "Clinton"
     topic: permits
     url: "https://www.cityofclintonmo.gov/licenses_permits.php"
 ---

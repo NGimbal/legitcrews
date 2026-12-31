@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://guthriecounty.gov"
+offices:
+  - name: "Guthrie County"
+    topic: permits
+    url: "https://guthriecounty.gov/planning_zoning/building_permit/"
+    phone: "712-792-9914"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Guthrie County. The state rules are the same everywhere in Iowa.

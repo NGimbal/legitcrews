@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.caswellcountync.gov"
+offices:
+  - name: "Caswell County"
+    topic: permits
+    url: "https://www.caswellcountync.gov/planning"
+    phone: "336-694-9731"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Caswell County. The state rules are the same everywhere in North Carolina.

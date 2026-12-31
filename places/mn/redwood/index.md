@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://redwoodcounty-mn.gov"
+offices:
+  - name: "Redwood County"
+    topic: permits
+    url: "https://redwoodcountyeda.com/economic-development/planning-zoning/"
+    phone: "507-637-4023"
+  - name: "Redwood Falls"
+    topic: permits
+    url: "https://ci.redwood-falls.mn.us/permits-applications/"
+    phone: "507-616-7400"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Redwood County. The state rules are the same everywhere in Minnesota.

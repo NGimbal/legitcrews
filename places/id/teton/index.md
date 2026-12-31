@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://tetoncountyidaho.gov"
 offices:
-  - name: Teton County
+  - name: "Teton County"
     topic: permits
     url: "https://tetoncountyidaho.gov/departments/building_department/index.php"
+    phone: "208-776-8100"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Teton County. The state rules are the same everywhere in Idaho.

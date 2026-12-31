@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://www.madisonparish.org"
 ---
 
 The state licenses contractors and plumbers in Madison Parish. The state rules are the same everywhere in Louisiana.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.tiogacountypa.us"
+offices:
+  - name: "Tioga County"
+    topic: permits
+    url: "https://www.tiogacountypa.us/departments/planning-commission"
 ---
 
 The state registers home improvement contractors in Tioga County. The state rules are the same everywhere in Pennsylvania.

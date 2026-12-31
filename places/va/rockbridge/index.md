@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.co.rockbridge.va.us"
+offices:
+  - name: "Rockbridge County"
+    topic: permits
+    url: "https://www.co.rockbridge.va.us/124/Building-Department"
+    phone: "540-463-1466"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Rockbridge County. The state rules are the same everywhere in Virginia.

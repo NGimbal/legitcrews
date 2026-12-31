@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://lasanimascounty.colorado.gov"
+offices:
+  - name: "Las Animas County"
+    topic: permits
+    url: "https://lasanimascounty.colorado.gov/land-use"
 ---
 
 The state licenses electricians and plumbers in Las Animas County. The state rules are the same everywhere in Colorado.

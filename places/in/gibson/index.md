@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://gibsoncounty-in.gov"
 ---
 
 The state licenses plumbers in Gibson County. The state rules are the same everywhere in Indiana.

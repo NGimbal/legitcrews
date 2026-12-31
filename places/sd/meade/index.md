@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://www.meadecounty.org"
 offices:
-  - name: Sturgis
+  - name: "Meade County"
+    topic: permits
+    url: "https://www.meadecounty.org/equalizationplanning-covid"
+  - name: "Sturgis"
     topic: permits
     url: "https://www.sturgis-sd.gov/building-inspections"
 ---

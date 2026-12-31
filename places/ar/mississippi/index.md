@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://www.mississippicountyar.org"
+offices:
+  - name: "Mississippi County"
+    topic: permits
+    url: "https://www.mississippicountyar.org/upages.php?id=88"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Mississippi County. The state rules are the same everywhere in Arkansas.

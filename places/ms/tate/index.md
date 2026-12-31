@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://tatecountyms.gov"
 offices:
-  - name: Senatobia
+  - name: "Tate County"
+    topic: permits
+    url: "https://tatecountyms.gov/planning/"
+  - name: "Senatobia"
     topic: permits
     url: "https://cityofsenatobiams.gov/building-department/"
 ---

@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: ak
 rules: []
 todo: []
+website: "https://www.fnsb.gov"
 offices:
-  - name: Fairbanks
+  - name: "Fairbanks North Star Borough"
+    topic: permits
+    url: "https://www.co.fairbanks.ak.us/512/Permitting-Inspections"
+  - name: "Fairbanks"
     topic: permits
     url: "https://fairbanks.gov/building/permit-applications-updated"
 ---

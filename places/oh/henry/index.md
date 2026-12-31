@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.henrycountyohio.gov"
+offices:
+  - name: "Henry County"
+    topic: permits
+    url: "https://www.henrycountyohio.gov/368/Zoning-Inspectors"
+    phone: "419-592-4876"
+  - name: "Napoleon"
+    topic: permits
+    url: "https://www.napoleonohio.com/permits-and-forms"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Henry County. The state rules are the same everywhere in Ohio.

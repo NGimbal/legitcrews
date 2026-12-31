@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+offices:
+  - name: "Iron County"
+    topic: permits
+    url: "https://ironmi.com/building-inspection"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Iron County. The state rules are the same everywhere in Michigan.

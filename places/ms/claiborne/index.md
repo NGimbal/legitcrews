@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://claibornecountyms.gov"
 ---
 
 The state licenses commercial and residential contractors in Claiborne County. The state rules are the same everywhere in Mississippi.

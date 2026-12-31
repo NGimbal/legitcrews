@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.richlandcountyoh.gov"
 offices:
-  - name: Richland County
+  - name: "Richland County"
     topic: permits
     url: "https://www.richlandcountyoh.gov/departments/buildingdepartment"
-  - name: Mansfield
+    phone: "419-774-5517"
+  - name: "Mansfield"
     topic: permits
     url: "https://mansfieldohio.gov/public-works-departments/building-codes-and-permits/"
 ---

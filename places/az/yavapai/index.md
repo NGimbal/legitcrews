@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: az
 rules: []
 todo: []
+website: "https://www.yavapaiaz.gov"
 offices:
-  - name: Prescott
+  - name: "Yavapai County"
+    topic: permits
+    url: "https://www.yavapaiaz.gov/Development-and-Permits/Development-Services/Customer-Service-Permitting-Unit/Manufactured-Modular-and-Factory-Built-Building-Permits"
+    phone: "928-771-3214"
+  - name: "Prescott"
     topic: permits
     url: "https://prescott-az.gov/permit-center/permit-categories/building-permits/"
 ---

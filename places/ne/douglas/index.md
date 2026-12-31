@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+offices:
+  - name: "Douglas County"
+    topic: portal
+    url: "https://co-douglas-ne.smartgovcommunity.com/"
+    phone: "402-444-7189"
+  - name: "Valley"
+    topic: permits
+    url: "https://www.valleyne.org/vnews/display.v/SEC/Departments%7CBuilding%20%26%20Zoning"
+    phone: "402-359-2251"
 ---
 
 The state registers contractors and licenses electricians in Douglas County. The state rules are the same everywhere in Nebraska.

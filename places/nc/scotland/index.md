@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "http://scotlandcounty.org"
+offices:
+  - name: "Scotland County"
+    topic: permits
+    url: "https://www.scotlandcounty.org/178/Permits"
+    phone: "910-277-2406"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Scotland County. The state rules are the same everywhere in North Carolina.

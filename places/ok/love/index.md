@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://lovecountyok.gov"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Love County. The state rules are the same everywhere in Oklahoma.

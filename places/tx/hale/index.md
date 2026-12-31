@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.halecounty.org"
+offices:
+  - name: "Plainview"
+    topic: permits
+    url: "https://www.plainviewtx.org/138/Building-Permits-Inspections"
+    phone: "806-296-1100"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Hale County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,11 +10,17 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.franklincountyga.gov"
 offices:
-  - name: Franklin County
+  - name: "Franklin County"
     topic: permits
     url: "https://www.franklincountyga.gov/1266/Building-Department"
-  - name: Lavonia
+    phone: "706-384-2483"
+  - name: "Franklin County"
+    topic: portal
+    url: "https://co-franklincounty-ga.smartgovcommunity.com/Public/Home"
+    phone: "706-384-2483"
+  - name: "Lavonia"
     topic: permits
     url: "https://www.lavoniaga.gov/page/building-permits"
 ---

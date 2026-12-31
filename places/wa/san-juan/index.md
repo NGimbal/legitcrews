@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.sanjuancountywa.gov"
+offices:
+  - name: "San Juan County"
+    topic: permits
+    url: "https://www.sanjuancountywa.gov/981/Building-Permit-Forms-and-Information"
+  - name: "San Juan County"
+    topic: portal
+    url: "https://co-sanjuan-wa.smartgovcommunity.com/"
+    phone: "360-378-2354"
 ---
 
 The state registers contractors and licenses electricians and plumbers in San Juan County. The state rules are the same everywhere in Washington.

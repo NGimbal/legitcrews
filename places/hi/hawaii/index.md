@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: hi
 rules: []
 todo: []
+website: "https://www.hawaiicounty.gov"
 offices:
-  - name: Hawaii County
+  - name: "Hawaii County"
     topic: permits
     url: "https://www.planning.hawaiicounty.gov/resources/notice-to-owners-applying-for-a-building-permit-within-subdivisions"
+    phone: "808-961-8321"
 ---
 
 The state licenses contractors, electricians and plumbers in Hawaii County. The state rules are the same everywhere in Hawaii.

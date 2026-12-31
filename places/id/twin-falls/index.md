@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://twinfallscounty.org"
+offices:
+  - name: "Twin Falls County"
+    topic: permits
+    url: "https://twinfallscounty.org/building_department/permit_info/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Twin Falls County. The state rules are the same everywhere in Idaho.

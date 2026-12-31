@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nh
 rules: []
 todo: []
+website: "https://graftoncountynh.gov"
 offices:
-  - name: Lebanon
+  - name: "Lebanon"
     topic: permits
     url: "https://lebanonnh.gov/535"
 ---

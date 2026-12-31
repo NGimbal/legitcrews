@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://www.greenbrierwv.gov"
 offices:
-  - name: Greenbrier County
+  - name: "Greenbrier County"
     topic: permits
     url: "https://www.greenbrierwv.gov/economic-development/building-code/56"
+  - name: "White Sulphur Springs"
+    topic: permits
+    url: "https://www.whitesulphurspringswv.org/question/how-do-i-obtain-a-building-permit/"
 ---
 
 The state licenses contractors, electricians and plumbers in Greenbrier County. The state rules are the same everywhere in West Virginia.

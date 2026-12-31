@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://morrowcountyohio.gov"
+offices:
+  - name: "Morrow County"
+    topic: permits
+    url: "https://morrowcountyohio.gov/government/department/zoning/zoning_forms.php"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Morrow County. The state rules are the same everywhere in Ohio.

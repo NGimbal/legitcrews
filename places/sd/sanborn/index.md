@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://sanborncounty.gov"
 ---
 
 The state licenses electricians and plumbers in Sanborn County. The state rules are the same everywhere in South Dakota.

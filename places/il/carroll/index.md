@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.carrollcountyil.gov"
+offices:
+  - name: "Carroll County"
+    topic: permits
+    url: "https://www.carrollcountyil.gov/departments/zoning_building/building_applications/building_code_occupancy.php"
+    phone: "815-244-0284"
 ---
 
 The state licenses roofers and plumbers in Carroll County. The state rules are the same everywhere in Illinois.

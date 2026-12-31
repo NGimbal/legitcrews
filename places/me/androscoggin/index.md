@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: me
 rules: []
 todo: []
+website: "https://www.androscoggincountymaine.gov"
 offices:
-  - name: Auburn
+  - name: "Auburn"
     topic: permits
     url: "https://www.auburnmaine.gov/departments/planning_permitting_code/index.php"
 ---

@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://www.davisoncounty.org"
 offices:
-  - name: Mitchell
+  - name: "Davison County"
+    topic: permits
+    url: "https://www.davisoncounty.org/previous-building-permits/"
+  - name: "Mitchell"
     topic: permits
     url: "https://www.cityofmitchellsd.gov/407/Building-Inspection"
 ---

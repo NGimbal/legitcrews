@@ -10,13 +10,22 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.chesco.org"
 offices:
-  - name: Coatesville
+  - name: "Chester County"
+    topic: permits
+    url: "https://www.chesco.org/4613/Permits"
+    phone: "610-344-6285"
+  - name: "Coatesville"
     topic: licenses
     url: "https://ecode360.com/9633161"
-  - name: Downingtown
+  - name: "Downingtown"
     topic: licenses
     url: "https://ecode360.com/6451848"
+  - name: "West Chester"
+    topic: permits
+    url: "https://www.west-chester.com/862/Building-Permits"
+    phone: "610-692-7574"
 ---
 
 The state registers home improvement contractors in Chester County. The state rules are the same everywhere in Pennsylvania.

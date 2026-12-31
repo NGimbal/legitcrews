@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://cherokeecountysc.gov"
 offices:
-  - name: Cherokee County
+  - name: "Cherokee County"
     topic: permits
     url: "https://cherokeecountysc.gov/building-safety/"
+    phone: "864-487-2561"
 ---
 
 The state licenses commercial and residential contractors in Cherokee County. The state rules are the same everywhere in South Carolina.

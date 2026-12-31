@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://www.bremercounty.iowa.gov"
+offices:
+  - name: "Waverly"
+    topic: permits
+    url: "https://www.waverlyia.com/community-development/permit-fees/building-permits/default.aspx"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Bremer County. The state rules are the same everywhere in Iowa.

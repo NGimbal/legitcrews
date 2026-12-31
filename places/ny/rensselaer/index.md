@@ -10,6 +10,7 @@ reviewed: false
 rules: []
 todo:
   - Check the City of Rensselaer
+website: "https://www.renscony.gov"
 ---
 
 We found no countywide contractor license in Rensselaer County. Local governments set their own rules, and Troy licenses trades.

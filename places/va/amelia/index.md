@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.ameliacova.com"
 offices:
-  - name: Amelia County
+  - name: "Amelia County"
     topic: permits
-    url: "https://ecode360.com/36839829"
+    url: "https://ameliacova.com/departments/building/index.php"
+    phone: "804-561-3039"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Amelia County. The state rules are the same everywhere in Virginia.

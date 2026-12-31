@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://garvincountyok.gov"
+offices:
+  - name: "Pauls Valley"
+    topic: permits
+    url: "https://www.paulsvalley.com/code-enforcement"
+    phone: "405-238-3308"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Garvin County. The state rules are the same everywhere in Oklahoma.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: "Roanoke"
+    topic: portal
+    url: "https://trakit.roanokeva.gov/eTrakit"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Roanoke City. The state rules are the same everywhere in Virginia.

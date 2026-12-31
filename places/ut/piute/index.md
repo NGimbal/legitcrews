@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://piute.gov"
+offices:
+  - name: "Piute County"
+    topic: permits
+    url: "https://piute.gov/your-government/county-departments/building-inspector/obtaining-a-building-permit/"
+    phone: "435-577-2840"
 ---
 
 The state licenses contractors, electricians and plumbers in Piute County. The state rules are the same everywhere in Utah.

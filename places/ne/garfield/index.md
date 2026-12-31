@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://garfieldcounty.ne.gov"
+offices:
+  - name: "Garfield County"
+    topic: permits
+    url: "https://garfieldcounty.ne.gov/planning-and-zoning/forms-permits-and-regulations/"
+    phone: "308-346-4367"
 ---
 
 The state registers contractors and licenses electricians in Garfield County. The state rules are the same everywhere in Nebraska.

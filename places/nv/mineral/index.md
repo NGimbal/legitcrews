@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+website: "https://mineralcountynv.us"
+offices:
+  - name: "Mineral County"
+    topic: permits
+    url: "https://mineralcountynv.us/departments/building_inspector/permit_procedures.php"
 ---
 
 The state licenses contractors in nearly every trade in Mineral County. The state rules are the same everywhere in Nevada.

@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.clarkcountyks.com"
 ---
 
 The state registers roofers in Clark County. The state rules are the same everywhere in Kansas.

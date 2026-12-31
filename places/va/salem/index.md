@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://salemva.gov"
+offices:
+  - name: "Salem"
+    topic: permits
+    url: "https://salemva.gov/160/Building-Inspections"
+    phone: "540-375-3032"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Salem. The state rules are the same everywhere in Virginia.

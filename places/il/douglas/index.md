@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://douglascountyil.gov"
 offices:
-  - name: Douglas County
+  - name: "Douglas County"
     topic: permits
     url: "https://douglascountyil.gov/highway/building-permits"
+    phone: "217-253-2113"
 ---
 
 The state licenses roofers and plumbers in Douglas County. The state rules are the same everywhere in Illinois.

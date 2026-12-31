@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.wwcowa.gov"
+offices:
+  - name: "Walla Walla County"
+    topic: permits
+    url: "https://www.wwcowa.gov/building_permit_activity.php"
+    phone: "509-524-2611"
+  - name: "Walla Walla County"
+    topic: portal
+    url: "https://www.wwcowa.gov/government/community_development/etrakit_web_portal.php"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Walla Walla County. The state rules are the same everywhere in Washington.

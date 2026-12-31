@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://pittsburgcountyok.gov"
+offices:
+  - name: "Pittsburg County"
+    topic: permits
+    url: "https://pittsburg.okcounties.org/permits"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Pittsburg County. The state rules are the same everywhere in Oklahoma.

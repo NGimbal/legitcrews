@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://co.sanmiguel.nm.us"
 offices:
-  - name: Las Vegas
+  - name: "San Miguel County"
+    topic: permits
+    url: "https://co.sanmiguel.nm.us/departments/planning_and_zoning/index.php"
+  - name: "Las Vegas"
     topic: permits
     url: "https://ecode360.com/14557988"
 ---

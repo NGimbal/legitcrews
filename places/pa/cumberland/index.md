@@ -10,14 +10,19 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.cumberlandcountypa.gov"
 offices:
-  - name: Carlisle
+  - name: "Cumberland County"
+    topic: permits
+    url: "https://www.cumberlandcountypa.gov/120/Planning-Department"
+    phone: "717-240-6100"
+  - name: "Carlisle"
     topic: licenses
     url: "https://ecode360.com/10681578"
-  - name: New Cumberland
+  - name: "New Cumberland"
     topic: permits
     url: "https://ecode360.com/37673947"
-  - name: Shippensburg
+  - name: "Shippensburg"
     topic: permits
     url: "https://ecode360.com/8123798"
 ---

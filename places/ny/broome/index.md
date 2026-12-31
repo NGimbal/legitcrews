@@ -10,8 +10,9 @@ reviewed: false
 rules: []
 todo:
   - Check Johnson City
+website: "https://broomecountyda.gov"
 offices:
-  - name: Binghamton
+  - name: "Binghamton"
     topic: permits
     url: "https://townofbinghamton.gov/building-codes-permits/"
 ---

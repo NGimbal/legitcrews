@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://shelbycounty.ky.gov"
 offices:
-  - name: Shelby County
+  - name: "Shelby County"
     topic: permits
     url: "https://shelbycounty.ky.gov/departments/building-inspector/Pages/Citizen%20Portal.aspx"
 ---

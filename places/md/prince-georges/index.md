@@ -10,32 +10,33 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+website: "https://www.princegeorgescountymd.gov"
 offices:
   - name: "Prince George's County"
     topic: permits
     url: "https://www.princegeorgescountymd.gov/departments-offices/permitting-inspections-and-enforcement/permits/building-permits"
-  - name: Brentwood
+  - name: "Brentwood"
     topic: permits
     url: "https://www.brentwoodmd.gov/148/Town-Permit"
-  - name: Cheverly
+  - name: "Cheverly"
     topic: permits
     url: "https://cheverly-md.gov/159/Building-Permits-Inspections"
-  - name: College Park
+  - name: "College Park"
     topic: permits
     url: "https://www.collegeparkmd.gov/355"
-  - name: Edmonston
+  - name: "Edmonston"
     topic: permits
     url: "https://ecode360.com/32894690"
-  - name: Glenarden
+  - name: "Glenarden"
     topic: permits
     url: "https://ecode360.com/11472965"
-  - name: Greenbelt
+  - name: "Greenbelt"
     topic: permits
     url: "https://www.greenbeltmd.gov/269/Building-Construction-Permits"
-  - name: Morningside
+  - name: "Morningside"
     topic: permits
     url: "https://morningsidemd.gov/town-services/code-enforcement/licensing-and-permits/"
-  - name: Upper Marlboro
+  - name: "Upper Marlboro"
     topic: permits
     url: "https://www.uppermarlboromd.gov/administration/code_enforcementdepartments/construction.php"
 ---

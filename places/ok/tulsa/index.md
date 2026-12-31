@@ -11,13 +11,18 @@ licensed_by: ok
 rules: []
 todo: []
 offices:
-  - name: Bixby
+  - name: "Tulsa County"
+    topic: portal
+    url: "https://co-tulsa-ok.smartgovcommunity.com/"
+    phone: "918-596-5293"
+  - name: "Bixby"
     topic: permits
     url: "https://www.bixbyok.gov/302/Building-Permit-Process"
-  - name: Broken Arrow
+  - name: "Broken Arrow"
     topic: permits
     url: "https://www.brokenarrowok.gov/i-want-to/apply-for-or-renew/a-permit-or-license"
-  - name: Tulsa
+    phone: "918-259-2400"
+  - name: "Tulsa"
     topic: permits
     url: "https://www.cityoftulsa.org/government/departments/development-services/inspection-services/"
 ---

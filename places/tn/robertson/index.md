@@ -10,10 +10,16 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.robertsoncountytn.gov"
 offices:
-  - name: Springfield
+  - name: "Robertson County"
+    topic: permits
+    url: "https://www.robertsoncountytn.gov/departments/planning/how_to_acquire_a_building_permit.php"
+    phone: "615-384-3772"
+  - name: "Springfield"
     topic: permits
     url: "https://www.springfieldtn.gov/414/Building-Codes"
+    phone: "615-382-2200"
 ---
 
 The state licenses contractors above a set job size in Robertson County. The state rules are the same everywhere in Tennessee.

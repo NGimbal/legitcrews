@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.clark-co.id.gov"
+offices:
+  - name: "Clark County"
+    topic: permits
+    url: "https://www.clark-co.id.gov/1214/Planning-Zoning"
+    phone: "208-374-5271"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Clark County. The state rules are the same everywhere in Idaho.

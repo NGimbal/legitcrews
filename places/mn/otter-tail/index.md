@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://ottertailcounty.gov"
+offices:
+  - name: "Otter Tail County"
+    topic: permits
+    url: "https://ottertailcounty.gov/licenses-permits-records-and-inspections/"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Otter Tail County. The state rules are the same everywhere in Minnesota.

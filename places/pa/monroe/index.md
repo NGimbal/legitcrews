@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.monroecountypa.gov"
 offices:
-  - name: Mount Pocono
+  - name: "Monroe County"
+    topic: permits
+    url: "https://www.monroecountypa.gov/departments/planning"
+    phone: "570-517-3100"
+  - name: "Mount Pocono"
     topic: permits
     url: "https://mountpocono-pa.gov/zoning-permits/"
 ---

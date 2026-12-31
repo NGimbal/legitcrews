@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://millardcounty.gov"
 offices:
-  - name: Millard County
+  - name: "Millard County"
     topic: permits
     url: "https://millardcounty.gov/your-government/county-departments/building-inspection/"
 ---

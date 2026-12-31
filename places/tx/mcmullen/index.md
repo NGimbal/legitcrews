@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://mcmullencounty.org"
+offices:
+  - name: "McMullen County"
+    topic: permits
+    url: "https://mcmullencounty.org/permits/"
+    phone: "361-274-3900"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in McMullen County. Texas doesn't license general contractors or roofers at the state level.

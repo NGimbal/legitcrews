@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.greenecountytngov.com"
+offices:
+  - name: "Greene County"
+    topic: permits
+    url: "https://www.greenecountytngov.com/planning-permits/"
+  - name: "Greeneville"
+    topic: permits
+    url: "https://www.greenevilletn.gov/page/building/"
 ---
 
 The state licenses contractors above a set job size in Greene County. The state rules are the same everywhere in Tennessee.

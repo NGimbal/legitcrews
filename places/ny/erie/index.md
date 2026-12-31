@@ -13,17 +13,22 @@ resources:
   - name: Erie County guide to local registration
     url: https://www3.erie.gov/consumerprotection/municipal-registration-contractors
     description: See which local governments register contractors, with links to their offices.
+website: "https://www3.erie.gov"
 offices:
-  - name: Hamburg
+  - name: "Erie County"
+    topic: permits
+    url: "https://dos.ny.gov/location/erie-county-planning-department"
+    phone: "716-858-8390"
+  - name: "Hamburg"
     topic: permits
     url: "https://ecode360.com/8302524"
-  - name: Lancaster
+  - name: "Lancaster"
     topic: permits
     url: "https://lancastervillageny.gov/building-department/"
-  - name: North Collins
+  - name: "North Collins"
     topic: permits
     url: "https://ecode360.com/13905649"
-  - name: Tonawanda
+  - name: "Tonawanda"
     topic: licenses
     url: "https://ecode360.com/10932402"
 ---

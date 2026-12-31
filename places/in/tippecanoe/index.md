@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://tippecanoe.in.gov"
 offices:
-  - name: Tippecanoe County
+  - name: "Tippecanoe County"
     topic: permits
     url: "https://tippecanoe.in.gov/413"
 ---

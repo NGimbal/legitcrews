@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.wilbarger.tx.us"
 offices:
-  - name: Vernon
+  - name: "Vernon"
     topic: permits
     url: "https://www.vernontx.gov/95/Building-Services"
 ---

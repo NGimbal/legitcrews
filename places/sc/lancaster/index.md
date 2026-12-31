@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.lancastercountysc.gov"
 offices:
-  - name: Lancaster County
+  - name: "Lancaster County"
     topic: permits
     url: "https://www.lancastercountysc.gov/200/Building"
 ---

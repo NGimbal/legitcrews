@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ak
 rules: []
 todo: []
+website: "https://www.kgbak.us"
+offices:
+  - name: "Ketchikan Gateway Borough"
+    topic: permits
+    url: "https://www.kgbak.us/904/Permits"
+    phone: "907-228-6625"
 ---
 
 The state registers contractors and certifies electricians and plumbers in Ketchikan Gateway Borough. The state rules are the same everywhere in Alaska.

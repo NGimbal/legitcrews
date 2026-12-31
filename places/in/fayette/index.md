@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://co.fayette.in.us"
+offices:
+  - name: "Fayette County"
+    topic: permits
+    url: "https://co.fayette.in.us/permit-portal/"
+    phone: "765-825-9808"
 ---
 
 The state licenses plumbers in Fayette County. The state rules are the same everywhere in Indiana.

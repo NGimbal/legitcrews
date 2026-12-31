@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.austincounty.com"
+offices:
+  - name: "Austin County"
+    topic: permits
+    url: "https://www.austincounty.com/page/austin.permits"
+    phone: "979-865-5911"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Austin County. Texas doesn't license general contractors or roofers at the state level.

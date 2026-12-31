@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.chesterfieldcountysc.com"
+offices:
+  - name: "Chesterfield County"
+    topic: permits
+    url: "https://www.chesterfieldcountysc.com/building-codes"
+    phone: "843-623-9615"
 ---
 
 The state licenses commercial and residential contractors in Chesterfield County. The state rules are the same everywhere in South Carolina.

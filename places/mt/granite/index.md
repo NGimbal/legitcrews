@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://www.granitecountymt.gov"
+offices:
+  - name: "Granite County"
+    topic: permits
+    url: "https://www.granitecountymt.gov/588/Planning"
+    phone: "406-859-3771"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Granite County. The state rules are the same everywhere in Montana.

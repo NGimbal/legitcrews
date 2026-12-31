@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://co.pennington.mn.us"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Pennington County. The state rules are the same everywhere in Minnesota.

@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: nj
 rules: []
 todo: []
+website: "https://burlingtoncountynj.gov"
 offices:
-  - name: Burlington
+  - name: "Burlington"
     topic: permits
     url: "https://ecode360.com/7629769"
-  - name: Pemberton
+  - name: "Pemberton"
     topic: licenses
     url: "https://ecode360.com/11298831"
-  - name: Pemberton
+  - name: "Pemberton"
     topic: permits
     url: "https://ecode360.com/11298745"
 ---

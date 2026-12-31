@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://cumberlandcountytn.gov"
+offices:
+  - name: "Cumberland County"
+    topic: permits
+    url: "https://cumberlandcountytn.gov/document-category/codes-department-documents/"
+  - name: "Crossville"
+    topic: permits
+    url: "https://crossvilletn.gov/applications-permits/"
+    phone: "931-484-6196"
 ---
 
 The state licenses contractors above a set job size in Cumberland County. The state rules are the same everywhere in Tennessee.

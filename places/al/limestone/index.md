@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://www.limestonecounty-al.gov"
+offices:
+  - name: "Athens"
+    topic: permits
+    url: "https://athensalabama.us/149/Building"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Limestone County. The state rules are the same everywhere in Alabama.

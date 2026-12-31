@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+offices:
+  - name: "Hampshire County"
+    topic: permits
+    url: "http://planning.hampshirewv.com/buildingpermits.html"
 ---
 
 The state licenses contractors, electricians and plumbers in Hampshire County. The state rules are the same everywhere in West Virginia.

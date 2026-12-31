@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://edgarcountyillinois.com"
+offices:
+  - name: "Paris"
+    topic: permits
+    url: "https://www.parisillinois.org/codes/"
+    phone: "217-465-7601"
 ---
 
 The state licenses roofers and plumbers in Edgar County. The state rules are the same everywhere in Illinois.

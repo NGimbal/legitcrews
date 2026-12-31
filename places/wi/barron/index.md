@@ -10,8 +10,16 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.barroncountywi.gov"
 offices:
-  - name: Cameron
+  - name: "Barron County"
+    topic: permits
+    url: "https://www.barroncountywi.gov/index.asp?SEC=FA39789F-FC3D-42C5-B6A1-4E1C07F603EA"
+    phone: "715-537-6375"
+  - name: "Barron"
+    topic: permits
+    url: "https://cityofbarron.com/195/Permits-Licenses"
+  - name: "Cameron"
     topic: permits
     url: "https://www.cameronwi.gov/departments/building-zoning/"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://oglalalakotacountysd.gov"
+offices:
+  - name: "Oglala Lakota County"
+    topic: permits
+    url: "https://oglalalakotacountysd.gov/planning-zoning/"
 ---
 
 The state licenses electricians and plumbers in Oglala Lakota County. The state rules are the same everywhere in South Dakota.

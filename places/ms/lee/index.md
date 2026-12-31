@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://leecountyms.com"
 offices:
-  - name: Plantersville
+  - name: "Plantersville"
     topic: permits
     url: "https://plantersvillems.gov/building-and-safety"
+  - name: "Tupelo"
+    topic: permits
+    url: "https://www.tupeloms.gov/departments/development-services/permitting-applications"
 ---
 
 The state licenses commercial and residential contractors in Lee County. The state rules are the same everywhere in Mississippi.

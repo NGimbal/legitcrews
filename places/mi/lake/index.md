@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://lakecountymi.gov"
+offices:
+  - name: "Lake County"
+    topic: permits
+    url: "https://lakecountymi.gov/building/"
+    phone: "231-745-2722"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Lake County. The state rules are the same everywhere in Michigan.

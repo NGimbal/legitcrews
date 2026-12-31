@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://boundarycountyid.org"
+offices:
+  - name: "Boundary County"
+    topic: permits
+    url: "https://boundarycountyid.org/documents/placement-permit-application/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Boundary County. The state rules are the same everywhere in Idaho.

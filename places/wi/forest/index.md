@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://co.forest.wi.gov"
+offices:
+  - name: "Forest County"
+    topic: permits
+    url: "https://co.forest.wi.gov/zoning-land-use-1"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Forest County. The state rules are the same everywhere in Wisconsin.

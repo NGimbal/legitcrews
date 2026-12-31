@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.co.pierce.wi.us"
+offices:
+  - name: "Pierce County"
+    topic: permits
+    url: "https://www.co.pierce.wi.us/government/municipal_government/town/trenton/licenses_permits.php"
+    phone: "715-273-6746"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Pierce County. The state rules are the same everywhere in Wisconsin.

@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://www.stonecountyms.gov"
 offices:
-  - name: Stone County
+  - name: "Stone County"
     topic: permits
     url: "https://www.stonecountyms.gov/planning-building-department/"
+    phone: "601-928-2810"
 ---
 
 The state licenses commercial and residential contractors in Stone County. The state rules are the same everywhere in Mississippi.

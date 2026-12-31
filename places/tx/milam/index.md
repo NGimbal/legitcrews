@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.milamcounty.net"
 offices:
-  - name: Rockdale
+  - name: "Milam County"
+    topic: permits
+    url: "https://www.milamcounty.net/departments/planning_and_development/land_development.php"
+  - name: "Rockdale"
     topic: licenses
     url: "https://www.rockdaletx.gov/100/Contractor-Requirements"
 ---

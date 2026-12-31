@@ -10,6 +10,18 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.johnsoncountytx.org"
+offices:
+  - name: "Johnson County"
+    topic: permits
+    url: "https://www.johnsoncountytx.org/departments/development-services/land-development-and-platting"
+  - name: "Burleson"
+    topic: permits
+    url: "https://www.burlesontx.com/87/Building-Permits-Inspections"
+    phone: "817-426-9632"
+  - name: "Cleburne"
+    topic: permits
+    url: "http://www.cleburne.net/188/Building-Permits-and-Services"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Johnson County. Texas doesn't license general contractors or roofers at the state level.

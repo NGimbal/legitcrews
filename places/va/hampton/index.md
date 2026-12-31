@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.hampton.gov"
+offices:
+  - name: "Hampton"
+    topic: permits
+    url: "https://www.hampton.gov/onlinepermits"
+    phone: "757-727-8311"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Hampton. The state rules are the same everywhere in Virginia.

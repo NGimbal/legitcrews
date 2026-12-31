@@ -11,7 +11,7 @@ licensed_by: ak
 rules: []
 todo: []
 offices:
-  - name: Homer
+  - name: "Homer"
     topic: permits
     url: "https://www.cityofhomer-ak.gov/planning/permits"
 ---

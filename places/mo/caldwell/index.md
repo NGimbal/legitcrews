@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://caldwellcountymo.gov"
 offices:
-  - name: Hamilton
+  - name: "Hamilton"
     topic: permits
     url: "https://ecode360.com/46933341"
 ---

@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.maurycounty-tn.gov"
 offices:
-  - name: Maury County
+  - name: "Maury County"
     topic: permits
     url: "https://www.maurycounty-tn.gov/473/Building-Zoning-Office"
-  - name: Columbia
+  - name: "Columbia"
     topic: permits
     url: "https://www.columbiatn.gov/222/Building-Codes"
 ---

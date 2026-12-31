@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://colfaxcountyne.gov"
+offices:
+  - name: "Colfax County"
+    topic: permits
+    url: "https://colfaxcountyne.gov/planning-and-zoning/forms-permits-and-regulations/"
+    phone: "402-352-8505"
 ---
 
 The state registers contractors and licenses electricians in Colfax County. The state rules are the same everywhere in Nebraska.

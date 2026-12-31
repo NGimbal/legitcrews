@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://sedgwickcounty.colorado.gov"
 ---
 
 The state licenses electricians and plumbers in Sedgwick County. The state rules are the same everywhere in Colorado.

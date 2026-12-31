@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://www.crookcounty.wy.gov"
+offices:
+  - name: "Crook County"
+    topic: permits
+    url: "https://www.crookcounty.wy.gov/elected_officials/commissioners/rules_regulations_and_policies_for_crook_county.php"
 ---
 
 The state licenses electricians in Crook County. The state rules are the same everywhere in Wyoming.

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.socorrocounty.net"
 offices:
-  - name: Socorro
+  - name: "Socorro"
     topic: permits
     url: "https://www.socorronm.gov/city-services/building-inspection-permits/"
 ---

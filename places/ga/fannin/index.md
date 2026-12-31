@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://fannincountyga.com"
+offices:
+  - name: "Fannin County"
+    topic: permits
+    url: "https://fannincountyga.com/building-department/"
+    phone: "706-632-8361"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Fannin County. The state rules are the same everywhere in Georgia.

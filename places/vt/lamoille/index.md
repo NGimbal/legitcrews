@@ -11,7 +11,10 @@ licensed_by: vt
 rules: []
 todo: []
 offices:
-  - name: Stowe
+  - name: "Morristown"
+    topic: permits
+    url: "https://www.morristownvt.gov/listers-office/page/inspections"
+  - name: "Stowe"
     topic: permits
     url: "https://www.stowevt.gov/Departments/Planning-Zoning/Apply-for-a-Zoning-Permit"
 ---

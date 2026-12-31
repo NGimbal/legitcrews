@@ -10,10 +10,15 @@ reviewed: false
 rules: []
 todo:
   - Check Penn Yan
+website: "https://www.yatescountyny.gov"
 offices:
-  - name: Penn Yan
+  - name: "Yates County"
+    topic: permits
+    url: "https://www.yatescountyny.gov/199/Permits-Policies"
+  - name: "Penn Yan"
     topic: permits
     url: "https://www.villageofpennyan.gov/zoning-and-building.html"
+    phone: "315-536-6397"
 ---
 
 We haven't confirmed the contractor license rules in Yates County yet. Call the local building department before you hire or start work.

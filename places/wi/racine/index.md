@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.racinecounty.gov"
 offices:
-  - name: Burlington
+  - name: "Racine County"
+    topic: permits
+    url: "https://www.racinecounty.gov/departments/public-works-and-development-services/development-services/permits-applications-land-use-maps-and-fees"
+  - name: "Burlington"
     topic: permits
     url: "https://ecode360.com/9748328"
-  - name: Racine
+  - name: "Racine"
     topic: permits
     url: "https://cityofracinewi.gov/citydevelopment/building-inspection/"
 ---

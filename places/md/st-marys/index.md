@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+website: "https://www.stmaryscountymd.gov"
 offices:
-  - name: Leonardtown
+  - name: "St. Mary's County"
+    topic: permits
+    url: "https://www.stmaryscountymd.gov/lugm/Permits/"
+  - name: "Leonardtown"
     topic: permits
     url: "https://ecode360.com/9914333"
 ---

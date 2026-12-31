@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.gogebic.gov"
 offices:
-  - name: Bessemer
+  - name: "Gogebic County"
+    topic: permits
+    url: "https://www.gogebic.gov/contact/building_inspectors.php"
+    phone: "906-364-9645"
+  - name: "Bessemer"
     topic: permits
     url: "https://www.cityofbessemermi.gov/government/building-inspector/"
-  - name: Ironwood
+  - name: "Ironwood"
     topic: permits
     url: "https://ironwoodmi.gov/building/"
 ---

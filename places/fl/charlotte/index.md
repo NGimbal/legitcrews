@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.charlottecountyfl.gov"
 offices:
-  - name: Charlotte County
+  - name: "Charlotte County"
     topic: licenses
     url: "https://www.charlottecountyfl.gov/departments/community-development/licensing/"
-  - name: Charlotte County
+  - name: "Charlotte County"
     topic: permits
     url: "https://www.charlottecountyfl.gov/departments/community-development/building-construction/"
 ---

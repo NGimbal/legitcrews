@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.columbianacounty.org"
+offices:
+  - name: "Columbiana"
+    topic: permits
+    url: "https://columbianaohio.gov/planning-zoning/residential-building/"
+    phone: "330-482-2173"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Columbiana County. The state rules are the same everywhere in Ohio.

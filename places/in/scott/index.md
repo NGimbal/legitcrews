@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://scottcounty.in.gov"
+offices:
+  - name: "Scott County"
+    topic: permits
+    url: "https://scottcounty.in.gov/217/Planning-Department"
+    phone: "812-752-8445"
 ---
 
 The state licenses plumbers in Scott County. The state rules are the same everywhere in Indiana.

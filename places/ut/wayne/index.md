@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://waynecountyutah.gov"
+offices:
+  - name: "Wayne County"
+    topic: permits
+    url: "https://waynecountyutah.gov/pages/planning-and-zoning"
+    phone: "435-836-1303"
+  - name: "Loa"
+    topic: permits
+    url: "https://loautah.gov/building-permits-and-inspections"
 ---
 
 The state licenses contractors, electricians and plumbers in Wayne County. The state rules are the same everywhere in Utah.

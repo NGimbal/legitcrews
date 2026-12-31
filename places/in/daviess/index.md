@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://daviesscountyin.gov"
+offices:
+  - name: "Daviess County"
+    topic: permits
+    url: "https://www.daviess.org/1513/Daviess-County-Indiana-Building-Complian"
+    phone: "812-444-5798"
+  - name: "Washington"
+    topic: permits
+    url: "https://www.washingtonin.us/department/index.php?structureid=14"
 ---
 
 The state licenses plumbers in Daviess County. The state rules are the same everywhere in Indiana.

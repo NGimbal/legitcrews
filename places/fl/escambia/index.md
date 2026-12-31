@@ -11,7 +11,7 @@ licensed_by: fl
 rules: []
 todo: []
 offices:
-  - name: Escambia County
+  - name: "Escambia County"
     topic: permits
     url: "https://library.municode.com/fl/escambia_county/codes/code_of_ordinances?nodeId=PTICOOR_CH14BUBURE_ARTVIDUPOBUOF"
 ---

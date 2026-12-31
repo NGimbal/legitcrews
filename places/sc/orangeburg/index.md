@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.orangeburgcounty.org"
+offices:
+  - name: "Orangeburg County"
+    topic: permits
+    url: "https://www.orangeburg.sc.us/public-works/building-inspection"
 ---
 
 The state licenses commercial and residential contractors in Orangeburg County. The state rules are the same everywhere in South Carolina.

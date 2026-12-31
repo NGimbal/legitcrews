@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.lavaca.tx.us"
+offices:
+  - name: "Lavaca County"
+    topic: permits
+    url: "https://www.co.lavaca.tx.us/page/Permits%20and%20Applications"
+    phone: "361-798-2301"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Lavaca County. Texas doesn't license general contractors or roofers at the state level.

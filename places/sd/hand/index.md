@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://handcountysd.gov"
+offices:
+  - name: "Hand County"
+    topic: permits
+    url: "https://handcountysd.gov/commission/zoning/"
+    phone: "605-853-2115"
 ---
 
 The state licenses electricians and plumbers in Hand County. The state rules are the same everywhere in South Dakota.

@@ -11,7 +11,7 @@ licensed_by: va
 rules: []
 todo: []
 offices:
-  - name: Powhatan County
+  - name: "Powhatan County"
     topic: permits
     url: "https://powhatanva.gov/201/Building-Inspections"
 ---

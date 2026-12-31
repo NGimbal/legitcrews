@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://sebastiancountyar.gov"
 offices:
-  - name: Fort Smith
+  - name: "Fort Smith"
     topic: permits
     url: "https://www.fortsmithar.gov/government/permits-licenses/permits/single-family-or-duplex-building-permit"
 ---

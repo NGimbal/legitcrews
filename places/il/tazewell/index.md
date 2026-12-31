@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://tazewell-il.gov"
 offices:
-  - name: Morton
+  - name: "Tazewell County"
+    topic: permits
+    url: "https://tazewell-il.gov/communitydevelopment/helpfulhandoutsdiagramsandbuildingcodeinformation/"
+    phone: "309-477-2235"
+  - name: "Morton"
     topic: permits
     url: "https://www.morton-il.gov/services/permits-and-licenses/"
 ---

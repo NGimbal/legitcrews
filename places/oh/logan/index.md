@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.logancountyohio.gov"
 offices:
-  - name: Logan County
+  - name: "Logan County"
     topic: permits
     url: "https://www.logancountyohio.gov/building-authority.html"
 ---

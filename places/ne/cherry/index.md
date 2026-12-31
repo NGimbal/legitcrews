@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://cherrycountyne.gov"
+offices:
+  - name: "Cherry County"
+    topic: permits
+    url: "https://cherrycountyne.gov/planning-and-zoning/forms-permits-and-regulations/"
+    phone: "402-376-2395"
 ---
 
 The state registers contractors and licenses electricians in Cherry County. The state rules are the same everywhere in Nebraska.

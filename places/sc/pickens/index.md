@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.co.pickens.sc.us"
+offices:
+  - name: "Pickens County"
+    topic: permits
+    url: "https://www.co.pickens.sc.us/departments/building_codes/index.php"
 ---
 
 The state licenses commercial and residential contractors in Pickens County. The state rules are the same everywhere in South Carolina.

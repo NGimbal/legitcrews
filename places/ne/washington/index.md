@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://www.washingtoncountyne.gov"
 offices:
-  - name: Washington County
+  - name: "Washington County"
     topic: permits
-    url: "https://www.washingtoncountyne.gov/planning-zoning"
-  - name: Blair
+    url: "https://www.washingtoncountyne.gov/copy-of-military-discharges"
+  - name: "Blair"
     topic: licenses
     url: "https://blairne.gov/2161/Contractor-Registration"
-  - name: Blair
+  - name: "Blair"
     topic: permits
     url: "https://blairne.gov/108/Building-Inspections"
 ---

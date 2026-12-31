@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://malheurco.org"
+offices:
+  - name: "Malheur County"
+    topic: permits
+    url: "https://malheurco.org/bu"
 ---
 
 The state licenses contractors, electricians and plumbers in Malheur County. The state rules are the same everywhere in Oregon.

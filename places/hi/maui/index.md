@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: hi
 rules: []
 todo: []
+website: "https://www.mauicounty.gov"
 offices:
-  - name: Maui County
+  - name: "Maui County"
     topic: permits
     url: "https://www.mauicounty.gov/1208/Building-Permit"
 ---

@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.fresnocountyca.gov"
 offices:
-  - name: Fresno County
+  - name: "Fresno County"
     topic: permits
     url: "https://www.fresnocountyca.gov/Departments/Public-Works-and-Planning/citizens-portal"
-  - name: Fresno
+    phone: "559-600-4540"
+  - name: "Fresno"
     topic: permits
     url: "https://www.fresno.gov/planning/building-and-safety/building-permit-center/"
 ---

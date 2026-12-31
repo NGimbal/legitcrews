@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://www.bacacountyco.gov"
+offices:
+  - name: "Baca County"
+    topic: permits
+    url: "https://www.bacacountyco.gov/government/county-commissioners/zoning-permits-and-land-use/"
 ---
 
 The state licenses electricians and plumbers in Baca County. The state rules are the same everywhere in Colorado.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.ramseycountynd.gov"
+offices:
+  - name: "Ramsey County"
+    topic: permits
+    url: "https://www.ramseycountynd.gov/271/Permit-Forms"
 ---
 
 The state licenses contractors, electricians and plumbers in Ramsey County. The state rules are the same everywhere in North Dakota.

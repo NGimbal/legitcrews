@@ -10,8 +10,15 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.leacounty.gov"
 offices:
-  - name: Hobbs
+  - name: "Lea County"
+    topic: permits
+    url: "https://www.leacounty.gov/180/Planning"
+  - name: "Lea County"
+    topic: portal
+    url: "https://co-lea-nm.smartgovcommunity.com/"
+  - name: "Hobbs"
     topic: permits
     url: "https://www.hobbsnm.gov/building_services.html"
 ---

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://www.gravescountyky.gov"
+offices:
+  - name: "Mayfield"
+    topic: permits
+    url: "https://www.mayfieldky.gov/departments/fire_ems_planning/permits.php"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Graves County. The state rules are the same everywhere in Kentucky.

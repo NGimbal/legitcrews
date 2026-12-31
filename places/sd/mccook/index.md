@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://mccookcountysd.gov"
 offices:
-  - name: McCook County
+  - name: "McCook County"
     topic: permits
     url: "https://mccookcountysd.gov/forms-permits/"
+    phone: "605-425-2681"
 ---
 
 The state licenses electricians and plumbers in McCook County. The state rules are the same everywhere in South Dakota.

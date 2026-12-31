@@ -10,14 +10,19 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.sandiegocounty.gov"
 offices:
-  - name: Carlsbad
+  - name: "San Diego County"
+    topic: permits
+    url: "https://www.sandiegocounty.gov/content/sdc/pds/bldg.html"
+    phone: "858-565-5920"
+  - name: "Carlsbad"
     topic: permits
     url: "https://ecode360.com/44008536"
-  - name: Encinitas
+  - name: "Encinitas"
     topic: permits
     url: "https://www.encinitasca.gov/government/departments/development-services/land-development-building/building"
-  - name: Santee
+  - name: "Santee"
     topic: permits
     url: "https://www.cityofsanteeca.gov/government/planning-and-building/building-permits-inspections"
 ---

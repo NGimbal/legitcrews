@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://stfranciscountyar.gov"
+offices:
+  - name: "Forrest City"
+    topic: permits
+    url: "https://www.cityofforrestcityar.com/page/code-enforcement/"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in St. Francis County. The state rules are the same everywhere in Arkansas.

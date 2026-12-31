@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.currycountynm.gov"
 offices:
-  - name: Clovis
+  - name: "Curry County"
+    topic: permits
+    url: "https://www.currycountynm.gov/open-government/permits-and-applications"
+  - name: "Clovis"
     topic: permits
     url: "https://www.clovisnm.gov/221/Building-Safety"
 ---

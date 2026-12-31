@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://jonescountync.gov"
+offices:
+  - name: "Jones County"
+    topic: permits
+    url: "https://jonescountync.gov/departments/inspections/"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Jones County. The state rules are the same everywhere in North Carolina.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://eddycountynd.org"
+offices:
+  - name: "Eddy County"
+    topic: permits
+    url: "https://eddycountynd.org/boards/zoning-board/"
 ---
 
 The state licenses contractors, electricians and plumbers in Eddy County. The state rules are the same everywhere in North Dakota.

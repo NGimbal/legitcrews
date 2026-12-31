@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.richcounty.gov"
 offices:
-  - name: Rich County
+  - name: "Rich County"
     topic: permits
     url: "https://www.richcounty.gov/planning-zoning/"
 ---

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://dekalbcounty.org"
+offices:
+  - name: "DeKalb"
+    topic: permits
+    url: "https://www.cityofdekalb.com/222/Building-Permits-Fees"
+    phone: "815-748-2070"
 ---
 
 The state licenses roofers and plumbers in DeKalb County. The state rules are the same everywhere in Illinois.

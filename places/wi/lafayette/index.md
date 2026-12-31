@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.lafayettecountywi.org"
+offices:
+  - name: "Lafayette County"
+    topic: permits
+    url: "https://www.lafayettecountywi.org/lcpz/page/planning-and-zoning"
+    phone: "608-776-3836"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Lafayette County. The state rules are the same everywhere in Wisconsin.

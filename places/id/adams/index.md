@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.co.adams.id.us"
+offices:
+  - name: "Adams County"
+    topic: permits
+    url: "https://www.co.adams.id.us/departments/building-department"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Adams County. The state rules are the same everywhere in Idaho.

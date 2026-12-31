@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://webstercountymo.gov"
 offices:
-  - name: Marshfield
+  - name: "Webster County"
     topic: permits
-    url: "https://ecode360.com/28556355"
+    url: "https://webstercountymo.gov/service-center/permits-and-licenses/"
+  - name: "Marshfield"
+    topic: permits
+    url: "https://www.marshfieldmo.gov/169/Building-Department"
 ---
 
 The state offers a statewide license to electrical contractors in Webster County. The state rules are the same everywhere in Missouri.

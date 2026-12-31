@@ -9,6 +9,16 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+website: "https://www.oswegocountyny.gov"
+offices:
+  - name: "Oswego County"
+    topic: permits
+    url: "https://www.oswegocountyny.gov/departments/planning___comm._dev_/index.php"
+    phone: "315-349-8292"
+  - name: "Oswego"
+    topic: permits
+    url: "https://townofoswego.gov/forms-permits/"
+    phone: "315-343-2586"
 ---
 
 We found no countywide contractor license in Oswego County. Local governments set their own rules, and Fulton and Oswego license trades.

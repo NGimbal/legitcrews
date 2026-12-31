@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.cravencountync.gov"
 offices:
-  - name: Craven County
+  - name: "Craven County"
     topic: permits
     url: "https://cravencountync.gov/340/Central-Permitting"
 ---

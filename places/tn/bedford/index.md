@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.bedfordcountytn.gov"
 offices:
-  - name: Bedford County
+  - name: "Bedford County"
     topic: permits
     url: "https://www.bedfordcountytn.gov/departments/building_codes___permits/apply_for_a_building_permit.php"
+    phone: "931-685-1336"
 ---
 
 The state licenses contractors above a set job size in Bedford County. The state rules are the same everywhere in Tennessee.

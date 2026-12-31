@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+website: "https://www.pershingcountynv.gov"
 offices:
-  - name: Pershing County
+  - name: "Pershing County"
     topic: permits
     url: "https://www.pershingcountynv.gov/government/planning_and_building/building_department.php"
+    phone: "775-273-2700"
 ---
 
 The state licenses contractors in nearly every trade in Pershing County. The state rules are the same everywhere in Nevada.

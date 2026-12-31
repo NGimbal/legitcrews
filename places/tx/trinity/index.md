@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.trinity.tx.us"
+offices:
+  - name: "Groveton"
+    topic: permits
+    url: "https://cityofgroveton.com/forms-permits/"
+    phone: "936-642-1122"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Trinity County. Texas doesn't license general contractors or roofers at the state level.

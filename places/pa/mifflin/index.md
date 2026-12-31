@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.mifflincountypa.gov"
+offices:
+  - name: "Mifflin County"
+    topic: permits
+    url: "https://www.mifflincountypa.gov/planning/building-permits"
 ---
 
 The state registers home improvement contractors in Mifflin County. The state rules are the same everywhere in Pennsylvania.

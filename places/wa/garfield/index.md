@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.garfieldcountywa.gov"
+offices:
+  - name: "Garfield County"
+    topic: permits
+    url: "https://www.garfieldcountywa.gov/buildingplanning"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Garfield County. The state rules are the same everywhere in Washington.

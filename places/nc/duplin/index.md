@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.duplinnc.gov"
 offices:
-  - name: Duplin County
+  - name: "Duplin County"
     topic: permits
     url: "https://duplinnc.gov/182/Building-Inspections"
 ---

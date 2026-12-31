@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.laurenscoga.org"
+offices:
+  - name: "Laurens County"
+    topic: permits
+    url: "https://www.laurenscoga.org/282/Building-Permits"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Laurens County. The state rules are the same everywhere in Georgia.

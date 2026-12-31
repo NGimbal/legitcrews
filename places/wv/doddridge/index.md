@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://www.doddridgecountywv.gov"
 ---
 
 The state licenses contractors, electricians and plumbers in Doddridge County. The state rules are the same everywhere in West Virginia.

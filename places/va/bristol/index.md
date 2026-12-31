@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.bristolva.gov"
+offices:
+  - name: "Bristol"
+    topic: permits
+    url: "https://www.bristolva.gov/282/Building-Permit"
+    phone: "276-645-7300"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Bristol. The state rules are the same everywhere in Virginia.

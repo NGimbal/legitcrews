@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+website: "https://www.baltimorecity.gov"
+offices:
+  - name: "Baltimore City"
+    topic: permits
+    url: "https://www.baltimorecity.gov/permits-and-licensing/building"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Baltimore City. The state rules are the same everywhere in Maryland.

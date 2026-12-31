@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://mercercountyoh.gov"
+offices:
+  - name: "Celina"
+    topic: permits
+    url: "https://celinaohio.org/city-government/planning-zoning/"
+    phone: "419-586-1144"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Mercer County. The state rules are the same everywhere in Ohio.

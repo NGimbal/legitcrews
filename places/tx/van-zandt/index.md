@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.vanzandtcounty.org"
+offices:
+  - name: "Van"
+    topic: permits
+    url: "https://www.vantx.gov/2290/Permits"
+    phone: "903-963-7216"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Van Zandt County. Texas doesn't license general contractors or roofers at the state level.

@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.masoncountywa.gov"
 offices:
-  - name: Shelton
+  - name: "Mason County"
+    topic: permits
+    url: "https://www.masoncountywa.gov/departments/community_development/building/index.php"
+    phone: "360-427-9670"
+  - name: "Shelton"
     topic: permits
     url: "https://www.sheltonwa.gov/government/departments/community_development/planning_and_building_permit_applications_and_forms.php"
 ---

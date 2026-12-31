@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.douglascountywa.gov"
 offices:
-  - name: Douglas County
+  - name: "Douglas County"
     topic: permits
-    url: "https://www.douglascountywa.gov/285/Building-Construction-Services"
+    url: "https://www.douglascountywa.gov/286/Building-Inspection-Information"
+  - name: "Douglas County"
+    topic: portal
+    url: "https://co-douglas-wa.smartgovcommunity.com/"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Douglas County. The state rules are the same everywhere in Washington.

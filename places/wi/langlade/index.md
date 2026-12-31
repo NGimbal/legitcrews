@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.co.langlade.wi.us"
+offices:
+  - name: "Langlade County"
+    topic: permits
+    url: "https://www.co.langlade.wi.us/departments/land-records-and-regulations/general/forms-and-permits/"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Langlade County. The state rules are the same everywhere in Wisconsin.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.oneidacountywi.gov"
+offices:
+  - name: "Oneida County"
+    topic: permits
+    url: "https://www.oneidacountywi.gov/departments/pz/"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Oneida County. The state rules are the same everywhere in Wisconsin.

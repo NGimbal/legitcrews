@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://co.taylor.wi.us"
+offices:
+  - name: "Taylor County"
+    topic: permits
+    url: "https://co.taylor.wi.us/permits/"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Taylor County. The state rules are the same everywhere in Wisconsin.

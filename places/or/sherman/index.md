@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://shermancountyor.gov"
 ---
 
 The state licenses contractors, electricians and plumbers in Sherman County. The state rules are the same everywhere in Oregon.

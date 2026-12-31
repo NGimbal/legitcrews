@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://washingtoncountyok.gov"
+offices:
+  - name: "Washington County"
+    topic: permits
+    url: "https://washingtoncountyok.gov/development"
+  - name: "Bartlesville"
+    topic: permits
+    url: "https://www.cityofbartlesville.org/departments/community-development/building-services/"
+    phone: "918-338-4244"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Washington County. The state rules are the same everywhere in Oklahoma.

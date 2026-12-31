@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://cherokeecounty-al.gov"
 offices:
-  - name: Cherokee County
+  - name: "Cherokee County"
     topic: permits
     url: "https://cherokeecounty-al.gov/zoning/"
 ---

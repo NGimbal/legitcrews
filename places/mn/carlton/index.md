@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.carltoncountymn.gov"
 offices:
-  - name: Carlton County
+  - name: "Carlton County"
     topic: permits
     url: "https://www.carltoncountymn.gov/240/Planning-Zoning"
-  - name: Cloquet
+  - name: "Cloquet"
     topic: permits
     url: "https://www.cloquetmn.gov/departments/faq/building-code-inspections-faq"
 ---

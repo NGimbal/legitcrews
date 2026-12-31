@@ -10,10 +10,14 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.renocountyks.gov"
 offices:
-  - name: Reno County
+  - name: "Reno County"
     topic: permits
     url: "https://www.renocountyks.gov/Planning-Zoning-Division"
+  - name: "South Hutchinson"
+    topic: permits
+    url: "https://www.southhutchinson.gov/page/permits/"
 ---
 
 The state registers roofers in Reno County. The state rules are the same everywhere in Kansas.

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://kempercountyms.gov"
+offices:
+  - name: "Kemper County"
+    topic: permits
+    url: "https://kempercountyms.gov/permitting/"
+    phone: "601-743-2460"
 ---
 
 The state licenses commercial and residential contractors in Kemper County. The state rules are the same everywhere in Mississippi.

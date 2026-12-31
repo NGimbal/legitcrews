@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: me
 rules: []
 todo: []
+website: "https://oxfordcounty.gov"
 offices:
-  - name: Bethel
+  - name: "Bethel"
     topic: permits
     url: "https://ecode360.com/8907431"
-  - name: Rumford
+  - name: "Oxford"
+    topic: permits
+    url: "https://oxfordmaine.org/1351/Forms-PermitLicense-Applications"
+  - name: "Rumford"
     topic: permits
     url: "https://ecode360.com/35456337"
 ---

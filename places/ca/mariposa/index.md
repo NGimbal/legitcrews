@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.mariposacounty.gov"
 offices:
-  - name: Mariposa County
+  - name: "Mariposa County"
     topic: permits
     url: "http://mariposacounty.gov/67"
 ---

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+offices:
+  - name: "Coffeyville"
+    topic: permits
+    url: "https://www.coffeyville.com/88/Building-Inspection-Division"
 ---
 
 The state registers roofers in Montgomery County. The state rules are the same everywhere in Kansas.

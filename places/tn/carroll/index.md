@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://carrollcountytn.gov"
+offices:
+  - name: "Bruceton"
+    topic: permits
+    url: "https://townofbrucetontn.gov/building_permits.html"
+    phone: "731-586-2401"
 ---
 
 The state licenses contractors above a set job size in Carroll County. The state rules are the same everywhere in Tennessee.

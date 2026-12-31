@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.matagordatx.gov"
 offices:
-  - name: Bay City
+  - name: "Matagorda County"
+    topic: permits
+    url: "https://www.matagordacountypermits.com/"
+  - name: "Bay City"
     topic: permits
     url: "https://www.baycitytx.gov/248/Building-Department"
 ---

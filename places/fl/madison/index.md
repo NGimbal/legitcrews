@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://madisoncountyfl.com"
+offices:
+  - name: "Madison County"
+    topic: permits
+    url: "https://madisoncountyfl.com/departments-services/building-department/"
+    phone: "850-973-3179"
+  - name: "Madison"
+    topic: permits
+    url: "https://cityofmadisonfl.com/planning-development/"
 ---
 
 The state licenses most construction trades in Madison County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

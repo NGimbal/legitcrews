@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.yakimacounty.us"
 offices:
-  - name: Union Gap
+  - name: "Yakima County"
+    topic: permits
+    url: "https://www.yakimacounty.us/1181/Building"
+  - name: "Union Gap"
     topic: permits
     url: "https://uniongapwa.gov/community-development/building-permit-application/"
-  - name: Yakima
+  - name: "Yakima"
     topic: permits
     url: "https://www.yakimawa.gov/services/codes/building-permit-applications/"
 ---

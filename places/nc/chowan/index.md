@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.chowancounty-nc.gov"
 offices:
-  - name: Chowan County
+  - name: "Chowan County"
     topic: permits
     url: "https://www.chowancounty-nc.gov/building-planning"
 ---

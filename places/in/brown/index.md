@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://browncounty-in.gov"
 offices:
-  - name: Brown County
+  - name: "Brown County"
     topic: permits
     url: "https://browncounty-in.gov/ImageRepository/Document?documentID=397"
+    phone: "812-988-5490"
 ---
 
 The state licenses plumbers in Brown County. The state rules are the same everywhere in Indiana.

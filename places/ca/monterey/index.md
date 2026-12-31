@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.countyofmonterey.gov"
+offices:
+  - name: "Monterey County"
+    topic: permits
+    url: "https://www.countyofmonterey.gov/residents/your-home/permits"
+    phone: "831-755-5025"
 ---
 
 The state licenses contractors in Monterey County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

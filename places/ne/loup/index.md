@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://loupcounty.nebraska.gov"
 ---
 
 The state registers contractors and licenses electricians in Loup County. The state rules are the same everywhere in Nebraska.

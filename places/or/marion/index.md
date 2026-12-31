@@ -10,11 +10,19 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://co.marion.or.us"
 offices:
-  - name: Keizer
+  - name: "Marion County"
+    topic: permits
+    url: "https://co.marion.or.us/PW/BuildingInspection"
+  - name: "Keizer"
     topic: permits
     url: "https://www.keizeror.gov/242/Building-Permit-Division"
-  - name: Woodburn
+  - name: "Turner"
+    topic: permits
+    url: "https://turneroregon.gov/planning_building"
+    phone: "503-588-5147"
+  - name: "Woodburn"
     topic: permits
     url: "https://woodburn-or.gov/329/Building-Division"
 ---

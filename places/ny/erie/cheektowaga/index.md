@@ -14,7 +14,7 @@ rules:
     url: https://www3.erie.gov/consumerprotection/municipal-registration-contractors
 todo: []
 offices:
-  - name: Cheektowaga
+  - name: "Cheektowaga"
     topic: permits
     url: "https://ecode360.com/8756388"
 ---

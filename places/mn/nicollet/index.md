@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.nicolletcountymn.gov"
 offices:
-  - name: Saint Peter
+  - name: "Nicollet County"
+    topic: permits
+    url: "https://www.nicolletcountymn.gov/341/Planning-Zoning"
+  - name: "Saint Peter"
     topic: permits
     url: "https://saintpetermn.gov/198/Permit-Applications"
 ---

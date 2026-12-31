@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://rockcountyne.gov"
+offices:
+  - name: "Rock County"
+    topic: permits
+    url: "https://rockcountyne.gov/planning-and-zoning/"
 ---
 
 The state registers contractors and licenses electricians in Rock County. The state rules are the same everywhere in Nebraska.

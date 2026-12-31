@@ -10,20 +10,24 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://www.madisoncountyal.gov"
 offices:
-  - name: Madison County
+  - name: "Madison County"
     topic: permits
     url: "https://www.madisoncountyal.gov/departments/inspection"
-  - name: Huntsville
+  - name: "Madison County"
+    topic: portal
+    url: "https://cityview.madisoncountyal.gov/Portal"
+  - name: "Huntsville"
     topic: permits
     url: "https://www.huntsvilleal.gov/business/licensing-permits/building-inspection-building-permits/"
-  - name: Madison
+  - name: "Madison"
     topic: licenses
     url: "https://www.madisonal.gov/232/Contractor-Licensing"
-  - name: Madison
+  - name: "Madison"
     topic: permits
     url: "https://www.madisonal.gov/58/Building"
-  - name: New Hope
+  - name: "New Hope"
     topic: permits
     url: "https://www.newhopeal.gov/business/permits-and-inspections/"
 ---

@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.rockinghamcountync.gov"
 offices:
-  - name: Rockingham County
+  - name: "Rockingham County"
     topic: permits
-    url: "https://www.rockinghamcountync.gov/21139/permitting-and-inspections"
-  - name: Reidsville
+    url: "https://www.rockinghamcountync.gov/55042/reports-building-permits-issued"
+  - name: "Rockingham County"
+    topic: portal
+    url: "https://permits.rockinghamcountync.gov/etrakit/"
+  - name: "Reidsville"
     topic: permits
     url: "https://www.reidsvillenc.gov/building-inspections-permitting"
 ---

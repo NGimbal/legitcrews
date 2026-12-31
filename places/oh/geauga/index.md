@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://bocc.geauga.oh.gov"
 offices:
-  - name: Geauga County
+  - name: "Geauga County"
     topic: permits
     url: "https://bocc.geauga.oh.gov/departments/building-department/"
 ---

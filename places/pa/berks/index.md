@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.berkspa.gov"
 offices:
-  - name: Berks County
+  - name: "Berks County"
     topic: permits
     url: "https://www.berkspa.gov/departments/planning-commission/partnerships/uniform-construction-code"
 ---

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://pikecountymo.org"
 offices:
-  - name: Bowling Green
+  - name: "Bowling Green"
     topic: permits
     url: "https://bowlinggreen-mo.gov/building-department/"
 ---

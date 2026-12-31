@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "http://www.harrisoncountyfiscalcourt.com"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Harrison County. The state rules are the same everywhere in Kentucky.

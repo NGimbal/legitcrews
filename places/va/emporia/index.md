@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.ci.emporia.va.us"
+offices:
+  - name: "Emporia"
+    topic: permits
+    url: "https://www.ci.emporia.va.us/164/Building-Inspections"
+    phone: "434-634-3332"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Emporia. The state rules are the same everywhere in Virginia.

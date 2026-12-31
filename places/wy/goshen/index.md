@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://goshencounty.org"
 offices:
-  - name: Torrington
+  - name: "Goshen County"
+    topic: permits
+    url: "https://goshencounty.org/210/Planning-and-GIS"
+  - name: "Torrington"
     topic: permits
     url: "https://www.torringtonwy.gov/154/Building-Department"
 ---

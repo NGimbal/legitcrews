@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://midlandcountymi.gov"
 offices:
-  - name: Midland
+  - name: "Midland"
     topic: permits
     url: "https://cityofmidlandmi.gov/147/Building-Permits-Inspection-Process"
 ---

@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://countyofglenn.gov"
 ---
 
 The state licenses contractors in Glenn County. The Contractors State License Board covers general builders and specialty trades, so you use the same lookup for every city in the county.

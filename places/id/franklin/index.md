@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.franklincountyidaho.org"
+offices:
+  - name: "Franklin County"
+    topic: permits
+    url: "https://www.franklincountyidaho.org/departments/building_department.php"
+    phone: "208-852-1090"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Franklin County. The state rules are the same everywhere in Idaho.

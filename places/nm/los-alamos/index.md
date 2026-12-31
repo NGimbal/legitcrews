@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: nm
 rules: []
 todo: []
+website: "https://www.losalamosnm.gov"
 offices:
-  - name: Los Alamos County
+  - name: "Los Alamos County"
     topic: permits
     url: "https://www.losalamosnm.gov/Business/Apply-for-a-permit/Residential-Building-Permit"
+    phone: "505-662-8120"
 ---
 
 The state licenses contractors in nearly every trade in Los Alamos County. The state rules are the same everywhere in New Mexico.

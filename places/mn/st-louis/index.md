@@ -10,17 +10,19 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.stlouiscountymn.gov"
 offices:
-  - name: St. Louis County
+  - name: "St. Louis County"
     topic: permits
     url: "https://www.stlouiscountymn.gov/departments-a-z/planning-zoning"
-  - name: Duluth
+    phone: "218-726-2000"
+  - name: "Duluth"
     topic: licenses
     url: "https://duluthmn.gov/csi/permits-applications/contractor-licensing/"
-  - name: Duluth
+  - name: "Duluth"
     topic: permits
     url: "https://duluthmn.gov/csi/permits-applications/permit-fees/"
-  - name: Hibbing
+  - name: "Hibbing"
     topic: permits
     url: "https://hibbingmn.gov/172/Permits-Applications"
 ---

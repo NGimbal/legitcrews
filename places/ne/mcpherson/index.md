@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://mcphersoncounty.ne.gov"
+offices:
+  - name: "McPherson County"
+    topic: permits
+    url: "https://mcphersoncounty.ne.gov/planning-and-zoning/forms-permits-and-regulations/"
 ---
 
 The state registers contractors and licenses electricians in McPherson County. The state rules are the same everywhere in Nebraska.

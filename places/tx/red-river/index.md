@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.red-river.tx.us"
+offices:
+  - name: "Red River County"
+    topic: permits
+    url: "https://www.co.red-river.tx.us/page/redriver.Permits"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Red River County. Texas doesn't license general contractors or roofers at the state level.

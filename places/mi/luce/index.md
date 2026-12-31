@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.lucecountymi.com"
+offices:
+  - name: "Luce County"
+    topic: permits
+    url: "https://www.lucecountymi.com/building-department"
+    phone: "906-291-1239"
 ---
 
 The state licenses residential builders, electricians, plumbers and mechanical contractors in Luce County. The state rules are the same everywhere in Michigan.

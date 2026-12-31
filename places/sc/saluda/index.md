@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://saludacounty.sc.gov"
+offices:
+  - name: "Saluda County"
+    topic: permits
+    url: "https://saludacounty.sc.gov/departments/building-codes"
+    phone: "864-445-4500"
 ---
 
 The state licenses commercial and residential contractors in Saluda County. The state rules are the same everywhere in South Carolina.

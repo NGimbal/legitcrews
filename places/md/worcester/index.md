@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+website: "https://worcestermd.gov"
+offices:
+  - name: "Worcester County"
+    topic: permits
+    url: "https://worcestermd.gov/departments/drp/code"
+    phone: "410-632-1200"
 ---
 
 The state licenses home improvement contractors, electricians, plumbers and heating and cooling contractors in Worcester County. The state rules are the same everywhere in Maryland.

@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://alabamaclaycounty.com"
 ---
 
 The state licenses general contractors, home builders, electricians, plumbers and heating and cooling contractors in Clay County. The state rules are the same everywhere in Alabama.

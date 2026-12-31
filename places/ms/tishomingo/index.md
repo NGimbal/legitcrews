@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://co.tishomingo.ms.us"
 ---
 
 The state licenses commercial and residential contractors in Tishomingo County. The state rules are the same everywhere in Mississippi.

@@ -9,6 +9,12 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+website: "https://www.otsegocountyny.gov"
+offices:
+  - name: "Otsego County"
+    topic: permits
+    url: "https://www.otsegocountyny.gov/departments/code_enforcement/index.php"
+    phone: "607-547-4214"
 ---
 
 We found no countywide contractor license in Otsego County. Local governments set their own rules, and Oneonta licenses trades.

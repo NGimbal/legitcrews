@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.mercercountyil.org"
+offices:
+  - name: "Mercer County"
+    topic: permits
+    url: "https://www.mercercountyil.org/deparments/zoning.php"
 ---
 
 The state licenses roofers and plumbers in Mercer County. The state rules are the same everywhere in Illinois.

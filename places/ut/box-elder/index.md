@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://www.boxeldercountyut.gov"
 offices:
-  - name: Box Elder County
+  - name: "Box Elder County"
     topic: permits
     url: "https://www.boxeldercountyut.gov/195/Building-Permits-Inspection"
+    phone: "435-734-3354"
 ---
 
 The state licenses contractors, electricians and plumbers in Box Elder County. The state rules are the same everywhere in Utah.

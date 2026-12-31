@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+website: "https://www.wbrparish.org"
+offices:
+  - name: "West Baton Rouge Parish"
+    topic: permits
+    url: "https://www.wbrparish.org/695/Commercial-Building-Permit"
+    phone: "225-336-2434"
 ---
 
 The state licenses contractors and plumbers in West Baton Rouge Parish. The state rules are the same everywhere in Louisiana.

@@ -9,6 +9,10 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+offices:
+  - name: "Syracuse"
+    topic: permits
+    url: "https://www.syr.gov/Departments/Central-Permit-Office/Permits/Residential-Construction-Permits"
 ---
 
 The City of Syracuse licenses electricians and heating and cooling contractors. Use the list below to check a name, and call the city office if you can't find it.

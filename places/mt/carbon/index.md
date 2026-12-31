@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://carbonmt.gov"
 offices:
-  - name: Carbon County
+  - name: "Carbon County"
     topic: permits
     url: "https://carbonmt.gov/sheriff/concealed-weapon-permits/"
 ---

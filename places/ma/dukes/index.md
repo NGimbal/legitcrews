@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: ma
 rules: []
 todo: []
+website: "https://dukescounty.gov"
 offices:
-  - name: Oak Bluffs
+  - name: "Oak Bluffs"
     topic: permits
     url: "https://oakbluffsma.gov/151/building-department"
-  - name: West Tisbury
+  - name: "West Tisbury"
     topic: permits
     url: "https://www.westtisbury-ma.gov/government/building_department/index.php"
 ---

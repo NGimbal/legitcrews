@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.louisacounty.gov"
 offices:
-  - name: Louisa County
+  - name: "Louisa County"
     topic: permits
     url: "https://www.louisacounty.gov/2475/Virginia-Building-Code"
-  - name: Louisa
+    phone: "540-967-3430"
+  - name: "Louisa"
     topic: permits
     url: "https://ecode360.com/7267943"
 ---

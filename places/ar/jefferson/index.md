@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: ar
 rules: []
 todo: []
+website: "https://www.jeffersoncountyar.gov"
+offices:
+  - name: "Jefferson County"
+    topic: permits
+    url: "https://www.jeffersoncountyar.gov/our-county/businesses/permits"
+  - name: "Pine Bluff"
+    topic: permits
+    url: "https://www.cityofpinebluff-ar.gov/upages.php?id=89"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Jefferson County. The state rules are the same everywhere in Arkansas.

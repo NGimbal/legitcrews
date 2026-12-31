@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://sully.sdcounty.gov"
+offices:
+  - name: "Sully County"
+    topic: permits
+    url: "https://sully.sdcounty.gov/offices/equalization/planningandzoning/forms/"
+    phone: "605-258-2444"
 ---
 
 The state licenses electricians and plumbers in Sully County. The state rules are the same everywhere in South Dakota.

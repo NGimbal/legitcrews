@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.mahoningcountyoh.gov"
+offices:
+  - name: "Mahoning County"
+    topic: permits
+    url: "https://www.mahoningcountyoh.gov/530/Building-Inspection"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Mahoning County. The state rules are the same everywhere in Ohio.

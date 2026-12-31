@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ok
 rules: []
 todo: []
+website: "https://www.paynecounty.org"
 offices:
-  - name: Stillwater
+  - name: "Stillwater"
     topic: permits
     url: "https://stillwaterok.gov/416/Building-Permits"
+    phone: "405-372-0025"
 ---
 
 The state licenses electricians, plumbers and mechanical contractors, and registers roofers in Payne County. The state rules are the same everywhere in Oklahoma.

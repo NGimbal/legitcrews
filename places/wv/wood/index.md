@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "https://woodcountywv.com"
+offices:
+  - name: "Wood County"
+    topic: permits
+    url: "https://woodcountywv.com/county-offices/building-permits"
+  - name: "Parkersburg"
+    topic: permits
+    url: "https://www.parkersburgwv.gov/departments/building_code_enforcement/building_permits.php"
 ---
 
 The state licenses contractors, electricians and plumbers in Wood County. The state rules are the same everywhere in West Virginia.

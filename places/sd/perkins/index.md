@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://www.perkinscounty.org"
 ---
 
 The state licenses electricians and plumbers in Perkins County. The state rules are the same everywhere in South Dakota.

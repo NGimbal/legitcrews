@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://thurstoncountyne.gov"
 ---
 
 The state registers contractors and licenses electricians in Thurston County. The state rules are the same everywhere in Nebraska.

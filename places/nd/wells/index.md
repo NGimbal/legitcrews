@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.wellscountynd.com"
+offices:
+  - name: "Wells County"
+    topic: permits
+    url: "https://www.wellscountynd.com/departments/planning-and-zoning/"
+    phone: "701-547-3220"
 ---
 
 The state licenses contractors, electricians and plumbers in Wells County. The state rules are the same everywhere in North Dakota.

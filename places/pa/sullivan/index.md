@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.sullivancountycog.com"
+offices:
+  - name: "Sullivan County"
+    topic: permits
+    url: "https://www.sullivancountycog.com/permits.php"
+    phone: "570-946-5207"
 ---
 
 The state registers home improvement contractors in Sullivan County. The state rules are the same everywhere in Pennsylvania.

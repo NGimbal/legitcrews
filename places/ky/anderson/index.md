@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://andersoncounty.ky.gov"
+offices:
+  - name: "Anderson County"
+    topic: permits
+    url: "https://andersoncounty.ky.gov/government/Pages/Building-&-Electrical-Inspector.aspx"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Anderson County. The state rules are the same everywhere in Kentucky.

@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.wytheco.org"
+offices:
+  - name: "Wythe County"
+    topic: permits
+    url: "https://www.wytheco.org/187/Building-Tips-and-Updates"
+    phone: "276-223-4500"
+  - name: "Wytheville"
+    topic: permits
+    url: "https://www.wytheville.org/permits-applications"
+    phone: "276-223-3354"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Wythe County. The state rules are the same everywhere in Virginia.

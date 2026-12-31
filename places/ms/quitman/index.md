@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://quitmancountyms.org"
+offices:
+  - name: "Quitman County"
+    topic: permits
+    url: "https://quitmancountyms.org/government/zoning/"
 ---
 
 The state licenses commercial and residential contractors in Quitman County. The state rules are the same everywhere in Mississippi.

@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.bryancountyga.gov"
 offices:
-  - name: Richmond Hill
+  - name: "Bryan County"
+    topic: permits
+    url: "https://www.bryancountyga.gov/government/departments-a-g/building-and-codes"
+    phone: "912-756-7962"
+  - name: "Richmond Hill"
     topic: permits
     url: "https://richmondhill-ga.gov/156/Building-Permits-and-Inspections"
 ---

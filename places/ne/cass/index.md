@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://www.casscountyne.gov"
 offices:
-  - name: Cass County
+  - name: "Cass County"
     topic: permits
-    url: "https://www.casscountyne.gov/county-zoning"
+    url: "https://www.casscountyne.gov/zoning-building-codes"
+    phone: "402-296-9359"
 ---
 
 The state registers contractors and licenses electricians in Cass County. The state rules are the same everywhere in Nebraska.

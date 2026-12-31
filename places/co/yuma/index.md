@@ -10,10 +10,11 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://yumacounty.net"
 offices:
-  - name: Yuma County
+  - name: "Yuma County"
     topic: permits
-    url: "https://library.municode.com/co/yuma_county/codes/land_use_code?nodeId=ART2LAUSPE"
+    url: "https://yumacounty.colorado.gov/permitting-and-the-review-process"
 ---
 
 The state licenses electricians and plumbers in Yuma County. The state rules are the same everywhere in Colorado.

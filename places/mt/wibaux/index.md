@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://wibauxcounty.gov"
+offices:
+  - name: "Wibaux"
+    topic: permits
+    url: "https://townofwibaux.com/applications-permits/"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Wibaux County. The state rules are the same everywhere in Montana.

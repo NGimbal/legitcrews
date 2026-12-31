@@ -10,17 +10,18 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://multnomah.gov"
 offices:
-  - name: Fairview
+  - name: "Fairview"
     topic: permits
     url: "https://fairvieworegon.gov/96/Building-Services"
-  - name: Portland
+  - name: "Portland"
     topic: licenses
     url: "https://www.portland.gov/ppd/development-permit-processes/contractor-license-requirements"
-  - name: Portland
+  - name: "Portland"
     topic: permits
     url: "https://www.portland.gov/ppd/building-and-zoning-permit-application"
-  - name: Troutdale
+  - name: "Troutdale"
     topic: permits
     url: "https://www.troutdaleoregon.gov/commdev/page/building-division"
 ---

@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.sjgov.org"
 offices:
-  - name: Mountain House
+  - name: "San Joaquin County"
+    topic: permits
+    url: "https://permits.sjgov.org/Departments/Community-Development/Building-Inspection/Building-General-Search"
+  - name: "Mountain House"
     topic: permits
     url: "https://www.mountainhouseca.gov/193"
 ---

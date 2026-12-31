@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://jessamineky.gov"
+offices:
+  - name: "Jessamine County"
+    topic: permits
+    url: "https://jessamineky.gov/jc-docs/14-commercial-building-permit-application/"
+    phone: "859-885-4500"
+  - name: "Nicholasville"
+    topic: permits
+    url: "https://nicholasville.org/planning-and-zoning/forms-and-links/"
+    phone: "859-885-9385"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Jessamine County. The state rules are the same everywhere in Kentucky.

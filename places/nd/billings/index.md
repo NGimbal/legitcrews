@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.billingscountynd.gov"
+offices:
+  - name: "Billings County"
+    topic: permits
+    url: "https://www.billingscountynd.gov/173/Zoning-Building-Applications"
 ---
 
 The state licenses contractors, electricians and plumbers in Billings County. The state rules are the same everywhere in North Dakota.

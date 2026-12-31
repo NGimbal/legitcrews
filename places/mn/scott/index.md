@@ -10,20 +10,22 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.scottcountymn.gov"
 offices:
-  - name: Scott County
+  - name: "Scott County"
     topic: permits
     url: "https://www.scottcountymn.gov/933/Building-Inspections-Department"
-  - name: Belle Plaine
+    phone: "952-496-8160"
+  - name: "Belle Plaine"
     topic: permits
     url: "https://www.belleplainemn.gov/295/Permitting---Building-Zoning"
-  - name: Prior Lake
+  - name: "Prior Lake"
     topic: permits
     url: "https://www.priorlakemn.gov/services/building-inspections"
-  - name: Savage
+  - name: "Savage"
     topic: permits
     url: "https://www.savagemn.gov/departments/building-inspections"
-  - name: Shakopee
+  - name: "Shakopee"
     topic: permits
     url: "https://shakopeemn.gov/government/departments/building_inspections.php"
 ---

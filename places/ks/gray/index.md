@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://www.grayco.org"
+offices:
+  - name: "Gray County"
+    topic: permits
+    url: "https://www.grayco.org/planning-zoning/page/zoning-regulations"
 ---
 
 The state registers roofers in Gray County. The state rules are the same everywhere in Kansas.

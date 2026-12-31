@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+offices:
+  - name: "Somervell County"
+    topic: permits
+    url: "https://www.somervell.co/369/Permits"
+  - name: "Glen Rose"
+    topic: permits
+    url: "https://www.glenrosetexas.org/building-department/page/permits-and-inspections"
+    phone: "254-897-2272"
 ---
 
 The state licenses electricians, air conditioning contractors and plumbers in Somervell County. Texas doesn't license general contractors or roofers at the state level.

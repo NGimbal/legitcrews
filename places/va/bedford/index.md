@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.bedfordcountyva.gov"
 offices:
-  - name: Bedford County
+  - name: "Bedford County"
     topic: permits
     url: "https://www.bedfordcountyva.gov/departments/community-development/building-inspections"
-  - name: Bedford
+    phone: "540-586-7611"
+  - name: "Bedford"
     topic: permits
     url: "https://bedfordva.gov/1331/Town-Building-Permits-and-Inspections"
 ---

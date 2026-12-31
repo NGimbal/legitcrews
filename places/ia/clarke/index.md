@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: ia
 rules: []
 todo: []
+website: "https://clarkecounty.iowa.gov"
+offices:
+  - name: "Clarke County"
+    topic: permits
+    url: "https://clarkecounty.iowa.gov/departments/zoning/"
+  - name: "Osceola"
+    topic: permits
+    url: "https://osceolaia.net/city-of-osceola-departments/city-of-osceola-building-department/"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Clarke County. The state rules are the same everywhere in Iowa.

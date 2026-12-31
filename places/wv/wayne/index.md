@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: wv
 rules: []
 todo: []
+website: "http://waynecountywv.org"
+offices:
+  - name: "Wayne County"
+    topic: permits
+    url: "http://waynecountywv.org/buildingpermits.php"
+    phone: "304-272-6350"
 ---
 
 The state licenses contractors, electricians and plumbers in Wayne County. The state rules are the same everywhere in West Virginia.

@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://waynecounty.in.gov"
+offices:
+  - name: "Wayne County"
+    topic: permits
+    url: "https://waynecounty.in.gov/planning_permits/"
+  - name: "Richmond"
+    topic: permits
+    url: "https://www.richmondindiana.gov/resources/permits-and-inspections"
 ---
 
 The state licenses plumbers in Wayne County. The state rules are the same everywhere in Indiana.

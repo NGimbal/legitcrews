@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: in
 rules: []
 todo: []
+website: "https://www.co.adams.in.us"
+offices:
+  - name: "Adams County"
+    topic: permits
+    url: "https://www.co.adams.in.us/153/Building-Planning"
+    phone: "260-724-5305"
 ---
 
 The state licenses plumbers in Adams County. The state rules are the same everywhere in Indiana.

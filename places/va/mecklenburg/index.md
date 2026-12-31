@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+offices:
+  - name: "Mecklenburg County"
+    topic: permits
+    url: "https://www.mecklenburgva.com/160/Building-Inspection"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Mecklenburg County. The state rules are the same everywhere in Virginia.

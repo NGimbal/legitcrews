@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://butlercountymo.com"
+offices:
+  - name: "Poplar Bluff"
+    topic: permits
+    url: "https://www.poplarbluff-mo.gov/181/Planning-Inspections"
 ---
 
 The state offers a statewide license to electrical contractors in Butler County. The state rules are the same everywhere in Missouri.

@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nv
 rules: []
 todo: []
+website: "https://www.churchillcountynv.gov"
 offices:
-  - name: Churchill County
+  - name: "Churchill County"
     topic: permits
     url: "https://www.churchillcountynv.gov/98/Building-Department"
 ---

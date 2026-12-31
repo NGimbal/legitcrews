@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.charlottecountyva.gov"
 offices:
-  - name: Charlotte County
+  - name: "Charlotte County"
     topic: permits
     url: "https://www.charlottecountyva.gov/departments/building_inspection.php"
+    phone: "434-542-5404"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Charlotte County. The state rules are the same everywhere in Virginia.

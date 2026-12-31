@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: wy
 rules: []
 todo: []
+website: "https://www.sublettecountywy.gov"
 offices:
-  - name: Sublette County
+  - name: "Sublette County"
     topic: permits
     url: "https://www.sublettecountywy.gov/576/Building-Permits---Commercial"
 ---

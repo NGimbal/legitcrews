@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ks
 rules: []
 todo: []
+website: "https://wallacecountyks.gov"
+offices:
+  - name: "Wallace County"
+    topic: permits
+    url: "https://wallacecountyks.gov/166/Permits-Licenses"
 ---
 
 The state registers roofers in Wallace County. The state rules are the same everywhere in Kansas.

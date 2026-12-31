@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://tooeleco.gov"
 offices:
-  - name: Tooele County
+  - name: "Tooele County"
     topic: permits
     url: "https://www.tooeleco.gov/departments/development/building_inspection.php"
 ---

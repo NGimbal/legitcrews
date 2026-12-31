@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: ms
 rules: []
 todo: []
+website: "https://co.pike.ms.us"
 offices:
-  - name: McComb
+  - name: "McComb"
     topic: permits
-    url: "https://mccomb-ms.gov/departments/zoning,_inspections___permits/index.php"
-  - name: Summit
+    url: "https://www.mccomb-ms.gov/departments/zoning,_inspections___permits/permit_fees.php"
+  - name: "Summit"
     topic: permits
     url: "https://summitms.gov/building-permits-and-inspections"
 ---

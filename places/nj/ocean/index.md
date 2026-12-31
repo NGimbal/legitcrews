@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: nj
 rules: []
 todo: []
+website: "https://ocponj.gov"
 offices:
-  - name: Barnegat
+  - name: "Barnegat"
     topic: permits
     url: "https://ecode360.com/34693554"
-  - name: Beach Haven
+  - name: "Beach Haven"
     topic: permits
     url: "https://ecode360.com/8937730"
-  - name: Pine Beach
+  - name: "Pine Beach"
     topic: permits
     url: "https://www.pinebeachnj.gov/constructionpermits"
 ---

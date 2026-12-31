@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+website: "https://www.calvertcountymd.gov"
 offices:
-  - name: Calvert County
+  - name: "Calvert County"
     topic: licenses
     url: "https://www.calvertcountymd.gov/830/Building-Contractors-License"
-  - name: Calvert County
+  - name: "Calvert County"
     topic: permits
     url: "https://calvertcountymd.gov/497/Inspections-and-Permits"
-  - name: Chesapeake Beach
+  - name: "Chesapeake Beach"
     topic: permits
     url: "https://md-chesapeakebeach.civicplus.com/434/Permits-Inspections"
 ---

@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.hubbardcounty.gov"
+offices:
+  - name: "Hubbard County"
+    topic: permits
+    url: "https://www.hubbardcounty.gov/permitandlicenseapplications"
+    phone: "218-732-2300"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Hubbard County. The state rules are the same everywhere in Minnesota.

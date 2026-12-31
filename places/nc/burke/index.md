@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+offices:
+  - name: "Burke County"
+    topic: permits
+    url: "https://www.burkenc.org/2416/Building-Inspections"
+    phone: "828-764-9324"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Burke County. The state rules are the same everywhere in North Carolina.

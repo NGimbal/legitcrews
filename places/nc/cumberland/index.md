@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.cumberlandcountync.gov"
 offices:
-  - name: Cumberland County
+  - name: "Cumberland County"
     topic: permits
     url: "https://www.cumberlandcountync.gov/departments/planning-group/planning-and-inspections/inspections"
-  - name: Fayetteville
+  - name: "Fayetteville"
     topic: permits
     url: "https://www.fayettevillenc.gov/City-Departments/Development-Services/Permitting-Inspections"
 ---

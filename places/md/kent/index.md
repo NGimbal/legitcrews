@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: md
 rules: []
 todo: []
+website: "https://www.kentcounty.com"
 offices:
-  - name: Rock Hall
+  - name: "Kent County"
+    topic: permits
+    url: "https://www.kentcounty.com/residents/permits/building_permits"
+    phone: "410-778-7423"
+  - name: "Rock Hall"
     topic: permits
     url: "https://ecode360.com/10148343"
 ---

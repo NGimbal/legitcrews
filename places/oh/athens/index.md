@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+offices:
+  - name: "Athens"
+    topic: permits
+    url: "https://www.ci.athens.oh.us/239/Permits-Applications"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Athens County. The state rules are the same everywhere in Ohio.

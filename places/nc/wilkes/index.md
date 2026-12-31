@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://wilkescounty.net"
+offices:
+  - name: "Wilkes County"
+    topic: permits
+    url: "https://wilkescounty.net/171/Building-Inspections"
+  - name: "North Wilkesboro"
+    topic: permits
+    url: "https://www.north-wilkesboro.com/155/Planning-Inspections"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Wilkes County. The state rules are the same everywhere in North Carolina.

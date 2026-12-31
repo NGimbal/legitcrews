@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://carrollcountymo.gov"
+offices:
+  - name: "Carrollton"
+    topic: permits
+    url: "https://www.carrolltonmo.org/pView.aspx?id=5656&catid=573"
 ---
 
 The state offers a statewide license to electrical contractors in Carroll County. The state rules are the same everywhere in Missouri.

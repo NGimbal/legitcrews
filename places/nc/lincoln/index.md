@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.lincolncountync.gov"
 offices:
-  - name: Lincoln County
+  - name: "Lincoln County"
     topic: permits
     url: "http://www.lincolncountync.gov/809/Building-Permit-Data"
 ---

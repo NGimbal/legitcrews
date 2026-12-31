@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://buffalocounty.ne.gov"
+offices:
+  - name: "Buffalo County"
+    topic: permits
+    url: "https://buffalocounty.ne.gov/county-offices/zoning-floodplain/zoning-division/zoning-forms"
+  - name: "Kearney"
+    topic: permits
+    url: "https://www.cityofkearney.org/594/Building-Services"
 ---
 
 The state registers contractors and licenses electricians in Buffalo County. The state rules are the same everywhere in Nebraska.

@@ -10,10 +10,11 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://bathcountyva.gov"
 offices:
-  - name: Bath County
+  - name: "Bath County"
     topic: permits
-    url: "https://www.bathcountyva.gov/government/building__planning_and_zoning"
+    url: "https://bathcountyva.gov/applications___forms/building__planning_and_zoning_applications/building_permit"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Bath County. The state rules are the same everywhere in Virginia.

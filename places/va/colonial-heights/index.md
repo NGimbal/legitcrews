@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.colonialheightsva.gov"
 offices:
-  - name: Colonial Heights
+  - name: "Colonial Heights"
     topic: permits
     url: "https://www.colonialheightsva.gov/509/Building-Inspections"
 ---

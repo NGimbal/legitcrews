@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.cheathamcountytn.gov"
 offices:
-  - name: Ashland City
+  - name: "Cheatham County"
+    topic: permits
+    url: "https://www.cheathamcountytn.gov/bldg_codes_permits_apps.html"
+  - name: "Ashland City"
     topic: permits
     url: "https://www.ashlandcitytn.gov/building/page/homeowner-building-permits"
 ---

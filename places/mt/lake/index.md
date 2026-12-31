@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://www.lakemt.gov"
+offices:
+  - name: "Lake County"
+    topic: permits
+    url: "https://www.lakemt.gov/263/Planning-Department"
+    phone: "406-883-7235"
+  - name: "Lake County"
+    topic: portal
+    url: "https://us.cloudpermit.com/lakemt/"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Lake County. The state rules are the same everywhere in Montana.

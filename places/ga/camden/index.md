@@ -10,8 +10,17 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://www.camdencountyga.gov"
 offices:
-  - name: St. Marys
+  - name: "Camden County"
+    topic: permits
+    url: "https://www.camdencountyga.gov/1245/Permits"
+    phone: "912-729-5603"
+  - name: "Camden County"
+    topic: portal
+    url: "https://co-camden-ga.smartgovcommunity.com/"
+    phone: "912-729-5603"
+  - name: "St. Marys"
     topic: permits
     url: "https://www.stmarysga.gov/departments/building/index.php"
 ---

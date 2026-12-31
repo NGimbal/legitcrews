@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "http://www.co.yankton.sd.us"
+offices:
+  - name: "Yankton County"
+    topic: permits
+    url: "http://www.co.yankton.sd.us/custom/planning-zoning"
+  - name: "Yankton County"
+    topic: portal
+    url: "https://permitting.schneidergis.com/jurisdiction/68d88fa2-efa8-4d3c-808d-f31a65047b2e"
 ---
 
 The state licenses electricians and plumbers in Yankton County. The state rules are the same everywhere in South Dakota.

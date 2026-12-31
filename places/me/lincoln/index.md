@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: me
 rules: []
 todo: []
+website: "https://lcrpcmaine.gov"
 offices:
-  - name: Boothbay Harbor
+  - name: "Boothbay Harbor"
     topic: permits
     url: "https://ecode360.com/9221383"
-  - name: Wiscasset
+  - name: "Waldoboro"
+    topic: permits
+    url: "https://www.waldoboromaine.org/departments/planning___code/applications___fees/residential_permit_information.php"
+  - name: "Wiscasset"
     topic: permits
     url: "https://www.wiscasset.gov/184/Code-Enforcement"
 ---

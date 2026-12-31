@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: mt
 rules: []
 todo: []
+website: "https://www.dawsonmt.gov"
 offices:
-  - name: Dawson County
+  - name: "Dawson County"
     topic: permits
     url: "https://www.dawsonmt.gov/departments/planning/zoning.php"
+    phone: "406-377-3058"
 ---
 
 The state registers contractors who have employees and licenses electricians and plumbers in Dawson County. The state rules are the same everywhere in Montana.

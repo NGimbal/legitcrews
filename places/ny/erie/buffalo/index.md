@@ -10,7 +10,7 @@ reviewed: false
 rules: []
 todo: []
 offices:
-  - name: Buffalo
+  - name: "Buffalo"
     topic: permits
     url: "https://www.buffalony.gov/484/Building-Permits"
 ---

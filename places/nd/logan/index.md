@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://logancountynd.com"
 ---
 
 The state licenses contractors, electricians and plumbers in Logan County. The state rules are the same everywhere in North Dakota.

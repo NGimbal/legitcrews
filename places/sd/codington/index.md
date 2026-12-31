@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://codington.sdcounty.gov"
+offices:
+  - name: "Codington County"
+    topic: permits
+    url: "https://codington.sdcounty.gov/zoning-office/"
+  - name: "Watertown"
+    topic: permits
+    url: "https://www.watertownsd.gov/246/Permits"
 ---
 
 The state licenses electricians and plumbers in Codington County. The state rules are the same everywhere in South Dakota.

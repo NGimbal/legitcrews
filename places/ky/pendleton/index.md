@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://pendletoncounty.ky.gov"
+offices:
+  - name: "Pendleton County"
+    topic: permits
+    url: "https://pendletoncounty.ky.gov/Government/Pages/ApplicationsFeesPermits.aspx"
+    phone: "859-654-1108"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Pendleton County. The state rules are the same everywhere in Kentucky.

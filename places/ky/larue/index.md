@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://laruecountyky.gov"
+offices:
+  - name: "Larue County"
+    topic: permits
+    url: "https://laruecountyky.gov/departments/planning-zoning/"
+    phone: "270-358-3502"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Larue County. The state rules are the same everywhere in Kentucky.

@@ -10,10 +10,15 @@ reviewed: false
 licensed_by: fl
 rules: []
 todo: []
+website: "https://www.santarosa.fl.gov"
 offices:
-  - name: Santa Rosa County
+  - name: "Santa Rosa County"
     topic: licenses
     url: "https://www.santarosa.fl.gov/156/Contractor-Licensing"
+  - name: "Santa Rosa County"
+    topic: permits
+    url: "https://www.santarosa.fl.gov/172/Obtain-a-Permit"
+    phone: "850-981-7000"
 ---
 
 The state licenses most construction trades in Santa Rosa County. A certified contractor can work anywhere in Florida, and a registered contractor can work only in the places that approved the license.

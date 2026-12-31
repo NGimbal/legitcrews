@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: oh
 rules: []
 todo: []
+website: "https://www.co.trumbull.oh.us"
+offices:
+  - name: "Trumbull County"
+    topic: permits
+    url: "https://www.co.trumbull.oh.us/BuildingInspection/"
 ---
 
 The state licenses commercial electrical, plumbing, heating and cooling, hydronics and refrigeration contractors in Trumbull County. The state rules are the same everywhere in Ohio.

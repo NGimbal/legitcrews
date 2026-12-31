@@ -10,6 +10,16 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "https://www.gregory.sdcounty.gov"
+offices:
+  - name: "Gregory County"
+    topic: permits
+    url: "https://www.gregory.sdcounty.gov/formsandpermits"
+    phone: "605-775-2673"
+  - name: "Gregory"
+    topic: permits
+    url: "https://cityofgregorysd.gov/index.asp?SEC=D8A30B7C-D5DC-48B8-BB38-267DB06723E6&DE=956DB394-87FB-49B0-A78B-E6E1D06D83DF"
+    phone: "605-835-8270"
 ---
 
 The state licenses electricians and plumbers in Gregory County. The state rules are the same everywhere in South Dakota.

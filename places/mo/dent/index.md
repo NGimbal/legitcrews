@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+offices:
+  - name: "Salem"
+    topic: permits
+    url: "https://www.salemmo.com/city/services/permits_and_licenses.php"
+    phone: "573-729-5211"
 ---
 
 The state offers a statewide license to electrical contractors in Dent County. The state rules are the same everywhere in Missouri.

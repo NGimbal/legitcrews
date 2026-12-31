@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ut
 rules: []
 todo: []
+website: "https://kane.utah.gov"
+offices:
+  - name: "Kane County"
+    topic: permits
+    url: "https://kane.utah.gov/165/Building"
+    phone: "435-644-4985"
 ---
 
 The state licenses contractors, electricians and plumbers in Kane County. The state rules are the same everywhere in Utah.

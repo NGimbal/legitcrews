@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.amherstcountyva.gov"
 offices:
-  - name: Amherst
+  - name: "Amherst County"
+    topic: permits
+    url: "https://www.amherstcountyva.gov/221/Building-Permits"
+  - name: "Amherst"
     topic: permits
     url: "https://amherstva.gov/community/building-inspectionpermits/"
 ---

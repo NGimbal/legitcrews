@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: tx
 rules: []
 todo: []
+website: "https://www.co.midland.tx.us"
 offices:
-  - name: Midland
+  - name: "Midland County"
+    topic: permits
+    url: "https://www.co.midland.tx.us/809/Permits"
+  - name: "Midland"
     topic: licenses
     url: "https://www.midlandtexas.gov/1270/Contractor-Registration"
 ---

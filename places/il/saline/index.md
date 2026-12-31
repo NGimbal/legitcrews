@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://salinecounty.illinois.gov"
 ---
 
 The state licenses roofers and plumbers in Saline County. The state rules are the same everywhere in Illinois.

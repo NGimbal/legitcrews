@@ -10,11 +10,13 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://claycountymo.gov"
 offices:
-  - name: Clay County
+  - name: "Clay County"
     topic: permits
-    url: "https://claycountymo.gov/177/Building-Commission"
-  - name: Kearney
+    url: "https://claycountymo.gov/228/Building-Division"
+    phone: "816-407-3380"
+  - name: "Kearney"
     topic: permits
     url: "https://ecode360.com/28602445"
 ---

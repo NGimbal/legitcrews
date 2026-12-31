@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.crockettcountytn.com"
+offices:
+  - name: "Crockett County"
+    topic: permits
+    url: "https://www.crockettcountytn.com/county-permits"
 ---
 
 The state licenses contractors above a set job size in Crockett County. The state rules are the same everywhere in Tennessee.

@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://www.kinggeorgecountyva.gov"
 offices:
-  - name: King George County
+  - name: "King George County"
     topic: permits
-    url: "https://www.kinggeorgecountyva.gov/1017/Commercial-General-Building-Permit-Appli"
+    url: "http://www.kinggeorgecountyva.gov/642/Building-Permit-Inspections"
+    phone: "540-775-7111"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in King George County. The state rules are the same everywhere in Virginia.

@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+offices:
+  - name: "Fairfield County"
+    topic: permits
+    url: "https://www.fairfieldsc.com/departments/community-development/building-division"
 ---
 
 The state licenses commercial and residential contractors in Fairfield County. The state rules are the same everywhere in South Carolina.

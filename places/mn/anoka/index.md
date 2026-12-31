@@ -10,17 +10,25 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.anokacountymn.gov"
 offices:
-  - name: Blaine
+  - name: "Anoka County"
+    topic: permits
+    url: "https://anokacountymn.gov/4286"
+    phone: "763-324-3100"
+  - name: "Anoka"
+    topic: permits
+    url: "https://www.anokamn.gov/986/Building-Permits"
+  - name: "Blaine"
     topic: permits
     url: "https://blainemn.gov/4046/Building-Inspection"
-  - name: Columbia Heights
+  - name: "Columbia Heights"
     topic: permits
     url: "https://columbiaheightsmn.gov/building_permits_inspections/index.php"
-  - name: Fridley
+  - name: "Fridley"
     topic: permits
     url: "https://www.fridleymn.gov/Property-Business/Permits-and-Licenses/Permits"
-  - name: Ham Lake
+  - name: "Ham Lake"
     topic: permits
     url: "https://www.hamlakemn.gov/departments/building"
 ---

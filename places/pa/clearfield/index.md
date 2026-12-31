@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://clearfieldcountypa.gov"
+offices:
+  - name: "Clearfield County"
+    topic: permits
+    url: "https://clearfieldcountypa.gov/217/Planning"
 ---
 
 The state registers home improvement contractors in Clearfield County. The state rules are the same everywhere in Pennsylvania.

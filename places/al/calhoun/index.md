@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: al
 rules: []
 todo: []
+website: "https://www.calhouncounty.org"
 offices:
-  - name: Anniston
+  - name: "Anniston"
     topic: permits
     url: "https://annistonal.gov/building-department/"
-  - name: Oxford
+  - name: "Jacksonville"
+    topic: permits
+    url: "https://www.jacksonville-al.org/planning/page/building-permit-application"
+  - name: "Oxford"
     topic: permits
     url: "https://www.oxfordal.gov/departments/building-services"
 ---

@@ -11,22 +11,22 @@ licensed_by: ri
 rules: []
 todo: []
 offices:
-  - name: Charlestown
+  - name: "Charlestown"
     topic: permits
     url: "https://ecode360.com/8490345"
-  - name: Exeter
+  - name: "Exeter"
     topic: permits
     url: "https://exeterri.gov/building/page/building-permits"
-  - name: Narragansett
+  - name: "Narragansett"
     topic: permits
     url: "https://narragansettri.gov/79/Building-Inspection"
-  - name: New Shoreham
+  - name: "New Shoreham"
     topic: permits
     url: "https://ecode360.com/36695824"
-  - name: North Kingstown
+  - name: "North Kingstown"
     topic: permits
     url: "https://www.northkingstownri.gov/154/Code-Enforcement"
-  - name: Westerly
+  - name: "Westerly"
     topic: permits
     url: "https://westerlyri.gov/152/Building-Office"
 ---

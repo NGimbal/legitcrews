@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: ga
 rules: []
 todo: []
+website: "https://stewartcountyga.gov"
+offices:
+  - name: "Stewart County"
+    topic: permits
+    url: "https://stewartcountyga.gov/?page_id=525"
+    phone: "229-838-6769"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating and cooling contractors in Stewart County. The state rules are the same everywhere in Georgia.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://www.jeffersoncountypa.gov"
+offices:
+  - name: "Jefferson County"
+    topic: permits
+    url: "https://www.jeffersoncountypa.gov/departments/department-of-development/planning/"
 ---
 
 The state registers home improvement contractors in Jefferson County. The state rules are the same everywhere in Pennsylvania.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://knoxcountyne.gov"
+offices:
+  - name: "Knox County"
+    topic: permits
+    url: "https://knoxcountyne.gov/planning-and-zoning/forms-permits-and-regulations/"
 ---
 
 The state registers contractors and licenses electricians in Knox County. The state rules are the same everywhere in Nebraska.

@@ -10,11 +10,16 @@ reviewed: false
 licensed_by: nd
 rules: []
 todo: []
+website: "https://www.casscountynd.gov"
 offices:
-  - name: Fargo
+  - name: "Cass County"
+    topic: permits
+    url: "https://www.casscountynd.gov/our-county/planning/township-resources"
+    phone: "701-297-6000"
+  - name: "Fargo"
     topic: permits
     url: "https://fargond.gov/work/commercial-permitting-process/obtain-building-permit"
-  - name: West Fargo
+  - name: "West Fargo"
     topic: permits
     url: "https://www.westfargond.gov/201/Residential-Building-Permits"
 ---

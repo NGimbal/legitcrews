@@ -10,11 +10,15 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://linncountyor.gov"
 offices:
-  - name: Albany
+  - name: "Linn County"
+    topic: permits
+    url: "http://co.linn.or.us/Planning/permits/building%20permits.htm"
+  - name: "Albany"
     topic: permits
     url: "https://albanyoregon.gov/building"
-  - name: Millersburg
+  - name: "Millersburg"
     topic: permits
     url: "https://millersburgoregon.gov/1289/Building-Permits-Applications"
 ---

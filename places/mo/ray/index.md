@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: mo
 rules: []
 todo: []
+website: "https://raycountymo.com"
+offices:
+  - name: "Ray County"
+    topic: permits
+    url: "https://raycountymo.com/index.php/county-planning-zoning/"
+  - name: "Richmond"
+    topic: permits
+    url: "https://cityofrichmondmo.org/business/building-permits/"
 ---
 
 The state offers a statewide license to electrical contractors in Ray County. The state rules are the same everywhere in Missouri.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://morgancountytn.gov"
+offices:
+  - name: "Morgan County"
+    topic: permits
+    url: "https://morgancountytn.gov/building-codes-and-zoning/"
 ---
 
 The state licenses contractors above a set job size in Morgan County. The state rules are the same everywhere in Tennessee.

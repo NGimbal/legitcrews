@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: nc
 rules: []
 todo: []
+website: "https://www.hokecounty.net"
+offices:
+  - name: "Hoke County"
+    topic: permits
+    url: "https://www.hokecounty.net/459/Building-Permit-Reports"
 ---
 
 The state licenses general contractors, electricians, plumbers and heating contractors in Hoke County. The state rules are the same everywhere in North Carolina.

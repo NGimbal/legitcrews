@@ -9,17 +9,21 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+website: "https://onondaga.gov"
 offices:
-  - name: Camillus
+  - name: "Onondaga County"
+    topic: permits
+    url: "https://onondaga.gov/wep/plumbingcontrol/plumbing-planreviews/"
+  - name: "Camillus"
     topic: permits
     url: "https://ecode360.com/30085300"
-  - name: Liverpool
+  - name: "Liverpool"
     topic: licenses
     url: "https://ecode360.com/15361468"
-  - name: Liverpool
+  - name: "Liverpool"
     topic: permits
     url: "https://ecode360.com/41312887"
-  - name: Skaneateles
+  - name: "Skaneateles"
     topic: permits
     url: "https://www.townofskaneateles.gov/departments/building-and-zoning/"
 ---

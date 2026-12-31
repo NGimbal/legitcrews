@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: co
 rules: []
 todo: []
+website: "https://morgancounty.colorado.gov"
 offices:
-  - name: Morgan County
+  - name: "Morgan County"
     topic: permits
     url: "https://morgancounty.colorado.gov/building-permits"
+    phone: "970-542-3500"
 ---
 
 The state licenses electricians and plumbers in Morgan County. The state rules are the same everywhere in Colorado.

@@ -10,6 +10,15 @@ reviewed: false
 licensed_by: va
 rules: []
 todo: []
+website: "https://tazewellcountyva.org"
+offices:
+  - name: "Tazewell County"
+    topic: permits
+    url: "https://tazewellcountyva.org/departments/buildinginspections/"
+    phone: "276-385-1215"
+  - name: "Tazewell"
+    topic: permits
+    url: "https://www.townoftazewell.org/document-category/building-permits/"
 ---
 
 The state licenses contractors, electricians, plumbers and heating and cooling contractors in Tazewell County. The state rules are the same everywhere in Virginia.

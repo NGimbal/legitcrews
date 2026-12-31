@@ -10,6 +10,10 @@ reviewed: false
 licensed_by: ma
 rules: []
 todo: []
+offices:
+  - name: "Nantucket"
+    topic: permits
+    url: "https://www.nantucket-ma.gov/1278/Permits"
 ---
 
 The state licenses construction supervisors, electricians and plumbers, and registers home improvement contractors in Nantucket County. The state rules are the same everywhere in Massachusetts.

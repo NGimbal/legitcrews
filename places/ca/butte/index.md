@@ -10,11 +10,20 @@ reviewed: false
 licensed_by: ca
 rules: []
 todo: []
+website: "https://www.buttecounty.net"
 offices:
-  - name: Chico
+  - name: "Butte County"
+    topic: permits
+    url: "https://www.buttecounty.net/252/Building"
+    phone: "530-552-3699"
+  - name: "Butte County"
+    topic: portal
+    url: "https://aca-prod.accela.com/BUTTECO/Default.aspx"
+    phone: "530-552-3700"
+  - name: "Chico"
     topic: permits
     url: "https://chicoca.gov/Departments/Community-Development/Building-Division/Building-Permit-Information/index.html"
-  - name: Oroville
+  - name: "Oroville"
     topic: permits
     url: "https://www.orovilleca.gov/242/Building-Division"
 ---

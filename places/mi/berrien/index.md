@@ -10,8 +10,12 @@ reviewed: false
 licensed_by: mi
 rules: []
 todo: []
+website: "https://www.berriencounty.org"
 offices:
-  - name: New Buffalo
+  - name: "Berrien County"
+    topic: permits
+    url: "https://www.berriencounty.org/1431/Permits"
+  - name: "New Buffalo"
     topic: permits
     url: "https://ecode360.com/36698219"
 ---

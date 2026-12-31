@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.co.fillmore.mn.us"
 offices:
-  - name: Chatfield
+  - name: "Fillmore County"
+    topic: permits
+    url: "https://www.co.fillmore.mn.us/departments/zoning/forms_and_permits.php"
+    phone: "507-765-3325"
+  - name: "Chatfield"
     topic: permits
     url: "https://www.cityofchatfieldmn.gov/government/departments/building-permits"
 ---

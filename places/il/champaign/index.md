@@ -10,8 +10,13 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://www.champaigncountyil.gov"
 offices:
-  - name: Champaign
+  - name: "Champaign County"
+    topic: permits
+    url: "https://www.champaigncountyil.gov/planningandzoning/planningandzoning.php"
+    phone: "217-384-3708"
+  - name: "Champaign"
     topic: permits
     url: "https://champaignil.gov/2026/08/13/building-permits-issued-26-08-13/"
 ---

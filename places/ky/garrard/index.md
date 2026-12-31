@@ -10,8 +10,9 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://garrardcountyky.gov"
 offices:
-  - name: Garrard County
+  - name: "Garrard County"
     topic: permits
     url: "https://garrardcountyky.gov/county-department/code-enforcement/building-code-enforcement/"
 ---

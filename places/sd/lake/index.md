@@ -10,10 +10,16 @@ reviewed: false
 licensed_by: sd
 rules: []
 todo: []
+website: "http://www.lake.sd.gov"
 offices:
-  - name: Madison
+  - name: "Lake County"
+    topic: permits
+    url: "http://www.lake.sd.gov/custom/planning-and-zoning"
+    phone: "605-256-7610"
+  - name: "Madison"
     topic: permits
     url: "https://www.cityofmadisonsd.gov/163/Building-Permits-Inspections"
+    phone: "605-256-7500"
 ---
 
 The state licenses electricians and plumbers in Lake County. The state rules are the same everywhere in South Dakota.

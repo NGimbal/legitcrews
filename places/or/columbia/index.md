@@ -10,14 +10,15 @@ reviewed: false
 licensed_by: or
 rules: []
 todo: []
+website: "https://columbiacountyor.gov"
 offices:
-  - name: Columbia County
+  - name: "Columbia County"
     topic: permits
     url: "https://www.columbiacountyor.gov/permits"
-  - name: Scappoose
+  - name: "Scappoose"
     topic: permits
     url: "https://www.scappoose.gov/1337/Building"
-  - name: Vernonia
+  - name: "Vernonia"
     topic: permits
     url: "https://www.vernonia-or.gov/departments/building/"
 ---

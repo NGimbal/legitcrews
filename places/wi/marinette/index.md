@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: wi
 rules: []
 todo: []
+website: "https://www.marinettecountywi.gov"
+offices:
+  - name: "Marinette County"
+    topic: permits
+    url: "https://www.marinette.wi.us/149/Building-Inspection"
 ---
 
 The state certifies home contractors and licenses electricians, plumbers and heating and cooling contractors in Marinette County. The state rules are the same everywhere in Wisconsin.

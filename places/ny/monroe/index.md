@@ -10,20 +10,21 @@ reviewed: false
 rules: []
 todo:
   - Check other towns
+website: "https://www.monroecounty.gov"
 offices:
-  - name: Monroe County
+  - name: "Monroe County"
     topic: permits
     url: "https://cs.monroecounty.gov/mccs/spec/view/170"
-  - name: Brighton
+  - name: "Brighton"
     topic: permits
     url: "https://www.brightonny.gov/970/Building-Permit-Applications"
-  - name: Greece
+  - name: "Greece"
     topic: permits
     url: "https://greeceny.gov/departments/building/"
-  - name: Pittsford
+  - name: "Pittsford"
     topic: permits
     url: "https://www.townofpittsfordny.gov/dpw/code"
-  - name: Webster
+  - name: "Webster"
     topic: permits
     url: "https://websterny.gov/162/Building"
 ---

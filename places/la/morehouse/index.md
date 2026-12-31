@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: la
 rules: []
 todo: []
+offices:
+  - name: "Bastrop"
+    topic: permits
+    url: "https://www.cityofbastrop.com/building-inspections/"
+    phone: "318-283-3353"
 ---
 
 The state licenses contractors and plumbers in Morehouse Parish. The state rules are the same everywhere in Louisiana.

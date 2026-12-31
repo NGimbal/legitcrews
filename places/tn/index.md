@@ -15,6 +15,12 @@ todo:
   - Open every state link and look for bulk downloads
   - Confirm the job sizes for each license
   - Check local rules in Nashville, Memphis, Knoxville and Chattanooga
+offices:
+  - name: "Tennessee"
+    topic: permits
+    url: "https://www.tn.gov/commerce/fire/residential-permits.html"
+    phone: "615-741-7170"
+    note: "The state issues home permits in places that do not enforce their own codes."
 ---
 
 Tennessee licenses contractors above a set job size at the state level. The Board for Licensing Contractors covers general builders and major trades. Smaller electrical and plumbing jobs can fall under separate state licenses.

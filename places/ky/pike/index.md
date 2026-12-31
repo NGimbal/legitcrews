@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: ky
 rules: []
 todo: []
+website: "https://pikeky.gov"
 offices:
-  - name: Pikeville
+  - name: "Pikeville"
     topic: permits
-    url: "https://pikevilleky.gov/code-violation-fines/"
+    url: "https://pikevilleky.gov/building-permit-2/"
+    phone: "606-437-5100"
 ---
 
 The state licenses electricians, plumbers and heating and cooling contractors in Pike County. The state rules are the same everywhere in Kentucky.

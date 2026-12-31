@@ -10,10 +10,12 @@ reviewed: false
 licensed_by: id
 rules: []
 todo: []
+website: "https://www.cassia.gov"
 offices:
-  - name: Cassia County
+  - name: "Cassia County"
     topic: permits
     url: "https://www.cassia.gov/permit-information"
+    phone: "208-878-7302"
 ---
 
 The state registers contractors and licenses electricians, plumbers and heating and cooling contractors in Cassia County. The state rules are the same everywhere in Idaho.

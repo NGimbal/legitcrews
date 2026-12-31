@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: wa
 rules: []
 todo: []
+website: "https://www.co.pacific.wa.us"
+offices:
+  - name: "Pacific County"
+    topic: permits
+    url: "https://www.co.pacific.wa.us/dcd/BUILDING.htm"
+    phone: "360-875-9368"
 ---
 
 The state registers contractors and licenses electricians and plumbers in Pacific County. The state rules are the same everywhere in Washington.

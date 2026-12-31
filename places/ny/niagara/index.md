@@ -10,6 +10,7 @@ reviewed: false
 rules: []
 todo:
   - Confirm Lockport
+website: "https://niagaracounty.gov"
 ---
 
 We found no countywide contractor license in Niagara County. Local governments set their own rules, and Lockport, Niagara Falls and North Tonawanda license trades.

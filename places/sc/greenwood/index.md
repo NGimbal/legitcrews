@@ -10,6 +10,14 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.greenwoodcounty-sc.gov"
+offices:
+  - name: "Greenwood County"
+    topic: permits
+    url: "https://www.greenwoodsc.gov/permits/"
+  - name: "Greenwood"
+    topic: permits
+    url: "https://www.cityofgreenwoodsc.com/departments/building_inspection/index.php"
 ---
 
 The state licenses commercial and residential contractors in Greenwood County. The state rules are the same everywhere in South Carolina.

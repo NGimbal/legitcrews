@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: il
 rules: []
 todo: []
+website: "https://fultoncountyil.gov"
+offices:
+  - name: "Fulton County"
+    topic: permits
+    url: "https://fultoncountyil.gov/building-permit/"
+    phone: "309-547-0902"
 ---
 
 The state licenses roofers and plumbers in Fulton County. The state rules are the same everywhere in Illinois.

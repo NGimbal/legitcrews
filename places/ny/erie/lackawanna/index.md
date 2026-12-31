@@ -10,7 +10,7 @@ reviewed: false
 rules: []
 todo: []
 offices:
-  - name: Lackawanna
+  - name: "Lackawanna"
     topic: licenses
     url: "https://ecode360.com/9467075"
 ---

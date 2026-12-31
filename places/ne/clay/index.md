@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: ne
 rules: []
 todo: []
+website: "https://claycounty.ne.gov"
+offices:
+  - name: "Clay County"
+    topic: permits
+    url: "https://claycounty.ne.gov/planning-and-zoning/forms-permits-and-regulations/"
 ---
 
 The state registers contractors and licenses electricians in Clay County. The state rules are the same everywhere in Nebraska.

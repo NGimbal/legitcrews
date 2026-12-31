@@ -10,6 +10,7 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://susqco.gov"
 ---
 
 The state registers home improvement contractors in Susquehanna County. The state rules are the same everywhere in Pennsylvania.

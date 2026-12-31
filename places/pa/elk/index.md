@@ -10,6 +10,12 @@ reviewed: false
 licensed_by: pa
 rules: []
 todo: []
+website: "https://countyofelkpa.gov"
+offices:
+  - name: "Elk County"
+    topic: permits
+    url: "https://countyofelkpa.gov/elk-county-offices/elk-county-planning-department/subdivision-and-land-development/"
+    phone: "814-776-5335"
 ---
 
 The state registers home improvement contractors in Elk County. The state rules are the same everywhere in Pennsylvania.

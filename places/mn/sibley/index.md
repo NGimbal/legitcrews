@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: mn
 rules: []
 todo: []
+website: "https://www.sibleycounty.gov"
+offices:
+  - name: "Sibley County"
+    topic: permits
+    url: "https://sibleycounty.gov/391/Permits-Applications"
 ---
 
 The state licenses residential contractors, roofers, electricians and plumbers in Sibley County. The state rules are the same everywhere in Minnesota.

@@ -10,6 +10,11 @@ reviewed: false
 licensed_by: tn
 rules: []
 todo: []
+website: "https://www.warrencountytn.gov"
+offices:
+  - name: "Warren County"
+    topic: permits
+    url: "https://www.warrencountytn.gov/departments/building___environmental_codes/index.php"
 ---
 
 The state licenses contractors above a set job size in Warren County. The state rules are the same everywhere in Tennessee.

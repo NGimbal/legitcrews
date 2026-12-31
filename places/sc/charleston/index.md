@@ -10,11 +10,12 @@ reviewed: false
 licensed_by: sc
 rules: []
 todo: []
+website: "https://www.charlestoncounty.gov"
 offices:
-  - name: Charleston County
+  - name: "Charleston County"
     topic: permits
     url: "https://charlestoncounty.gov/departments/building-inspection-services/"
-  - name: Isle of Palms
+  - name: "Isle of Palms"
     topic: permits
     url: "https://www.isleofpalms.gov/building-planning-and-zoning"
 ---
