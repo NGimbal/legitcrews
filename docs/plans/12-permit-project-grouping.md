@@ -4,7 +4,9 @@
 
 Use an official job identifier whenever available. Where it is missing, use the property and issue dates to find plausible matches. Require corroboration before combining records publicly. A permit can remain unassigned, and a confirmed project can have just one permit.
 
-This plan implements the project model proposed in [Plan 08](08-permit-project-network.md#data-model). It supplies the evidence used by [contractor scores](09-contractor-scores.md), project portfolios and local market analysis.
+**Directory scope.** Use confirmed links for accurate work histories and to avoid counting renewals as new jobs. Keep a permit findable when no project is known. A profile can go live without inferred groups, long historical windows or an assigned project. Keep ambiguous candidates private.
+
+**Later use.** The same records can support [contractor connections](08-permit-project-network.md#data-model), [comparisons](09-contractor-scores.md) and [recommendations](13-directory-to-recommendations.md). Preserve evidence for those uses without making them dependencies of directory ingestion.
 
 ## Why address and time need a second check
 
@@ -25,7 +27,7 @@ The two error measures have different denominators. A mixed group contains more 
 
 ## Data model
 
-Retain the existing permit records and their source history. Add the following tables in a new migration after [0007](../../migrations/0007_permit_events_and_coverage.sql) and [0008](../../migrations/0008_scoring_evidence_fields.sql). These are proposed additions.
+Retain the original permit records and source history. [Migration 0009](../../migrations/0009_permit_project_grouping.sql) defines the core project tables and property links alongside [permit coverage](../../migrations/0007_permit_events_and_coverage.sql) and [evidence fields](../../migrations/0008_scoring_evidence_fields.sql). Use the existing [backfill](../../scripts/ingest/backfill-permit-project-evidence.mjs) as a starting point. Audit how each adapter sets participant confidence, especially where a linked license was inferred from a name.
 
 | Table | What to store | Key rule |
 | --- | --- | --- |
@@ -74,7 +76,7 @@ Compare each proposed permit with the entire group. Never extend a window just b
 
 ## Pilot and rollout
 
-1. **Backfill the evidence.** For NYC, recover job numbers, filing types, units and building identifiers from stored extractions. For Buffalo, recover `sbl` parcels and property classifications. Both legacy [New York feeds](../../scripts/ingest/run-ny.mjs) had empty canonical site and parent fields in the December 31 snapshot. For DC, mark every [description-derived reference](../../scripts/ingest/run-dc.mjs) explicitly. Of 686 such references, 250 resolved to a permit in the same 2026 feed and 227 matched its parcel. Search earlier years for missing targets before rejecting them.
+1. **Audit the backfill.** For NYC, check preserved job numbers, filing types, units and building identifiers against stored extractions. For Buffalo, sample `sbl` parcels and property classifications. For DC, check each [description-derived reference](../../scripts/ingest/run-dc.mjs) independently. In the original pilot, 250 of 686 references resolved to a permit in the same 2026 feed and 227 matched its parcel. Search earlier years for missing targets before rejecting them.
 2. **Build privately.** Run after entity reconciliation and before score calculation. First materialize official projects. Generate remaining candidates using indexed site and date lookups. Record conflicts and alternative matches. Reprocess both the old and new property when an address changes. Preserve prior group IDs and reviewed rejections on replay.
 3. **Evaluate without exposing the answers.** Hide job IDs and references derived from them while testing inference against NYC. Separate development and evaluation sets by property and time. Backfill data on either side of the evaluation window. In Buffalo and DC, independently review original records for sampled proposed links and likely missed links. Track mixed groups, split jobs, membership errors, false business pairs and unassigned permits by property type, source and market.
 4. **Publish in stages.** Release official and individually reviewed projects first. Keep inferred links private until reviewed. Before considering automatic confirmation for a particular rule and property type, pilot at least 200 independently reviewed proposed links, target at least 99% correct memberships and investigate every false contractor connection. Compare missed matches with the address-only baseline. These are proposed release criteria. A small or inconclusive sample stays under review.

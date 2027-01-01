@@ -1,6 +1,8 @@
 # Plan 07 — Scoring contractor profiles
 
-Publish a **Profile Score** out of 100 that people and AI assistants can retrieve, sort and explain. It answers one question. **How much evidence connects this business to recent permitted work, its published phone number and an established website?**
+**Directory release.** Show the license record, business contact sources, dated work evidence, coverage limitations and a free way to report an error. Publish each supported fact independently. A missing phone, website history or permit feed never prevents basic lookup.
+
+**Later comparison.** Under [Plan 13](13-directory-to-recommendations.md), test a **Profile Score** out of 100 that people and AI assistants can retrieve, sort and explain. It answers one question. **How much evidence connects this business to recent permitted work, its published phone number and an established website?** Keep points, score sorting and score improvement prompts out of the initial release.
 
 **Value.** A homeowner choosing between similar company names can check which published phone and website connect to the business on a permit. A contractor can see exactly which record to correct. An assistant can cite the confirming sources when returning a shortlist. See [Plan 09](09-contractor-scores.md) for the other six scores and shared release rules.
 
@@ -107,6 +109,8 @@ The December 31, 2026 local D1 snapshot contained **77,750 profiles**, classifie
 | Profile linked through the websites table | 230 | Of these, 229 have registration dates. Website observations span one day. Collect historical captures before using age in ranking. |
 
 ## Implementation and release
+
+During directory work, implement the evidence and correction paths in step 1. Steps 2–5 belong to a subsequent comparison pilot. Validate whether showing points improves people’s ability to identify the right firm compared with the same sourced facts alone. Keep the facts available even if the pilot fails.
 
 1. **Preserve evidence.** Extend the [ingestion model](../data-architecture.md) with register origins, permit match methods and dated website ownership evidence. Backfill from original extractions. Mark unverifiable links unknown.
 2. **Compute offline.** After reconciliation and deduplication, materialize `business_profile_scores` keyed by business ID and snapshot ID. Store the scoring version, as-of date, total, component points, states, reason codes and supporting record IDs. Recompute affected businesses after ingestion, corrections, merges or splits, and daily for aging. Publish scores and search data in the same snapshot. Keep prior snapshots for pagination and rollback.

@@ -1,5 +1,13 @@
 # Data Architecture & Schema Review
 
+## Product scope and data boundaries
+
+The [directory roadmap](plans/13-directory-to-recommendations.md) governs implementation order. Today the public record flows from source documents through claims to searchable profiles, license status, contact evidence and dated work history. Preserve links to the original source and keep corrections reproducible across imports. A directory record can exist without a score, project association or customer account.
+
+Use the [project membership tables](../migrations/0009_permit_project_grouping.sql) to separate the question of which permits belong together from who performed the work. Use [source coverage](../migrations/0007_permit_events_and_coverage.sql) and [source lifecycle records](plans/05-continual-ingestion-architecture.md) to distinguish missing coverage from a verified absence. The schema below describes the conceptual model. Check migrations for available fields.
+
+Later scores are versioned calculations over the directory. Future briefs, shortlist decisions and voluntary outcome reports belong in separate records with their own retention and access rules. A click, recommendation or hiring outcome cannot become an authoritative licensing claim. Defer those tables until the recommendation pilot.
+
 ## 1. Review of Current Repository Schema & Data Approach
 
 The current repository (`src/content.config.ts`, `places/**/index.md`, `places/**/sources/*.yaml`, `places/market.json`) already establishes three strong foundations:
@@ -12,9 +20,9 @@ The current repository (`src/content.config.ts`, `places/**/index.md`, `places/*
 3. **Standardized Macro/Local Market Layer (`places/market.json`)**:
    - Versioned (`version: 2`) JSON with an embedded `sources` registry, 6-year Census BPS permits/valuations, FHFA HPI, and optional 5-year ACS housing metrics.
 
-### Gaps to Close When Moving to Live Ingestion
-- **Source adapter metadata**: `sources/*.yaml` currently describes portal platforms (Accela, EnerGov, Socrata, ArcGIS, etc.) in free-text `notes`. Adding an optional `adapter` (e.g., `socrata`, `arcgis-feature`, `accela`, `energov`, `csv`, `pdf-table`) and `auth` (`none`, `login`, `captcha`, `paid`) field in a future schema bump will let the scheduler dispatch jobs without parsing prose notes.
-- **Runtime state belongs in Postgres, not Git**: As noted in `places/README.md`, fetch runs, ETags/hashes, row counts, watermarks, errors, and extracted records belong in the operational database — never committed back into YAML.
+### Source configuration and operational state
+
+Keep reviewed source definitions in the registry. Use the operational database for adapter configuration, discovery candidates, fetch history, watermarks, row counts, errors and audit findings. Link each candidate to a review decision before promoting it into searchable coverage.
 
 ---
 

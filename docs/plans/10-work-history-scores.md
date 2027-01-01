@@ -1,5 +1,9 @@
 # Plan 10 — Activity, Experience, Specialization and Local Experience
 
+**Directory release.** Show source-linked records with dates, work types, places and the actual period covered. Keep permits, projects, renewals and sites distinct. Preserve excerpts and scope evidence so incorrect assignments can be corrected. A business can be listed with only a license record.
+
+**Later comparisons.** The formulas and minimum windows below apply only to optional numerical comparisons. Under [Plan 13](13-directory-to-recommendations.md), try a factual filter or count first. If a future project brief requires a particular combination of features, verify those features together on an actual job. Separate aggregate scores cannot establish that fact.
+
 These four scores describe different aspects of permitted work. A firm can have a deep history, few recent jobs, a narrow specialty and extensive experience in one neighborhood. Each fact can matter to a different customer. [Plan 09](09-contractor-scores.md) defines the publication, coverage and correction rules.
 
 ## Build one work history

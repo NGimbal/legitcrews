@@ -2,13 +2,14 @@
 
 > How to scale LegitCrews from 1 state (NY: 77,750 pros, 85,576 licenses, 36,456 permits) to **48 continental U.S. states + Washington, DC in 30 days** (de-prioritizing **Hawaii** and **Alaska** to post-30-day backlog) without blowing LLM quotas, Firecrawl credits, Reducto credits, or Cloudflare D1 storage limits.
 
-## 0. Mandatory Pre-Ingestion Prep (Plan 09 Alignment)
+## 0. What counts as directory expansion
 
-Before ingesting State #2, add these lightweight schema & adapter upgrades so we never have to re-scrape millions of permits later to support [Plan 09 — Seven contractor scores](09-contractor-scores.md):
-1. **Permit event & project columns (`migrations/0007_permit_events_and_coverage.sql`):** Add `parent_job_number`, `event_type` (`issued`, `amendment`, `renewal`, `cancellation`, `sign_off`), `contractor_role`, `trade_slug`, `site_key` (normalized parcel/BBL/BIN/address), and `observation_id` to `permits` so multi-trade filings collapse into distinct projects and sites cleanly.
-2. **Source coverage tracking:** Add `source_coverage` (or `source_total_rows`, `date_min`, `date_max`, `is_complete_window`, `license_match_rate` on `ingest_runs`) so every adapter proves whether it captured a full 1-year / 2-year / 5-year window rather than a capped slice.
-3. **Add Washington, DC (`dc`, FIPS `11`):** Register `dc` in `src/lib/states.mjs` and create `places/dc/index.md` + `places/dc/sources/` (DC DOB/DLCP Open Data DC APIs).
-4. **Move raw observation blobs to Cloudflare R2** and keep `extractions.payload_json` compact so D1 stays ~70% smaller per state.
+Use the 30-day schedule as a source acquisition target. A jurisdiction can offer useful license lookup even when permits or websites are missing. Track each trade separately as official lookup links only, searchable directory records or searchable records with additional work history. Show the dates and known gaps for each source. [Plan 13](13-directory-to-recommendations.md) sets the product priorities. No score, shortlist or complete project history is required to open a directory market.
+
+1. **Reuse existing fields.** Map permit events, roles, site evidence, dates and original identifiers where supplied in the [ingestion pipeline](../../scripts/ingest/pipeline.mjs). Preserve missing values as unknown.
+2. **Track coverage.** Use [source coverage](../../migrations/0007_permit_events_and_coverage.sql) and [lifecycle records](05-continual-ingestion-architecture.md). Distinguish full rosters, capped imports, failed updates and unreviewed sources.
+3. **Review one market end to end.** Use the existing [DC adapter](../../scripts/ingest/run-dc.mjs) to test source links, entity classification, search and updates. Apply the same checklist to each subsequent batch.
+4. **Preserve source records.** Keep compact extractions and retain a retrievable original observation. Size storage and export work from measured batches.
 
 ---
 
@@ -24,7 +25,7 @@ New York took ~2 days because we built the entire foundation (D1 schema, FTS5 se
 | **4. Vendor Portals** (Accela Citizen Access, EnerGov, iWorQ, MyGovernmentOnline, Tyler) | ~8% | 1 reusable Playwright/HTTP template per vendor | **$0** |
 | **5. ASP.NET WebForms / Oracle APEX / Airtable** (already proven on Westchester, Nassau, Rockland) | ~6% | Reuse existing Playwright templates (`run-ny-westchester-trades-pw.mjs`, `run-ny-nassau-csv.mjs`, `run-ny-rockland.mjs`) | **$0** |
 | **6. Government PDFs** (county/city rosters) | ~4% | **3-tier waterfall** (below) — Reducto ONLY for the ~10% gnarly scans | Near-$0 |
-| **7. Contractor Websites** | Enrichment | **Hybrid HTTP + Firecrawl** (below) — only on top active contractors | Capped |
+| **7. Contractor Websites** | Enrichment | Use HTTP and Firecrawl to close business contact gaps across markets and trades. | Capped |
 
 ---
 
@@ -44,7 +45,7 @@ New York took ~2 days because we built the entire foundation (D1 schema, FTS5 se
 ### B. Firecrawl (Target: `< 1.5` credits per enriched contractor)
 - **Never use Firecrawl for:** Government CSV/Socrata/ArcGIS feeds, static HTML pages fetchable with plain `fetch()`, RDAP/WHOIS (`$0`), or logo extraction (`$0`).
 - **Use Firecrawl ONLY for:**
-  1. `firecrawl_batch_create` (`op: "search"`) on **high-value contractors only** (active license + recent permit + phone, e.g., top 100–300 per state during the 30-day sprint — ~10,000 total nationwide instead of 2,000,000!).
+  1. Allocate the planned website discovery sample across markets and trades with contact gaps. Include small firms and records without permits when government identifiers allow independent verification. Measure the share of new, correctly attributed contact paths.
   2. **Mandatory multi-business domain filter BEFORE scraping:** Automatically drop any host appearing across `>= 3` unrelated businesses (saved us ~40% of scrape credits in NY!).
   3. **Direct HTTP first for homepage scrapes, Firecrawl fallback only on JS-rendered / 403 sites:** Fetching the 471 NY candidate homepages with plain Node `fetch()` first resolves ~70% for `$0`, cutting Firecrawl spend per contractor from `1.78` credits down to **`~0.6–0.9` credits**!
   4. **Use `maxAge: 604800000`** on `firecrawl_batch_create` scrapes and export as `zip` (free re-export, full markdown + links).
@@ -70,17 +71,19 @@ Never send clean text PDFs to Reducto:
 
 ---
 
-## 3. Realistic 30-Day Execution Schedule (48 States + DC; HI & AK Deferred)
+## 3. Proposed 30-day acquisition schedule for 48 states and DC
 
 | Week | Target Jurisdictions | Strategy & Reusable Adapters Built | Expected Volume |
 |---|---|---|---|
-| **Week 1 (Days 1–7): The Big 10 Bulk-Download States** | **CA, FL, TX, WA, OR, AZ, NJ, CT, MN, VA** | Build the generic `csv-bulk` + `socrata` + `arcgis` runners (`pipeline.mjs` + Zod + Plan 09 permit-event & coverage columns). All 10 states publish direct statewide CSV/Socrata bulk files! | **~1.2M+ businesses** (~65% of U.S. licensed contractors!) |
+| **Week 1 (Days 1–7)** | **CA, FL, TX, WA, OR, AZ, NJ, CT, MN, VA** | Reuse the shared ingestion pipeline across CSV, Socrata and ArcGIS sources. Test the new listings by authority, trade and place. | **~1.2M+ businesses** |
 | **Week 2 (Days 8–14): Next 14 Statewide Markets + Washington, DC** | **DC, NC, SC, GA, TN, AL, LA, AR, NV, UT, NM, ID, MT, WV** | Reuse `csv-bulk` / `arcgis` / Open Data DC / ASP.NET Playwright templates; batch 2–3 states/day with low-cost models writing YAML/column maps. | **~450k+ businesses** |
 | **Week 3 (Days 15–21): Mid-Tier & Hybrid States** | **MA, MD, PA, OH, MI, IL, WI, IA, KY, MS, OK, DE, RI, ME, VT, NH** | Statewide specialty trades (electrical/plumbing/HVAC/HIC) + top-metro local rosters (Chicago, Philadelphia, Detroit, Boston, Baltimore). | **~400k+ businesses** |
-| **Week 4 (Days 22–30): Remaining Local-Licensing States + Permits + Website Enrichment** | **CO, MO, KS, NE, IN, ND, SD, WY** + Top-50 Metro Permit APIs + Top-10k Website/RDAP/Logo Batch | Finish remaining local-only states (Denver, Kansas City, Indianapolis, St. Louis, Omaha), turn on daily Cron for top-25 Socrata/ArcGIS permit feeds, run direct-HTTP + Firecrawl batch on top active permit holders + `$0` RDAP & logo pass. | **~2.2M+ total businesses across 48 states + DC** |
+| **Week 4 (Days 22–30)** | **CO, MO, KS, NE, IN, ND, SD, WY**, 50 metro permit APIs and a sample of 10,000 websites | Cover the remaining local licensing markets, refresh 25 high-volume feeds daily and prioritize website discovery where business contact details are missing. | **~2.2M+ total businesses across 48 states + DC** |
 | **Post-30-Day Backlog** | **HI, AK** | Deferred out of the 30-day sprint to focus quota & budget on continental metros. | ~40k businesses |
 
 ### Weekly QA Checkpoints (Every Friday)
+Record the [directory measures](13-directory-to-recommendations.md#what-to-measure-each-week) for each market. Review missing entities, stale feeds and failed lookups before prioritizing additional enrichment.
+
 1. **Zero-orphan provenance:** `100%` of licenses have `observations → extractions → claims`.
 2. **Permit-without-license audit:** Investigate any metro where `> 40%` of recent permit holders lack a linked license.
-3. **Selective indexing gate:** Keep `is_indexable = 1` strictly on rich profiles (`~5–10%` of total) so Google only indexes high-signal pages.
+3. **Selective indexing.** Use `is_indexable` for search engine discovery. Confirm that a sparse but valid record remains findable in the directory regardless of this flag.

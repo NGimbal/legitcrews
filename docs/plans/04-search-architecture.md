@@ -1,26 +1,30 @@
-# Plan 04 — Fast, High-Relevance Global Search (D1 FTS5 + Query Understanding)
+# Plan 04 — Directory search and lookup
 
-## Diagnosis of Current Search Failures
+## Current objective
 
-Live testing against `https://legitcrews.nicolas-a28.workers.dev` revealed four concrete root causes:
+Make a record easy to find by license, name, trade or location. The [Worker](../../worker/index.js) already serves search, autocomplete, business results and profiles. Improve these directory paths first. [Plan 13](13-directory-to-recommendations.md) reserves project briefs and ranked shortlists for a separate future experience.
 
-1. **500 errors & 800–1,400ms latency**: `worker/index.js` currently runs `LIKE '%q%'` full-table scans over 54,133 `businesses` + correlated `EXISTS` / `COUNT(*)` subqueries against 53,992 `licenses` and 8,944 `permits` on every search. Under Cloudflare D1's query budget, complex queries time out or return `500`.
-2. **Multi-word `<trade> <location>` queries return 0 results**: Queries like `"plumber new york"` or `"plumbing buffalo"` fail completely because `LIKE '%plumber new york%'` expects the entire phrase to appear verbatim inside a single column.
-3. **Punctuation & special characters break matching**: Queries like `"j&j sass"` fail or crash when combined with `LIKE` / `EXISTS` scans and unnormalized ampersands.
-4. **No denormalized ranking signals or PDF name cleanup**: Ranking requires recomputing license/permit counts on the fly, and a handful of PDF-parsed rows still contain trailing street addresses or header fragments.
+## Historical issues to keep in the regression suite
+
+The original search tests exposed four problems to guard against as coverage grows.
+
+1. **Timeouts and 800–1,400 ms latency.** The original search scanned entire tables and repeated license and permit counts per result. Check latency and query plans on the largest markets after each major import.
+2. **Trade and place queries.** Earlier searches missed `plumber new york` when the trade and location were stored in different fields.
+3. **Punctuation in business names.** Ampersands in names such as `j&j sass` need consistent tokenization in the index and query.
+4. **Noisy source data.** Catch PDF headers or street addresses parsed as company names and check that count updates appear after corrections.
 
 ---
 
-## Architecture for Super-Good Search (< 20ms on Cloudflare D1)
+## Search architecture
 
-### 1. Precomputed Rollup Columns + SQLite FTS5 Virtual Table (`migrations/0002_search_fts.sql`)
-Add denormalized columns to `businesses` (kept in sync by ingestion & a fast backfill SQL):
+### 1. Indexed lookup
+
+Keep the [existing search migration](../../migrations/0002_search_and_service_areas.sql) and [index builder](../../scripts/ingest/build-search-index.mjs) in sync with published profiles. Recompute the following business fields after ingestion and corrections.
 - `license_count INTEGER NOT NULL DEFAULT 0`
 - `active_license_count INTEGER NOT NULL DEFAULT 0`
 - `permit_count INTEGER NOT NULL DEFAULT 0`
-- `search_text TEXT` (denormalized searchable blob: `legal_name`, `dba_names`, `trades`, `city`, `state`, `zip`, `jurisdiction_labels`, `license_numbers`, `license_types`, `contact_names`)
 
-Create a native **SQLite FTS5** index in D1:
+Use the existing FTS5 table for multi-term lookup and prefix matching. Include verified aliases and public place labels in the indexed text. Keep a separate exact path for license identifiers.
 ```sql
 CREATE VIRTUAL TABLE businesses_fts USING fts5(
   business_id UNINDEXED,
@@ -32,12 +36,11 @@ CREATE VIRTUAL TABLE businesses_fts USING fts5(
   tokenize = 'unicode61 remove_diacritics 2'
 );
 ```
-- **Why FTS5 on D1?** Native inverted index inside SQLite: multi-term `AND` queries (`plumb* AND buffalo*`), prefix autocomplete (`maz*`), punctuation-safe tokenization (`j&j sass` → `j` `j` `sass`), and built-in **BM25 relevance scoring** in **5–15ms** instead of 1,400ms full scans.
+Test multi-term queries such as `plumb* AND buffalo*`, prefix autocomplete such as `maz*` and punctuation in names such as `j&j sass`.
 
-### 2. Lightweight Query Parser & Synonym Expansion (in `worker/index.js`)
-Parse every user query into structured intents before hitting FTS5:
-- **Sanitize & tokenize**: Strip FTS5 operator characters (`"`, `*`, `^`, `&`, `:`, `(`, `)`) so no user input can ever cause a SQL/FTS syntax 500!
-- **Trade synonym expansion**:
+### 2. Parsing and synonyms
+
+Parse license numbers, trades and places before full-text lookup. Treat punctuation as literal user input and test names that contain FTS5 operators. Use a consistent synonym list for the index and the search form.
   - `plumber` / `plumbers` / `plumbing` → `plumbing`
   - `electrician` / `electricians` / `electrical` / `electric` → `electrical`
   - `hvac` / `heating` / `cooling` / `air conditioning` / `ac` → `hvac`
@@ -45,28 +48,29 @@ Parse every user query into structured intents before hitting FTS5:
   - `remodel` / `remodeling` / `handyman` / `hic` / `home improvement` → `home-improvement`
   - `gc` / `general contractor` / `builder` → `general`
   - `mold` → `mold`
-- **Place detection**: Match tokens against `/search-places.json` (plus aliases like `nyc` → `ny/new-york-city`, `bk`/`brooklyn` → `ny/kings`, `long island` → `ny/nassau` + `ny/suffolk`). When a user types `"plumber buffalo"`, we automatically:
-  1. Surface **Buffalo, New York** in the Places section, AND
-  2. Query FTS5 + filter by `trade = plumbing` & `place = ny/erie/buffalo` (with graceful fallback to full FTS5 `AND` if strict filter is empty)!
-- **License-number detection**: Exact/prefix match on `licenses.normalized_license_number` (indexed!) so typing a license number like `ELEC21-338` jumps straight to the exact contractor.
 
-### 3. Composite Ranking Formula
-Rank results cleanly by combining:
-1. Exact license-number match (top)
-2. FTS5 `bm25(businesses_fts, 0, 10.0, 5.0, 4.0, 8.0, 3.0)` (weighting business name > license # > trade > location > contact)
-3. Verification & activity boost: `+ active_license_count * 2 + log(1 + permit_count) * 3` so active, permit-pulling contractors always outrank stale or unlinked records.
+Resolve place names against `/search-places.json`, including aliases such as NYC, Brooklyn and Long Island. For `plumber buffalo`, surface Buffalo, New York and apply `trade=plumbing` and `place=ny/erie/buffalo`. Explain inferred filters and make them editable. If the result is empty, offer a separate broader search without changing the original criteria.
 
-### 4. Instant UX Polish
-- **Zero-crash error handling** in `/api/search` and `/search/` (never return raw Cloudflare 500 HTML).
-- **Rich instant dropdown** in the global search bar: grouped into **Places**, **Licenses**, and **Contractors** with keyboard navigation (`↑` / `↓` / `Enter` / `Esc`), trade badges, and city/state.
-- **Filter chips & facets** on `/search/`: one-click trade pills (`Electricians`, `Plumbers`, `Home improvement`, `HVAC`, `Mold`, `Public work`), county/city selector, and `Has permits` toggle.
-- **PDF data hygiene pass**: Clean out stray header/address-only rows from PDF rosters so top search results are 100% real contractor names.
+Use indexed `licenses.normalized_license_number` for exact and prefix lookup. Show the issuing authority and class for each candidate.
+
+### 3. Directory ordering
+
+The current Worker boosts permit and active-license counts in text results and uses permit volume heavily in browse results. Compare that baseline with the following proposed order.
+
+1. Respect explicit filters. Put exact license matches in the correct jurisdiction and class first, even for historical lookups. Show distinct holders when the number is ambiguous.
+2. For name searches, prioritize exact legal names and aliases, then weighted FTS5 relevance. For browsing, match the requested trade and place and show why each record appears, such as a local license, documented work or a claimed service area.
+3. Use current, relevant credentials to break comparable browse matches. Keep sparse records findable. End with legal name and stable ID for consistent pagination. A high permit count should never displace a precise identity match.
+
+The directory answers who matches the query. Label default results by relevance. Preserve the same interpretation in HTML and JSON. [Optional score sorts](09-contractor-scores.md#public-and-ai-access) can be evaluated later without changing default lookup.
+
+### 4. Search experience
+
+Group suggestions by place, license and contractor. Support arrow keys, Enter and Escape. Include trade and location for disambiguation. Preserve place, trade, segment and permit filters in shareable links. Show what permit coverage exists before someone uses the “Has permits” filter. Link every profile to the record source and a way to report an error.
 
 ---
 
-## Rollout Order
-1. Apply `migrations/0002_search_fts.sql` (add denormalized counts + `businesses_fts` virtual table + populate in local & remote D1).
-2. Run a quick cleanup pass on noisy PDF-parsed business names.
-3. Upgrade `worker/index.js` with FTS5 queries, safe tokenizer, trade/place query parser, and composite ranking.
-4. Upgrade the header autocomplete dropdown (keyboard nav + grouped results) & `/search/` filter chips.
-5. Deploy to Cloudflare Workers and verify all test queries (`electric`, `westchester`, `plumber new york`, `plumbing buffalo`, `j&j sass`, `ELEC21-338`, `mazone`) return **200 OK in < 50ms**!
+## Release checks
+
+1. Check the expected record and resolved filters on `electric`, `westchester`, `plumber new york`, `plumbing buffalo`, `j&j sass`, `ELEC21-338` and `mazone`. Add a known alias, an inactive license, a sparse record, a duplicate number across authorities and an individual without an employer.
+2. Check that autocomplete, full search and the API agree on intent, links and ordering where filters match. Distinguish a coverage gap, a legitimate zero and an unavailable database. Do not return an outage as a successful empty search.
+3. Recheck keyboard navigation, shareable filters, stable pagination, incomplete sources, corrections and refreshes. Compare first-result accuracy and response latency with the previous release. Keep the 50 ms search target as a performance objective to measure.

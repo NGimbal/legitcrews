@@ -1,5 +1,9 @@
 # Plan 11 — Project Match
 
+**Status — long-term proposal.** This is the comparable-project calculation for the [recommendation pilot](13-directory-to-recommendations.md#decide-when-to-pilot). Directory work today is limited to searchable records, source-linked scopes and confirmed work histories. Defer the brief UI, property enrichment for matching, similarity calculation, recommendation endpoints and feedback collection. No matching feature is required for a directory launch.
+
+The wider engine in Plan 13 handles eligibility, finding candidates, avoiding duplicate options and deciding when evidence is insufficient. The calculation here explains similarity for one firm. It never overrides a mandatory requirement.
+
 **Help someone choose whom to call for a specific job.** A high-volume HVAC company might have installed heat pumps in new buildings and serviced boilers in historic homes. A homeowner asking about a heat pump retrofit in a pre-1920 house needs to know which past projects actually combined those features.
 
 Project Match is calculated for a brief. Two people can receive different results for the same contractor. A user can change a preference, inspect the comparable jobs and see why the order changed. An assistant can cite the same records. The result estimates documented similarity, with no claim about price, capacity or quality.
@@ -57,7 +61,7 @@ The contractor earns **91/100** from `70 + 12.75 + 8.25`. If the homeowner requi
 
 ## Request and response
 
-Propose a read-only `POST /api/project-matches` for structured briefs and the equivalent `sort=match` on the search page. The UI and AI clients should share one evaluator. For a simple public query, accept the same fields on `/api/businesses`. The following sample illustrates the later property-enriched version.
+For the future pilot, propose a read-only `POST /api/project-matches` for structured briefs. The UI and AI clients should share one evaluator. An explicit `sort=match` control can open this experience. Keep the ordinary directory endpoints usable without a brief. Send sensitive inputs only in the request body and exclude them from logs. The following sample illustrates the later property-enriched version.
 
 ```json
 {
@@ -89,6 +93,8 @@ Filter and score all eligible jobs before pagination. Index by market, trade, sp
 4. Rank qualifying firms by Project Match and return up to three. If only two qualify, report two and identify the limiting condition. Give the user control over which constraint to change.
 
 ## How to decide whether to ship
+
+Use these checks for the matching component. Passing them allows comparison with the complete directory experience in [Plan 13](13-directory-to-recommendations.md#decide-when-to-pilot). Public rollout requires a separate decision for each supported market and kind of work.
 
 - **Check correctness.** Test the worked example, identical resubmissions, one perfect example, a missing preferred feature, unsupported feeds, exact age boundaries, duplicate permits and requirements spread across unrelated jobs. Every required fact must have a traceable source on the qualifying record.
 - **Evaluate usefulness.** Start with 30 representative briefs across common and rare specialties, including valid empty results. Have two reviewers judge the top five from current search, a simple matching-job count and Project Match without seeing rank or method. Compare the share with credible comparable projects. Review disagreements and track how often strong candidates disappear because records are incomplete.

@@ -1,7 +1,9 @@
 # Plan 02 — Permitting Data Ingestion
 
 ## Goal
-Continuously ingest all **598 vetted building and trade permit sources** in `places/**/sources/*.yaml` (`records: permits`) into `observations → extractions → claims → permits`, and link every permit back to canonical `businesses`, `contacts`, and `licenses` so LegitCrews shows **real, verifiable field activity** (recent jobs, trade mix, project valuations, and geographic footprint) for contractors.
+Use the original inventory of **598 vetted permit sources** to build dated, source-linked work histories for the [directory](13-directory-to-recommendations.md). Keep unmatched permits for reconciliation. Show a permit on a contractor’s profile only when there is evidence for the contractor’s role. A license listing can go live without permit coverage.
+
+Retain the original work description, location evidence, dates, event type, role and official parent references when supplied. Distinguish permit issuance from completion. Label the period covered and distinguish permits from [confirmed projects](12-permit-project-grouping.md). Incomplete or ambiguous project grouping should leave the supported permit facts available.
 
 ## Source Inventory by Ingestion Tier
 
@@ -47,9 +49,9 @@ Start with our **113 vetted open-data API & CSV sources**, which alone represent
 ## Permit-to-Contractor Resolution Rules
 Permit datasets are noisier than license registries (typos, DBAs, "OWNER/BUILDER" rows, or missing license numbers):
 1. **Owner-builder filter**: Detect and tag `OWNER`, `HOMEOWNER`, `SELF`, `OWNER-BUILDER` rows as `is_owner_builder = true` so they never pollute `businesses`.
-2. **Exact license-number match (highest precision)**: When a permit includes a contractor license number (e.g., Charlotte County FL, Austin TX, Philadelphia PA, Denver CO), match `(jurisdiction_path OR state, normalized_license_number)` directly to `licenses` → inherit `business_id` and `contact_id`.
+2. **License match.** Require a unique match within the issuing register and class. Check the holder, permit role and business relationship at the time of issuance. Keep the contact link separate when there is no support for attributing the work to a firm.
 3. **Normalized name + geography match**: When only `contractor_name` (and optionally `contractor_address` / `phone`) is present, match against `businesses` active in the same state/county using normalized legal/DBA names + phone/ZIP blocking.
 4. **Unmatched contractor staging**: If a permit names a business not yet in `businesses`, create a candidate `business` backed by `authority_rank = 75` permit claims and flag it for cross-check against state/local licensing sources.
 
 ## Derived Activity Metrics (for LegitCrews Pages)
-Once permits link to `businesses`, materialize rolling 12-month and 5-year contractor rollups (`permits_12m`, `permits_5y`, `median_valuation`, `finaled_ratio`, `primary_counties[]`, `active_trades[]`) to power verified contractor profiles and complement the macro Census/FHFA market charts.
+Start with sourced dates, work types, count units and known coverage limits. Separate renewals and revisions from new work. Add rolling counts or completion ratios only for feeds with the relevant history and status coverage. Defer comparative [work history scores](10-work-history-scores.md) until each measure passes its tests.

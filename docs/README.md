@@ -1,10 +1,16 @@
-# LegitCrews architecture, data and contractor scores
+# LegitCrews directory and product roadmap
 
-This directory documents the LegitCrews data layer, provenance model, and ingestion plans that turn our Git-versioned source registry (`places/**/sources/*.yaml`) into verified contractor profiles, permit histories, and local market pages.
+Start with [Plan 13 — From contractor directory to project recommendations](plans/13-directory-to-recommendations.md). **The current product is the directory.** Help people find the right company or individual, inspect a public record, contact a business and correct errors. Recommendations are a longer-term goal with their own evaluation and release decision.
 
-## Contractor scores
+## Current work
 
-Start with [Plan 09 — Seven scores for choosing a contractor](plans/09-contractor-scores.md). It maps each score to a decision and defines the shared data, rollout, public search and AI access.
+1. Build coverage with [licensing](plans/01-licensing-ingestion.md), [permits](plans/02-permitting-ingestion.md) and [business websites](plans/03-website-ingestion.md). Preserve the source of every fact.
+2. Make the directory useful through [search and profile lookup](plans/04-search-architecture.md). Show coverage limits and give users a correction path.
+3. Keep results accurate with [continual ingestion](plans/05-continual-ingestion-architecture.md) and [market expansion](plans/06-50-state-30-day-efficiency-plan.md). Track directory quality by place and trade alongside volume.
+
+## Later comparisons and recommendations
+
+[Plan 09 — Seven scores for choosing a contractor](plans/09-contractor-scores.md) describes possible comparisons. Scores, project briefs and personalized shortlists are outside the initial directory release.
 
 | Calculation plan | What it covers |
 | --- | --- |
@@ -27,7 +33,9 @@ Start with [Plan 09 — Seven scores for choosing a contractor](plans/09-contrac
 
 [Plan 06 — Cloudbreak by state](plans/06-cloudbreak-localization.md) recommends releasing one film at a time as local contractor records become searchable. It also outlines a five-film creative pilot. Localization is on hold until the revised New York film is approved.
 
-## Current Repository Inventory (Baseline)
+## Original source inventory
+
+These planning counts describe sources and place pages. Use [Plan 13’s directory measures](plans/13-directory-to-recommendations.md#what-to-measure-each-week) to assess searchable coverage.
 
 | Asset | Count | Notes |
 | --- | --- | --- |

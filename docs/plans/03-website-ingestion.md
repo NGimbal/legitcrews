@@ -3,8 +3,14 @@
 ## Goal
 Discover, crawl, and extract structured facts from **contractor websites** and conform them to `observations → extractions → claims → websites, businesses, contacts, contact_business_links` — then **cross-verify website claims against authoritative government licensing and permitting claims** to surface both trust signals and red flags.
 
+## Directory priorities
+
+Prioritize a correct public contact path on [directory profiles](13-directory-to-recommendations.md). Start with markets where identifiable companies lack usable contact details. Keep profiles searchable while a domain match is unresolved. Show the source and last check for contact details. Measure incorrect matches and gaps across small and large firms. A listed number gives no proof of a response.
+
+Preserve dated business-to-domain evidence when available. Defer archive backfills for numerical scoring, booking preferences, availability and lead routing. A website's marketing claims alone cannot establish past work or a current license.
+
 ## Why Website Ingestion Matters
-Government license and permit registries prove legal authorization and job history, but they rarely include:
+Company websites may supply details missing from a license or permit record, including the following.
 - Current consumer-facing brand/DBA name, service catalog, and service radius
 - Active phone numbers, booking URLs, and email addresses
 - Team/owner bios and trade specializations (e.g., panel upgrades, historic plaster, heat pumps)

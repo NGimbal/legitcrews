@@ -2,6 +2,8 @@
 
 > How LegitCrews scales scraping across 300+ U.S. jurisdictions at near-zero marginal LLM cost while keeping permit activity fresh and license rosters accurate.
 
+The current objective is to keep the [directory](13-directory-to-recommendations.md#build-the-directory) accurate. Use source lifecycle and audit records (planned in `migrations/0010_source_catalog_lifecycle.sql`) to distinguish discovery, review, successful imports and failures. A discovered source is a lead for review. Only searchable records count toward directory coverage.
+
 ## 1. Three-Tier Model & Execution Split
 
 | Tier | Who Runs It | Cost / Run | Responsibility |
@@ -34,7 +36,8 @@ Permits are high-velocity event streams (new jobs every day); licenses are slow-
 
 ## 3. Automated Quality Gates (After Every Run)
 
-1. **Zero-row guard:** Abort and alert Tier 3 if a previously populated source returns `0` rows or drops >30% in volume.
+1. **Volume check.** Compare like-for-like full snapshots. Investigate an unexpected empty snapshot or a drop above 30% before publishing. An empty incremental update may simply mean nothing changed. Preserve the last good data and its actual date on failure.
 2. **Permit-without-license monitor:** Track `% of permit-holding businesses with license_count = 0` per jurisdiction. A jump signals either a missing license status (like NYC DCWP's `Ready for Renewal`), a broken license feed, or an entity-resolution regression.
 3. **Zero-downtime search sync:** Never `DELETE` live FTS5/service-area rows before replacement chunks finish uploading; use incremental upserts (`INSERT OR REPLACE` / per-business FTS5 updates) or swap tables in production.
-4. **Expired license handling:** Active licenses are always prioritized in search ranking (`active_license_count DESC`). If expired licenses are ingested to link historical permits, always preserve exact `status` (`Expired`, `Suspended`, `Revoked`) and badge it visibly on the business page.
+4. **License status.** Preserve and display the issuing authority’s exact status and check date. Test that a direct lookup still finds an expired, suspended or revoked credential. Use [directory ordering](04-search-architecture.md#3-directory-ordering) for browse results.
+5. **Directory regression checks.** Compare distinct entities, confirmed company links, public contact coverage and known lookup results by place and trade. Audit surprising changes with the planned integrity checks in `scripts/ingest/audit-integrity.mjs`. Suppress a disputed link while reviewing it. Confirm corrections propagate to profiles, search and APIs. No recommendation service is needed for refresh or recovery.

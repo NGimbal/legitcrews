@@ -1,6 +1,8 @@
 # Plan 08 — Projects and contractor connections
 
-**Build the project record first.** Someone researching a general contractor should be able to ask “Which plumbers appear on this contractor’s jobs most often?” and inspect the records behind the answer. A count of shared projects answers that question directly. PageRank can answer a broader question about how connected a firm is across a market.
+**Directory release.** Use confirmed project membership to explain a firm’s own permit history. Keep unverified participants separate. The [directory roadmap](13-directory-to-recommendations.md) defers public connections, ranked networks and recommendations. A company with no connections is still eligible for a listing.
+
+**Later question.** Someone researching a general contractor might ask “Which plumbers appear on this contractor’s jobs most often?” A count of shared projects answers that question directly. PageRank can answer a broader question about how connected a firm is across a market.
 
 Keep three measures distinct.
 
@@ -89,6 +91,8 @@ The initial NYC sample illustrates the value of repeat pairs. From November 17 t
 **Decision test.** Use at least three later evaluation windows with only records available at each cutoff. Compare the ability to predict participation with a new partner against permit volume and distinct partner count. Separately test discovery with reviewers who need a cross-trade shortlist. Run the comparison within each trade and check whether removing one unusually large project changes the leaders. Prefer the simplest method that consistently improves on the counts. If neither PageRank variant does, leave the percentile unpublished.
 
 ## Release sequence
+
+These steps apply to a future network feature. Evaluate the value of shared records separately from the percentile. For an eventual recommendation that requires repeated joint work, check the actual project pairs. A central firm may never have appeared with the requested partner.
 
 1. **Verify project membership.** Backfill at least a year of NYC jobs. Review pairs across trades, renewals, license changes and large projects. Check for false merges at shared addresses and missed links between filings. Preserve a correction path for every participant.
 2. **Publish useful connections.** Show project dates, jurisdiction, work types, confirmed businesses, roles and permit links on `/projects/{id}/`. Link from both profiles. Omit homeowner identities, unit numbers and private contact details. Offer the same evidence at `/api/projects/{id}` and `/api/businesses/{id}/connections?trade=plumbing&sort=shared_projects`. Count distinct projects, then break ties by most recent shared date and business ID. Return coverage dates and source links for AI citations.

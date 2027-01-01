@@ -1,6 +1,8 @@
 # Plan 09 — Seven scores for choosing a contractor
 
-**Start with the decision a person wants to make.** Someone looking for a heat pump installer may want evidence of similar jobs, while a general contractor assembling a team may care most about repeat working relationships. Give each score its own explanation and sort option. Let people and AI assistants inspect the records behind the answer.
+**Current priority.** Build [the directory](13-directory-to-recommendations.md#build-the-directory). Publish the underlying facts and let people search and filter them. The seven measures below are independent proposals. A directory release requires none of them.
+
+**Longer term.** A homeowner looking for a heat pump installer may want evidence of similar jobs. A general contractor may care most about repeat working relationships. Test each comparison against the simpler facts. If useful, give it a distinct explanation and an explicit sort option. A future recommendation can draw on the underlying evidence without requiring all seven scores to exist.
 
 These are proposed scoring methods. The weights and publication thresholds below are pilot settings to test against real searches. No score measures craftsmanship, availability, safety or customer satisfaction. Keep license status and discipline visible alongside the results.
 
@@ -22,13 +24,14 @@ Present users with a few relevant facts in context. On a heat pump search, lead 
 
 | Stage | Deliverable | Evidence required to advance |
 | --- | --- | --- |
-| 1. Establish the record | Classify entities, contractor roles, permit events and coverage. Build source-linked work histories. | A reviewer can trace a counted job to its original record, and a replay produces the same counts. |
-| 2. Pilot useful searches | In Buffalo, start with heat pumps and solar electrical work. In NYC, link jobs across trades and show repeat pairs. In parallel, verify phones and recover dated website history. | Review the underlying matches and publish counts with dates before turning on each numerical sort. |
-| 3. Release individual scores | Start with Activity and Specialization in markets with a full year. Add Local Experience after two years of site coverage, Experience after five years, and Profile wherever all three sources are validated. Historical imports can satisfy these windows. | Meet the score-specific tests. Publish methodology, correction flow, HTML and API results together for each release. |
-| 4. Match a project | Use scope and locality first, then add property type, age and size where supported. | Blind review finds better shortlists than existing search. Every required condition has evidence. |
-| 5. Decide on Network | Compare the network experiment with counts and repeat pairs over multiple periods. | Release the percentile only if it improves decisions beyond the simpler measures. Keep shared projects available independently. |
+| Now — directory | Resolve companies and individuals, preserve events, verify contact paths and expose dated facts in searchable profiles. | Check known lookups, coverage, attribution and corrections against [Plan 13](13-directory-to-recommendations.md#what-to-measure-each-week). |
+| Later — filters and comparisons | Test specialty filters and factual counts. Where coverage permits, try Profile, Activity, Specialization, Local Experience or Experience independently. | Publish an optional sort only when it helps beyond raw facts. Supply the methodology, corrections, HTML and JSON together. |
+| Optional network research | Compare repeat pairs, distinct connections and PageRank over several periods. | Require demonstrable value over simpler counts before releasing a percentile. |
+| Long term — project recommendations | Evaluate Project Match with a specific brief and explain the resulting shortlist. | Follow the [pilot decision](13-directory-to-recommendations.md#decide-when-to-pilot), independently of network research. |
 
 ## Shared data and calculation plan
+
+Steps 1–3 support directory quality now. Defer the scoring infrastructure in steps 4–5 until a comparison pilot is selected. Directory corrections and refreshes continue through [Plan 05](05-continual-ingestion-architecture.md).
 
 1. **Resolve the business.** Start with [observations, extractions and claims](../data-architecture.md). Use [entity_kind](../../migrations/0006_entity_kind.sql) to separate companies and individual licensees. Review ambiguous classifications, including sole proprietors. Award a company work only when its role on the job is supported for that date. A person changing employers cannot carry all past projects to the new firm.
 2. **Preserve events.** Extend the [permit adapters](../../scripts/ingest/run-ny.mjs) to retain the original permit identifier, parent job, filing, event type, issue date, contractor role, trade, scope, site key and evidence IDs. Keep amendments, cancellations, sign-offs and renewals as dated events. After reconciliation and deduplication, [group permits into projects](12-permit-project-grouping.md) and [verify participants](08-permit-project-network.md#data-model). Count a business once per project and trade in the work scores.
@@ -38,7 +41,7 @@ Present users with a few relevant facts in context. On a heat pump search, lead 
 
 ## Public and AI access
 
-Extend the [Worker](../../worker/index.js) so the public search page and JSON endpoints use the same filters, scores and evidence. These examples are proposed requests. The default search continues to use relevance.
+The [Worker](../../worker/index.js) should serve the same directory facts and filters to people and AI clients. The proposed requests below are future options. The default search continues to use relevance. Reserve `sort=match` for an explicitly requested project comparison once the recommendation pilot is approved.
 
 | Sort | Context | Example question |
 | --- | --- | --- |

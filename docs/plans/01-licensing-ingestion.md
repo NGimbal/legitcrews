@@ -3,6 +3,12 @@
 ## Goal
 Continuously ingest all **600 vetted contractor and trade licensing sources** in `places/**/sources/*.yaml` (`records: licenses`) into our 4-layer data model (`observations → extractions → claims → businesses, contacts, contact_business_links, licenses`), prioritizing highest-coverage, lowest-friction government datasets first.
 
+## Directory priorities
+
+Support exact license lookup, name and DBA search, clear issuing authority, license class, reported status, dates and a source link. Publish a reliably identified individual even when an employer is unknown. Keep historical records searchable with their actual status. Permit volume, website ownership and eligibility for a future shortlist have no bearing on whether a license can be found.
+
+Check a sample of each source against the official lookup, including duplicate numbers across classes, a changed business name and an individual who changed employers. Report unresolved links and omissions separately under [Plan 13](13-directory-to-recommendations.md#what-to-measure-each-week).
+
 ## Source Inventory by Ingestion Tier
 
 | Tier | Format / Platform | Count | Coverage Strategy |
@@ -56,6 +62,6 @@ Target the ~25 state-level bulk feeds + major city open-data license APIs first 
 
 ## Entity Resolution & Freshness Rules
 1. **License-first anchoring**: `(jurisdiction_path, source_id, normalized_license_number)` uniquely identifies a `license` record.
-2. **Business linking**: Attach the license to an existing `business` if exact `(license_number, state)` or normalized `(phone + normalized_name)` or `(address + normalized_name)` matches; otherwise mint a new `business`.
+2. **Business linking.** Resolve the license within its issuing register and class. Use corroborating names, numbers, phones and addresses to identify the holder. Check whether the holder is a company or an individual. Hold conflicting matches for review and preserve separate profiles until resolved.
 3. **Contact linking**: When a license names both a company and a qualifying individual (e.g., FL certified qualifier, CA RMO/RME, TX master electrician/plumber, WA governing person), create/match the `contact` and upsert `contact_business_links` with `role = 'qualifying_party'`.
 4. **Disappearance handling**: If a previously `active` license disappears from a full-snapshot bulk export (such as FL's active-only CSV), emit a `license_status = 'not_in_active_snapshot'` claim rather than deleting history.
