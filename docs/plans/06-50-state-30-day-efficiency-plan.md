@@ -8,7 +8,7 @@ Use the 30-day schedule as a source acquisition target. A jurisdiction can offer
 
 1. **Reuse existing fields.** Map permit events, roles, site evidence, dates and original identifiers where supplied in the [ingestion pipeline](../../scripts/ingest/pipeline.mjs). Preserve missing values as unknown.
 2. **Track coverage.** Use [source coverage](../../migrations/0007_permit_events_and_coverage.sql) and [lifecycle records](05-continual-ingestion-architecture.md). Distinguish full rosters, capped imports, failed updates and unreviewed sources.
-3. **Review one market end to end.** Use the existing [DC adapter](../../scripts/ingest/run-dc.mjs) to test source links, entity classification, search and updates. Apply the same checklist to each subsequent batch.
+3. **Review one market end to end.** Use the existing [DC adapter](../../scripts/ingest/run-dc.mjs) to test source links, entity classification, search and updates. Apply the [locality launch checklist](../launches/README.md) to each subsequent batch and record the directory and film decisions separately.
 4. **Preserve source records.** Keep compact extractions and retain a retrievable original observation. Size storage and export work from measured batches.
 
 ---

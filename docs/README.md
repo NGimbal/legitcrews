@@ -7,6 +7,7 @@ Start with [Plan 13 — From contractor directory to project recommendations](pl
 1. Build coverage with [licensing](plans/01-licensing-ingestion.md), [permits](plans/02-permitting-ingestion.md) and [business websites](plans/03-website-ingestion.md). Preserve the source of every fact.
 2. Make the directory useful through [search and profile lookup](plans/04-search-architecture.md). Show coverage limits and give users a correction path.
 3. Keep results accurate with [continual ingestion](plans/05-continual-ingestion-architecture.md) and [market expansion](plans/06-50-state-30-day-efficiency-plan.md). Track directory quality by place and trade alongside volume.
+4. Use the [locality launch checklist](launches/README.md) and [launch record template](launches/template.md) for each new place and trade. Revisit the same record when coverage changes.
 
 ## Later comparisons and recommendations
 
@@ -31,7 +32,7 @@ Start with [Plan 13 — From contractor directory to project recommendations](pl
 
 ## Film and homepage
 
-[Plan 06 — Cloudbreak by state](plans/06-cloudbreak-localization.md) recommends releasing one film at a time as local contractor records become searchable. It also outlines a five-film creative pilot. Localization is on hold until the revised New York film is approved.
+[Cloudbreak by state](plans/06-cloudbreak-localization.md) covers art direction, offline rendering and homepage delivery. The [film decision](launches/README.md#3-decide-what-happens-to-the-film) explains when to reuse a state film or propose a new one. Localization is on hold until the revised New York film is approved.
 
 ## Original source inventory
 

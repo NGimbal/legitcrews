@@ -2,6 +2,8 @@
 
 Each place has a folder. `index.md` holds the page. The `sources` folder holds one file per portal or list, because one place can use several.
 
+When a new source changes coverage, follow the [locality launch checklist](../docs/launches/README.md). Keep the [launch record](../docs/launches/template.md) under `docs/launches/` so it stays separate from published place content.
+
 ```text
 places/ny/index.md                              New York State page
 places/ny/sources/public-work-registry.yaml     A state data source

@@ -1,6 +1,8 @@
 # LegitCrews website
 
-An Astro site that builds to static HTML. Cloudflare Workers serves the files. There is no Worker code and no browser JavaScript.
+Astro builds the place pages. The Cloudflare Worker serves search, contractor profiles and film requests.
+
+**Launching a new locality?** Start with the [locality launch checklist](docs/launches/README.md) and copy the [launch record](docs/launches/template.md) for each place and trade. Directory coverage and the state film can ship independently.
 
 | Folder | Contents |
 | --- | --- |

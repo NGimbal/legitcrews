@@ -4,9 +4,11 @@
 
 The goal is for someone to recognize a familiar landscape during the descent, before they can read the van. Render each 12-second film offline. When someone visits the homepage, serve one finished film and the matching fictional crew record.
 
+For each launch, use the [locality checklist](../launches/README.md) and [copyable record](../launches/template.md). This plan holds the common creative direction and technical specifications. The launch record holds the local evidence, edition decision and release history.
+
 ## 1. Finish the example first
 
-Use the [current film](../../animation/tangent/Cloudbreak-Tangent.mp4) and [frame review board](../../animation/tangent/Cloudbreak%20-%20The%20Tangent.tldraw) for the next round of direction. Keep the existing stills and comments intact. Put the revision beside Take 06, with the same 58 views at five-frame intervals from F000 through F285. Include the actual last frame, F287, for the loop check.
+Use the [Take 06 web film](../../public/film/tangent.mp4) and the local `Cloudbreak - The Tangent.tldraw` board for the next round of direction. Keep the existing stills and comments intact. Put the revision beside Take 06, with the same 58 views at five-frame intervals from F000 through F285. Include the actual last frame, F287, for the loop check.
 
 Review the cut at full speed in the desktop and phone hero crops. Use the frame grid to inspect specific notes. Carry these checks forward unless the new direction changes them.
 
@@ -17,7 +19,17 @@ Review the cut at full speed in the desktop and phone hero crops. Use the frame 
 | 6–9 s · Around the van | The turn and camera settle into the same direction of travel. Check the side lettering at phone size. |
 | 9–12 s · Onto the door | The sticker catches the light, flexes and lands. The silver badge keeps the simple heart opening in the sticker’s proportions. Check the final hold and replay. |
 
-**Approval record** — Once approved, record the take ID, dated approval, master file and checksum, source revision, camera and timing, render settings and review board link here. The approved revision supersedes the timings and visual notes above wherever they differ.
+### Master approval record
+
+Complete this table once for the approved revision. Each edition should reference that revision and record any intentional differences.
+
+| Item | Approved value |
+| --- | --- |
+| Decision, reviewer and date | Pending |
+| Take ID, master file and checksum | Pending |
+| Source package location, revision and tool versions | Pending |
+| Camera, timing, grade and render settings | Pending |
+| Review board and QA reports | Pending |
 
 ## 2. Choose the next state
 
@@ -25,15 +37,7 @@ Review the cut at full speed in the desktop and phone hero crops. Use the frame 
 
 Start with the revised New York film. As new records reach search, choose one state at a time. Let the strongest local coverage in that state suggest the setting and trade. One well-covered county can justify a film. Name the county in the homepage copy so visitors know where records are available.
 
-| When | What to do |
-| --- | --- |
-| A new source comes online | After indexing, compare the latest [place counts](../../places/counts.json) with the previous export. Look for new localities and growth in distinct businesses by trade. |
-| A locality looks promising | Try the featured trade in public search. Open several profiles, follow their sources and check how recently the records were refreshed. Favor places where visitors can compare several relevant crews with evidence of local work or licensing. |
-| A state moves into production | Record the state, featured locality, trade, search link, evidence reviewed and review date. If multiple states are ready, favor the one with broader local coverage and a reliable refresh schedule. |
-| The film is ready | Recheck the search link, review the film and fictional example together, then enable that state. Keep real records searchable while the film is in production. A scrape alone never publishes a film. |
-| More localities come online | Update the coverage copy and search links. Keep the state film until another area warrants its own edition. |
-
-The [counts export](../../scripts/ingest/export-place-counts.mjs) can include the same business in several places. A town can inherit county matches. Use the state's distinct business count, and check original license or permit jurisdictions before describing town-level coverage.
+Follow the [film decision table](../launches/README.md#3-decide-what-happens-to-the-film) after checking local search. A scrape alone never publishes a film. Keep real records searchable while a film is in production.
 
 For example, if Austin roofing records become useful before Tampa Bay pool records, produce Texas next. A Texas visitor could see the Hill Country film and a link to “Explore roofing records in Austin.” A later Dallas launch could add a second link without another render.
 
@@ -49,13 +53,17 @@ If the priority is testing the visual range of the shared camera, compare New Yo
 | TX · Hill Country | Limestone shelves and a creek crossing | Live oaks, pale stone, broad rooflines | Roofing |
 | CO · Front Range | A mountain ridge rising from the plains | Cottonwoods, deep eaves, bright light under a storm shelf | HVAC |
 
-For each new place, collect local references and draw three frames in tldraw first. Show the first clear view below the clouds, the curb approach and the van turn. Hide the lettering and ask a local reviewer what feels familiar or wrong. Resolve those notes before rendering the whole shot. Compare the first new film with New York in sync before producing the next one.
+### Review each new edition
+
+Collect local references and draw three frames in tldraw first. Show the first clear view below the clouds, the curb approach and the van turn. Hide the lettering and ask a local reviewer what feels familiar or wrong. Resolve those notes before rendering the whole shot. Compare the first new film with New York in sync before producing the next one.
 
 ## 3. Render offline from the approved master
 
-1. **Reproduce New York.** Use the [Baku and Bloodshot workflow](../../animation/tangent/README.md) in a separate output directory. Save the camera path, sticker motion, van timing, badge, framing and grade as shared inputs. Confirm the rebuild matches the approved film before varying the scene.
-2. **Separate the local details.** Give each state a versioned description of its horizon, terrain, buildings, trees, weather, bird species, street furniture, plate, van lettering and fictional crew. Start with [neighborhood.cjs](../../animation/tangent/neighborhood.cjs), [draw.cjs](../../animation/tangent/draw.cjs) and [lettering.cjs](../../animation/tangent/lettering.cjs). Recompute shadows, reflections and occlusion against the new scenery.
-3. **Package each edition.** Archive the master, settings, five-frame review grid and QA reports offline. Extend [delivery](../../animation/tangent/deliver.sh) to produce all three current web encodes, a poster, a reduced-motion still, the matching homepage illustrations and accessible descriptions. Run continuity and Bloodshot picture checks on every encode. Review warnings in motion.
+**Production handoff** — A fresh checkout includes the [published media](../../public/film/). The editable Take 06 production files are local. At approval, archive the revised source package and record its location above. Include the production notes, render scripts, Baku scene, Bloodshot timeline, artwork, sticker, fonts and review board. Include the frame sequence or the instructions and inputs to regenerate it. Keep private reference photos out of the web bundle.
+
+1. **Reproduce New York.** Restore the source package with its original paths. For Take 06 these include `animation/tangent/`, `animation/source/art/`, `animation/legit-crews-sticker.png` and `public/fonts/`. Follow `animation/tangent/README.md` to run `render.sh` with Baku and Bloodshot in a separate output directory. Confirm the camera path, sticker motion, van timing, badge, framing and grade match the approved film before varying the scene.
+2. **Separate the local details.** Give each state a versioned description of its horizon, terrain, buildings, trees, weather, bird species, street furniture, plate, van lettering and fictional crew. Start with `neighborhood.cjs`, `draw.cjs` and `lettering.cjs`. Recompute shadows, reflections and occlusion against the new scenery.
+3. **Package each edition.** Archive the master, settings, five-frame review grid and QA reports offline. Extend `deliver.sh` to produce the current 720, 1080 and 1440 square web encodes, a poster, a reduced-motion still, the matching homepage illustrations and accessible descriptions. Run continuity and Bloodshot picture checks on every encode. Review warnings in motion.
 4. **Publish complete sets only.** Generate a manifest mapping each enabled state to one version of its media and example record. Verify every file before enabling that state. Keep the crew clearly fictional and outside search and licensing data. Check the trade, town and issuing authority for consistency. Keep real service availability accurate regardless of which film plays.
 
 The current web videos total 13.8 MB per edition, about 69 MB for five and 690 MB for fifty, excluding stills and production files. Measure render time, disk use and review work on the first new edition to estimate the cost of each additional state.
