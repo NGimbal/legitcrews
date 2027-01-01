@@ -8,7 +8,7 @@
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/search*", "/businesses*", "/api/*", "/film/*", "/sitemap-businesses.xml"]
+    "run_worker_first": ["/search*", "/businesses*", "/ops*", "/resources/jobs", "/api/*", "/film/*", "/sitemap-businesses.xml"]
   },
   "d1_databases": [
     {
@@ -17,5 +17,8 @@
       "database_id": "8628d716-dd66-4f2c-bef6-f0f3c0b59bbe",
       "migrations_dir": "migrations"
     }
-  ]
+  ],
+  "triggers": {
+    "crons": ["0 6 * * *"]
+  }
 }

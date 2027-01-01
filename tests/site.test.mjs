@@ -27,3 +27,19 @@ test('every page has a title, description, heading, canonical link and working l
     }
   }
 })
+
+test('the security policy lets the header search run and submit', () => {
+  const policy = read('_headers')
+  for (const rule of ["script-src 'self'", "connect-src 'self'", "form-action 'self'"]) assert.ok(policy.includes(rule), `missing ${rule}`)
+  for (const file of pages) {
+    const inline = [...read(file).matchAll(/<script(?![^>]*(?:\ssrc=|ld\+json))[^>]*>/g)]
+    assert.equal(inline.length, 0, `${file} has an inline script, which the policy blocks`)
+  }
+})
+
+test('every page has the same header', () => {
+  const header = html => html.match(/<header class="bar">.*?<\/header>/s)?.[0]
+  const home = header(read('index.html'))
+  assert.ok(home?.includes('data-global-search'))
+  for (const file of pages) assert.equal(header(read(file)), home, file)
+})

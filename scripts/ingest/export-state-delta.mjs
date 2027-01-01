@@ -51,7 +51,8 @@ function emitRows(tbl, rows, { verb = 'INSERT OR IGNORE INTO', suffix = '', batc
     bufBytes += Buffer.byteLength(preSql, 'utf8') + 1
   }
   if (!rows.length) return
-  const cols = Object.keys(rows[0])
+  // permits.project_type is generated (migration 0011), so SQLite refuses inserts into it
+  const cols = Object.keys(rows[0]).filter(c => !(tbl === 'permits' && c === 'project_type'))
   const colList = cols.join(', ')
   for (let i = 0; i < rows.length; i += batchSize) {
     const chunk = rows.slice(i, i + batchSize)

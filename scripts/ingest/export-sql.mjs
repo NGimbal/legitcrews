@@ -61,7 +61,8 @@ const UPSERT_SUFFIX = {
 for (const tbl of TABLES) {
   const rows = db.prepare(`SELECT * FROM ${tbl}`).all()
   if (!rows.length) continue
-  const cols = Object.keys(rows[0])
+  // permits.project_type is generated (migration 0011), so SQLite refuses inserts into it
+  const cols = Object.keys(rows[0]).filter(c => !(tbl === 'permits' && c === 'project_type'))
   const colList = cols.join(', ')
   const batchSize = tbl === 'extractions' ? 15 : 40
   const suffix = UPSERT_SUFFIX[tbl] || ''

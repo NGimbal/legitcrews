@@ -4,31 +4,15 @@
  * and live D1 Business Profiles (/businesses/:id/) alongside static Astro assets.
  */
 
+import { handleJobsCallback } from './jobs.js'
+import { esc, fmtDate, fmtDollars, fmtNum, fmtPhone, fmtTrade, parseJson } from './format.js'
+import { MIN_REAL_VALUE, PROJECT_TYPES, isStopWord, parseFilters, permitWindow, queryDirectory, tokenize } from './directory.js'
+import { siteFooter, siteHeader } from '../src/lib/chrome.mjs'
+import { renderSearch } from './search-page.js'
+
 let cachedCssHref = null
 let cachedPlaces = null
 
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
-const fmtNum = n => Number(n || 0).toLocaleString('en-US')
-const fmtDollars = n => {
-  const v = Number(n)
-  if (!Number.isFinite(v) || v <= 0) return ''
-  return '$' + Math.round(v).toLocaleString('en-US')
-}
-const fmtPhone = p => {
-  if (!p) return ''
-  const d = String(p).replace(/\D/g, '')
-  return d.length === 10 ? `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}` : p
-}
-const fmtDate = d => {
-  if (!d) return ''
-  const iso = String(d).slice(0, 10)
-  const dt = new Date(`${iso}T00:00:00Z`)
-  return Number.isNaN(dt.getTime()) ? iso : dt.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
-}
-const parseJson = (s, fallback = []) => {
-  try { return JSON.parse(s || '[]') } catch { return fallback }
-}
-const fmtTrade = t => String(t || '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase())
 const isActiveStatus = s => /^(active|issued|current|valid|approved|registered)$/i.test(String(s || '').trim())
 
 const BASIS_LABELS = {
@@ -38,8 +22,6 @@ const BASIS_LABELS = {
   website_claim: 'Website',
   state_license: 'Statewide',
 }
-
-const STOP_WORDS = new Set(['in', 'of', 'the', 'near', 'for', 'and', 'at', 'by', 'to', 'a', 'an'])
 
 const PLACE_ALIASES = {
   nyc: 'ny/new-york-city',
@@ -88,51 +70,6 @@ const TRADE_PHRASES = [
   ['mold', 'mold'],
   ['gc', 'general'],
 ]
-
-const TOKEN_STEMS = {
-  plumber: 'plumb',
-  plumbers: 'plumb',
-  plumbing: 'plumb',
-  electrician: 'electr',
-  electricians: 'electr',
-  electrical: 'electr',
-  electric: 'electr',
-  roofer: 'roof',
-  roofers: 'roof',
-  roofing: 'roof',
-  builder: 'build',
-  builders: 'build',
-  building: 'build',
-  inspector: 'inspect',
-  inspectors: 'inspect',
-  inspection: 'inspect',
-  elevator: 'elevat',
-  elevators: 'elevat',
-  contractor: 'contract',
-  contractors: 'contract',
-  remodeler: 'remodel',
-  remodeling: 'remodel',
-}
-
-function tokenize(raw) {
-  return String(raw || '')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, ' ')
-    .trim()
-    .split(/\s+/)
-    .filter(t => t.length >= 1)
-}
-
-function buildFtsQuery(raw) {
-  const tokens = tokenize(raw).filter(t => !STOP_WORDS.has(t))
-  const effective = tokens.length ? tokens : tokenize(raw)
-  if (!effective.length) return ''
-  // Stem common trade nouns so "plumber" matches "plumbing" and "electrician" matches "electrical"
-  return effective.map(t => {
-    const stem = TOKEN_STEMS[t] || t
-    return stem.length >= 2 ? `${stem}*` : stem
-  }).join(' AND ')
-}
 
 function escapeRe(s) {
   return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
@@ -189,7 +126,7 @@ function parseSearchIntent(rawQ, places, explicitPlace = '', explicitTrade = '')
 
   // Strip lingering stop words & state abbreviation when a place was inferred
   if (inferredPlace) {
-    rem = rem.split(/\s+/).filter(w => w && !STOP_WORDS.has(w.toLowerCase()) && w.toLowerCase() !== 'ny').join(' ').trim()
+    rem = rem.split(/\s+/).filter(w => w && !isStopWord(w.toLowerCase()) && w.toLowerCase() !== 'ny').join(' ').trim()
   }
 
   // 3. Extract trade intent if remaining text is a trade phrase (e.g. "plumber", "electrician", "home improvement")
@@ -239,7 +176,7 @@ function searchPlaces(places, q, limit = 8) {
   if (!q) return []
   const needle = q.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
   const padded = ` ${needle} `
-  const tokens = tokenize(q).filter(t => t.length >= 3 && !STOP_WORDS.has(t))
+  const tokens = tokenize(q).filter(t => t.length >= 3 && !isStopWord(t))
   const hits = new Map()
 
   // Direct alias match (e.g. "nyc", "brooklyn", "white plains")
@@ -290,408 +227,102 @@ function layout({ title, description, cssHref, query = '', body, canonicalPath =
 <link rel="stylesheet" href="${esc(cssHref)}">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="bar">
-<a class="brand" href="/"><img src="/logo.webp" alt="LegitCrews" width="480" height="300"></a>
-<form class="global-search" action="/search/" method="get" role="search" data-global-search>
-<input type="search" name="q" value="${esc(query)}" placeholder="Search contractors, trades, licenses, or places…" aria-label="Search contractors, trades, licenses, or places" autocomplete="off">
-<button type="submit">Search</button>
-<div class="search-suggest" hidden></div>
-</form>
-<nav class="links" aria-label="Main">
-<a href="/search/">Search</a>
-<a href="/blog/">Guides</a>
-<a href="mailto:hello@legitcrews.com">Contact</a>
-</nav>
-</header>
+${siteHeader(query)}
 <main id="main">${body}</main>
-<footer class="site-foot">
-<div class="bar">
-<a class="brand" href="/"><img src="/logo.webp" alt="LegitCrews" width="480" height="300"></a>
-<nav class="links" aria-label="Footer">
-<a href="/search/">Search</a>
-<a href="/blog/">Guides</a>
-<a href="/terms/">Terms of use</a>
-<a href="/privacy/">Privacy</a>
-</nav>
-</div>
-</footer>
-<script>
-(() => {
-  const form = document.querySelector('[data-global-search]');
-  if (!form) return;
-  const input = form.querySelector('input[name="q"]');
-  const box = form.querySelector('.search-suggest');
-  let timer = 0, ctrl = null, activeIdx = -1;
-  const hide = () => { box.hidden = true; box.replaceChildren(); activeIdx = -1; };
-  const addGroup = label => {
-    const d = document.createElement('div');
-    d.className = 'suggest-group';
-    d.textContent = label;
-    box.append(d);
-  };
-  const addRow = (cls, url, title, sub) => {
-    const a = document.createElement('a');
-    a.className = cls;
-    a.setAttribute('href', url);
-    if (sub !== undefined) {
-      const s = document.createElement('strong');
-      s.textContent = title;
-      const m = document.createElement('span');
-      m.textContent = sub;
-      a.append(s, m);
-    } else {
-      a.textContent = title;
-    }
-    box.append(a);
-  };
-  const setActive = idx => {
-    const links = [...box.querySelectorAll('a')];
-    if (!links.length) return;
-    activeIdx = ((idx % links.length) + links.length) % links.length;
-    links.forEach((a, i) => a.classList.toggle('is-active', i === activeIdx));
-  };
-  input.addEventListener('input', () => {
-    clearTimeout(timer);
-    const q = input.value.trim();
-    if (q.length < 2) { hide(); return; }
-    timer = setTimeout(async () => {
-      if (ctrl) ctrl.abort();
-      ctrl = new AbortController();
-      try {
-        const res = await fetch('/api/search?q=' + encodeURIComponent(q), { signal: ctrl.signal });
-        if (!res.ok) return;
-        const data = await res.json();
-        box.replaceChildren();
-        activeIdx = -1;
-        if ((data.places || []).length) {
-          addGroup('Places');
-          for (const p of data.places.slice(0, 3)) {
-            addRow('suggest-item', '/' + p.path + '/', p.label, p.businesses ? Number(p.businesses).toLocaleString('en-US') + ' pros' : p.kind);
-          }
-        }
-        if ((data.businesses || []).length) {
-          addGroup('Contractors (' + Number(data.total || 0).toLocaleString('en-US') + ')');
-          for (const b of data.businesses.slice(0, 5)) {
-            const meta = [b.city, b.state, b.license_count ? b.license_count + ' lic' : '', b.permit_count ? b.permit_count + ' perm' : ''].filter(Boolean).join(' · ');
-            addRow('suggest-item', '/businesses/' + b.id + '/', b.legal_name, meta);
-          }
-        }
-        if (!box.querySelector('a')) { hide(); return; }
-        addRow('suggest-all', '/search/?q=' + encodeURIComponent(q), 'See all results for “' + q + '” →');
-        box.hidden = false;
-      } catch {}
-    }, 140);
-  });
-  input.addEventListener('keydown', e => {
-    if (box.hidden) return;
-    if (e.key === 'Escape') { hide(); return; }
-    if (e.key === 'ArrowDown') { e.preventDefault(); setActive(activeIdx + 1); }
-    else if (e.key === 'ArrowUp') { e.preventDefault(); setActive(activeIdx - 1); }
-    else if (e.key === 'Enter' && activeIdx >= 0) {
-      const a = box.querySelectorAll('a')[activeIdx];
-      if (a) { e.preventDefault(); location.href = a.getAttribute('href'); }
-    }
-  });
-  document.addEventListener('click', e => { if (!form.contains(e.target)) hide(); });
-})();
-</script>
+${siteFooter}
 </body>
 </html>`
 }
 
-// Fast FTS5 + indexed business_service_areas query engine
-async function queryBusinesses(db, { q = '', place = '', trade = '', segment = '', hasPermits = false, limit = 25, offset = 0 }) {
-  const ftsQuery = buildFtsQuery(q)
-  const where = []
-  const params = []
-  const joins = []
-  let selectBasis = `NULL AS service_basis`
-  let orderSql = `b.permit_count DESC, b.active_license_count DESC, b.license_count DESC, b.legal_name ASC`
+const directoryDown = err => {
+  console.error('Directory query failed', err)
+  return Response.json({ error: 'directory_unavailable' }, { status: 503, headers: { 'Cache-Control': 'no-store' } })
+}
 
-  if (ftsQuery) {
-    joins.push(`JOIN businesses_fts f ON f.business_id = b.id`)
-    where.push(`businesses_fts MATCH ?`)
-    params.push(ftsQuery)
-    // Weighted BM25 (negative is better in SQLite FTS5) + activity boost
-    orderSql = `(bm25(businesses_fts, 0.0, 10.0, 5.0, 4.0, 8.0, 3.0) - (MIN(b.permit_count, 50) * 0.15) - (MIN(b.active_license_count, 5) * 0.4)) ASC, b.permit_count DESC, b.legal_name ASC`
-  }
-
-  if (place) {
-    const parts = place.split('/')
-    const parentCounty = parts.length >= 3 ? `${parts[0]}/${parts[1]}` : null
-    const isNycBorough = ['ny/bronx', 'ny/kings', 'ny/new-york', 'ny/queens', 'ny/richmond'].includes(place)
-    // Match exact place, parent county (countywide coverage!), NYC citywide for boroughs, or child localities (for state/county rollups)
-    const placeConds = [`bsa.jurisdiction_path = ?`, `bsa.jurisdiction_path LIKE ?`]
-    const placeParams = [place, `${place}/%`]
-    if (parentCounty) {
-      placeConds.push(`(bsa.jurisdiction_path = ? AND bsa.basis IN ('local_license', 'permit_activity', 'website_claim'))`)
-      placeParams.push(parentCounty)
-    }
-    if (isNycBorough) {
-      placeConds.push(`(bsa.jurisdiction_path = 'ny/new-york-city' AND bsa.basis IN ('local_license', 'permit_activity', 'website_claim'))`)
-    }
-    joins.push(`JOIN (
-      SELECT business_id,
-        MIN(CASE
-          WHEN jurisdiction_path = ? AND basis = 'local_license' THEN 1
-          WHEN jurisdiction_path = ? AND basis = 'permit_activity' THEN 2
-          WHEN jurisdiction_path = ? AND basis = 'hq_location' THEN 3
-          WHEN basis = 'local_license' THEN 4
-          WHEN basis = 'permit_activity' THEN 5
-          WHEN basis = 'hq_location' THEN 6
-          WHEN basis = 'website_claim' THEN 7
-          ELSE 8
-        END) AS area_rank,
-        MIN(basis) AS best_basis
-      FROM business_service_areas bsa
-      WHERE ${placeConds.join(' OR ')}
-      GROUP BY business_id
-    ) sa ON sa.business_id = b.id`)
-    params.unshift(place, place, place, ...placeParams)
-    selectBasis = `sa.best_basis AS service_basis`
-    if (!ftsQuery) {
-      orderSql = `sa.area_rank ASC, b.permit_count DESC, b.active_license_count DESC, b.legal_name ASC`
-    }
-  }
-
-  if (trade) {
-    where.push(`b.trades_json LIKE ?`)
-    params.push(`%"${trade}"%`)
-  }
-  if (segment) {
-    where.push(`b.segments_json LIKE ?`)
-    params.push(`%"${segment}"%`)
-  }
-  if (hasPermits) {
-    where.push(`b.permit_count > 0`)
-  }
-
-  const joinSql = joins.join('\n')
-  const whereSql = where.length ? `WHERE ${where.join(' AND ')}` : ''
-
-  try {
-    const countRow = await db.prepare(`SELECT COUNT(*) AS n FROM businesses b ${joinSql} ${whereSql}`).bind(...params).first()
-    const total = countRow?.n ?? 0
-
-    const rows = await db.prepare(`
-      SELECT b.id, b.legal_name, b.primary_phone, b.city, b.state, b.trades_json, b.jurisdictions_json,
-             b.segments_json, b.license_count, b.active_license_count, b.permit_count, ${selectBasis}
-      FROM businesses b
-      ${joinSql}
-      ${whereSql}
-      ORDER BY ${orderSql}
-      LIMIT ? OFFSET ?
-    `).bind(...params, limit, offset).all()
-
-    return {
-      total,
-      businesses: (rows.results || []).map(r => ({
-        ...r,
-        trades: parseJson(r.trades_json),
-        segments: parseJson(r.segments_json),
-        jurisdictions: parseJson(r.jurisdictions_json),
-      })),
-    }
-  } catch (err) {
-    return { total: 0, businesses: [], error: err.message }
-  }
+// A missing or junk number falls back; anything else is kept inside [min, max].
+const intParam = (sp, name, fallback, min, max) => {
+  const n = Number.parseInt(sp.get(name) ?? '', 10)
+  return Number.isNaN(n) ? fallback : Math.min(Math.max(n, min), max)
 }
 
 async function handleApiBusinesses(request, env) {
-  const u = new URL(request.url)
-  const place = (u.searchParams.get('place') || '').trim().replace(/^\/|\/$/g, '')
-  const q = (u.searchParams.get('q') || '').trim()
-  const trade = (u.searchParams.get('trade') || '').trim()
-  const segment = (u.searchParams.get('segment') || '').trim()
-  const hasPermits = u.searchParams.get('permits') === '1'
-  const limit = Math.min(Math.max(Number(u.searchParams.get('limit') || 12), 1), 50)
-  const offset = Math.max(Number(u.searchParams.get('offset') || 0), 0)
-  const data = await queryBusinesses(env.DB, { q, place, trade, segment, hasPermits, limit, offset })
-  return Response.json(data, { headers: { 'Cache-Control': 'public, max-age=60' } })
+  const sp = new URL(request.url).searchParams
+  const filters = parseFilters(sp)
+  const limit = intParam(sp, 'limit', 12, 1, 50)
+  const offset = intParam(sp, 'offset', 0, 0, 1e6)
+  try {
+    const data = await queryDirectory(env.DB, filters, { limit, offset })
+    return Response.json({ ...data, filters }, { headers: { 'Cache-Control': 'public, max-age=60' } })
+  } catch (err) {
+    return directoryDown(err)
+  }
 }
 
 async function handleApiSearch(request, env) {
-  const u = new URL(request.url)
-  const q = (u.searchParams.get('q') || '').trim()
-  const explicitPlace = (u.searchParams.get('place') || '').trim().replace(/^\/|\/$/g, '')
-  if (q.length < 2 && !explicitPlace) return Response.json({ places: [], businesses: [], total: 0 })
+  const filters = parseFilters(new URL(request.url).searchParams)
+  const { q } = filters
+  if (q.length < 2 && !filters.place) return Response.json({ places: [], businesses: [], total: 0 })
   const placesIndex = await getPlacesIndex(env)
-  const intent = parseSearchIntent(q, placesIndex, explicitPlace, '')
-  const biz = await queryBusinesses(env.DB, {
-    q: intent.q,
-    place: intent.place,
-    trade: intent.trade,
-    limit: 6,
-    offset: 0,
-  })
-  return Response.json({
-    places: q ? searchPlaces(placesIndex, q, 5) : [],
-    businesses: biz.businesses,
-    total: biz.total,
-    resolved: { place: intent.place || null, trade: intent.trade || null },
-  }, { headers: { 'Cache-Control': 'public, max-age=30' } })
+  const intent = parseSearchIntent(q, placesIndex, filters.place, filters.trade)
+  try {
+    const biz = await queryDirectory(env.DB, { ...filters, q: intent.q, place: intent.place, trade: intent.trade }, { limit: 6 })
+    return Response.json({
+      places: q ? searchPlaces(placesIndex, q, 5) : [],
+      businesses: biz.businesses,
+      total: biz.total,
+      resolved: { place: intent.place || null, trade: intent.trade || null },
+    }, { headers: { 'Cache-Control': 'public, max-age=30' } })
+  } catch (err) {
+    return directoryDown(err)
+  }
 }
 
 async function handleSearchPage(request, env) {
-  const u = new URL(request.url)
-  const q = (u.searchParams.get('q') || '').trim()
-  const explicitPlace = (u.searchParams.get('place') || '').trim().replace(/^\/|\/$/g, '')
-  const explicitTrade = (u.searchParams.get('trade') || '').trim()
-  const segment = (u.searchParams.get('segment') || '').trim()
-  const literal = u.searchParams.get('literal') === '1'
-  const hasPermits = u.searchParams.get('permits') === '1'
-  const page = Math.max(Number(u.searchParams.get('page') || 1), 1)
-  const limit = 25
-  const offset = (page - 1) * limit
+  const sp = new URL(request.url).searchParams
+  const typedFilters = parseFilters(sp)
+  const typed = typedFilters.q
+  const literal = sp.get('literal') === '1'
+  const pageSize = 25
+  let page = intParam(sp, 'page', 1, 1, 40000)
 
-  const [cssHref, placesIndex] = await Promise.all([
-    getCssHref(env),
-    getPlacesIndex(env),
-  ])
-
+  const [cssHref, places] = await Promise.all([getCssHref(env), getPlacesIndex(env)])
   const intent = literal
-    ? { q, place: explicitPlace, placeLabel: '', trade: explicitTrade, inferredPlace: false, inferredTrade: false }
-    : parseSearchIntent(q, placesIndex, explicitPlace, explicitTrade)
+    ? { q: typed, place: typedFilters.place, trade: typedFilters.trade, inferredPlace: false, inferredTrade: false }
+    : parseSearchIntent(typed, places, typedFilters.place, typedFilters.trade)
+  const filters = { ...typedFilters, q: intent.q, place: intent.place, trade: intent.trade }
 
-  const place = intent.place
-  const trade = intent.trade
-  const biz = await queryBusinesses(env.DB, { q: intent.q, place, trade, segment, hasPermits, limit, offset })
-
-  const matchedPlaces = q ? searchPlaces(placesIndex, q, 8) : []
-  const placeLabel = place ? (placesIndex.find(p => p.path === place)?.label || intent.placeLabel || place) : ''
-
-  const tradeChips = [
-    ['', 'All trades'],
-    ['home-improvement', 'Home improvement'],
-    ['general', 'General'],
-    ['electrical', 'Electricians'],
-    ['plumbing', 'Plumbers'],
-    ['hvac', 'HVAC'],
-    ['home-inspection', 'Home inspectors'],
-    ['mold', 'Mold'],
-    ['elevator', 'Elevator'],
-    ['fire-protection', 'Fire protection'],
-    ['public-work', 'Public work'],
-  ]
-
-  const buildUrl = (overrides = {}) => {
-    const sp = new URLSearchParams()
-    const nq = 'q' in overrides ? overrides.q : (intent.inferredPlace || intent.inferredTrade ? intent.q : q)
-    const np = 'place' in overrides ? overrides.place : place
-    const nt = 'trade' in overrides ? overrides.trade : trade
-    const ns = 'segment' in overrides ? overrides.segment : segment
-    const nh = 'hasPermits' in overrides ? overrides.hasPermits : hasPermits
-    const npg = 'page' in overrides ? overrides.page : 1
-    if (nq) sp.set('q', nq)
-    if (np) sp.set('place', np)
-    if (nt) sp.set('trade', nt)
-    if (ns) sp.set('segment', ns)
-    if (nh) sp.set('permits', '1')
-    if (npg > 1) sp.set('page', String(npg))
-    return `/search/${sp.toString() ? `?${sp.toString()}` : ''}`
+  let result = null
+  try {
+    result = await queryDirectory(env.DB, filters, { limit: pageSize, offset: (page - 1) * pageSize })
+    const lastPage = Math.max(1, Math.ceil(result.total / pageSize))
+    if (page > lastPage) {
+      page = lastPage
+      result = await queryDirectory(env.DB, filters, { limit: pageSize, offset: (page - 1) * pageSize })
+    }
+  } catch (err) {
+    console.error('Directory query failed', err)
   }
 
-  const placeSection = matchedPlaces.length ? `
-    <section class="wrap split">
-      <h2>Places</h2>
-      <ul class="posts">
-        ${matchedPlaces.map(p => `<li><h3><a href="/${esc(p.path)}/">${esc(p.label)}</a>${p.businesses ? `<span class="county-count"> (${fmtNum(p.businesses)})</span>` : ''}</h3><p class="biz-meta"><span class="badge">${esc(p.kind)}</span>${p.businesses ? ` <span class="badge badge-ok">${fmtNum(p.businesses)} pros</span>` : ''} <a href="${esc(buildUrl({ place: p.path, q: '' }))}">View contractors serving ${esc(p.label.split(',')[0])} →</a></p></li>`).join('')}
-      </ul>
-    </section>` : ''
-
-  const bizItems = biz.businesses.map(b => {
-    const badges = []
-    if (b.license_count) badges.push(`<span class="badge badge-ok">${b.license_count} license${b.license_count === 1 ? '' : 's'}</span>`)
-    if (b.permit_count) badges.push(`<span class="badge">${b.permit_count} permit${b.permit_count === 1 ? '' : 's'}</span>`)
-    for (const seg of (b.segments || []).slice(0, 2)) {
-      badges.push(`<span class="badge badge-soft">${esc(fmtTrade(seg))}</span>`)
-    }
-    if (b.service_basis && BASIS_LABELS[b.service_basis]) badges.push(`<span class="badge badge-soft">${esc(BASIS_LABELS[b.service_basis])}</span>`)
-    const tradesStr = b.trades.map(fmtTrade).join(', ')
-    const loc = [b.city, b.state].filter(Boolean).join(', ')
-    const phone = fmtPhone(b.primary_phone)
-    return `<li>
-      <h3><a href="/businesses/${esc(b.id)}/">${esc(b.legal_name)}</a></h3>
-      <p class="biz-meta">${badges.join(' ')}${tradesStr ? ` <span>${esc(tradesStr)}</span>` : ''}${loc ? ` <span class="date">${esc(loc)}</span>` : ''}${phone ? ` <span class="date">${esc(phone)}</span>` : ''}</p>
-    </li>`
-  }).join('')
-
-  const totalPages = Math.max(1, Math.ceil(biz.total / limit))
-  const pager = totalPages > 1 ? `
-    <nav class="pager" aria-label="Pagination">
-      ${page > 1 ? `<a href="${esc(buildUrl({ page: page - 1 }))}">← Previous</a>` : ''}
-      <span class="date">Page ${page} of ${fmtNum(totalPages)}</span>
-      ${page < totalPages ? `<a href="${esc(buildUrl({ page: page + 1 }))}">Next →</a>` : ''}
-    </nav>` : ''
-
-  const heading = q
-    ? `Search results for “${q}”`
-    : placeLabel
-      ? `Contractors serving ${placeLabel}`
-      : 'Contractor & license directory'
-
-  const segmentChips = [
-    ['', 'All work types'],
-    ['residential', 'Residential'],
-    ['commercial', 'Commercial'],
-    ['industrial', 'Industrial'],
-    ['public-work', 'Public work'],
-  ]
-
-  const chipsHtml = `
-    <div class="filter-chips" aria-label="Filter by work type">
-      ${segmentChips.map(([v, lbl]) => `<a class="chip${v === segment ? ' is-selected' : ''}" href="${esc(buildUrl({ segment: v }))}">${esc(lbl)}</a>`).join('')}
-      <a class="chip${hasPermits ? ' is-selected' : ''}" href="${esc(buildUrl({ hasPermits: !hasPermits }))}">Has permits</a>
-    </div>
-    <div class="filter-chips" aria-label="Filter by trade">
-      ${tradeChips.map(([v, lbl]) => `<a class="chip${v === trade ? ' is-selected' : ''}" href="${esc(buildUrl({ trade: v }))}">${esc(lbl)}</a>`).join('')}
-    </div>`
-
-  const topPlaces = placesIndex
-    .filter(p => p.businesses > 0 && (p.kind === 'state' || p.kind === 'county' || ['ny/new-york-city', 'ny/erie/buffalo', 'ny/westchester/yonkers', 'ny/albany/albany', 'ny/onondaga/syracuse', 'ny/monroe/rochester'].includes(p.path)))
-    .sort((a, b) => (b.businesses || 0) - (a.businesses || 0))
-    .slice(0, 45)
-
-  const placeOptions = [
-    `<option value="">All locations</option>`,
-    ...topPlaces.map(p => `<option value="${esc(p.path)}"${p.path === place ? ' selected' : ''}>${esc(p.label)} (${fmtNum(p.businesses)})</option>`),
-    ...(place && !topPlaces.some(p => p.path === place) ? [`<option value="${esc(place)}" selected>${esc(placeLabel)}</option>`] : []),
-  ].join('')
-
-  const body = `
-    <div class="wrap page-wide">
-      ${place ? `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/${esc(place)}/">${esc(placeLabel)}</a><span aria-hidden="true">/</span><span>Businesses</span></nav>` : ''}
-      <h1>${esc(heading)}</h1>
-      <p class="lede">We found ${fmtNum(biz.total)} business${biz.total === 1 ? '' : 'es'} we've checked${trade ? ` (${fmtTrade(trade)})` : ''}${placeLabel ? ` that work in ${esc(placeLabel)}` : ''}. Every record links back to the official license and permit sources.</p>
-      <form class="search-form-lg" action="/search/" method="get" role="search">
-        <input type="search" name="q" value="${esc(intent.inferredPlace || intent.inferredTrade ? intent.q : q)}" placeholder="Trade, company name, or license #…" aria-label="Search">
-        <select name="place" aria-label="Place">${placeOptions}</select>
-        ${trade ? `<input type="hidden" name="trade" value="${esc(trade)}">` : ''}
-        ${segment ? `<input type="hidden" name="segment" value="${esc(segment)}">` : ''}
-        ${hasPermits ? `<input type="hidden" name="permits" value="1">` : ''}
-        <button type="submit" class="button">Search</button>
-      </form>
-      ${chipsHtml}
-      ${place ? `<p class="note">In <a href="/${esc(place)}/">${esc(placeLabel)}</a> · <a href="${esc(buildUrl({ place: '' }))}">Clear</a></p>` : ''}
-    </div>
-    ${placeSection}
-    <section class="wrap split">
-      <h2>Businesses (${fmtNum(biz.total)})</h2>
-      <div>
-        ${biz.businesses.length ? `<ul class="posts">${bizItems}</ul>${pager}` : `<p>No businesses matched your search. Try a trade + city like <a href="/search/?q=plumber+buffalo">plumber buffalo</a> or <a href="/search/?q=electrician+westchester">electrician westchester</a>.</p>`}
-      </div>
-    </section>
-  `
+  const { heading, body } = renderSearch({
+    filters,
+    typed,
+    inferred: intent.inferredPlace || intent.inferredTrade,
+    literal,
+    result,
+    page,
+    pageSize,
+    places,
+    matchedPlaces: filters.place ? places.filter(p => p.path === filters.place) : typed ? searchPlaces(places, typed, 3) : [],
+  })
 
   return new Response(layout({
     title: heading,
-    description: 'Search verified contractors, trade licenses, building permits and service areas on LegitCrews.',
+    description: "Look up contractors by trade, place and project, and see the licenses they hold and the permits they've pulled.",
     cssHref,
-    query: q,
+    query: typed,
     body,
     canonicalPath: '/search/',
-  }), { headers: { 'Content-Type': 'text/html; charset=utf-8' } })
+  }), { status: result ? 200 : 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } })
 }
 
 async function handleBusinessPage(request, env, bizId) {
@@ -711,7 +342,12 @@ async function handleBusinessPage(request, env, bizId) {
     }), { status: 404, headers: { 'Content-Type': 'text/html; charset=utf-8' } })
   }
 
-  const [licRes, permRes, contactRes, areaRes, claimsRes, webRes, profRes, affilRes] = await Promise.all([
+  // Profiles show the same 12 months of permits that search counts.
+  const { since, until } = permitWindow()
+  const permitPageSize = 50
+  const permitPage = intParam(new URL(request.url).searchParams, 'permits', 1, 1, 10000)
+
+  const [licRes, permRes, permStats, permTypes, contactRes, areaRes, claimsRes, webRes, profRes, affilRes] = await Promise.all([
     env.DB.prepare(`
       SELECT l.*, s.name AS source_name, s.url AS source_url, s.parent_url AS source_parent_url
       FROM licenses l
@@ -723,12 +359,29 @@ async function handleBusinessPage(request, env, bizId) {
       SELECT p.*, s.name AS source_name, s.url AS source_url, s.parent_url AS source_parent_url
       FROM permits p
       LEFT JOIN sources s ON s.id = p.source_id
-      WHERE p.business_id = ?
-      ORDER BY p.issued_on DESC, p.last_seen_at DESC
-      LIMIT 100
-    `).bind(bizId).all(),
+      WHERE p.business_id = ? AND p.issued_on BETWEEN ? AND ?
+      ORDER BY p.issued_on DESC, p.last_seen_at DESC, p.id
+      LIMIT ? OFFSET ?
+    `).bind(bizId, since, until, permitPageSize, (permitPage - 1) * permitPageSize).all(),
     env.DB.prepare(`
-      SELECT c.full_name, c.primary_phone, cbl.role, cbl.last_seen_at
+      WITH recent AS (
+        SELECT valuation_usd AS v,
+               ROW_NUMBER() OVER (PARTITION BY valuation_usd >= ${MIN_REAL_VALUE} ORDER BY valuation_usd) AS rn,
+               COUNT(*) OVER (PARTITION BY valuation_usd >= ${MIN_REAL_VALUE}) AS n
+        FROM permits WHERE business_id = ? AND issued_on BETWEEN ? AND ?
+      )
+      SELECT COUNT(*) AS total, MAX(v) AS max_value,
+             AVG(CASE WHEN v >= ${MIN_REAL_VALUE} AND rn IN ((n + 1) / 2, (n + 2) / 2) THEN v END) AS median_value,
+             (SELECT COUNT(*) FROM permits WHERE business_id = ? AND issued_on < ?) AS older
+      FROM recent
+    `).bind(bizId, since, until, bizId, since).first(),
+    env.DB.prepare(`
+      SELECT project_type, COUNT(*) AS n FROM permits
+      WHERE business_id = ? AND issued_on BETWEEN ? AND ? AND project_type <> 'other'
+      GROUP BY project_type ORDER BY n DESC LIMIT 3
+    `).bind(bizId, since, until).all(),
+    env.DB.prepare(`
+      SELECT c.id, c.full_name, c.primary_phone, cbl.role, cbl.last_seen_at
       FROM contact_business_links cbl
       JOIN contacts c ON c.id = cbl.contact_id
       WHERE cbl.business_id = ?
@@ -757,7 +410,8 @@ async function handleBusinessPage(request, env, bizId) {
       SELECT b.id, b.legal_name, b.city, b.state, b.license_count, b.permit_count, ba.basis
       FROM business_affiliations ba
       JOIN businesses b ON b.id = CASE WHEN ba.business_id_a = ? THEN ba.business_id_b ELSE ba.business_id_a END
-      WHERE ba.business_id_a = ? OR ba.business_id_b = ?
+      WHERE (ba.business_id_a = ? OR ba.business_id_b = ?)
+        AND (b.license_count > 0 OR b.permit_count > 0)
       GROUP BY b.id
       ORDER BY b.permit_count DESC, b.license_count DESC, b.legal_name ASC
       LIMIT 20
@@ -766,7 +420,20 @@ async function handleBusinessPage(request, env, bizId) {
 
   const licenses = licRes.results || []
   const permits = permRes.results || []
-  const contacts = contactRes.results || []
+  const rawContacts = contactRes.results || []
+  const contactMap = new Map()
+  for (const c of rawContacts) {
+    const key = c.id || String(c.full_name || '').toLowerCase().trim()
+    const prev = contactMap.get(key)
+    if (!prev) {
+      contactMap.set(key, { ...c, roles: c.role ? [c.role] : [] })
+    } else {
+      if (c.role && !prev.roles.includes(c.role)) prev.roles.push(c.role)
+      if (!prev.primary_phone && c.primary_phone) prev.primary_phone = c.primary_phone
+      if (c.last_seen_at && (!prev.last_seen_at || c.last_seen_at > prev.last_seen_at)) prev.last_seen_at = c.last_seen_at
+    }
+  }
+  const contacts = [...contactMap.values()]
   const areas = areaRes.results || []
   const claims = claimsRes.results || []
   const websites = webRes.results || []
@@ -775,15 +442,17 @@ async function handleBusinessPage(request, env, bizId) {
   const synonyms = parseJson(biz.dba_names_json)
   const trades = parseJson(biz.trades_json)
   const segments = parseJson(biz.segments_json)
-  const permitSummary = biz.permit_summary_json ? parseJson(biz.permit_summary_json, null) : null
+  const permitTotal = permStats?.total ?? 0
+  const olderPermits = permStats?.older ?? 0
+  const permitPages = Math.ceil(permitTotal / permitPageSize)
+  const topProjects = (permTypes.results || []).map(t => `${PROJECT_TYPES[t.project_type] || fmtTrade(t.project_type)} (${fmtNum(t.n)})`)
   const primaryAreaPath = areas[0]?.jurisdiction_path || parseJson(biz.jurisdictions_json)[0] || ''
   const primaryPlace = placesIndex.find(p => p.path === primaryAreaPath)
   const primaryLicense = licenses[0]
-  const totalPermitVal = permits.reduce((s, p) => s + (Number(p.valuation_usd) || 0), 0)
 
   const vanTrade = trades.length ? trades.map(fmtTrade).join(' · ') : (primaryLicense?.license_type || 'Contractor')
   const vanPhone = fmtPhone(biz.primary_phone) || [biz.city, biz.state].filter(Boolean).join(', ')
-  const vanLic = primaryLicense ? `${primaryLicense.license_type || 'License'} ${primaryLicense.license_number}` : `${permits.length} recorded permit${permits.length === 1 ? '' : 's'}`
+  const vanLic = primaryLicense ? `${primaryLicense.license_type || 'License'} ${primaryLicense.license_number}` : `${fmtNum(permitTotal)} permit${permitTotal === 1 ? '' : 's'} in the past 12 months`
 
   // Deduplicate service areas by jurisdiction_path keeping strongest basis
   const uniqueAreas = []
@@ -823,7 +492,7 @@ async function handleBusinessPage(request, env, bizId) {
   }).join('')
 
   const permitRows = permits.map(p => {
-    const val = fmtDollars(p.valuation_usd)
+    const val = p.valuation_usd >= MIN_REAL_VALUE ? fmtDollars(p.valuation_usd) : ''
     const srcHref = p.source_parent_url || p.source_url
     const jPlace = placesIndex.find(pl => pl.path === p.jurisdiction_path)
     const addr = [p.site_address, p.city, p.zip].filter(Boolean).join(', ')
@@ -846,7 +515,7 @@ async function handleBusinessPage(request, env, bizId) {
 
   const contactRows = contacts.map(c => `<li>
     <h3>${esc(c.full_name)}</h3>
-    <p class="biz-meta"><span class="badge">${esc(fmtTrade(c.role))}</span>${c.primary_phone ? ` <span>${esc(fmtPhone(c.primary_phone))}</span>` : ''} <span class="date">Last seen ${esc(fmtDate(c.last_seen_at))}</span></p>
+    <p class="biz-meta">${c.roles.map(r => `<span class="badge">${esc(fmtTrade(r))}</span>`).join(' ')}${c.primary_phone ? ` <span>${esc(fmtPhone(c.primary_phone))}</span>` : ''} <span class="date">Last seen ${esc(fmtDate(c.last_seen_at))}</span></p>
   </li>`).join('')
 
   const claimTableRows = claims.map(c => `<tr>
@@ -901,7 +570,7 @@ async function handleBusinessPage(request, env, bizId) {
       ${webUrl ? `<div class="place-count-bar"><span class="place-count-stat">Website: <a href="${esc(webUrl)}" rel="noopener noreferrer" target="_blank"><strong>${esc(webDomain)}</strong></a></span>${domainAgeBadge}${primaryWeb?.license_verified ? `<span class="badge badge-ok">License verified</span>` : ''}${biz.primary_phone ? `<span class="place-count-stat">${esc(fmtPhone(biz.primary_phone))}</span>` : ''}<a class="place-count-cta" href="${esc(webUrl)}" rel="noopener noreferrer" target="_blank">Visit website →</a></div>` : ''}
       <div class="record" role="group" aria-label="Checked record">
         <div class="van">
-          ${primaryWeb?.logo_url ? `<img src="${esc(primaryWeb.logo_url)}" alt="${esc(biz.legal_name)} logo" style="max-height:2.75rem;max-width:11rem;object-fit:contain;background:#fff;padding:0.25rem 0.5rem;border-radius:0.25rem;margin-bottom:0.5rem;display:block" loading="lazy" onerror="this.remove()">` : ''}
+          ${primaryWeb?.logo_url ? `<img src="${esc(primaryWeb.logo_url)}" alt="${esc(biz.legal_name)} logo" style="max-height:2.75rem;max-width:11rem;object-fit:contain;background:${/(#dark|[-_/.](?:white|light|ondark|inverse|neg)(?:[-_/.]|$)|onDark|STOBuildingGroup_227x52)/i.test(primaryWeb.logo_url) ? '#17322c' : '#fff'};padding:0.3rem 0.6rem;border-radius:0.25rem;margin-bottom:0.5rem;display:block" loading="lazy" onerror="this.remove()">` : ''}
           <p class="van-name">${esc(biz.legal_name)}</p>
           <p class="van-trade">${esc(vanTrade)}${biz.entity_kind === 'individual' ? ' · Individual licensee' : ''}</p>
           ${segments.length ? `<p class="biz-meta" style="margin-top:0.5rem">${segments.map(s => `<span class="badge">${esc(fmtTrade(s))}</span>`).join(' ')}</p>` : ''}
@@ -913,7 +582,7 @@ async function handleBusinessPage(request, env, bizId) {
           ${primaryLicense ? `<details name="fact" id="fact-license" open><summary>License</summary><dl><dt>Number</dt><dd>${esc(primaryLicense.license_number)}</dd><dt>Status</dt><dd>${esc(primaryLicense.status || 'Recorded')}</dd><dt>Source</dt><dd>${esc(primaryLicense.source_name || primaryLicense.source_id)}</dd><dt>Checked</dt><dd>${esc(fmtDate(primaryLicense.last_verified_at))}</dd></dl></details>` : ''}
           <details name="fact" id="fact-name"${!primaryLicense ? ' open' : ''}><summary>Business</summary><dl><dt>Legal name</dt><dd>${esc(biz.legal_name)}</dd>${synonyms.length ? `<dt>Also known as</dt><dd>${esc(synonyms.join(' · '))}</dd>` : ''}${segments.length ? `<dt>Work focus</dt><dd>${esc(segments.map(fmtTrade).join(' · '))}</dd>` : ''}${addrLine ? `<dt>Address</dt><dd>${esc(addrLine)}</dd>` : ''}${primaryWeb ? `<dt>Website</dt><dd><a href="${esc(primaryWeb.root_url)}" rel="noopener noreferrer" target="_blank">${esc(primaryWeb.domain)}</a>${primaryWeb.license_verified ? ' <span class="badge badge-ok">License verified</span>' : ''}</dd>` : (biz.primary_domain ? `<dt>Website</dt><dd><a href="https://${esc(biz.primary_domain)}" rel="noopener noreferrer" target="_blank">${esc(biz.primary_domain)}</a></dd>` : '')}${domainAgeText ? `<dt>Domain registered</dt><dd>${esc(domainAgeText)}${primaryWeb?.registrar ? ` · ${esc(primaryWeb.registrar)}` : ''}</dd>` : ''}${biz.primary_email ? `<dt>Email</dt><dd>${esc(biz.primary_email)}</dd>` : ''}</dl></details>
           ${biz.primary_phone ? `<details name="fact" id="fact-phone"><summary>Phone</summary><dl><dt>Number</dt><dd>${esc(fmtPhone(biz.primary_phone))}</dd><dt>Updated</dt><dd>${esc(fmtDate(biz.updated_at))}</dd></dl></details>` : ''}
-          <details name="fact" id="fact-trade"><summary>Activity</summary><dl><dt>Licenses</dt><dd>${fmtNum(licenses.length)}</dd><dt>Permits</dt><dd>${fmtNum(permits.length)}${permitSummary?.median_val ? ` · Median ${fmtDollars(permitSummary.median_val)}` : ''}${permitSummary?.max_val ? ` · Max ${fmtDollars(permitSummary.max_val)}` : ''}${totalPermitVal > 0 ? ` (${fmtDollars(totalPermitVal)} shown)` : ''}</dd>${permitSummary?.top_types?.length ? `<dt>Typical work</dt><dd>${esc(permitSummary.top_types.map(t => `${t.type} (${t.count})`).join(' · '))}</dd>` : ''}</dl></details>
+          <details name="fact" id="fact-trade"><summary>Activity</summary><dl><dt>Licenses</dt><dd>${fmtNum(licenses.length)}</dd><dt>Permits, past 12 months</dt><dd>${fmtNum(permitTotal)}${permStats?.median_value ? ` · Median ${fmtDollars(permStats.median_value)}` : ''}${permStats?.max_value ? ` · Biggest ${fmtDollars(permStats.max_value)}` : ''}</dd>${topProjects.length ? `<dt>What they work on</dt><dd>${esc(topProjects.join(' · '))}</dd>` : ''}</dl></details>
         </div>
       </div>
     </div>
@@ -926,9 +595,17 @@ async function handleBusinessPage(request, env, bizId) {
       <div>${licenses.length ? `<ul class="posts">${licenseRows}</ul>` : `<p>We haven't linked any government license records to this business yet.</p>`}</div>
     </section>
 
-    <section class="wrap split">
-      <h2>Permits (${fmtNum(permits.length)})</h2>
-      <div>${permits.length ? `<ul class="posts">${permitRows}</ul>` : `<p>We haven't linked any building or trade permits to this business yet.</p>`}</div>
+    <section class="wrap split" id="permits">
+      <h2>Permits (${fmtNum(permitTotal)})</h2>
+      <div>
+        <p class="hint">We show the permits they pulled in the past 12 months.${olderPermits ? ` We have ${fmtNum(olderPermits)} older one${olderPermits === 1 ? '' : 's'} on file.` : ''}</p>
+        ${permits.length ? `<ul class="posts">${permitRows}</ul>` : permitTotal ? `<p>That's all of them. <a href="?permits=1#permits">Go back to the newest</a>.</p>` : `<p>We haven't linked any permits from the past 12 months to this business.</p>`}
+        ${permits.length && permitPages > 1 ? `<nav class="pager" aria-label="Permit pages">
+          ${permitPage > 1 ? `<a href="?permits=${permitPage - 1}#permits">← Newer</a>` : ''}
+          <span class="date">Page ${permitPage} of ${permitPages}</span>
+          ${permitPage < permitPages ? `<a href="?permits=${permitPage + 1}#permits">Older →</a>` : ''}
+        </nav>` : ''}
+      </div>
     </section>
 
     ${contacts.length ? `<section class="wrap split"><h2>People (${fmtNum(contacts.length)})</h2><ul class="posts">${contactRows}</ul></section>` : ''}
@@ -996,6 +673,251 @@ async function handleFilm(request, env) {
   return new Response(bytes.slice(start, end + 1), { status: 206, headers })
 }
 
+async function runDailyIncrementalSync(env) {
+  const since = new Date(Date.now() - 4 * 86400000).toISOString().slice(0, 10)
+  const now = new Date().toISOString()
+  const feeds = [
+    {
+      sourceId: 'ny-erie-buffalo-building-permits',
+      jur: 'ny/erie/buffalo',
+      url: `https://data.buffalony.gov/resource/9p2d-f3yt.json?$limit=500&$where=issued>='${since}'&$order=issued%20DESC`,
+      parse: data => (Array.isArray(data) ? data : []).map(r => ({
+        num: r.apno, type: r.aptype, desc: r.descofwork, addr: r.stname, city: r.city || 'Buffalo',
+        zip: r.zip, val: r.value ? Number(r.value) : null, issued: String(r.issued || '').slice(0, 10) || null,
+        parcel: r.sbl || null, lat: Number(r.latitude), lng: Number(r.longitude),
+      })),
+    },
+    {
+      sourceId: 'ny-new-york-city-building-permits',
+      jur: 'ny/new-york-city',
+      url: `https://data.cityofnewyork.us/resource/rbx6-tga4.json?$limit=500&$where=issued_date>='${since}'&$order=issued_date%20DESC`,
+      parse: data => (Array.isArray(data) ? data : []).map(r => {
+        const jfn = String(r.job_filing_number || '').trim()
+        const jm = jfn.match(/^([MBQXRS]\d{8})/i)
+        return {
+          num: (r.work_permit && !/not yet issued/i.test(r.work_permit)) ? r.work_permit : r.tracking_number,
+          parentJob: jm ? jm[1].toUpperCase() : null,
+          parentOrigin: jm ? 'official_job_id' : null,
+          fullFiling: jm ? jfn : null,
+          type: r.work_type || r.filing_reason, desc: r.job_description,
+          addr: [r.house_no, r.street_name].filter(Boolean).join(' '), city: r.borough || 'New York',
+          zip: r.zip_code, val: r.estimated_job_costs ? Number(r.estimated_job_costs) : null,
+          issued: String(r.issued_date || '').slice(0, 10) || null,
+          parcel: r.bbl || null, bin: r.bin || null, lat: Number(r.latitude), lng: Number(r.longitude),
+        }
+      }),
+    },
+    {
+      sourceId: 'ny-nyc-dob-electrical-permits',
+      jur: 'ny/new-york-city',
+      url: `https://data.cityofnewyork.us/resource/dm9a-ab7w.json?$limit=500&$where=permit_issued_date>='${since}'&$order=permit_issued_date%20DESC`,
+      parse: data => (Array.isArray(data) ? data : []).map(r => {
+        const jfn = String(r.job_filing_number || '').trim()
+        const jm = String(r.job_number || jfn).match(/^([MBQXRS]\d{8})/i)
+        return {
+          num: jfn, parentJob: jm ? jm[1].toUpperCase() : null, parentOrigin: jm ? 'official_job_id' : null,
+          fullFiling: jfn, type: `Electrical - ${r.filing_type || 'Permit'}`, desc: r.job_description,
+          addr: [r.house_number, r.street_name].filter(Boolean).join(' '), city: r.borough || 'New York',
+          zip: r.zip_code, val: null, issued: String(r.permit_issued_date || '').slice(0, 10) || null,
+          parcel: r.gis_bbl || null, bin: r.bin || null, trade: 'electrical',
+          lat: Number(r.gis_latitude), lng: Number(r.gis_longitude),
+        }
+      }),
+    },
+    {
+      sourceId: 'ny-nyc-dob-elevator-permits',
+      jur: 'ny/new-york-city',
+      url: `https://data.cityofnewyork.us/resource/kfp4-dz4h.json?$limit=300&$where=permit_entire_date>='${since}'&$order=permit_entire_date%20DESC`,
+      parse: data => (Array.isArray(data) ? data : []).map(r => {
+        const jfn = String(r.job_filing_number || '').trim()
+        const jm = String(r.job_number || jfn).match(/^([MBQXRS]\d{8})/i)
+        return {
+          num: jfn, parentJob: jm ? jm[1].toUpperCase() : null, parentOrigin: jm ? 'official_job_id' : null,
+          fullFiling: jfn, type: `Elevator - ${r.elevatordevicetype || 'Permit'}`, desc: r.descriptionofwork,
+          addr: [r.house_number, r.street_name].filter(Boolean).join(' '), city: r.borough || 'New York',
+          zip: r.zip, val: r.estimated_cost ? Number(r.estimated_cost) : null,
+          issued: String(r.permit_entire_date || '').slice(0, 10) || null,
+          parcel: r.bbl || null, bin: r.bin || null, trade: 'elevator',
+          lat: Number(r.latitude), lng: Number(r.longitude),
+        }
+      }),
+    },
+    {
+      sourceId: 'dc-building-permits-2026',
+      jur: 'dc',
+      // DC Layer 4 = "Building Permits - Last 30 Days" (auto-rolls across year boundaries cleanly!)
+      url: `https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/FeatureServer/4/query?where=1%3D1&outFields=PERMIT_ID,ISSUE_DATE,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,FULL_ADDRESS,DESC_OF_WORK,SSL,ZIPCODE,LATITUDE,LONGITUDE&orderByFields=ISSUE_DATE+DESC&resultRecordCount=400&returnGeometry=false&f=json`,
+      parse: data => (data?.features || []).map(ft => {
+        const a = ft.attributes || {}
+        const iso = a.ISSUE_DATE ? new Date(Number(a.ISSUE_DATE)).toISOString().slice(0, 10) : null
+        return {
+          num: a.PERMIT_ID, fullFiling: a.PERMIT_ID,
+          type: [a.PERMIT_TYPE_NAME, a.PERMIT_SUBTYPE_NAME].filter(Boolean).join(' - ') || null,
+          desc: a.DESC_OF_WORK ? String(a.DESC_OF_WORK).slice(0, 800) : null,
+          addr: a.FULL_ADDRESS || null, city: 'Washington', zip: a.ZIPCODE ? String(a.ZIPCODE).slice(0, 5) : null,
+          val: null, issued: iso, parcel: a.SSL ? String(a.SSL).replace(/\s+/g, ' ').trim() : null,
+          lat: Number(a.LATITUDE), lng: Number(a.LONGITUDE),
+        }
+      }),
+    },
+  ]
+
+  const results = []
+  for (const f of feeds) {
+    const runId = crypto.randomUUID()
+    const started = new Date().toISOString()
+    try {
+      await env.DB.prepare(`INSERT INTO ingest_runs (id, source_id, started_at, status) VALUES (?, ?, ?, 'running')`)
+        .bind(runId, f.sourceId, started).run()
+
+      const res = await fetch(f.url, { headers: { 'User-Agent': 'LegitCrewsCron/1.0 (hello@legitcrews.com)' } })
+      if (!res.ok) throw new Error(`HTTP ${res.status}`)
+      const raw = await res.json()
+      const parsed = f.parse(raw).filter(p => p.num)
+      let maxDate = null
+      const stmts = parsed.map(p => {
+        if (p.issued && (!maxDate || p.issued > maxDate)) maxDate = p.issued
+        return env.DB.prepare(`
+          INSERT INTO permits (
+            id, jurisdiction_path, source_id, permit_number, is_owner_builder, permit_type, work_description,
+            site_address, raw_address, city, zip, valuation_usd, status, issued_on, original_issued_on,
+            parent_job_number, parent_ref_origin, full_filing_number, trade_slug, parcel_id, building_id,
+            site_lat, site_lng, last_seen_at
+          )
+          VALUES (?, ?, ?, ?, 0, ?, ?, ?, ?, ?, ?, ?, 'issued', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+          ON CONFLICT(jurisdiction_path, source_id, permit_number) DO UPDATE SET
+            last_seen_at = excluded.last_seen_at,
+            issued_on = COALESCE(excluded.issued_on, permits.issued_on)
+        `).bind(
+          crypto.randomUUID(), f.jur, f.sourceId, String(p.num).trim(),
+          p.type || null, p.desc || null, p.addr || null, p.addr || null,
+          p.city || null, p.zip || null, Number.isFinite(p.val) ? p.val : null,
+          p.issued, p.issued, p.parentJob || null, p.parentOrigin || null, p.fullFiling || null,
+          p.trade || null, p.parcel || null, p.bin || null,
+          Number.isFinite(p.lat) ? p.lat : null, Number.isFinite(p.lng) ? p.lng : null, now
+        )
+      })
+      for (let i = 0; i < stmts.length; i += 50) await env.DB.batch(stmts.slice(i, i + 50))
+
+      const finished = new Date().toISOString()
+      await env.DB.prepare(`UPDATE ingest_runs SET finished_at=?, status=?, extractions_count=? WHERE id=?`)
+        .bind(finished, parsed.length ? 'succeeded' : 'skipped_unchanged', parsed.length, runId).run()
+      await env.DB.prepare(`UPDATE sources SET last_watermark=COALESCE(?, last_watermark), consecutive_failures=0, last_error=NULL WHERE id=?`)
+        .bind(maxDate, f.sourceId).run()
+      if (maxDate) {
+        await env.DB.prepare(`UPDATE source_coverage SET date_max=CASE WHEN date_max IS NULL OR ?>date_max THEN ? ELSE date_max END, last_checked_at=? WHERE source_id=?`)
+          .bind(maxDate, maxDate, finished, f.sourceId).run()
+      }
+      results.push({ sourceId: f.sourceId, status: 'succeeded', rows: parsed.length, maxDate })
+    } catch (err) {
+      const msg = String(err?.message || err).slice(0, 300)
+      await env.DB.prepare(`UPDATE ingest_runs SET finished_at=?, status='failed', error_message=? WHERE id=?`)
+        .bind(new Date().toISOString(), msg, runId).run()
+      await env.DB.prepare(`UPDATE sources SET consecutive_failures=consecutive_failures+1, last_error=? WHERE id=?`)
+        .bind(msg, f.sourceId).run()
+      results.push({ sourceId: f.sourceId, status: 'failed', error: msg })
+    }
+  }
+  return { ran_at: now, since, results }
+}
+
+async function handleApiOpsStatus(env) {
+  const [runs, sources, coverage, candidates, audits] = await Promise.all([
+    env.DB.prepare(`SELECT id, source_id, started_at, finished_at, status, extractions_count, claims_count, error_message FROM ingest_runs ORDER BY started_at DESC LIMIT 30`).all(),
+    env.DB.prepare(`SELECT id, jurisdiction_path, name, records, schedule, lifecycle_status, adapter_type, last_watermark, consecutive_failures, last_error FROM sources WHERE adapter_type IS NOT NULL OR consecutive_failures > 0 ORDER BY jurisdiction_path, records`).all(),
+    env.DB.prepare(`SELECT * FROM source_coverage ORDER BY jurisdiction_path, records`).all(),
+    env.DB.prepare(`SELECT id, jurisdiction_path, host_platform, records_guess, title, url, last_modified_remote, status, discovered_at FROM source_candidates ORDER BY status ASC, jurisdiction_path ASC, title ASC LIMIT 80`).all(),
+    env.DB.prepare(`SELECT id, scope, status, summary_json, findings_json, created_at FROM integrity_audits ORDER BY created_at DESC LIMIT 5`).all(),
+  ])
+  return Response.json({
+    generated_at: new Date().toISOString(),
+    latest_audit: audits.results?.[0] ? {
+      ...audits.results[0],
+      summary: parseJson(audits.results[0].summary_json, {}),
+      findings: parseJson(audits.results[0].findings_json, []),
+    } : null,
+    active_sources: sources.results || [],
+    coverage: coverage.results || [],
+    recent_runs: runs.results || [],
+    source_candidates: candidates.results || [],
+  }, { headers: { 'Cache-Control': 'no-store' } })
+}
+
+async function handleOpsPage(env) {
+  const data = await (await handleApiOpsStatus(env)).json()
+  const audit = data.latest_audit
+  const s = audit?.summary || {}
+  const badge = st => {
+    const c = st === 'succeeded' || st === 'pass' || st === 'active' ? '#166534' : st === 'failed' || st === 'fail' ? '#991b1b' : '#854d0e'
+    const bg = st === 'succeeded' || st === 'pass' || st === 'active' ? '#dcfce7' : st === 'failed' || st === 'fail' ? '#fee2e2' : '#fef9c3'
+    return `<span style="display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;color:${c};background:${bg}">${esc(st || 'unknown')}</span>`
+  }
+
+  const runRows = data.recent_runs.map(r => `<tr>
+    <td><code>${esc(r.source_id)}</code></td>
+    <td>${badge(r.status)}</td>
+    <td>${esc(String(r.started_at || '').replace('T', ' ').slice(0, 19))}</td>
+    <td style="text-align:right">${Number(r.extractions_count || 0).toLocaleString('en-US')}</td>
+    <td style="color:#991b1b;font-size:12px">${esc(r.error_message || '')}</td>
+  </tr>`).join('')
+
+  const covRows = data.coverage.map(c => `<tr>
+    <td><code>${esc(c.jurisdiction_path)}</code></td>
+    <td><code>${esc(c.source_id)}</code></td>
+    <td>${esc(c.records)}</td>
+    <td style="text-align:right">${Number(c.ingested_rows || 0).toLocaleString('en-US')}</td>
+    <td>${esc(c.date_min || '—')} → ${esc(c.date_max || '—')}</td>
+    <td>${c.is_complete_window ? badge('active') : badge('partial')}</td>
+    <td style="text-align:right">${c.license_match_rate != null ? `${(c.license_match_rate * 100).toFixed(1)}%` : '—'}</td>
+  </tr>`).join('')
+
+  const candRows = data.source_candidates.map(c => `<tr>
+    <td>${badge(c.status)}</td>
+    <td><code>${esc(c.jurisdiction_path)}</code></td>
+    <td>${esc(c.records_guess)}</td>
+    <td><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a></td>
+    <td>${esc(c.host_platform)}</td>
+    <td>${esc(c.last_modified_remote || '—')}</td>
+  </tr>`).join('')
+
+  const findingRows = (audit?.findings || []).map(f => `<li>${badge(f.severity)} <strong>${esc(f.code)}</strong>: ${esc(f.message)}</li>`).join('')
+
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>LegitCrews Ops — Jobs, Source Catalog & Integrity</title>
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:1180px;margin:0 auto;padding:24px;color:#111827;background:#f9fafb}
+    h1{margin:0 0 6px} h2{margin:28px 0 10px;font-size:18px;border-bottom:1px solid #e5e7eb;padding-bottom:6px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:16px 0}
+    .card{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:14px}
+    .card small{color:#6b7280;display:block;font-size:12px} .card strong{font-size:22px}
+    table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e5e7eb;border-radius:8px;overflow:hidden;font-size:13px}
+    th,td{padding:8px 10px;border-bottom:1px solid #f3f4f6;text-align:left;vertical-align:top}
+    th{background:#f3f4f6;font-weight:600} code{font-size:12px;background:#f3f4f6;padding:1px 5px;border-radius:4px}
+    a{color:#1d4ed8;text-decoration:none} a:hover{text-decoration:underline}
+  </style></head><body>
+  <h1>LegitCrews Ops — Continuous Ingestion &amp; Catalog</h1>
+  <p style="color:#4b5563;margin:0 0 16px">Cloudflare Workers + D1 live state · Audit: ${audit ? badge(audit.status) : badge('none')} · <a href="/api/ops/status">JSON API</a> · <a href="/">Home</a></p>
+  <div class="grid">
+    <div class="card"><small>Businesses</small><strong>${Number(s.businesses || 0).toLocaleString('en-US')}</strong></div>
+    <div class="card"><small>Indexable Pros</small><strong>${Number(s.indexable || 0).toLocaleString('en-US')}</strong></div>
+    <div class="card"><small>Licenses</small><strong>${Number(s.licenses || 0).toLocaleString('en-US')}</strong></div>
+    <div class="card"><small>Permits</small><strong>${Number(s.permits || 0).toLocaleString('en-US')}</strong></div>
+    <div class="card"><small>Websites</small><strong>${Number(s.websites || 0).toLocaleString('en-US')}</strong></div>
+    <div class="card"><small>Plan 12 Projects</small><strong>${Number(s.projects || 0).toLocaleString('en-US')}</strong></div>
+    <div class="card"><small>Discovered Candidates</small><strong>${Number(data.source_candidates.length || 0).toLocaleString('en-US')}</strong></div>
+  </div>
+  ${findingRows ? `<h2>Latest Integrity Audit Findings (${esc(String(audit.created_at || '').slice(0, 19))})</h2><ul style="line-height:1.7">${findingRows}</ul>` : ''}
+  <h2>Source Coverage &amp; Watermarks</h2>
+  <table><thead><tr><th>Jurisdiction</th><th>Source</th><th>Kind</th><th>Rows</th><th>Date Window</th><th>Window</th><th>Match Rate</th></tr></thead><tbody>${covRows}</tbody></table>
+  <h2>Recent Async Job Runs (ingest_runs)</h2>
+  <table><thead><tr><th>Source</th><th>Status</th><th>Started (UTC)</th><th>Rows</th><th>Error</th></tr></thead><tbody>${runRows}</tbody></table>
+  <h2>Auto-Discovered Source Candidates (Loop 0 Queue)</h2>
+  <table><thead><tr><th>Status</th><th>Jurisdiction</th><th>Kind</th><th>Dataset / Layer</th><th>Platform</th><th>Updated</th></tr></thead><tbody>${candRows}</tbody></table>
+  </body></html>`
+  return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' } })
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url)
@@ -1003,6 +925,15 @@ export default {
 
     if (path.startsWith('/film/')) return handleFilm(request, env)
     if (path === '/sitemap-businesses.xml') return handleBusinessesSitemap(env)
+    if (path === '/resources/jobs') return handleJobsCallback(request, env)
+    if (path === '/ops' || path === '/ops/') return handleOpsPage(env)
+    if (path === '/api/ops/status') return handleApiOpsStatus(env)
+    if (path === '/api/ops/run-daily' && request.method === 'POST') {
+      if (env.OPS_TOKEN && request.headers.get('Authorization') !== `Bearer ${env.OPS_TOKEN}`) {
+        return Response.json({ error: 'Unauthorized' }, { status: 401 })
+      }
+      return Response.json(await runDailyIncrementalSync(env), { headers: { 'Cache-Control': 'no-store' } })
+    }
     if (path === '/api/businesses') return handleApiBusinesses(request, env)
     if (path === '/api/search') return handleApiSearch(request, env)
     if (path === '/search' || path === '/search/') return handleSearchPage(request, env)
@@ -1013,39 +944,7 @@ export default {
     return env.ASSETS.fetch(request)
   },
 
-  // Ready for Cloudflare Cron Triggers (daily incremental open-data permit ingestion directly into D1)
   async scheduled(event, env, ctx) {
-    const since = new Date(Date.now() - 3 * 86400000).toISOString().slice(0, 10)
-    const feeds = [
-      {
-        sourceId: 'ny-erie-buffalo-building-permits',
-        jur: 'ny/erie/buffalo',
-        url: `https://data.buffalony.gov/resource/9p2d-f3yt.json?$limit=500&$where=issued>='${since}'&$order=issued%20DESC`,
-        map: r => ({ num: r.apno, type: r.aptype, desc: r.descofwork, addr: r.stname, city: r.city || 'Buffalo', zip: r.zip, val: r.value ? Number(r.value) : null, issued: String(r.issued || '').slice(0, 10) || null }),
-      },
-      {
-        sourceId: 'ny-new-york-city-building-permits',
-        jur: 'ny/new-york-city',
-        url: `https://data.cityofnewyork.us/resource/rbx6-tga4.json?$limit=500&$where=issued_date>='${since}'&$order=issued_date%20DESC`,
-        map: r => ({ num: r.work_permit || r.job_filing_number, type: r.work_type || r.filing_reason, desc: r.job_description, addr: [r.house_no, r.street_name].filter(Boolean).join(' '), city: r.borough || 'New York', zip: r.zip_code, val: r.estimated_job_costs ? Number(r.estimated_job_costs) : null, issued: String(r.issued_date || '').slice(0, 10) || null }),
-      },
-    ]
-    const now = new Date().toISOString()
-    for (const f of feeds) {
-      try {
-        const res = await fetch(f.url, { headers: { 'User-Agent': 'LegitCrewsCron/1.0' } })
-        if (!res.ok) continue
-        const rows = await res.json()
-        if (!Array.isArray(rows) || !rows.length) continue
-        const stmts = rows.map(f.map).filter(p => p.num).map(p =>
-          env.DB.prepare(`
-            INSERT INTO permits (id, jurisdiction_path, source_id, permit_number, is_owner_builder, permit_type, work_description, site_address, city, zip, valuation_usd, status, issued_on, last_seen_at)
-            VALUES (?, ?, ?, ?, 0, ?, ?, ?, ?, ?, ?, 'issued', ?, ?)
-            ON CONFLICT(jurisdiction_path, source_id, permit_number) DO UPDATE SET last_seen_at=excluded.last_seen_at
-          `).bind(crypto.randomUUID(), f.jur, f.sourceId, String(p.num).trim(), p.type || null, p.desc || null, p.addr || null, p.city || null, p.zip || null, Number.isFinite(p.val) ? p.val : null, p.issued, now)
-        )
-        for (let i = 0; i < stmts.length; i += 50) await env.DB.batch(stmts.slice(i, i + 50))
-      } catch {}
-    }
+    ctx.waitUntil(runDailyIncrementalSync(env))
   },
 }

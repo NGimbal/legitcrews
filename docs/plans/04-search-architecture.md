@@ -55,13 +55,26 @@ Use indexed `licenses.normalized_license_number` for exact and prefix lookup. Sh
 
 ### 3. Directory ordering
 
-The current Worker boosts permit and active-license counts in text results and uses permit volume heavily in browse results. Compare that baseline with the following proposed order.
+The Worker uses one query, in [`worker/directory.js`](../../worker/directory.js), for `/search/`, `/api/search` and `/api/businesses`.
 
-1. Respect explicit filters. Put exact license matches in the correct jurisdiction and class first, even for historical lookups. Show distinct holders when the number is ambiguous.
-2. For name searches, prioritize exact legal names and aliases, then weighted FTS5 relevance. For browsing, match the requested trade and place and show why each record appears, such as a local license, documented work or a claimed service area.
-3. Use current, relevant credentials to break comparable browse matches. Keep sparse records findable. End with legal name and stable ID for consistent pagination. A high permit count should never displace a precise identity match.
+1. Put an exact business name or license number match first. A high permit count never displaces a precise identity match.
+2. Then put businesses that have at least one active license and at least one matching permit in the past 12 months.
+3. Then sort by the number of matching permits in the past 12 months. A permit matches when it fits the place, trade and project type filters. End with license counts, legal name and ID so pages stay stable.
 
-The directory answers who matches the query. Label default results by relevance. Preserve the same interpretation in HTML and JSON. [Optional score sorts](09-contractor-scores.md#public-and-ai-access) can be evaluated later without changing default lookup.
+Sparse records stay in the list, lower down. The median permit value uses the same matching permits and skips values under $100, because filers type $1 when they don't give a value. Project types come from the generated `permits.project_type` column in [migration 0011](../../migrations/0011_permit_project_type.sql).
+
+| Parameter | Meaning |
+| --- | --- |
+| `q`, `place`, `trade`, `segment` | Text, place path, trade slug and work segment |
+| `project` | Project type slug. Repeat it to match any of several |
+| `min_value`, `max_value` | Range for the median permit value. Accepts `25000`, `$25,000` and `25k` |
+| `licensed=1`, `permits=1` | Require an active license, or a matching permit in the past 12 months |
+| `sort` | `permits` (default), `match`, `newest`, `value-high` or `value-low` |
+| `limit`, `offset` | Paging on `/api/businesses` |
+
+Both APIs answer 503 with `directory_unavailable` when D1 fails.
+
+The directory answers who matches the query. Preserve the same interpretation in HTML and JSON. [Optional score sorts](09-contractor-scores.md#public-and-ai-access) can be evaluated later without changing default lookup.
 
 ### 4. Search experience
 
