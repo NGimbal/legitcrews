@@ -6,7 +6,7 @@
 
 import { handleJobsCallback } from './jobs.js'
 import { esc, fmtDate, fmtDollars, fmtNum, fmtPhone, fmtTrade, parseJson } from './format.js'
-import { MIN_REAL_VALUE, PROJECT_TYPES, isStopWord, parseFilters, permitWindow, queryDirectory, tokenize } from './directory.js'
+import { MIN_REAL_VALUE, PROJECT_TYPES, isStopWord, parseFilters, permitCoverage, permitWindow, queryDirectory, tokenize } from './directory.js'
 import { siteFooter, siteHeader } from '../src/lib/chrome.mjs'
 import { renderSearch } from './search-page.js'
 
@@ -303,12 +303,25 @@ async function handleSearchPage(request, env) {
     console.error('Directory query failed', err)
   }
 
+  // A short list in one place can mean its permits don't name the crew. Say so, and count who we left out.
+  let gap = null
+  if (result && result.total < pageSize && filters.place && !filters.q && (filters.projects.length || filters.permits)) {
+    try {
+      const wider = { ...filters, projects: [], permits: false, minValue: null, maxValue: null, unpriced: false, licensed: true }
+      const [coverage, licensed] = await Promise.all([permitCoverage(env.DB, filters), queryDirectory(env.DB, wider, { limit: 1 })])
+      if (coverage.total >= 50 && coverage.licensed < coverage.total / 4 && licensed.total > result.total) gap = { ...coverage, wider, crews: licensed.total }
+    } catch (err) {
+      console.error('Permit coverage check failed', err)
+    }
+  }
+
   const { heading, body } = renderSearch({
     filters,
     typed,
     inferred: intent.inferredPlace || intent.inferredTrade,
     literal,
     result,
+    gap,
     page,
     pageSize,
     places,

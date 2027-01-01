@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { readFileSync, readdirSync } from 'node:fs'
 import { DatabaseSync } from 'node:sqlite'
 import test from 'node:test'
-import { PROJECT_TYPES, filtersToQuery, parseFilters, parseMoney, permitWindow, queryDirectory } from '../worker/directory.js'
+import { PROJECT_TYPES, filtersToQuery, parseFilters, parseMoney, permitCoverage, permitWindow, queryDirectory } from '../worker/directory.js'
 
 const NOW = new Date('2027-01-01T12:00:00Z')
 const db = new DatabaseSync(':memory:')
@@ -69,6 +69,15 @@ test('the value range filters on the median, and either end can be open', async 
   assert.deepEqual(await ids('min_value=100k'), ['licensed-3'])
   assert.deepEqual(await ids('max_value=30000'), ['licensed-2'])
   assert.deepEqual(await ids('sort=value-low&min_value=1'), ['licensed-2', 'licensed-3'])
+})
+
+test('unpriced keeps crews with no known value, but not crews with no permits', async () => {
+  assert.deepEqual(await ids('min_value=20000&max_value=30000&unpriced=1'), ['licensed-2', 'busy-unlicensed'])
+})
+
+test('permit coverage counts permits nobody is tied to', async () => {
+  permit(null, { type: 'REPAIR', desc: 'new roof', place: 'ny/erie' })
+  assert.deepEqual({ ...await permitCoverage(d1, parseFilters(new URLSearchParams('place=ny/erie&project=roofing')), { now: NOW }) }, { total: 2, licensed: 1 })
 })
 
 test('project, trade and place narrow which permits count', async () => {

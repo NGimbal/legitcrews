@@ -108,6 +108,7 @@ export function parseFilters(sp) {
     projects: Object.keys(PROJECT_TYPES).filter(t => projects.includes(t)),
     minValue,
     maxValue,
+    unpriced: sp.get('unpriced') === '1',
     licensed: sp.get('licensed') === '1',
     permits: sp.get('permits') === '1',
     sort: pick(SORTS, get('sort')) || 'permits',
@@ -124,6 +125,7 @@ export function filtersToQuery(f, extra = {}) {
   for (const p of f.projects || []) sp.append('project', p)
   if (f.minValue) sp.set('min_value', String(f.minValue))
   if (f.maxValue) sp.set('max_value', String(f.maxValue))
+  if (f.unpriced && (f.minValue || f.maxValue)) sp.set('unpriced', '1')
   if (f.licensed) sp.set('licensed', '1')
   if (f.permits) sp.set('permits', '1')
   if (f.sort && f.sort !== 'permits') sp.set('sort', f.sort)
@@ -191,7 +193,7 @@ const inPlace = (col, place) => [`(${col} = ? OR (${col} >= ? AND ${col} < ?))`,
 
 /** The permits that count toward a crew's numbers: recent ones that fit the filters. */
 function permitConditions({ place, trade, projects }, { since, until }) {
-  const sql = ['business_id IS NOT NULL', 'issued_on BETWEEN ? AND ?']
+  const sql = ['issued_on BETWEEN ? AND ?']
   const params = [since, until]
   if (NYC_BOROUGHS[place]) {
     sql.push(`jurisdiction_path = 'ny/new-york-city' AND city = ?`)
@@ -234,10 +236,11 @@ const medianCtes = where => `
  * Throws when D1 fails: callers must not report an outage as an empty result.
  */
 export async function queryDirectory(db, filters, { limit = 25, offset = 0, now = new Date() } = {}) {
-  const { q, place, trade, segment, projects, minValue, maxValue, licensed, permits, sort } = filters
+  const { q, place, trade, segment, projects, minValue, maxValue, unpriced, licensed, permits, sort } = filters
   const window = permitWindow(now)
   const fts = buildFtsQuery(q)
   const permit = permitConditions(filters, window)
+  permit.sql += ' AND business_id IS NOT NULL'
   const hasRange = minValue !== null || maxValue !== null
   const needsMedian = hasRange || sort === 'value-high' || sort === 'value-low'
 
@@ -288,9 +291,11 @@ export async function queryDirectory(db, filters, { limit = 25, offset = 0, now 
   if (needsMedian) {
     ctes.push(medianCtes(permit.sql + onlyFound))
     cteParams.push(...permit.params)
-    joins.push(`${hasRange ? 'JOIN' : 'LEFT JOIN'} med m ON m.business_id = b.id`)
-    if (minValue !== null) { where.push('m.median_value >= ?'); params.push(minValue) }
-    if (maxValue !== null) { where.push('m.median_value <= ?'); params.push(maxValue) }
+    // unpriced keeps crews whose matching permits never came with a value.
+    const orUnknown = unpriced ? ' OR m.median_value IS NULL' : ''
+    joins.push('LEFT JOIN med m ON m.business_id = b.id')
+    if (minValue !== null) { where.push(`(m.median_value >= ?${orUnknown})`); params.push(minValue) }
+    if (maxValue !== null) { where.push(`(m.median_value <= ?${orUnknown})`); params.push(maxValue) }
   }
 
   if (trade) {
@@ -361,4 +366,18 @@ export async function queryDirectory(db, filters, { limit = 25, offset = 0, now 
       jurisdictions: parseJson(r.jurisdictions_json),
     })),
   }
+}
+
+/**
+ * How many recent permits fit the place, trade and project filters, and how many of those we can tie
+ * to a crew with an active license. Some cities never say who did the work, so the gap can be huge.
+ */
+export async function permitCoverage(db, filters, { now = new Date() } = {}) {
+  const permit = permitConditions(filters, permitWindow(now))
+  const res = await db.prepare(`
+    SELECT COUNT(*) AS total,
+           COALESCE(SUM(business_id IN (SELECT id FROM businesses WHERE active_license_count > 0)), 0) AS licensed
+    FROM permits WHERE ${permit.sql}
+  `).bind(...permit.params).all()
+  return res.results[0]
 }

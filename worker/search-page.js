@@ -23,9 +23,10 @@ const options = (entries, selected) => entries.map(([v, label]) => `<option valu
  * @param inferred true when we turned some of those words into a place or trade filter
  * @param literal  true when they asked us to search the words as typed
  * @param result   queryDirectory() output, or null when the database is down
+ * @param gap      permitCoverage() plus the wider search to offer, when a place's permits rarely name a crew
  */
-export function renderSearch({ filters, typed, inferred, literal, result, page, pageSize, places, matchedPlaces }) {
-  const { q, place, trade, segment, projects, minValue, maxValue, licensed, permits, sort } = filters
+export function renderSearch({ filters, typed, inferred, literal, result, gap, page, pageSize, places, matchedPlaces }) {
+  const { q, place, trade, segment, projects, minValue, maxValue, unpriced, licensed, permits, sort } = filters
   const href = (overrides = {}, pageNo = 1) => {
     const qs = filtersToQuery({ ...filters, ...overrides }, { literal: literal ? 1 : '', page: pageNo > 1 ? pageNo : '' })
     return esc(`/search/${qs ? `?${qs}` : ''}`)
@@ -36,7 +37,7 @@ export function renderSearch({ filters, typed, inferred, literal, result, page, 
     place && [placeLabel, { place: '' }],
     trade && [tradeLabel(trade), { trade: '' }],
     ...projects.map(p => [PROJECT_TYPES[p], { projects: projects.filter(x => x !== p) }]),
-    (minValue || maxValue) && [`Median permit: ${valueLabel(minValue, maxValue)}`, { minValue: null, maxValue: null }],
+    (minValue || maxValue) && [`Median permit: ${valueLabel(minValue, maxValue)}${unpriced ? ', or unknown' : ''}`, { minValue: null, maxValue: null }],
     segment && [`Works on ${SEGMENTS[segment].toLowerCase()}`, { segment: '' }],
     licensed && ['Has an active license', { licensed: false }],
     permits && ['Pulled a permit lately', { permits: false }],
@@ -86,12 +87,13 @@ export function renderSearch({ filters, typed, inferred, literal, result, page, 
             </fieldset>
             <fieldset>
               <legend>How big are their jobs?</legend>
-              <p class="hint" id="value-hint">We take the median value of the permits they pulled in the past 12 months. Not every city publishes values, so this leaves out crews without one.</p>
+              <p class="hint" id="value-hint">We take the median value of the permits they pulled in the past 12 months. Not every city publishes values.</p>
               <div class="range">
                 <label><span>From</span><input type="text" inputmode="decimal" id="min-value" name="min_value" value="${minValue ? esc(fmtDollars(minValue)) : ''}" placeholder="$0" aria-describedby="value-hint"></label>
                 <label><span>To</span><input type="text" inputmode="decimal" id="max-value" name="max_value" value="${maxValue ? esc(fmtDollars(maxValue)) : ''}" placeholder="No limit" aria-describedby="value-hint"></label>
               </div>
               <div class="presets">${VALUE_PRESETS.map(([min, max, label]) => `<button type="button" class="chip" data-min="${min ?? ''}" data-max="${max ?? ''}">${label}</button>`).join('')}</div>
+              <label class="check"><input type="checkbox" name="unpriced" value="1"${unpriced ? ' checked' : ''}> Keep crews when we don't know their permit values</label>
             </fieldset>
             <fieldset>
               <legend>What do they work on?</legend>
@@ -119,6 +121,7 @@ export function renderSearch({ filters, typed, inferred, literal, result, page, 
     const chips = active.length ? `<p class="active-filters">${active.map(([label, off]) => `<a class="chip is-selected" href="${href(off)}" aria-label="Remove ${esc(label)}">${esc(label)} <span aria-hidden="true">×</span></a>`).join('')}<a class="clear" href="${href({ place: '', trade: '', segment: '', projects: [], minValue: null, maxValue: null, licensed: false, permits: false })}">Clear them all</a></p>` : ''
     const notes = [
       inferred ? `We read “${esc(typed)}” as a place or a trade and set the filters for you. <a href="/search/?${esc(filtersToQuery({ q: typed }, { literal: 1 }))}">Search those exact words instead</a>.` : '',
+      gap ? `${esc(placeLabel)}'s permits rarely tell us which crew did the work. We found ${fmtNum(gap.total)} that match, but we can only tie ${fmtNum(gap.licensed)} to a crew with an active license. <a href="/search/?${esc(filtersToQuery(gap.wider))}">See all ${fmtNum(gap.crews)} licensed crews there, whatever the project</a>.` : '',
       matchedPlaces.length ? `Want the local rules? See ${matchedPlaces.map(p => `<a href="/${esc(p.path)}/">${esc(p.label)}</a>`).join(', ')}.` : '',
     ].filter(Boolean).map(n => `<p class="hint">${n}</p>`).join('')
 
@@ -187,6 +190,7 @@ const CLIENT_JS = `
       if (k.endsWith('_value')) v = v.replace(/[$,\\s]/g, '');
       if (v && !(k === 'sort' && v === 'permits')) sp.append(k, v);
     }
+    if (!sp.has('min_value') && !sp.has('max_value')) sp.delete('unpriced');
     const qs = sp.toString();
     return '/search/' + (qs ? '?' + qs : '');
   };

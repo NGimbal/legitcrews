@@ -68,6 +68,7 @@ Sparse records stay in the list, lower down. The median permit value uses the sa
 | `q`, `place`, `trade`, `segment` | Text, place path, trade slug and work segment |
 | `project` | Project type slug. Repeat it to match any of several |
 | `min_value`, `max_value` | Range for the median permit value. Accepts `25000`, `$25,000` and `25k` |
+| `unpriced=1` | With a value range, also keep crews whose matching permits have no value |
 | `licensed=1`, `permits=1` | Require an active license, or a matching permit in the past 12 months |
 | `sort` | `permits` (default), `match`, `newest`, `value-high` or `value-low` |
 | `limit`, `offset` | Paging on `/api/businesses` |
