@@ -9,7 +9,21 @@ console.log(`Uploading ${files.length} SQL chunks to remote Cloudflare D1 (legit
 for (let i = 0; i < files.length; i++) {
   const f = files[i]
   const t0 = Date.now()
-  execFileSync('npx', ['wrangler', 'd1', 'execute', 'legitcrews', '--remote', '--yes', `--file=${f}`], { stdio: 'pipe' })
+  let lastErr
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      execFileSync('npx', ['wrangler', 'd1', 'execute', 'legitcrews', '--remote', '--yes', `--file=${f}`], { stdio: 'pipe' })
+      lastErr = null
+      break
+    } catch (err) {
+      lastErr = err
+      if (attempt < 3) {
+        console.log(`  [${i + 1}/${files.length}] retry ${attempt}/2 for ${f}...`)
+        Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 2000 * attempt)
+      }
+    }
+  }
+  if (lastErr) throw lastErr
   console.log(`  [${i + 1}/${files.length}] OK ${f} (${((Date.now() - t0) / 1000).toFixed(1)}s)`)
 }
 console.log('All chunks uploaded to remote Cloudflare D1!')

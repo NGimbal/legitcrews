@@ -759,12 +759,18 @@ async function runDailyIncrementalSync(env) {
       sourceId: 'dc-building-permits-2026',
       jur: 'dc',
       // DC Layer 4 = "Building Permits - Last 30 Days" (auto-rolls across year boundaries cleanly!)
-      url: `https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/FeatureServer/4/query?where=1%3D1&outFields=PERMIT_ID,ISSUE_DATE,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,FULL_ADDRESS,DESC_OF_WORK,SSL,ZIPCODE,LATITUDE,LONGITUDE&orderByFields=ISSUE_DATE+DESC&resultRecordCount=400&returnGeometry=false&f=json`,
+      url: `https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/FeatureServer/4/query?where=1%3D1&outFields=PERMIT_ID,ISSUE_DATE,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,FULL_ADDRESS,DESC_OF_WORK,SSL,ZIPCODE,LATITUDE,LONGITUDE,PERMIT_APPLICANT,OWNER_NAME&orderByFields=ISSUE_DATE+DESC&resultRecordCount=400&returnGeometry=false&f=json`,
       parse: data => (data?.features || []).map(ft => {
         const a = ft.attributes || {}
         const iso = a.ISSUE_DATE ? new Date(Number(a.ISSUE_DATE)).toISOString().slice(0, 10) : null
+        const appRaw = String(a.PERMIT_APPLICANT || '').split(';').map(s => s.replace(/\s+/g, ' ').trim()).filter(s => s && !/^(na(\s*na)*|n\s*\/\s*a|null(\s*null)*|none|unknown)$/i.test(s))
+        const ownerNorm = String(a.OWNER_NAME || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
+        const nonOwner = appRaw.filter(p => { const pn = p.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); return pn && !(ownerNorm && (pn === ownerNorm || ownerNorm.includes(pn) || pn.includes(ownerNorm))) && !/^(owner|homeowner|self|same as owner)$/.test(pn) })
+        const isOwner = appRaw.length > 0 && nonOwner.length === 0
         return {
           num: a.PERMIT_ID, fullFiling: a.PERMIT_ID,
+          isOwner,
+          role: isOwner ? 'owner' : (nonOwner.length ? 'applicant' : 'unknown'),
           type: [a.PERMIT_TYPE_NAME, a.PERMIT_SUBTYPE_NAME].filter(Boolean).join(' - ') || null,
           desc: a.DESC_OF_WORK ? String(a.DESC_OF_WORK).slice(0, 800) : null,
           addr: a.FULL_ADDRESS || null, city: 'Washington', zip: a.ZIPCODE ? String(a.ZIPCODE).slice(0, 5) : null,
@@ -794,19 +800,21 @@ async function runDailyIncrementalSync(env) {
           INSERT INTO permits (
             id, jurisdiction_path, source_id, permit_number, is_owner_builder, permit_type, work_description,
             site_address, raw_address, city, zip, valuation_usd, status, issued_on, original_issued_on,
-            parent_job_number, parent_ref_origin, full_filing_number, trade_slug, parcel_id, building_id,
+            parent_job_number, parent_ref_origin, full_filing_number, contractor_role, trade_slug, parcel_id, building_id,
             site_lat, site_lng, last_seen_at
           )
-          VALUES (?, ?, ?, ?, 0, ?, ?, ?, ?, ?, ?, ?, 'issued', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+          VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'issued', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
           ON CONFLICT(jurisdiction_path, source_id, permit_number) DO UPDATE SET
             last_seen_at = excluded.last_seen_at,
+            is_owner_builder = excluded.is_owner_builder,
+            contractor_role = COALESCE(excluded.contractor_role, permits.contractor_role),
             issued_on = COALESCE(excluded.issued_on, permits.issued_on)
         `).bind(
-          crypto.randomUUID(), f.jur, f.sourceId, String(p.num).trim(),
+          crypto.randomUUID(), f.jur, f.sourceId, String(p.num).trim(), p.isOwner ? 1 : 0,
           p.type || null, p.desc || null, p.addr || null, p.addr || null,
           p.city || null, p.zip || null, Number.isFinite(p.val) ? p.val : null,
           p.issued, p.issued, p.parentJob || null, p.parentOrigin || null, p.fullFiling || null,
-          p.trade || null, p.parcel || null, p.bin || null,
+          p.role || null, p.trade || null, p.parcel || null, p.bin || null,
           Number.isFinite(p.lat) ? p.lat : null, Number.isFinite(p.lng) ? p.lng : null, now
         )
       })

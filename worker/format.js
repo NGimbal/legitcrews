@@ -19,4 +19,4 @@ export const fmtDate = d => {
 export const parseJson = (s, fallback = []) => {
   try { return JSON.parse(s || '[]') } catch { return fallback }
 }
-export const fmtTrade = t => String(t || '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase())
+export const fmtTrade = t => String(t || '').replace(/[-_]+/g, ' ').replace(/\b\w/g, c => c.toUpperCase())

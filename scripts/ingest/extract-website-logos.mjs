@@ -87,6 +87,15 @@ async function fetchWithTimeout(url, opts = {}, ms = 8000) {
   }
 }
 
+const DARK_BG_HINT_RE = /(?:[-_/.](?:white|light|ondark|inverse|neg)(?:[-_/.]|$)|logo-white|white-logo|onDark)/i
+
+function isWhiteOnlySvg(svg) {
+  const fills = [...svg.matchAll(/(?:fill|stroke)\s*[:=]\s*["']?\s*(#[0-9a-f]{3,6}|white|rgb\([^)]+\))/gi)].map(m => m[1].toLowerCase().replace(/\s+/g, ''))
+  if (!fills.length) return false
+  const isWhite = c => c === '#fff' || c === '#ffffff' || c === 'white' || c === 'rgb(255,255,255)'
+  return fills.every(isWhite)
+}
+
 async function findLogo(rootUrl) {
   const res = await fetchWithTimeout(rootUrl)
   if (!res || !res.ok) return null
@@ -96,7 +105,15 @@ async function findLogo(rootUrl) {
     const head = await fetchWithTimeout(url, { method: 'HEAD' }, 5000)
     const ct = head?.headers?.get('content-type') || ''
     if (head?.ok && (ct.startsWith('image/') || /\.(png|svg|webp|jpe?g)(\?|$)/i.test(url))) {
-      return url
+      let needsDark = DARK_BG_HINT_RE.test(url)
+      if (!needsDark && (ct.includes('svg') || /\.svg(\?|$)/i.test(url))) {
+        const svgRes = await fetchWithTimeout(url, {}, 5000)
+        if (svgRes?.ok) {
+          const svgTxt = await svgRes.text()
+          if (isWhiteOnlySvg(svgTxt)) needsDark = true
+        }
+      }
+      return needsDark ? `${url}#dark` : url
     }
   }
   return null

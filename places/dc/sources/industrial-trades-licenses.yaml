@@ -1,0 +1,18 @@
+id: dc-opla-industrial-trades
+name: DC Board of Industrial Trades Licenses (DLCP OPLA)
+records: licenses
+trades:
+  - electrical
+  - plumbing
+  - gas
+  - hvac
+  - low-voltage
+  - construction-trades
+url: https://govservices.dcra.dc.gov/oplaportal/Home/GetLicenseSearchDetailsByFilter
+parent_url: https://govservices.dcra.dc.gov/oplaportal/Home/GetLicenseSearchDetails
+format: api
+schedule: monthly
+access: allowed
+checked: opened
+notes: Official DC DLCP Board of Industrial Trades active contractor and master licenses covering Electrical, Plumbing, Gasfitting, Refrigeration/HVAC, and Elevator trades.
+enabled: true

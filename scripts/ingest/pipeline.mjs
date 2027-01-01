@@ -9,6 +9,11 @@ import { normalizeLicense, normalizeName, normalizePhone, sha256, storeObservati
 
 const COMPANY_HINT_RE = /\b(inc\.?|llc\.?|l\.l\.c\.?|corp\.?|corporation|ltd\.?|co\.?|company|lp|llp|pllc|pc|p\.c\.|enterprises?|group|services?|solutions?|contracting|contractors?|construction|mechanical|electrical|electric|plumbing|heating|cooling|hvac|roofing|siding|builders?|building|restoration|remodeling|renovation|improvements?|design|associates?|partners?|bros\.?|brothers|sons|family|systems?|tech|technologies|industries|industrial|commercial|supply|supplies|maintenance|management|properties|realty|development|holdings?|ventures?|works|ironworks|sheet metal|masonry|concrete|paving|asphalt|excavat|landscap|fence|fencing|solar|energy|power|fire|sprinkler|alarm|security|elevator|mold|environmental|abatement|insulation|drywall|painting|flooring|tile|glass|window|door|kitchen|bath|pool|drain|sewer|water|boiler|welding|rigging|scaffold|crane|demolition|trucking|hauling)\b|&/i
 
+const PLACEHOLDER_BIZ_RE = /^(na(\s*na)*|n\s*\/\s*a|null(\s*null)*|none|unknown|tbd|test|same|self|owner|homeowner)$/i
+export function isPlaceholderName(name) {
+  return !name || PLACEHOLDER_BIZ_RE.test(String(name).trim())
+}
+
 export function inferEntityKind(legalName, contactName) {
   const name = String(legalName || '').trim()
   if (!name) return 'company'
@@ -101,6 +106,7 @@ export function ingestNormalizedLicenses(db, {
     for (let i = 0; i < records.length; i++) {
       const r = records[i]
       const bizName = (r.businessName || r.legalName || '').trim()
+      if (isPlaceholderName(bizName)) continue
       const normName = normalizeName(bizName)
       const normLic = r.normalizedLicenseNumber || normalizeLicense(r.licenseNumber)
       if (!normName || !normLic) continue
@@ -270,9 +276,12 @@ export function ingestNormalizedPermits(db, {
     insObs: db.prepare(`INSERT INTO observations (id, source_id, run_id, jurisdiction_path, source_kind, url, final_url, http_status, content_type, content_sha256, byte_size, storage_uri, observed_at) VALUES (?, ?, ?, ?, 'permit_source', ?, ?, 200, ?, ?, ?, ?, ?)`),
     insExt: db.prepare(`INSERT INTO extractions (id, observation_id, record_type, extractor_name, extractor_version, source_locator_json, record_sha256, payload_json, confidence, extracted_at) VALUES (?, ?, 'permit_record', ?, ?, ?, ?, ?, 1.0, ?)`),
     insClaim: db.prepare(`INSERT INTO claims (id, extraction_id, observation_id, subject_type, subject_id, predicate, value_text, authority_rank, confidence, observed_at, status) VALUES (?, ?, ?, 'permit', ?, 'permit_status', ?, 75, 1.0, ?, 'active')`),
-    findLic: db.prepare(`SELECT id, business_id, contact_id FROM licenses WHERE normalized_license_number=? AND (jurisdiction_path=? OR jurisdiction_path=?) LIMIT 1`),
+    findLic: db.prepare(`SELECT l.id, l.business_id, l.contact_id, b.entity_kind FROM licenses l LEFT JOIN businesses b ON b.id = l.business_id WHERE l.normalized_license_number=? AND (l.jurisdiction_path=? OR l.jurisdiction_path=?) LIMIT 1`),
     findBiz: db.prepare(`SELECT id FROM businesses WHERE normalized_name=? AND (state=? OR jurisdictions_json LIKE ?) LIMIT 1`),
     insBiz: db.prepare(`INSERT INTO businesses (id, legal_name, normalized_name, city, state, trades_json, jurisdictions_json, entity_kind, created_at, updated_at) VALUES (?, ?, ?, ?, ?, '[]', ?, ?, ?, ?)`),
+    findContact: db.prepare(`SELECT id FROM contacts WHERE normalized_name=? LIMIT 1`),
+    insContact: db.prepare(`INSERT INTO contacts (id, full_name, normalized_name, created_at, updated_at) VALUES (?, ?, ?, ?, ?)`),
+    upsertLink: db.prepare(`INSERT INTO contact_business_links (id, contact_id, business_id, role, active, first_seen_at, last_seen_at) VALUES (?, ?, ?, 'qualifying_party', 1, ?, ?) ON CONFLICT(contact_id, business_id, role) DO UPDATE SET last_seen_at=excluded.last_seen_at`),
     upsertPermit: db.prepare(`
       INSERT INTO permits (
         id, jurisdiction_path, source_id, permit_number, business_id, contact_id, license_id,
@@ -285,6 +294,7 @@ export function ingestNormalizedPermits(db, {
       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
       ON CONFLICT(jurisdiction_path, source_id, permit_number) DO UPDATE SET
         status = COALESCE(excluded.status, permits.status),
+        is_owner_builder = excluded.is_owner_builder,
         business_id = COALESCE(excluded.business_id, permits.business_id),
         license_id = COALESCE(excluded.license_id, permits.license_id),
         original_issued_on = COALESCE(permits.original_issued_on, excluded.original_issued_on),
@@ -331,20 +341,42 @@ export function ingestNormalizedPermits(db, {
           const nl = normalizeLicense(r.licenseNumber)
           const hit = nl ? stmts.findLic.get(nl, jurisdictionPath, jurisdictionPath.split('/')[0]) : null
           if (hit) {
-            licId = hit.id; bizId = hit.business_id; contactId = hit.contact_id
-            matchMethod = 'exact_license'
-            matchedLicensed++
+            licId = hit.id
+            contactId = hit.contact_id
+            const hasDistinctCompany = Boolean(
+              hit.entity_kind === 'individual'
+              && r.contractorName
+              && !isPlaceholderName(r.contractorName)
+              && inferEntityKind(r.contractorName, r.contactName) === 'company'
+            )
+            if (!hasDistinctCompany) {
+              bizId = hit.business_id
+              matchMethod = 'exact_license'
+              matchedLicensed++
+            }
           }
         }
-        if (!bizId && r.contractorName) {
+        if (!bizId && r.contractorName && !isPlaceholderName(r.contractorName)) {
           const nb = normalizeName(r.contractorName)
           if (nb) {
             const hit = stmts.findBiz.get(nb, stateCode, `%"${jurisdictionPath}"%`)
-            if (hit) { bizId = hit.id; matchMethod = 'name_match'; matchedLicensed++ }
+            if (hit) { bizId = hit.id; matchMethod = licId ? 'qualifier_license' : 'name_match'; matchedLicensed++ }
             else {
               bizId = uuid()
-              matchMethod = 'new_from_permit'
+              matchMethod = licId ? 'qualifier_license' : 'new_from_permit'
               stmts.insBiz.run(bizId, r.contractorName.trim(), nb, r.city || null, stateCode, JSON.stringify([jurisdictionPath]), inferEntityKind(r.contractorName, r.contactName), now, now)
+              if (licId) matchedLicensed++
+            }
+            if (licId && bizId) {
+              if (!contactId && r.contactName) {
+                const nc = normalizeName(r.contactName)
+                if (nc) {
+                  const exC = stmts.findContact.get(nc)
+                  contactId = exC ? exC.id : uuid()
+                  if (!exC) stmts.insContact.run(contactId, r.contactName.trim(), nc, now, now)
+                }
+              }
+              if (contactId) stmts.upsertLink.run(uuid(), contactId, bizId, now, now)
             }
           }
         }

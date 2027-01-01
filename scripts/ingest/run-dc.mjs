@@ -6,6 +6,7 @@
  */
 import { openDb, syncStateSources } from './db.mjs'
 import { runArcgisAdapter } from './adapters/arcgis.mjs'
+import { isPlaceholderName } from './pipeline.mjs'
 
 function msToIso(ms) {
   if (!ms || !Number.isFinite(Number(ms))) return null
@@ -18,14 +19,31 @@ function parseUsAddress(raw) {
   if (!raw) return { street: null, city: null, state: null, zip: null }
   const s = String(raw).trim()
   const parts = s.split(',').map(p => p.trim()).filter(Boolean)
-  // e.g. "315 EVARTS ST NE, Washington, DC, 20002, USA" or "6209 WESTERN AVE NW, WASHINGTON, DC 20015"
-  const street = parts[0] || null
-  let city = parts[1] || null
+  // Drop trailing country token ("USA" / "US") if present
+  if (parts.length > 1 && /^(usa|us|united states)$/i.test(parts[parts.length - 1])) parts.pop()
   let state = null
   let zip = null
-  const rest = parts.slice(2).join(' ')
-  const m = rest.match(/\b([A-Z]{2})\b[\s,]*(\d{5})?/)
-  if (m) { state = m[1]; zip = m[2] || null }
+  let city = null
+  let street = null
+  // Handle "..., Washington, DC, 20002" (zip in last token, state in prev) OR "..., WASHINGTON, DC 20015"
+  if (parts.length >= 2 && /^\d{5}(?:-\d{4})?$/.test(parts[parts.length - 1])) {
+    zip = parts.pop().slice(0, 5)
+  }
+  if (parts.length >= 2) {
+    const last = parts[parts.length - 1]
+    const sm = last.match(/^([A-Z]{2})(?:\s+(\d{5})(?:-\d{4})?)?$/i)
+    if (sm) {
+      state = sm[1].toUpperCase()
+      if (sm[2] && !zip) zip = sm[2]
+      parts.pop()
+    }
+  }
+  if (parts.length >= 2) {
+    city = parts.pop()
+    street = parts.join(', ')
+  } else {
+    street = parts[0] || null
+  }
   if (!zip) {
     const zm = s.match(/\b(\d{5})(?:-\d{4})?\b/)
     if (zm) zip = zm[1]
@@ -64,12 +82,14 @@ function extractParentJob(desc, permitId) {
   return null
 }
 
-function extractContractorFromApplicant(applicant, owner) {
-  if (!applicant) return { name: null, isOwner: true }
+export function extractContractorFromApplicant(applicant, owner) {
+  if (!applicant || !String(applicant).trim()) return { name: null, isOwner: false }
   const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
   const ownerNorm = norm(owner)
   const parts = String(applicant).split(';').map(p => p.replace(/\s+/g, ' ').trim()).filter(Boolean)
-  const unique = [...new Set(parts)]
+  // DC pads missing companies as "NULL NULL; JOHN WILLIAMS" or "NA NA; ...". Skip the padding, keep the name.
+  const unique = [...new Set(parts)].filter(p => !isPlaceholderName(p) || /^(owner|homeowner|self)$/i.test(p))
+  if (parts.length && !unique.length) return { name: null, isOwner: false }
   const nonOwner = unique.filter(p => {
     const pn = norm(p)
     if (!pn) return false
@@ -172,7 +192,7 @@ async function main() {
         issuedOn: msToIso(a.ISSUE_DATE),
         originalIssuedOn: eventType === 'renewal' ? null : msToIso(a.ISSUE_DATE),
         eventType,
-        contractorRole: isOwner ? 'owner' : 'applicant',
+        contractorRole: isOwner ? 'owner' : (contractorName ? 'applicant' : 'unknown'),
         tradeSlug,
         parcelId,
         buildingId,
@@ -188,4 +208,6 @@ async function main() {
   db.close()
 }
 
-main().catch(err => { console.error(err); process.exit(1) })
+if (import.meta.main ?? process.argv[1] === import.meta.filename) {
+  main().catch(err => { console.error(err); process.exit(1) })
+}
