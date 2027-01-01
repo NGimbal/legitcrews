@@ -1,0 +1,13 @@
+id: ga-fire-marshal-license-search
+name: "State Fire Marshal licensed professionals search"
+records: licenses
+trades:
+  - fire-protection
+  - construction-trades
+url: "https://oci.georgia.gov/inspections-permits-plans/licensed-professionals-search"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Office of Insurance and Safety Fire Commissioner landing page linking to public Citizenserve search reports (installationID=360) for licensed Fire Sprinkler contractors, designers, and inspectors (report_ID=459), Fire Extinguisher professionals (report_ID=463), Elevators (report_ID=462), Boilers (report_ID=460), and Amusements (report_ID=461). Citizenserve enforces a browser verification check on automated requests."
+enabled: false

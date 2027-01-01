@@ -1,0 +1,12 @@
+id: tx-harris-houston-permit-activity-reports
+name: Weekly Permit Activity Reports
+records: permits
+trades:
+  - contractor
+url: https://www.houstonpermittingcenter.org/sold-permits-search
+format: web-page
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Index page linking weekly Excel (.xlsx/.xls) Permit Activity Reports for new construction, remodeling, demolition and change-of-use permits. Checked December 29, 2026; reports run weekly through December 21–28, 2026 (about 190 rows in the December 21–28, 2026 file). Columns are Zip Code, Permit Date, Permit Type, Project No, Address and Comments; contractor and buyer names are omitted (use Online Sold Permits Search for Buyer's Name and Applicant Name). Some late-2026 links wrap the underlying .xlsx URL in view.officeapps.live.com."
+enabled: false

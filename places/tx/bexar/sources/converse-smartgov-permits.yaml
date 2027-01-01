@@ -1,0 +1,20 @@
+id: tx-bexar-converse-smartgov-permits
+name: City of Converse SmartGov permit search
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - gas
+  - landscaping
+url: https://ci-converse-tx.smartgovcommunity.com/ApplicationPublic/ApplicationSearchAdvanced
+parent_url: https://ci-converse-tx.smartgovcommunity.com/Public/Home
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Granicus SmartGov public Advanced Search for City of Converse building and trade permits; no login or CAPTCHA required on the search form. Searchable by Application Number, Type, Child Licenses, Process Status, Submitted On, Issued On, Finaled On, Site Address, Site City, Site Zip and Parcel Number. Contractor registration applications and permit submittals require a SmartGov account."
+enabled: false

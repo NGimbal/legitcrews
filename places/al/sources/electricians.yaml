@@ -1,10 +1,13 @@
 id: al-electricians
-name: Electricians
+name: "Electricians"
+records: licenses
 trades:
   - electrical
-url: https://aecb.alabama.gov/
+url: "https://alecb-search.kalmservices.net/"
+parent_url: "https://aecb.alabama.gov/consumers/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: seen
+checked: opened
+notes: "Opened December 29, 2026. Alabama Board of Electrical Contractors search for licensed electrical contractors, provisional licensees (PE prefix) and journeyman electricians by license number or last name. No bulk download is linked."
 enabled: false

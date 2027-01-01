@@ -1,0 +1,20 @@
+id: ks-shawnee-topeka-energov-portal
+name: City of Topeka EnerGov Permitting and Licensing Portal
+records: permits
+trades:
+  - general
+  - light-commercial
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - construction-trades
+url: https://cityoftopekaks-energovweb.tylerhost.net/apps/selfservice#/home
+parent_url: https://topeka.gov/news_detail_T11_R417.php
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler Enterprise Permitting & Licensing (EnerGov Citizen Self Service) portal launched in September 2026 for Topeka building permits, contractor licenses, planning, and inspections. Unauthenticated /#/search redirects to SSO login (#/sso.html?redirectUrl=%2Fsearch); no public unauthenticated permit or contractor license lookup is currently exposed."
+enabled: false

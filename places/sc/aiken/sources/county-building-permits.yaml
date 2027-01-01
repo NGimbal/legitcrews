@@ -1,0 +1,18 @@
+id: sc-aiken-county-building-permits
+name: Aiken County Development Services Online Portal (Citizenserve)
+records: permits
+trades: [contractor, general, electrical, plumbing, hvac, roofing, construction-trades]
+url: https://www6.citizenserve.com/Portal/PortalController?Action=showHomePage&ctzPagePrefix=Portal_&installationID=436&original_iid=0&original_contactID=0
+parent_url: https://www.aikencountysc.gov/261/Planning-Development
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Aiken County Planning & Development link. Runs on Citizenserve
+  (installationID=436) and covers residential and commercial building permits, site development
+  plans, and inspections for all of Aiken County outside the city limits of Aiken and North
+  Augusta. Returned HTTP 200 with a "Verifying your request..." browser/anti-bot verification
+  screen on scrape, so public search fields, login requirements, row counts, and contractor
+  license visibility could not be inspected automatically.
+enabled: false

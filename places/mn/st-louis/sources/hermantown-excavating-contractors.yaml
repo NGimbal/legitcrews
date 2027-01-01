@@ -1,0 +1,22 @@
+id: mn-st-louis-hermantown-excavating-contractors
+name: City of Hermantown Licensed Excavating Contractors
+records: licenses
+trades:
+  - contractor
+  - public-work
+url: https://hermantownmn.com/wp-content/uploads/2023/04/2025-May.pdf
+parent_url: https://hermantownmn.com/residents/permits-licenses/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public 2-page PDF roster ("2025 LICENSED
+  CONTRACTORS") linked as "Licensed Contractors" on Hermantown's Permits/Licenses
+  page; no login or CAPTCHA. Lists 26 excavating contractors licensed under
+  Hermantown City Code Section 310 (license numbers L-01-25 through L-26-25).
+  Fields: company name, mailing address, phone number(s), license number, and
+  optional certifications (E-One Sewer System Certified, Directional Drilling).
+  Because the PDF path is date-specific, scrapers should resolve the current
+  "Licensed Contractors" link from parent_url.
+enabled: false

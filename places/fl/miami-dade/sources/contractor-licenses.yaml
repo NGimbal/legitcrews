@@ -1,0 +1,18 @@
+id: fl-miami-dade-contractor-licenses
+name: RER licensed contractors
+records: licenses
+trades:
+  - construction-trades
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+url: https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/Contractor/FeatureServer/0
+parent_url: https://gis-mdc.opendata.arcgis.com/datasets/MDC::contractor/about
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "ArcGIS REST FeatureServer table Contractor, checked December 29, 2026 (data updated December 29, 2026; license issue dates through December 23, 2026). 22,304 total rows: 2,482 active (CONTRACTOR_STATUS='A'), 17,887 expired ('E'), 1,157 'S', 737 'R' and 41 'C'. Fields include CONTRACTOR_NAME, CONTRACTOR_NUMBER, CONTR_DBA_NAME, CONTRACTOR_STATUS, CONTRACTOR_TYPE, BUSINESS_TYPE, CONTRACTOR_ADDRESS, CONTRACTOR_CITY, CONTRACTOR_STATE, CONTRACTOR_ZIPCODE, CONTRACTOR_AREA_CODE, CONTRACTOR_PHONE, CONTR_EMAIL, CONTR_LICENSE_ISSUE_DATE, CONTRACTOR_LAST_RENEWAL, INSURANCE_EXPIRATION_DATE, CONTR_WORK_COMP_EXP_DATE, TRADESMEN_NAME, TRADESMEN_EXP_DATE, TRADE_CLASS, TRADE_CLASS_DESC, TRADE_CLASS_SKILL_LEVEL and TRADE_CATEGORY_1..10 / TRADE_CATEGORY_DESC_1..10. Trade classes are BUILDING, TEST BLDG SPEC, ELECTRICAL, ENGINEERING, L.P. GAS, MECHANICAL and PLUMBING. Page with resultOffset (maxRecordCount 1,000)."
+enabled: false

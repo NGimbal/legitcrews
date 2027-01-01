@@ -1,0 +1,23 @@
+id: oh-cuyahoga-strongsville-iworq-contractors
+name: Strongsville Registered Contractors (iWorQ)
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://strongsvillecontractors.portal.iworq.net/Strongsville/entities/1100
+parent_url: https://strongsville.gov/departments/building
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public iWorQ contractor entity search portal for the City of
+  Strongsville; no login or CAPTCHA required. Sortable HTML table with Date, Business Name,
+  Edit, and View columns; detail view includes Business Name, Business Address, Business Phone,
+  Billing Email, Applicant Name, Applicant Address, Applicant Phone Number, Inspection Email,
+  and Business City, State, Zip.
+enabled: false

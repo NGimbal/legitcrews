@@ -1,0 +1,18 @@
+id: co-weld-frederick-building-permits
+name: Town of Frederick — Building Permit Search (Accela)
+records: permits
+trades: [general, construction-trades, electrical, plumbing, hvac, roofing, home-improvement]
+url: https://aca-prod.accela.com/FREDERICK/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://aca-prod.accela.com/FREDERICK/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. Accela Citizen Access Building "Search for
+  Records" opens without login and with no CAPTCHA. General Search fields include
+  Record Number, Record Type, Start Date/End Date, License Type, State License Number,
+  Contractor First/Last Name, Name of Business, Business License #, Site Address, and
+  Parcel Number. Frederick also publishes an interactive Active Building Permit Map on
+  ArcGIS Experience.
+enabled: false

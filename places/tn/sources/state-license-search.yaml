@@ -1,14 +1,22 @@
 id: tn-state-license-search
-name: State license search
+name: "State license search"
+records: licenses
 trades:
   - general
   - electrical
   - plumbing
   - hvac
+  - roofing
   - home-improvement
-url: https://verify.tn.gov/
+  - low-voltage
+  - fire-protection
+  - gas
+  - registered-installer
+  - construction-trades
+url: "https://verify.tn.gov/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Redirects to https://search.cloud.commerce.tn.gov/. Unified public lookup for Tennessee Department of Commerce and Insurance licenses, credentials, permits, and registrations, including the Board for Licensing Contractors (general contractors, Home Improvement Contractors, LLE, LLP), Alarm Systems Contractors, and State Fire Marshal licenses (fire sprinkler contractors, LP gas dealers, manufactured home installers). Search results update daily."
 enabled: false

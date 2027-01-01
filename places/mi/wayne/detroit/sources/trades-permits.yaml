@@ -1,0 +1,17 @@
+id: mi-wayne-detroit-trades-permits
+name: BSEED trades permits
+records: permits
+trades:
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - construction-trades
+url: https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_trades_permits/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=1000&f=json
+parent_url: https://data.detroitmi.gov/datasets/f77e9fd44b7e44089b41d3f8161631fa/about
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "ArcGIS FeatureServer REST API (layer 0, maxRecordCount 1,000; page with resultOffset). 125,430 rows on December 29, 2026, covering trade permits issued from January 2, 2019 through December 28, 2026 (updated daily). Distinct permit_type values: Electrical Permit, Mechanical Permit, Plumbing Permit, Boiler PV Permit, Elevator Permit, Fire Alarm Permit, and Generator Permit. Key fields: record_id, address, issued_date, permit_type, work_description, owner_name, contact_business_name, contact_name, contractor_address, contact_address, parcel_id, neighborhood, zip_code, longitude, and latitude."
+enabled: false

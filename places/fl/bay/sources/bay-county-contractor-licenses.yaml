@@ -1,0 +1,28 @@
+id: fl-bay-contractor-licenses
+name: Bay County Contractor Registration Search
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - gas
+  - construction-trades
+url: https://portal.baycountyfl.gov/License/Locator?licenseType=B
+parent_url: https://www.baycountyfl.gov/157/Contractor-Licensing
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Bay County Building Safety Division CityView Portal
+  (Business Contractor Registration Application Search, licenseType=B). No login
+  and no CAPTCHA required on the contractor search page. Searchable by licensee
+  number, contractor name, address, parcel ID number, contact name/address, or
+  issuance number, plus geographic map polygon search. Covers state-certified
+  contractors registered to pull permits in Bay County and state-registered
+  contractors and journeymen holding Bay County competency cards. Portal HTML
+  sets robots noindex/nofollow; review terms before enabling automated scraping.
+enabled: false

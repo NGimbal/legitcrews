@@ -1,0 +1,18 @@
+id: fl-miami-dade-contractor-inquiry
+name: BCCO Contractor Inquiry and Complaint Search
+records: licenses
+trades:
+  - construction-trades
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+url: https://www.miamidade.gov/Apps/RER/BCCOContractorMenu
+parent_url: https://www.miamidade.gov/global/service.page?Mduid_service=ser171810771613994
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Public web lookup for Miami-Dade County Certificate of Competency holders, checked December 29, 2026. Search by license number or company name for contractor status and insurance, or search contractor complaints by complaint number, license number or company name. Covers Miami-Dade County local licenses only; state-certified Florida contractors are looked up on DBPR."
+enabled: false

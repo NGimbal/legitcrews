@@ -1,0 +1,13 @@
+id: pa-philadelphia-philadelphia-building-permits
+name: L&I building and zoning permits
+records: permits
+trades:
+  - contractor
+url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+permits+LIMIT+1000
+parent_url: https://opendataphilly.org/datasets/licenses-and-inspections-building-and-zoning-permits
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Carto SQL API, table permits. 947,432 rows from 2007 to December 28, 2026. Fields include permitnumber, permittype, typeofwork, approvedscopeofwork, permitissuedate, status, contractorname, contractoraddress1, address, zip and opa_account_num. Page with LIMIT and OFFSET, or filter on permitissuedate. The catalog page links one CSV per year."
+enabled: false

@@ -1,0 +1,35 @@
+id: md-talbot-building-permits
+name: Talbot County OpenGov Public Permit Search
+records: permits
+trades:
+  - general
+  - contractor
+  - construction-trades
+  - electrical
+  - plumbing
+  - gas
+  - hvac
+url: https://talbotcomd.viewpointcloud.com/search
+parent_url: https://www.talbotcountymd.gov/council-government/departments/permits-inspections/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (Viewpoint Cloud) public record search for
+  unincorporated Talbot County permits issued from March 2022 onward (older
+  records require a Maryland Public Information Act request). Covers
+  residential and commercial building permits, electrical, plumbing, fuel gas,
+  HVACR, demolition, grading, and zoning permits; the same OpenGov portal
+  (talbotcomd.portal.opengov.com) also hosts the County's Trade Registration
+  department including Master Electrical Registration. Publicly accessible
+  without login via Locations (#location) and Records (#record) tabs; backed by
+  Viewpoint Cloud GraphQL APIs (search.viewpointcloud.com/graphql,
+  records.viewpointcloud.com/graphql, locations.viewpointcloud.com/graphql)
+  with reCAPTCHA and Cloudflare Turnstile site keys configured on the
+  storefront. Talbot County's ArcGIS GIS portal publishes parcel, zoning, and
+  floodplain layers only, with no building permit or contractor open-data
+  FeatureServer. Verify returned record fields (including contractor name and
+  license number and whether Trade Registration records are publicly
+  searchable) and review OpenGov terms of use before enabling.
+enabled: false

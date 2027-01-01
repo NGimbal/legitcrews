@@ -1,0 +1,30 @@
+id: pa-lackawanna-scranton-licensed-contractors
+name: City of Scranton Licensed Contractors Directory
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - roofing
+  - low-voltage
+  - home-improvement
+  - contractor
+url: https://scrantonpa.gov/find-a-licensed-contractor/
+parent_url: https://scrantonpa.gov/your-government/oecd/code/construction-permits/
+format: web-page
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public WordPress/TablePress DataTables directory of
+  active City of Scranton licensed contractors (1,213 entries as of October 5,
+  2026) with no login and no CAPTCHA. Fields: Contractor # (CON-xxxx), Business
+  Name, Type of License (Home Improvement 359, General 206, Electrical 201,
+  Specialty 174, Mechanical 144, Plumbing 119, One Time 5, Fire Protection 3,
+  Demolition 2), Specialty Type (Roofing, Fire Protection, Paving, Sign Hanger,
+  Low voltage, Masonry, Demolition, etc.), License Level (Master), and Phone
+  Number. All 1,213 rows are also returned unpaginated in the WordPress REST API
+  endpoint https://scrantonpa.gov/wp-json/wp/v2/pages/42847.
+enabled: false

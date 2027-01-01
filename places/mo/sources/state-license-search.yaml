@@ -1,10 +1,14 @@
 id: mo-state-license-search
-name: State license search
+name: "MO PRO licensee search"
+records: licenses
 trades:
   - electrical
-url: https://pr.mo.gov/licensee-search.asp
+  - state-occupations
+url: "https://mopro.mo.gov/license/s/license-search"
+parent_url: "https://pr.mo.gov/electricalcontractors.asp"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026 (pr.mo.gov/licensee-search.asp redirects here). Missouri Division of Professional Registration MO PRO portal, updated nightly. Searches active and non-active licensees by profession (including Electrical Contractor, Architect, Professional Engineer, and Professional Landscape Architect), county, partial name, or exact license number."
 enabled: false

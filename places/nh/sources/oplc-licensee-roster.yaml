@@ -1,0 +1,16 @@
+id: nh-oplc-licensee-roster
+name: "OPLC licensee roster (Excel downloads)"
+records: licenses
+trades:
+  - electrical
+  - plumbing
+  - gas
+  - registered-installer
+  - state-occupations
+url: "https://www.oplc.nh.gov/list-oplc-licensees-and-their-license-types"
+format: web-page
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free bulk download page maintained by OPLC with two regularly updated Excel (.xlsx) files: Real Estate Commission licensees and all other OPLC boards (including electricians, plumbers, fuel gas fitters and manufactured housing installers). The all-other-boards file was dated 12/27/2026 at .../media_document/verification-data-12272026.xlsx; the filename is date-stamped, so resolve the current link from this page."
+enabled: false

@@ -1,0 +1,17 @@
+id: tx-bexar-opengov-permits
+name: Bexar County Online Permitting Portal (OpenGov)
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - general
+  - fire-protection
+  - public-work
+url: https://countyofbexartx.portal.opengov.com/search
+parent_url: https://countyofbexartx.portal.opengov.com/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. OpenGov (ViewPoint Cloud) public record search for unincorporated Bexar County permits across Public Works Development Services (Permit Verification, Right-of-Way, Subdivision Plats), Storm Water Quality (Floodplain and Site Development Permits), Fire Marshal's Office (commercial/public building permits, fire protection systems, Knox/gate access, explosives) and Inspectional Services. Public search by address or record number loads without login; frontend config includes reCAPTCHA and Cloudflare Turnstile keys and GraphQL backends (search.viewpointcloud.com/graphql, records.viewpointcloud.com/graphql). Single-family dwellings of 3 or fewer units do not require county building permits."
+enabled: false

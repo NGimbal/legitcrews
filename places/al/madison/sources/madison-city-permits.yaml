@@ -1,0 +1,21 @@
+id: al-madison-city-esuite-permits
+name: City of Madison Online Permit Portal (eSuite Permits)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - light-commercial
+  - electrical
+  - plumbing
+  - gas
+  - hvac
+  - construction-trades
+url: https://buildportal.madisonal.gov/esuite.permits/
+parent_url: https://www.madisonal.gov/58/Building
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies eSuite Permits ASP.NET portal for building and trade permits inside City of Madison limits. Public Information Search works without login or CAPTCHA using Permit Type, Permit Number, or Service Address (contractor permit submissions require an activated account with city business license number and business start date). Verify result fields (including whether contractor name or license number appears) via a test search before enabling.
+enabled: false

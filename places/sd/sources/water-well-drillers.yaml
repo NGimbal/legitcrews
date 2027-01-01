@@ -1,0 +1,12 @@
+id: sd-water-well-drillers
+name: "Water well drillers lookup"
+trades:
+  - construction-trades
+url: "https://apps.sd.gov/nr68welllogs/driller"
+parent_url: "https://danr.sd.gov/OfficeOfWater/WaterRights/Wells/WellDrillerLicensing.aspx"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. DANR Water Rights Program search for active and inactive licensed water well drillers by company, license number, address, city, state, zip or status. Includes a Download button that exports a full CSV of all drillers and pump installers."
+enabled: false

@@ -1,0 +1,13 @@
+id: al-fire-protection-contractors
+name: "Fire sprinkler and fire alarm contractors"
+records: licenses
+trades:
+  - fire-protection
+url: "https://www.firemarshal.alabama.gov/Search/SearchHome.aspx"
+parent_url: "https://www.firemarshal.alabama.gov/OnlineServices.aspx"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. State Fire Marshal directory linking search pages for permitted fire sprinkler contractors (Search/Sprinkler.aspx), fire alarm contractors (Search/FireAlarm.aspx) and blasters, searchable by contractor name or city with full printable report links."
+enabled: false

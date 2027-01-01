@@ -1,0 +1,28 @@
+id: tx-williamson-cedar-park-permits-api
+name: City of Cedar Park building permits (ArcGIS FeatureServer)
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - electrical
+  - general
+  - hvac
+  - landscaping
+  - plumbing
+  - roofing
+url: https://gis.cedarparktexas.gov/hosted/rest/services/Hosted/DEVSERV_MPN/FeatureServer/0
+parent_url: https://www.cedarparktexas.gov/163/Building-Permits-Inspections
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via ArcGIS REST query API (f=json). Public ArcGIS
+  FeatureServer ("City of Cedar Park Permit Locations") synced from
+  MyPermitNow/MGO Connect with no login and no CAPTCHA. 28,339 total permit
+  records (8,925 with projectyear >= '2023'), maxRecordCount 2000. Fields:
+  objectid, projectnumber, permitid, address, projectyear, projectname,
+  projectdescription, projectstatus, zoning, files. Join on projectnumber to
+  companion Table 1 (DEVSERV_MPN/FeatureServer/1) for contractor and trade
+  contact records.
+enabled: false

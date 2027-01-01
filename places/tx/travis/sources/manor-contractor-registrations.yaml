@@ -1,0 +1,18 @@
+id: tx-travis-manor-contractor-registrations
+name: Manor registered contractors
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - landscaping
+  - contractor
+url: https://app.govwell.com/manor/public-records/4cff9ed4-82f6-4efa-b773-1f8825c0e1a5
+parent_url: https://www.manortx.gov/187/Building-Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Public GovWell dashboard for City of Manor contractor registrations (live since May 27, 2026); no login or CAPTCHA required. Lists 400+ registrations in 2026 (#CON-26-xxxx) with Record #, Contractor Type (General Contractor, Electrical, Plumbing, Mechanical, Pool/Spa, Irrigator, Backflow Tester, Sign) and Status (Active, Eligible To Renew, In Progress, Submitted, Rejected). Each row links to a public detail page exposing Registration #, Submittal Date, Expiration Date, State Contractor Number, Licensed Individuals and License Information.
+enabled: false

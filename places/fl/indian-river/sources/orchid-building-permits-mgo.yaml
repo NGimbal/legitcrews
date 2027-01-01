@@ -1,0 +1,19 @@
+id: fl-indian-river-orchid-building-permits-mgo
+name: Town of Orchid Building Permits Portal (MGO Connect)
+records: permits
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+url: https://www.mgoconnect.org/cp/portal
+parent_url: https://www.townoforchid.com/residents/building-permits-inspections/application-portal/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Town of Orchid uses MGO Connect (select State: Florida, Jurisdiction: Town of Orchid) for building permit applications, status tracking, and inspections. Angular SPA redirects to /cp/home?returnUrl=%2Fcp%2Fportal and requires a free MGO Connect customer portal account login (no CAPTCHA observed). Verify whether public permit search exposes contractor details after sign-in.
+enabled: false

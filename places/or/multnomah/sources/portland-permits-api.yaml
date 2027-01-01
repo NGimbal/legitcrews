@@ -1,0 +1,19 @@
+id: or-multnomah-portland-permits-api
+name: "Portland BDS_Permit ArcGIS FeatureServer (All Permits)"
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: "https://www.portlandmaps.com/arcgis/rest/services/Public/BDS_Permit/FeatureServer/22"
+parent_url: "https://gis-pdx.opendata.arcgis.com/"
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public City of Portland ArcGIS REST FeatureServer (Layer 22: All Permits) covering Portland Permitting & Development residential, commercial, mechanical, plumbing, electrical, demolition, and related permits for Portland and Portland-served unincorporated Multnomah County parcels. No login or CAPTCHA required; supports Query with maxRecordCount 4000 and JSON/GeoJSON/CSV export. Verified 1,481,017 records via returnCountOnly=true. Key fields include PERMIT, APPLICATION, YEAR, TYPE, STATUS, HOUSE, DIRECTION, PROPSTREET, CITY, COUNTY, WORK_DESCRIPTION, DESCRIPTION, ISSUED, FINALED, INTAKECOMPLETEDATE, SUBMITTEDVALUATION, FINALVALUATION, NUMNEWUNITS, TOTALSQFT, CUSTOMER (numeric Customer RSN only — contractor name and CCB license number are not exposed), and PORTLAND_MAPS_URL."
+enabled: false

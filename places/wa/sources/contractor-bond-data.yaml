@@ -1,0 +1,21 @@
+id: wa-contractor-bond-data
+name: L&I Contractor License Data - Bond
+records: licenses
+trades:
+  - general
+  - contractor
+  - roofing
+  - hvac
+  - landscaping
+  - electrical
+  - low-voltage
+  - plumbing
+  - construction-trades
+url: https://data.wa.gov/api/v3/views/bzff-4fmt/export.csv
+parent_url: https://data.wa.gov/d/bzff-4fmt
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free Socrata dataset on data.wa.gov (ID bzff-4fmt), updated three times daily (8:00 a.m., 12:15 p.m., 5:15 p.m.). About 177,000 rows and 16 columns joining on ContractorLicenseNumber: BusinessName, ContractorLicenseNumber, ContractorLicenseTypeCode/Desc, LicenseStatus/Desc, UBI, BondFirmName, BondAccountID, BondAmt, ReceivedByL&I, BondEffectiveDate, BondExpirationDate, BondCancelDate, BondImpaired, and BondImpairedDate. Also available via Socrata JSON API at https://data.wa.gov/resource/bzff-4fmt.json."
+enabled: false

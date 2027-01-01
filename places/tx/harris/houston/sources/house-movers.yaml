@@ -1,0 +1,13 @@
+id: tx-harris-houston-house-movers
+name: Licensed house movers list
+records: licenses
+trades:
+  - contractor
+url: https://www.houstonpermittingcenter.org/media/2541/download
+parent_url: https://www.houstonpermittingcenter.org/hpwcode1123
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "2-page House Moving License & Permits guide (Form CE-1290, rev. 01/01/2026) published by Houston Public Works Structural Inspections. Contains the table 'List of Licensed House Movers Registered with the City of Houston' with 4 companies on December 29, 2026. Fields are Company Name, Contact and Phone Number."
+enabled: false

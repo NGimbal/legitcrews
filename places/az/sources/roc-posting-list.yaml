@@ -1,0 +1,23 @@
+id: az-roc-posting-list
+name: ROC weekly contractor posting lists
+records: licenses
+trades:
+  - general
+  - light-commercial
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - gas
+  - fire-protection
+  - low-voltage
+  - landscaping
+  - construction-trades
+url: https://roc.az.gov/posting-list
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free weekly CSV downloads published by the Arizona Registrar of Contractors (last updated 2026-12-28). Includes All Current Contractors (59,144 records, 12.59 MB), plus Commercial (47,773), Dual (36,987), and Residential (48,199) subsets, along with Pending Applications, New Licenses (6-month window), and Disciplinary Actions (6-month window). Direct CSV filenames embed the weekly date stamp (for example ROC_Posting-List_2026-12-28.csv), so a scraper should read the current links from this page; direct automated CSV fetches hit an anti-bot challenge and need access verification before enabling."
+enabled: false

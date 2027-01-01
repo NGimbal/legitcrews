@@ -1,0 +1,16 @@
+id: co-weld-erie-building-permits
+name: Town of Erie — Building Permit Search (eTRAKiT)
+records: permits
+trades: [general, construction-trades, electrical, plumbing, hvac, roofing, home-improvement]
+url: https://erie.csqrcloud.com/community-etrakit/Search/permit.aspx
+parent_url: https://erie.csqrcloud.com/community-etrakit/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. CentralSquare eTRAKiT "Permit Search" page
+  opens directly without login and with no CAPTCHA. Supports Search By, Search Operator,
+  and Search Value queries for Town of Erie building permits, with a linked active
+  permit map view.
+enabled: false

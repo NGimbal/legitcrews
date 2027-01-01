@@ -1,0 +1,19 @@
+id: co-summit-breckenridge-energov-permits
+name: Town of Breckenridge EnerGov Permit Portal
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: "https://breckenridgeco-energovpub.tylerhost.net/apps/selfservice#/search"
+parent_url: "https://www.townofbreckenridge.com/departments/community-development/building/online-user-portal"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self Service (CSS) Angular SPA portal for Town of Breckenridge building, electrical, plumbing, mechanical and roofing permits. Returns HTTP 200 without CAPTCHA; requires JavaScript rendering or EnerGov REST API inspection to confirm anonymous search fields and contractor visibility without login."
+enabled: false

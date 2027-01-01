@@ -1,0 +1,13 @@
+id: ia-electrical-permits
+name: State electrical permit search
+records: permits
+trades:
+  - electrical
+url: https://dps-eeb.my.site.com/PermitSearchPage
+parent_url: https://dial.iowa.gov/i-need/records
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Electrical Examining Board public permit lookup for state-issued electrical permits (Electrical Installation, Fire or Accident, and Not Required by Law). Search by permit number, project name, street address, city, county, permit type, and purchase date range. Covers areas under state electrical inspection jurisdiction; cities with grandfathered local inspection programs under Iowa Code section 103.29 issue their own permits."
+enabled: false

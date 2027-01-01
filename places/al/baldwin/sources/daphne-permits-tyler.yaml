@@ -1,0 +1,12 @@
+id: al-baldwin-daphne-permits-tyler
+name: City of Daphne Building Permits (Tyler Portico Navigator)
+records: permits
+trades: [general, home-improvement, electrical, plumbing, gas, hvac, fire-protection]
+url: https://cityofdaphneal.tylerportico.com/navigator/public/selections/navigator
+parent_url: https://daphneal.com/150/Building-Inspection
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler Portico Navigator portal for the City of Daphne covering Building, Fire, Sign, and Planning/Zoning permit applications and payments as well as Revenue Department business license and tax payments. Landing page loaded without CAPTCHA or login, but primarily routes to application/payment workflows rather than a public permit search table; verify whether any public record lookup is available inside the City Development selection."
+enabled: false

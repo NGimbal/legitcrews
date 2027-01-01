@@ -1,0 +1,26 @@
+id: ne-washington-county-geopermits
+name: Washington County GeoPermits portal
+records: permits
+trades:
+  - contractor
+  - general
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://permitting.schneidergis.com/jurisdiction/ed62349a-51d6-47d6-8b0e-e352275a7183
+parent_url: https://www.washingtoncountyne.gov/planning-zoning
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Schneider GIS GeoPermits portal for Washington
+  County (unincorporated county plus Arlington and Village of Washington). The
+  public landing page lists Building Permit, Septic System Permit and Trades
+  Permit (mechanical, plumbing, roofing) applications along with Contractor
+  Applications (Building, Roofing/Siding/Gutters, Septic, Mechanical and
+  Plumbing), but does not expose an unauthenticated public permit search or
+  contractor roster; submitting or viewing records requires account signup and
+  login.
+enabled: false

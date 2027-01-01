@@ -1,0 +1,14 @@
+id: ks-shawnee-topeka-plumbing-contractors
+name: City of Topeka Licensed Plumbing Contractors Roster (PDF)
+records: licenses
+trades:
+  - plumbing
+  - landscaping
+url: https://files.topeka.gov/business/general/contractor_information/licensed_plumbingcontractors.pdf
+parent_url: https://topeka.gov/business/contractor_information/index.php
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. 4-page PDF roster ('City of Topeka Licensed Contractors as of 8/6/2024') linked under Related Links on Topeka's Contractor Information page; no login or CAPTCHA. Lists Plumbing Contractors, 12 Lawn Irrigation Contractors, and 1 Water Softener Contractor with columns: company name, PHONE_WORK, and license category. Snapshot dated August 6, 2024."
+enabled: false

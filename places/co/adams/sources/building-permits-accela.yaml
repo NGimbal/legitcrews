@@ -1,0 +1,24 @@
+id: co-adams-building-permits-accela
+name: Adams County E-Permit Center Building Permit Search (Accela)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://aca-prod.accela.com/ADAMSCO/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://adamscountyco.gov/service/apply-for-a-building-permit/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access (ACA) public building permit
+  search for unincorporated Adams County; no login or CAPTCHA on initial form.
+  Searchable by Permit Number, Permit Type, Project Name, Start/End Date,
+  Contractor License Information (License Type, License Number, First/Last Name,
+  Name of Business), Site Address, and Parcel Number. Individual permit detail
+  records link directly to licensed contractor details.
+enabled: false

@@ -1,0 +1,15 @@
+id: il-idfpr-professional-licensing
+name: IDFPR professional licensing dataset
+records: licenses
+trades:
+  - roofing
+  - low-voltage
+  - state-occupations
+url: https://data.illinois.gov/api/v3/views/pzzh-kp68/export.csv
+parent_url: https://data.illinois.gov/Business-and-Workforce/Professional-Licensing/pzzh-kp68/about_data
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened parent catalog page December 29, 2026. Free bulk Socrata dataset (id pzzh-kp68) provided by IDFPR on Illinois Open Data under the Open Data Commons Open Database License (ODbL), updated weekly (last updated December 28, 2026). About 4.2M rows and 30 columns across all IDFPR Division of Professional Regulation and Division of Real Estate licenses, including over 34,000 ROOFING CONTRACTOR records and private alarm contractors. Columns include license_type, description, license_number, license_status, business, first_name, middle, last_name, business_name, businessdba, original_issue_date and effective_date; also available as XLSX and Socrata API."
+enabled: false

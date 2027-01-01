@@ -1,0 +1,29 @@
+id: id-bannock-pocatello-etrakit-permits
+name: City of Pocatello eTRAKiT Permit Search
+records: permits
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - light-commercial
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://poca.csqrcloud.com/community-etrakit/Search/permit.aspx
+parent_url: https://pocatello.gov/169/Apply-for-a-Permit-or-License
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare eTRAKiT ASP.NET WebForms portal;
+  public Permit Search loads without login or CAPTCHA with Search By, Search
+  Operator, and Search Value controls plus an Active Permits Map
+  (Map2/EtrakitMap2.aspx?activegrp=permit). Covers Pocatello building,
+  electrical, plumbing, mechanical, gas, demolition, and sign permits; inspect a
+  sample permit record in a browser to document contractor name, license number,
+  and date range fields.
+enabled: false

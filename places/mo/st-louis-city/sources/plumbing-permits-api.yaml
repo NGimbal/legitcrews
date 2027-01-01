@@ -1,0 +1,13 @@
+id: mo-st-louis-city-plumbing-permits-api
+name: STL City Permits Plumbing Permits API
+records: permits
+trades:
+  - plumbing
+url: https://www.stlcitypermits.com/API/Permits/GetPlumbingPermits
+parent_url: https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=53
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Live JSON API returning recent plumbing permits without authentication (358 records returned by default covering ApplicationDate 2026-11-29 to 2026-12-28). Same schema as Electrical Permits API including PermitID, PermitNumber, ContractorCompanyName, ApplicationDate, ApprovalDate, ExpirationDate, CurrentStatus, ProjectAddress, ProjectParcelID, ProjectCost, OwnerName, and Inspections. Historical CSV archive (July 1992-present) is linked on the parent catalog page."
+enabled: false

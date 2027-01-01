@@ -1,0 +1,26 @@
+id: mo-cole-jefferson-city-monthly-permit-reports
+name: Jefferson City Monthly Building Permit Reports (Laserfiche)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+url: https://portal.laserfiche.com/Portal/Browse.aspx?id=668376&repo=r-49e9e584
+parent_url: https://www.jeffersoncitymo.gov/government/building_regulations/building_permit_reports.php
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public Laserfiche WebLink repository ("Planning &
+  Protective Services > Building Permit Reports") linked from Jefferson City's
+  Building Permit Reports page, no login or CAPTCHA required. Hosts 12 rolling
+  monthly folders (December 2025 through November 2026; latest modified
+  December 10, 2026). Each monthly folder contains PDF reports exported from
+  GovWell (e.g., "2026-11 Permits Issued Gov Well", 13 pages) and legacy
+  SmartGov (e.g., "2026-11 Permits Issued SmartGov", 1 page). DocView pages
+  render via JS viewer, so scraper should fetch the PDF download endpoint and
+  verify whether contractor name and license number columns are present.
+enabled: false

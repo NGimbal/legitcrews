@@ -1,0 +1,18 @@
+id: nv-state-public-works-permits
+name: "State Public Works building permits"
+records: permits
+trades:
+  - public-work
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+url: "https://nevadastatepwd.portal.iworq.net/NEVADASTATE/permits/600"
+parent_url: "https://www.publicworks.nv.gov/services/permitting-code-enforcement/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Nevada State Public Works Division iWorQ permit search portal covering building, electrical, gas, mechanical, and plumbing permits on state-owned land and facilities only (NRS 341.100 and 341.105). Columns include Permit #, SPWD Project Number, Sub-Project Number, Project Name, and Project Description. Private residential and commercial building permits are issued locally by cities and counties."
+enabled: false

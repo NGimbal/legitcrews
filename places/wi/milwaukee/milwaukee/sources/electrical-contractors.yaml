@@ -1,0 +1,13 @@
+id: wi-milwaukee-milwaukee-electrical-contractors
+name: DNS registered electrical contractors
+records: licenses
+trades:
+  - electrical
+url: https://city.milwaukee.gov/DNS/permits/Electrical.pdf
+parent_url: https://city.milwaukee.gov/DNS/permits/LicensedContractors
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "PDF roster published by the DNS Electrical Inspection Section. Opened December 29, 2026: 9 pages, ~490 registered electrical contractors. Columns: Business Name, License Type (Electrical), Address Line 1, City, Last Name, First Name, E-mail. State electrical contractor licensing is maintained by Wisconsin DSPS."
+enabled: false

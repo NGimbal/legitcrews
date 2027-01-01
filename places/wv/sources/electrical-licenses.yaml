@@ -1,10 +1,15 @@
 id: wv-electrical-licenses
-name: Electrical licenses
+name: "State Fire Marshal licensee search"
+records: licenses
 trades:
   - electrical
-url: https://firemarshal.wv.gov/
+  - low-voltage
+  - fire-protection
+url: "https://sfm-permit-public.wvoasis.gov/publicdata/LicenseeSearch"
+parent_url: "https://firemarshal.wv.gov/regulatory-and-licensing-division"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Official WV State Fire Marshal online lookup covering individual electricians (master, journeyman and specialty including low-voltage), fire protection workers (layout technicians, sprinkler fitters and suppression system installers/technicians), electrical inspectors, home inspectors, code enforcement, blasters and pyrotechnicians. Search by first name, last name, city or license number. No bulk download is posted for electricians or fire protection workers (the parent page posts PDF listings only for electrical inspectors and home inspectors)."
 enabled: false

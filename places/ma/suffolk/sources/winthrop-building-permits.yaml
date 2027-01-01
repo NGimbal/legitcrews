@@ -1,0 +1,19 @@
+id: ma-suffolk-winthrop-building-permits
+name: Winthrop OpenGov Permitting & Public Records Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - gas
+  - hvac
+  - fire-protection
+  - construction-trades
+url: "https://winthropma.portal.opengov.com/search"
+parent_url: "https://www.winthropma.gov/169/Building-Department-Inspectional-Service"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026 via https://www.winthropma.gov/174/Online-Permits-Here redirect. OpenGov (ViewPoint Cloud) public records search portal for the Town of Winthrop Building Department / Inspectional Services, Fire Department, and Health Department. Allows public lookup by address or record without logging in; covers building, electrical, plumbing, gas fitter, sheet metal, and fire alarm/detector permits. Frontend uses OpenGov GraphQL APIs (search.viewpointcloud.com/graphql, records.viewpointcloud.com/graphql) and embeds Cloudflare Turnstile and reCAPTCHA keys in storefront config."
+enabled: false

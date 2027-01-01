@@ -1,11 +1,20 @@
 id: or-contractor-license-data
-name: Contractor license data
+name: "CCB active licenses dataset"
+records: licenses
 trades:
   - contractor
-url: https://data.oregon.gov/d/g77e-6bhs
+  - general
+  - home-improvement
+  - roofing
+  - hvac
+  - fire-protection
+  - mold
+  - construction-trades
+url: "https://data.oregon.gov/api/v3/views/g77e-6bhs/export.csv"
+parent_url: "https://data.oregon.gov/d/g77e-6bhs"
 format: csv
 schedule: weekly
 access: unchecked
-checked: seen
-notes: Active licenses only. Reloads daily
+checked: opened
+notes: "Opened December 29, 2026 on data.oregon.gov. Public domain Socrata dataset updated daily with about 56,600 active CCB license rows across 24 columns, including license number, license type/endorsement, legal name, county, expiration date, original registration date, surety bond company/amount/expiration and liability insurance company/amount/expiration. Active licenses only; expired and revoked records are excluded. Also available as XLSX and via SODA/OData."
 enabled: false

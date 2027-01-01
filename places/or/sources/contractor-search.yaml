@@ -1,13 +1,19 @@
 id: or-contractor-search
-name: Contractor search
+name: "CCB contractor license search"
+records: licenses
 trades:
+  - contractor
   - general
   - home-improvement
   - roofing
   - hvac
-url: https://search.ccb.state.or.us/search/
+  - fire-protection
+  - mold
+  - construction-trades
+url: "https://search.ccb.state.or.us/search/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: seen
+checked: opened
+notes: "Opened December 29, 2026. Official CCB search by license number, business or last name, or phone number. Updated every six hours daily and shows active and historical license status, bond and insurance details, and complaint or disciplinary history. Links to separate CCB searches for lead-safe contractors, home inspectors, locksmiths and public works bonded contractors."
 enabled: false

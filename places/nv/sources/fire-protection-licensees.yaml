@@ -1,0 +1,13 @@
+id: nv-fire-protection-licensees
+name: "State Fire Marshal licensed vendors and contractors"
+records: licenses
+trades:
+  - fire-protection
+url: "https://www.fire.nv.gov/siteassets/bureaus/fpl/102626_licensedcompanies.pdf"
+parent_url: "https://www.fire.nv.gov/bureaus/fire-protection-licensing/licensing/"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. 43-page PDF current as of October 26, 2026, linked from the Nevada State Fire Marshal licensing page. Grouped by license type (portable fire extinguishers, automatic sprinklers, fire alarms, suppression systems, etc.) with columns for business name, license number, license status, and renewal date. The filename includes a date prefix (102626), so re-discover the current PDF URL from parent_url on each run."
+enabled: false

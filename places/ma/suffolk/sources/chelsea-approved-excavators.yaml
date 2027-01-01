@@ -1,0 +1,15 @@
+id: ma-suffolk-chelsea-approved-excavators
+name: Chelsea Approved Excavating Contractors List
+records: licenses
+trades:
+  - contractor
+  - construction-trades
+  - public-work
+url: "https://www.chelseama.gov/Document_Center/Departments/Public%20Works/Permits%20&%20Applications/Excavators/Approved%202026%20Excavators%20List.pdf"
+parent_url: "https://www.chelseama.gov/departments/public_works/permits___applications/excavators.php"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Direct 1-page PDF roster (no login or CAPTCHA) published by Chelsea Department of Public Works listing contractors annually registered under Chelsea Code Section 6-19 to excavate in the public way or on private property (street opening and private property trench permits). Updated May 1, 2026; 23 rows with columns: Company Name, Street, city, State, ZIP, Phone #, Email. Registrations expire May 1 annually and the PDF filename includes the year, so scrapers should discover the current PDF link from parent_url."
+enabled: false

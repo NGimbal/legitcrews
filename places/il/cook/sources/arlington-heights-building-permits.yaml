@@ -1,0 +1,23 @@
+id: il-cook-arlington-heights-building-permits
+name: Village of Arlington Heights Civic Access Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://vilofarlingtonheightsil-energovweb.tylerhost.net/apps/selfservice#/search
+parent_url: https://vah.com/government/permits___licenses_/citizen_self_serve_portal.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies EnerGov Civic Access SPA for the
+  Village of Arlington Heights. Public Information search page loads without
+  login or CAPTCHA and exposes Filter Results and Export Options controls for
+  permits and business/contractor records. Needs browser/network verification of
+  underlying search API endpoints and whether contractor names appear on permit
+  records before enabling.
+enabled: false

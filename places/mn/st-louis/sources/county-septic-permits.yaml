@@ -1,0 +1,23 @@
+id: mn-st-louis-county-septic-permits
+name: St. Louis County On-Site Wastewater (Septic) Permit Search
+records: permits
+trades:
+  - plumbing
+  - registered-installer
+  - construction-trades
+url: https://crm.stlouiscountymn.gov/Permits/Search.aspx?microapp=pmseptic
+parent_url: https://www.stlouiscountymn.gov/departments-a-z/planning-zoning/onsite-wastewater
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Mitchell Humphrey FastTrackGov (FTG Connect)
+  ASP.NET WebForms portal; guest-accessible with no login or CAPTCHA. Covers
+  Septic Permits, Historical Septic Permits, Compliance Inspections,
+  Abandonments, Operating Permits, and Point-of-Sale Transfers under St. Louis
+  County SSTS Ordinance 61. Search fields include Permit Type, Open/Closed/All,
+  Application Date window (Any Date, Last 30 days, Last 3 months, Last 1 year),
+  Application ID, Business Name, Violation ID, Owner Name, Contractor/Agent,
+  Street Number, Street Name, City, Parcel ID, and Postal Code.
+enabled: false

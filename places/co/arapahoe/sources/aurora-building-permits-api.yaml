@@ -1,0 +1,21 @@
+id: co-arapahoe-aurora-building-permits-api
+name: City of Aurora Building Permits (ArcGIS REST API)
+records: permits
+trades:
+  - general
+  - light-commercial
+  - home-improvement
+  - roofing
+  - hvac
+  - electrical
+  - plumbing
+  - fire-protection
+  - construction-trades
+url: https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44
+parent_url: https://data-auroraco.opendata.arcgis.com/datasets/building-permits-6-months/about
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened and queried December 30, 2026. Public unauthenticated ArcGIS MapServer Feature Layer (no login, no CAPTCHA, maxRecordCount 2000, supports pagination and orderByFields). Contains 161,805 building permit records across Aurora (spanning Arapahoe, Adams and Douglas counties). Fields: OBJECTID, FolderRSN, Permit_, InDate, FolderType, FolderDesc, FolderGroupDesc, SubDesc, FolderDescription, FolderCondition, IssueDate, valuation, PropertyRSN, PropX, PropY, Address, GlobalID, PropertyRoll. Does not include contractor name or license number. Companion rolling 6-month layer (MapServer/156, 8,113 rows) updates daily and adds Status_1 and last_edited_date."
+enabled: false

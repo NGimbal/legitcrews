@@ -1,0 +1,13 @@
+id: ks-johnson-olathe-building-permits
+name: Olathe Building Permits (ArcGIS API)
+records: permits
+trades:
+  - contractor
+url: https://arcgis.olatheks.org/arcgis/rest/services/Public/ODP/MapServer/1/query?where=1%3D1&outFields=*&f=json
+parent_url: https://data.olatheks.org/datasets/cityofolathe::building-permits/about
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "City of Olathe ArcGIS MapServer REST API (table layer 1, ncBuildingPermits_ODP, published via the City of Olathe GIS Data Portal). Checked December 29, 2026: 10,870 records with ISSUEDATE and LastUpdated through December 22, 2026. maxRecordCount is 1,000 (supports resultOffset pagination and orderByFields). Fields: OBJECTID, PERMITNUMBER, PERMITTYPE, STATUS, ISSUEDATE, EXPIREDATE, APPLYDATE, LASTINSPECTIONDATE, WORKCLASS, ADDRESS, LastUpdated, VALUE, SQUAREFEET, DESCRIPTION. Does not include contractor names."
+enabled: false

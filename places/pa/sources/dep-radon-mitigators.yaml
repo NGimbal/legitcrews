@@ -1,0 +1,12 @@
+id: pa-dep-radon-mitigators
+name: "DEP certified radon mitigators directory"
+records: licenses
+trades:
+  - construction-trades
+url: "https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory"
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Department of Environmental Protection Radon Services Directory, updated monthly. Publishes downloadable PDF rosters of DEP-certified radon mitigation firms and individuals, testers and laboratories sorted alphabetically by name and by county (PDF paths include YYYY/MM_DD date folders)."
+enabled: false

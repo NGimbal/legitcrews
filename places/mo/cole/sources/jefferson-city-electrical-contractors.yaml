@@ -1,0 +1,21 @@
+id: mo-cole-jefferson-city-electrical-contractors
+name: Jefferson City Licensed Electrical Contractors Roster
+records: licenses
+trades:
+  - electrical
+url: https://www.jeffersoncitymo.gov/List%20of%20Licensed%20Electrical%20Contractors%20JULY%201%202026.pdf?t=202607011603290
+parent_url: https://www.jeffersoncitymo.gov/government/building_regulations/contractor_licensing/Electrical.php
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Five-page public PDF roster titled "City of
+  Jefferson City Licensed Electrical Contractors 2026" (updated July 1, 2026),
+  no login or CAPTCHA required. Lists 44 unique EC-prefixed license numbers
+  (EC000xxx) and roughly 70 contractor entries with company name, scope
+  (R=Residential, C=Commercial, B=Both), license number, owner, master
+  electrician, mailing address, business/cell/fax phone numbers, and email.
+  Because the PDF filename embeds the update month and year, discover the
+  current PDF link dynamically from parent_url.
+enabled: false

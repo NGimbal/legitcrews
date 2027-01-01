@@ -1,0 +1,13 @@
+id: nj-atlantic-margate-permits
+name: Margate City building permits (SDL Portal)
+records: permits
+trades:
+  - contractor
+url: https://www.sdlportal.com/towns/nj/atlantic/margate
+parent_url: https://www.margate-nj.com/1202/ConstructionBuilding-Department
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Spatial Data Logic (SDL Portal) for Margate City. Redirects to /login requiring a free SDL citizen portal account; no CAPTCHA observed on the login page. Verify post-login permit search fields (contractor name, license number, dates) and SDL terms before enabling."
+enabled: false

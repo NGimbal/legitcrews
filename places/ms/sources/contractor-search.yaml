@@ -1,15 +1,22 @@
 id: ms-contractor-search
 name: Contractor search
+records: licenses
 trades:
   - general
   - home-improvement
+  - light-commercial
   - electrical
   - plumbing
   - hvac
   - roofing
-url: https://www.msboc.us/
+  - fire-protection
+  - public-work
+  - construction-trades
+url: https://search.msboc.us/
+parent_url: https://www.msboc.us/
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Official Mississippi State Board of Contractors lookup covering commercial certificates of responsibility and residential builder, remodeler, roofer, solar, and trade subcontractor licenses. Quick search accepts company name or numeric license number without letter prefix or suffix; Advanced Search (ConsolidatedResults.cfm?ContractorType=&VarDatasource=BOC&Advanced=1) filters by status, contractor type, classification, company name, qualifying party, license number or range, city, state, Mississippi county, ZIP, DBA name, minority status, expiration date, and issue date. No direct bulk CSV or Excel download is offered on the portal; full rosters require a public records request to MSBOC."
 enabled: false

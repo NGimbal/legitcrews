@@ -1,0 +1,17 @@
+id: dc-building-permits-2026
+name: DC Building Permits 2026 (DOB)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+url: https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/FeatureServer/18
+parent_url: https://opendata.dc.gov/datasets/DCGIS::building-permits-in-2026
+format: api
+schedule: weekly
+access: allowed
+checked: opened
+notes: Open Data DC ArcGIS FeatureServer (layer 18) for 2026 building and trade permits.
+enabled: true

@@ -1,0 +1,14 @@
+id: ga-fayette-peachtree-city-business-licenses
+name: Peachtree City Business Licensing Record Search (BS&A Online)
+records: licenses
+trades:
+  - contractor
+url: https://bsaonline.com/SiteSearch/BusinessLicensingRecordSearch?uid=2454
+parent_url: https://peachtree-city.org/352/Business-Registration-Occupational-Tax
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. BS&A Online (uid=2454, Peachtree City, GA) Business Licensing Record Search; no login or CAPTCHA required to open search form (redirects to AdvancedRecordSearch with applicationType=BusinessLicensing). Searchable by License Number, Name, Address, or Parcel Number. Covers Peachtree City's non-regulatory Occupational Tax Certificates (local business licenses) for businesses physically located in the city—not state contractor trade competency licenses. Displays BS&A Online Terms of Use banner; review terms before enabling.
+enabled: false

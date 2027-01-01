@@ -1,0 +1,23 @@
+id: co-jefferson-arvada-permits
+name: City of Arvada Building Permit Search (eTRAKiT)
+records: permits
+trades:
+  - general
+  - hvac
+  - roofing
+  - electrical
+  - plumbing
+  - construction-trades
+url: https://www.arvadapermits.org/eTRAKiT3/Search/permit.aspx
+parent_url: https://www.arvadaco.gov/332/Building-Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare eTRAKiT permit search accessible
+  publicly without login or CAPTCHA (viewing attached plans or documents
+  requires login). Searchable via Search By, Search Operator, and Search Value
+  fields for Arvada building, electrical, mechanical, plumbing, and roofing
+  permits.
+enabled: false

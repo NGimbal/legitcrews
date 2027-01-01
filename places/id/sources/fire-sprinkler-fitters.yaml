@@ -1,0 +1,13 @@
+id: id-fire-sprinkler-fitters
+name: "State Fire Marshal licensed sprinkler fitters list"
+records: licenses
+trades:
+  - fire-protection
+url: "https://doi.idaho.gov/state-fire-marshal/licensing-certification/licensed-sprinkler-fitters-list/"
+parent_url: "https://doi.idaho.gov/state-fire-marshal/licensing-certification/"
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Paginated HTML table published by the Idaho Department of Insurance State Fire Marshal listing 100 licensed fire sprinkler fitters. Columns: License Number (FPSF-*), Licensee Name, Employer, and License Exp."
+enabled: false

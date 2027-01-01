@@ -1,12 +1,22 @@
 id: wa-contractor-and-trade-lookup
-name: Contractor and trade lookup
+name: L&I Verify a Contractor, Tradesperson or Business
+records: licenses
 trades:
   - general
+  - contractor
+  - roofing
+  - hvac
+  - landscaping
   - electrical
+  - low-voltage
   - plumbing
+  - registered-installer
+  - construction-trades
 url: https://secure.lni.wa.gov/verify/
+parent_url: https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/verify-contractor-tradesperson-business
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Unified L&I lookup covering registered general and specialty construction contractors, licensed electrical and plumbing contractors, elevator contractors, certified electricians, plumbers, and manufactured home installers. Also shows surety bond, general liability insurance, lawsuits against the bond, workers' compensation account status, business owners, and safety or electrical citations. Searchable by contractor license number, L&I account ID, UBI, or business/owner name. Updated Monday through Friday by 5 a.m. Pacific Time."
 enabled: false

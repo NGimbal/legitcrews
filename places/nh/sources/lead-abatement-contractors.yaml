@@ -1,0 +1,13 @@
+id: nh-lead-abatement-contractors
+name: "Licensed lead abatement contractors"
+records: licenses
+trades:
+  - construction-trades
+url: "https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/documents2/hhlppp-lead-abatement-contractors.pdf"
+parent_url: "https://www.dhhs.nh.gov/programs-services/environmental-health-and-you/lead-poisoning-prevention-program/lead-abatement"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. 3-page PDF table published by NH DHHS Healthy Homes and Lead Poisoning Prevention Program. Columns: Account Name, Phone, Mailing Address (street, city, state, zip), Business Email / Website. No license number column."
+enabled: false

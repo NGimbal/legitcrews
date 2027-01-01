@@ -1,0 +1,20 @@
+id: fl-collier-historical-permits-cdplus
+name: Collier County Historical Building Permits (CD-Plus, 1989–2011)
+records: permits
+trades:
+  - general
+  - construction-trades
+  - contractor
+url: https://permzone.azurewebsites.net/permits.aspx
+parent_url: https://www.collier.gov/Business-Resources/Building-Permits-Construction/Permitting-Resources/View-Permit-History-Permit-Search
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Legacy ASP.NET External CD-Plus search covering
+  historical Collier County permits issued from 1989 to 2011 only. No login or
+  CAPTCHA observed on the search form. Search fields: Permit Number, Owner
+  Name, Owner Address, Permit Address Number, and Permit Street Name. Returns
+  at most the top 200 matching records per query.
+enabled: false

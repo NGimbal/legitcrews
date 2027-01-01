@@ -1,10 +1,15 @@
 id: nc-general-contractors
-name: General contractors
+name: "General contractors"
 trades:
   - general
-url: https://nclbgc.org/
+  - roofing
+  - construction-trades
+  - public-work
+url: "https://portal.nclbgc.org/Public/Search"
+parent_url: "https://nclbgc.org/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. ARLS public license and qualifier search for the NC Licensing Board for General Contractors. Search by classification type (Building, Residential, Highway, Public Utilities, and specialty classifications such as Roofing, Swimming Pools, Concrete, Masonry, Interior Construction), license number, qualifier number, company name, individual name, phone or address. No free bulk download is posted on the portal."
 enabled: false

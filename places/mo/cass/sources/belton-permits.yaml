@@ -1,0 +1,18 @@
+id: mo-cass-belton-permits
+name: City of Belton Building Permit Search (eTRAKiT)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - contractor
+url: https://belt.csqrcloud.com/community-etrakit/Search/permit.aspx
+parent_url: https://belt.csqrcloud.com/community-etrakit/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. CentralSquare eTRAKiT public Permit Search for the City of Belton, MO. No login or CAPTCHA required to search (Search By, Search Operator, Search Value form). All Belton permits, licenses, and planning projects have been submitted via eTRAKiT since October 28, 2024.
+enabled: false

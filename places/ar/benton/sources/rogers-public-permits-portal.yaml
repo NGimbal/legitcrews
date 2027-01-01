@@ -1,0 +1,19 @@
+id: ar-benton-rogers-public-permits-portal
+name: Rogers Public Permits Portal (Cityworks)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - low-voltage
+url: https://permitting.rogersar.gov/publicportal/
+parent_url: https://www.rogersar.gov/132/Community-Risk-Reduction-Division
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Rogers Cityworks Public Permits Portal covering building permits, trade sub-permits, sign permits, development applications, and business licenses. Account sign-in is required for full access, and the Guest Access endpoint (/publicportal/GuestAccess/Index) is gated by hCaptcha."
+enabled: false

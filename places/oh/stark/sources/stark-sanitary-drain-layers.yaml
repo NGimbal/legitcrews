@@ -1,0 +1,14 @@
+id: oh-stark-sanitary-drain-layers
+name: Stark County Sanitary Engineering Licensed Drain Layers
+records: licenses
+trades:
+  - plumbing
+  - construction-trades
+url: https://www.starkcountyohio.gov/Sanitary%20Engineer/Customer%20Information/Drain-Layer-List.pdf
+parent_url: https://www.starkcountyohio.gov/government/offices/sanitary_engineer/construction_and_inspection_department.php
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public 4-page PDF roster (dated December 17, 2026, no login or CAPTCHA) listing ~137 drain layers licensed to install and connect sewer laterals in the Stark County Metropolitan Sewer District. Clean table columns: NAME (asterisk marks commercial-only preference), ADDRESS (street, city, state, ZIP), and PHONE."
+enabled: false

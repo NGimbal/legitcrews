@@ -1,0 +1,22 @@
+id: co-adams-westminster-building-permits
+name: City of Westminster eTRAKiT Building Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://develop.cityofwestminster.us/etrakit/Search/permit.aspx
+parent_url: https://www.westminsterco.gov/621/Building
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare eTRAKiT public building permit search
+  portal for the City of Westminster (Adams and Jefferson counties); no login or
+  CAPTCHA on initial form. Supports Search By, Search Operator, and Search Value
+  queries with map integration.
+enabled: false

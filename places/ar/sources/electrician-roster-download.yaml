@@ -1,0 +1,13 @@
+id: ar-electrician-roster-download
+name: Arkansas Electrician bulk roster download
+records: licenses
+trades:
+  - electrical
+url: "https://www.ark.org/rosterdl/index.php?agency=dol_electricians"
+parent_url: "https://portal.arkansas.gov/service/ar-electrician-licensee-data-download/"
+format: csv
+schedule: manual
+access: unchecked
+checked: seen
+notes: "Parent service page opened December 29, 2026. Paid daily compressed tab-delimited text file (~500 KB zipped, ~1.5 MB unzipped) of licensed Arkansas electricians. Fields per parent page: First Name, Last Name (or business name), Title, Business Name, Address 1, Address 2, City, State, Zip, Phone, County, License Number, Expiration Date. Requires credit card purchase."
+enabled: false

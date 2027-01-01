@@ -1,0 +1,31 @@
+id: tx-tom-green-san-angelo-permit-reports
+name: City of San Angelo Monthly Permit & Inspection Reports
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - gas
+  - landscaping
+  - contractor
+url: https://www.sanangelo.gov/185/Building-Permits-Inspections
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via firecrawl_scrape (index page and November 2026
+  Report PDF at /DocumentCenter/View/2443/November-2026-Report-PDF). CivicPlus
+  page with no login or CAPTCHA linking monthly PDF reports (March 2026 through
+  November 2026 currently posted; updated monthly). Each 7-page PDF includes
+  aggregate monthly and YTD Permit Statistics by Permit Type (360 permits in
+  Nov 2026; 5,277 YTD through Dec 1, 2026), an Inspection Activity Summary
+  Report, and individual project tables for 'Commercial Projects Issued' (5 rows
+  in Nov 2026) and 'Commercial Projects Pending' (27 rows in Nov 2026) with
+  fields: Address, Project/Business Name, and Valuation. Does not include
+  residential individual permits, permit numbers, contractor names, or license
+  numbers. San Angelo has no public online permit lookup portal or ArcGIS permit
+  dataset; commercial plan review uses login-gated ProjectDox.
+enabled: false

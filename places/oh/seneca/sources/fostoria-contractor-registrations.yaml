@@ -1,0 +1,23 @@
+id: oh-seneca-fostoria-contractor-registrations
+name: City of Fostoria Registered Contractors (iWorQ)
+records: licenses
+trades:
+  - contractor
+  - general
+  - construction-trades
+  - plumbing
+url: https://portal.iworq.net/FOSTORIA/entities/1101
+parent_url: https://www.fostoriaohio.gov/QuickLinks.aspx?CID=28
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl (linked from fostoria_entity.portal.iworq.net,
+  which redirects to portal.iworq.net/FOSTORIA/entities/1101). iWorQ Entities portal
+  covering City of Fostoria registered contractors, drain layers, and waste haulers.
+  Public search form allows lookup by Entity # or Company and displays columns:
+  Entity #, Company, Address, and View. Protected by Google reCAPTCHA on search
+  submission; viewing/renewing license details requires an Access Code. No bulk
+  export or open API observed.
+enabled: false

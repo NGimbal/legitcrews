@@ -1,0 +1,24 @@
+id: nj-burlington-willingboro-permits
+name: Willingboro Township Citizen Services Portal (FastTrackGov)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - home-improvement
+url: https://willingborotwpnj.portal.fasttrackgov.com/Common/ApplicationLinks.aspx
+parent_url: https://www.willingboronj.gov/244/Construction-Official
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Mitchell Humphrey FastTrackGov portal for
+  Willingboro Township covering construction and zoning permits, inspection
+  requests, and property/rental inspections. Direct Permits/Search.aspx routes
+  redirect to ApplicationLinks.aspx and Permits/Home.aspx prompts for login or
+  account registration. Verify whether authenticated or public address inquiry
+  exposes contractor names before enabling.
+enabled: false

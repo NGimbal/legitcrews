@@ -1,0 +1,12 @@
+id: al-electronic-security
+name: "Electronic security companies and individuals"
+records: licenses
+trades:
+  - low-voltage
+url: "https://aesbl.alabama.gov/licensees/licensed-companies/"
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Alabama Electronic Security Board of Licensure directory linking regularly updated PDF rosters of licensed alarm, CCTV, access control and locksmith companies and individuals (PDFs dated December 28, 2026). Stable parent page linked because PDF filenames include the update date."
+enabled: false

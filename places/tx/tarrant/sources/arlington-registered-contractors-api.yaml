@@ -1,0 +1,22 @@
+id: tx-tarrant-arlington-registered-contractors-api
+name: Arlington Registered Contractors (ArcGIS REST API)
+records: licenses
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - hvac
+  - plumbing
+  - gas
+  - fire-protection
+  - landscaping
+url: https://gis2.arlingtontx.gov/agsext2/rest/services/OpenData/OD_Table/MapServer/8
+parent_url: https://opendata.arlingtontx.gov/
+format: api
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public ArcGIS REST Table (OD_Table/MapServer/8), no login or CAPTCHA. 3,968 rows; maxRecordCount 2,000 with pagination (supportsPagination: true, JSON/PBF). Updated quarterly (January/April/July/October). Fields: OBJECTID, FolderRSN, BusinessName, Address, Contact, Phone, ContractorType. Covers general, roofing, electrical, plumbing, HVAC, fire protection, irrigation, pool, fence, concrete, sign, and utility contractors registered with Arlington."
+enabled: false

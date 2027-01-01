@@ -1,0 +1,13 @@
+id: nh-water-well-contractors
+name: "Water well contractors and pump installers search"
+records: licenses
+trades:
+  - construction-trades
+url: "https://onestop.des.nh.gov/ords/r/apex_whs/waterwellcontractors/waterwellcontractor"
+parent_url: "https://www.des.nh.gov/about/boards-and-committees/water-well-board/licensing"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. NHDES Oracle APEX search for licensed water well contractors and pump installers. Searchable by company, town, county, state, license number, pump installer status, well construction status and license type (pump installation, water well, monitoring well)."
+enabled: false

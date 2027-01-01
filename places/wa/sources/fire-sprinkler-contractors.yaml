@@ -1,0 +1,13 @@
+id: wa-fire-sprinkler-contractors
+name: State Fire Marshal licensed fire protection sprinkler contractors
+records: licenses
+trades:
+  - fire-protection
+url: https://wsp.wa.gov/wp-content/uploads/2026/12/11.26-Contractors.pdf
+parent_url: https://wsp.wa.gov/fire-sprinklers/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free PDF published by the Washington State Patrol State Fire Marshal's Office listing all currently licensed fire protection sprinkler system contractors (508 contractors in the November 2026 roster, expiring December 31, 2026). Fields include business name, L&I contractor registration number, mailing address, phone, fax, email, point of contact, and license level (1, 2, 3, U, or I&T). Note: the PDF filename includes the month and year and rotates monthly on the parent page, which also links separate PDFs for certified fitters and certificate of competency holders."
+enabled: false

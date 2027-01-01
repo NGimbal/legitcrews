@@ -1,0 +1,14 @@
+id: me-well-drillers-individuals
+name: "Licensed well drillers and pump installers (individuals)"
+records: licenses
+trades:
+  - plumbing
+  - construction-trades
+url: "https://www.maine.gov/dhhs/mecdc/sites/maine.gov.dhhs.mecdc/files/WD-PI-License-Holders.pdf"
+parent_url: "https://www.maine.gov/dhhs/mecdc/about-us/commissions-review-panels/well-drillers-commission"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. PDF roster published by the Maine Water Well Commission (Maine CDC Drinking Water Program), dated July 8, 2026. Columns: expiration date, license number, first name, last name, address, city, state, zip, phone, driller grade, installer grade, open loop, closed loop."
+enabled: false

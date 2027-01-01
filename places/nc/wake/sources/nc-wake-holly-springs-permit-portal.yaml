@@ -1,0 +1,19 @@
+id: nc-wake-holly-springs-permit-portal
+name: Town of Holly Springs Permit Tracker (CityView)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - construction-trades
+url: https://cityview.hollyspringsnc.us/Portal/Permit/Locator
+parent_url: https://www.hollyspringsnc.gov/669/Permit-Tracker
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. CityView Web Portal public Permit Search covering all Town of Holly Springs building and UDO permits submitted since September 2009. Searchable without login or CAPTCHA by application number, address, parcel number, or contact/contractor name on the permit.
+enabled: false

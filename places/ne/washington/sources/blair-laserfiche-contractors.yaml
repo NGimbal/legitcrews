@@ -1,0 +1,31 @@
+id: ne-washington-blair-laserfiche-contractors
+name: City of Blair registered contractors (Laserfiche)
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - gas
+  - landscaping
+  - construction-trades
+url: https://portal.laserfiche.com/Portal/Browse.aspx?id=4098813&repo=r-3b971f8e
+parent_url: https://portal.laserfiche.com/Portal/Browse.aspx?id=136249&repo=r-3b971f8e
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public Laserfiche WebLink repository (no login, no
+  CAPTCHA) under City of Blair > Building Department > Contractors >
+  Contractor/BS&A. Lists 503 contractor folders actively updated through
+  December 29, 2026 (covering general, electrical, plumbing, HVAC, roofing, fire
+  protection, sign, fence and tree-service contractors). Each contractor folder
+  contains scanned annual registration forms (e.g., 2024–2026), certificates of
+  insurance, license bonds, reciprocity records and BS&A contractor reports.
+  Parent folder also holds legacy BluePrince, CityView, SimpleCity and
+  historical contractor registration lists.
+enabled: false

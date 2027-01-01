@@ -1,0 +1,34 @@
+id: fl-flagler-palm-coast-contractors
+name: City of Palm Coast Registered Contractor Search (Palm Coast Connect)
+records: licenses
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - low-voltage
+  - fire-protection
+  - gas
+  - construction-trades
+  - registered-installer
+  - contractor
+url: https://www.palmcoast.gov/building/search#contractor
+parent_url: https://www.palmcoast.gov/building
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Palm Coast Connect Building Search
+  (#contractor tab; ASP.NET web app). Lists state-certified and county-registered
+  contractors registered to pull permits in Palm Coast across general, building,
+  roofing, electrical, alarm, HVAC, plumbing, fire protection, pool, concrete,
+  carpentry, fence, garage door, and hurricane protection categories. No login
+  and no CAPTCHA required on the search or export forms (the reCAPTCHA on the
+  page belongs only to the site-wide feedback modal). Uses an ASP.NET
+  RequestVerificationToken header. Search fields: BusinessName, ContractorName,
+  Status (All/Active/Inactive/Hold/Cancel), and multi-select ContractorTypes.
+  Includes an uncapped "Export All to CSV" POST endpoint at
+  https://www.palmcoast.gov/building/exportcontractors.
+enabled: false

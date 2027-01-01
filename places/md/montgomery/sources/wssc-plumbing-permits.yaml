@@ -1,0 +1,19 @@
+id: md-montgomery-wssc-plumbing-permits
+name: WSSC Water ePermitting Public Records Search
+records: permits
+trades:
+  - plumbing
+  - gas
+url: https://permits.wsscwater.com/energov_prod/civic-access-public/public-records
+parent_url: https://www.wsscwater.com/epermitting
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. WSSC Water Tyler Technologies EnerGov Civic Access
+  SPA for searching plumbing and fuel gas permits, plans, inspections, and
+  licenses across Montgomery and Prince George's counties. Public search does
+  not require login; SPA renders dynamically in browser (legacy PermitsOnWeb
+  portal also available at https://my.wsscwater.com/PermitsOnWeb/home.faces).
+enabled: false

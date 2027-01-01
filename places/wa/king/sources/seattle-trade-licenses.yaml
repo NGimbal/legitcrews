@@ -1,0 +1,16 @@
+id: wa-king-seattle-trade-licenses
+name: Seattle SDCI trade and equipment licenses
+records: licenses
+trades:
+  - gas
+  - hvac
+  - plumbing
+  - contractor
+url: https://services.seattle.gov/portal/Cap/CapHome.aspx?TabName=DPDLicenses&module=DPDLicenses
+parent_url: https://seattle.gov/construction-and-inspections/about-us/who-we-are/trade-licensing
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Accela Citizen Access portal (Seattle Services Portal) for SDCI Trade & Equipment License Records back to 1980-01-01; no login or CAPTCHA observed on search form. Covers Seattle gas piping mechanics, refrigeration contractors/mechanics/operating engineers, steam engineers/boiler operators, and registered side sewer contractors (migrated from the retired DPD RSSC app). Search by Record Number, Record Type, Record Status, Address Range, or Search by Contact (licensee or contractor name).
+enabled: false

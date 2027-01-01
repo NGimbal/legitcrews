@@ -1,0 +1,29 @@
+id: mn-olmsted-rochester-accela-permits
+name: City of Rochester Accela Building Permits Search
+records: permits
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - light-commercial
+  - hvac
+  - gas
+  - plumbing
+  - electrical
+  - construction-trades
+url: https://aca-prod.accela.com/ROCHESTER/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://www.rochestermn.gov/business-development/building-renovating/building-permits/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access portal (ROCHESTER tenant,
+  Building module). Guest-accessible General Search with no login or CAPTCHA
+  required. Covers City of Rochester building, trade (mechanical/gas,
+  plumbing), and residential re-roofing, re-siding, and window replacement
+  permits (Permit Type filter notes R=City of Rochester, O=Olmsted County).
+  Searchable by Permit Number, Permit Type, Start/End Date, Building No.,
+  Street Name/Type/Direction, Parcel No. (6 digits), City, First/Last Name,
+  and Name of Business.
+enabled: false

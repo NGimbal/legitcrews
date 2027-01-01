@@ -1,0 +1,20 @@
+id: sd-minnehaha-sioux-falls-licensed-contractors
+name: Building Services currently licensed contractors
+records: licenses
+trades:
+  - general
+  - roofing
+  - hvac
+  - gas
+  - plumbing
+  - electrical
+  - landscaping
+  - construction-trades
+url: https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/currently-licensed-contractors
+parent_url: https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Landing page linking to a periodically updated Excel workbook (observed at https://www.siouxfalls.gov/files/assets/public/v/12/business-and-permits/building-services/contractor-licensing-info/contractor-list-for-sf-112026.xlsx, last updated November 5, 2026; filename is date-stamped, so resolve the current link from this page). Workbook contains 1,315 active contractor rows across 10 worksheets: Residential Building (810), MechanicalHVAC (141), Electrical (134), Plumbing (100), Sign & Outdoor Advertising (34), Residential Roofing & Repair (31), LandscapeIrrigation (31), Refrigeration (16), CB Electrical (12) and Fireplace (6). Columns include CITY LIC# (or LIC#, omitted on LandscapeIrrigation and Sign & Outdoor Advertising), company name, license holder/applicant, LIC EXP, business address, city/state/zip, mailing address, city/state/zip and phone."
+enabled: false

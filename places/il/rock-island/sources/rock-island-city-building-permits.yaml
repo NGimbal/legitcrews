@@ -1,0 +1,25 @@
+id: il-rock-island-city-building-permits
+name: City of Rock Island Building Permit Search (Tyler Civic Access)
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - construction-trades
+url: https://cityofrockislandil-energovweb.tylerhost.net/apps/civic-access-public/public-records
+parent_url: https://www.rigov.org/634/Building-Permits-and-Contractor-Registra
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies EnerGov / Civic Access Public
+  Records search for the City of Rock Island (includes Advanced search and
+  Export button; no login or CAPTCHA observed on search page). Covers building,
+  demolition, electrical, plumbing, mechanical, roofing, and related permits.
+  Initial empty load showed an error banner in headless scrape; test an
+  interactive permit query to verify date range, contractor fields, and CSV
+  export before enabling.
+enabled: false

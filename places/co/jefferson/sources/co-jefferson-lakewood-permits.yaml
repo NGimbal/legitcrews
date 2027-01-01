@@ -1,0 +1,22 @@
+id: co-jefferson-lakewood-permits
+name: City of Lakewood Building Permit Search (eTRAKiT)
+records: permits
+trades:
+  - general
+  - hvac
+  - roofing
+  - electrical
+  - plumbing
+  - construction-trades
+url: https://lakw-trk.aspgov.com/eTRAKiT/Search/permit.aspx
+parent_url: https://www.lakewoodco.gov/Local-Government/Departments/Public-Works/Building-and-Construction-Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare eTRAKiT permit search accessible
+  publicly without login or CAPTCHA (unlike Lakewood's contractor search, which
+  requires login). Searchable via Search By, Search Operator, and Search Value
+  fields for Lakewood building and trade permits.
+enabled: false

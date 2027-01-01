@@ -1,0 +1,20 @@
+id: tx-tarrant-arlington-permits-portal
+name: Arlington Permits Public Search
+records: permits
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - hvac
+  - plumbing
+  - fire-protection
+url: https://ap.arlingtontx.gov/AP/sfjsp?btnclk=search&interviewID=PublicSearch#tab_d_1598890247610
+parent_url: https://www.arlingtontx.gov/Business/Planning-Development/Planning-Development/Permitting-Inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. ArlingtonPermits.com public search ('Search for a Permit' tab); no login or CAPTCHA. Searches rolling previous 365 days across building and trade permits (Permit Type required plus at least one filter: Permit Sub Type, Permit Work Type, Status, Application Date, Issued Date, Final Inspection Completed Date, Zoning District, or Contractor Business Name). Includes contractor business name linkage; shows first 200 rows on-screen with CSV download button for full results."
+enabled: false

@@ -1,16 +1,22 @@
 id: ca-license-check
-name: License check
+name: "CSLB instant license check"
+records: licenses
 trades:
   - general
+  - home-improvement
   - electrical
   - plumbing
   - hvac
   - roofing
   - landscaping
-url: https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+  - low-voltage
+  - fire-protection
+  - registered-installer
+  - construction-trades
+url: "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
-notes: Single license lookup by number, business or person
+checked: opened
+notes: "Opened December 29, 2026. Statewide lookup for CSLB contractor licenses (Class A, B, B-2, and all C specialty classes) and Home Improvement Salesperson (HIS) registrations. Searchable by license number, business name, personnel name, or HIS registration number/name; displays license status, classifications, bond, workers' compensation, and complaint disclosure. Unavailable Sundays 8 p.m. to Monday 6 a.m. for scheduled maintenance. Prefer ca-license-data bulk CSV downloads for batch ingestion."
 enabled: false

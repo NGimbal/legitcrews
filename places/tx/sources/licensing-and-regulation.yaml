@@ -1,12 +1,15 @@
 id: tx-licensing-and-regulation
-name: Electrician and air conditioning licenses
+name: "TDLR Active License Search"
+records: licenses
 trades:
   - electrical
   - hvac
-url: https://www.tdlr.texas.gov/LicenseSearch/
+  - mold
+  - construction-trades
+url: "https://www.tdlr.texas.gov/LicenseSearch/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
-notes: Look for the bulk license files on the same site or on data.texas.gov before scraping the search
+checked: opened
+notes: "Opened December 29, 2026 (data updated daily around 6 AM). Active TDLR licenses only. Search by license type, numeric license number, expiration date, individual or business name, city, county or ZIP code. Covers electricians, air conditioning and refrigeration contractors, mold assessors and remediators, elevator contractors and boiler inspectors. Prefer the daily CSV files on tdlr.texas.gov/LicenseSearch/licfile.asp or Socrata dataset 7358-krk7 over scraping this search."
 enabled: false

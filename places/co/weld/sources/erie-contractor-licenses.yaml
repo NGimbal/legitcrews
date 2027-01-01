@@ -1,0 +1,16 @@
+id: co-weld-erie-contractor-licenses
+name: Town of Erie — Contractor License Lookup (eTRAKiT)
+records: licenses
+trades: [general, construction-trades, roofing, hvac, electrical, plumbing, public-work]
+url: https://erie.csqrcloud.com/community-etrakit/Search/aec.aspx
+parent_url: https://www.erieco.gov/120/Contractor-Licensing
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. CentralSquare eTRAKiT "Search for a Contractor"
+  form opens directly without login and with no CAPTCHA. Supports Search By, Search
+  Operator, and Search Value queries across Town of Erie licensed contractors (general,
+  roofing, mechanical, utility/street, and registered state electrical/plumbing trades).
+enabled: false

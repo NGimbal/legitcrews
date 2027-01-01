@@ -1,0 +1,25 @@
+id: co-boulder-louisville-monthly-permits
+name: City of Louisville Monthly Permitting Reports
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://www.louisvilleco.gov/departments/building-safety/monthly-permitting-reports/
+parent_url: https://www.louisvilleco.gov/departments/building-safety/get-a-building-permit/
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public webpage hosting monthly Excel (.xlsx)
+  spreadsheets of issued and finalized City of Louisville building permits
+  (verified through November 2026; no login, no CAPTCHA). Each file lists permit
+  number, permit type, address, and contact/contractor details. Louisville's
+  EnerGov CSS portal (selfservice.louisvilleco.gov) returned a Tyler
+  browser-verification anti-bot check on December 30, 2026, making these monthly
+  spreadsheets the primary automated permit source.
+enabled: false

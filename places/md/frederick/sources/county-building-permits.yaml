@@ -1,0 +1,30 @@
+id: md-frederick-county-building-permits
+name: Frederick County CIVICS Permit Lookup
+records: permits
+trades:
+  - general
+  - contractor
+  - construction-trades
+  - electrical
+  - plumbing
+  - gas
+  - fire-protection
+url: https://planningandpermitting.frederickcountymd.gov/lookup-record
+parent_url: https://frederickcountymd.gov/7974/Permits-and-Inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Infor Public Sector / Rhythm CIVICS public record
+  lookup (Find Records) with no login or CAPTCHA required to search. Covers
+  permit applications submitted on or after January 26, 2004 across
+  unincorporated Frederick County and participating municipalities (excluding
+  the City of Frederick and Mount Airy). Filter by Type (Residential Building
+  Permit for New or Replacement Dwellings, Residential Use Permit for existing
+  dwellings, Non Residential Building Permit, Electrical Permit, Plumbing
+  Permit, Fire Permit, Demolition Permit, Grading Permit, Sign Permit, Tank
+  Permit, Trailer Permit, Driveway Apron Permit), Project Status, First Name,
+  Last Name, Business Name, Application Number, street address, Area, City,
+  Parcel ID Number, and Added Date From/To.
+enabled: false

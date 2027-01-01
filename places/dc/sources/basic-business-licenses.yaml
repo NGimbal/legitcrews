@@ -1,0 +1,14 @@
+id: dc-basic-business-licenses
+name: DC Basic Business Licenses (DLCP)
+records: licenses
+trades:
+  - general
+  - home-improvement
+url: https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/FeatureServer/0
+parent_url: https://opendata.dc.gov/datasets/DCGIS::basic-business-licenses
+format: api
+schedule: weekly
+access: allowed
+checked: opened
+notes: Open Data DC ArcGIS FeatureServer (layer 0). Filter LICENSECATEGORY for General Contractor/Construction Manager and Home Improvement Contractor.
+enabled: true

@@ -1,0 +1,21 @@
+id: ut-construction-business-registry
+name: "DOPL Construction Business Registry"
+records: licenses
+trades:
+  - general
+  - light-commercial
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - low-voltage
+  - landscaping
+  - fire-protection
+  - construction-trades
+url: "https://services.commerce.utah.gov/cbr/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free DOPL searchable directory of active Utah construction businesses, electricians, plumbers, and burglar alarm companies/agents that voluntarily opt in to publish public contact information. Searchable by profession type, classification/scope, company name, license number, city, state, and ZIP code. Incomplete by design because opt-in is voluntary; use the Licensee Lookup & Verification System for complete license status."
+enabled: false

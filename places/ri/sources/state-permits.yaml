@@ -1,0 +1,18 @@
+id: ri-state-permits
+name: "State Building Code Commission e-permitting portal"
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - construction-trades
+url: "https://rhodeisland.portal.opengov.com/"
+parent_url: "https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal"
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. OpenGov (ViewPointCloud) portal for state-level permits issued by the Building Code Commission (building, electrical, plumbing, and mechanical permits for state-owned and state-controlled buildings) and the State Fire Marshal (life safety inspections, blasting permits, and event structures). Private-property building permits are issued locally by Rhode Island's 39 cities and towns, most of which use municipal OpenGov portals linked from the parent Statewide E-Permitting Portal."
+enabled: false

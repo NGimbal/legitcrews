@@ -1,12 +1,19 @@
 id: me-state-license-search
-name: State license search
+name: "State license search (ALMSOnline)"
+records: licenses
 trades:
   - electrical
   - plumbing
   - hvac
-url: https://www.pfr.maine.gov/ALMSOnline/ALMSQuery/SearchIndividual.aspx
+  - gas
+  - fire-protection
+  - registered-installer
+  - construction-trades
+url: "https://www.pfr.maine.gov/ALMSOnline/ALMSQuery/Welcome.aspx"
+parent_url: "https://www.maine.gov/pfr/consumer/licensee-search"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Unified Maine Regulatory Licensing & Permitting (ALMSOnline) public search covering individuals (SearchIndividual.aspx), companies (SearchCompany.aspx), and disciplinary actions (SearchCase.aspx). Covers OPOR trade boards (Electricians' Examining Board, Plumbers' Examining Board, Maine Fuel Board for oil/solid fuel/propane/natural gas, Boiler & Pressure Vessels, Elevator & Tramway Safety), State Fire Marshal fire sprinkler licensees (board=5031), and Manufactured Housing licensees (board_number=4360, moved to MOCA in July 2026). Per the parent page, search results can be downloaded free as a comma-delimited (CSV) file by selecting a regulator and clicking Download the list to a comma-delimited file."
 enabled: false

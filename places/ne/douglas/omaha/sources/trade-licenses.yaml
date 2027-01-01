@@ -1,0 +1,23 @@
+id: ne-douglas-omaha-trade-licenses
+name: Omaha Permits (Accela) contractor license search
+records: licenses
+trades:
+  - construction-trades
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - landscaping
+url: https://aca-prod.accela.com/OMAHA/Cap/CapHome.aspx?module=Licenses&TabName=Licenses
+parent_url: https://planning.omaha.gov/licensing-information/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Accela Citizen Access public Licenses General Search, opened December 29, 2026. No login required. Search fields: License Number, Record Type, Start Date, End Date, First Name, Last Name and Name of Business. Covers City of Omaha Building Contractor Classes A-E, Master/Journeyman Sign Erector, Electrical registrations (Master Bonded/Not Bonded, Journeyman, Residential Journeyman, Apprentice), Mechanical/HVAC (ACAD Master/Journeyman/Apprentice, Steamfitter Master/Journeyman, Oil Burner/Oil Tank/LPG Tank Installers, Stationary Engineers), Plumbing (Master/Journeyman/Apprentice, Lawn Sprinkler Contractor/Installer, Water Conditioning Contractor/Installer, Sewer Layer, Sewer & Drain Cleaner), Fire Suppression and Street Excavation. Also links to two Accela SSRS reports: City of Omaha License Search (reportID=1998) and List of Licenses (reportID=439)."
+enabled: false

@@ -1,0 +1,23 @@
+id: co-boulder-lafayette-building-permits
+name: City of Lafayette GovBuilt Building Permits Portal
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://lafayetteco.govbuilt.com/
+parent_url: https://www.lafayetteco.gov/362/Apply-for-Building-Permits
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Lafayette GovBuilt portal (replaced MyGov at
+  the end of December 2026). Landing page confirms unregistered users can search
+  permit and project information without logging in; no CAPTCHA on landing page.
+  Exact public search sub-route and permit/contractor fields need browser
+  inspection before enabling an automated scraper.
+enabled: false

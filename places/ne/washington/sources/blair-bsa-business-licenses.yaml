@@ -1,0 +1,24 @@
+id: ne-washington-blair-bsa-business-licenses
+name: City of Blair BS&A Online business licensing search
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://bsaonline.com/SiteSearch/BusinessLicensingRecordSearch?uid=3260
+parent_url: https://bsaonline.com/?uid=3260
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public BS&A Online portal for City of Blair
+  (uid=3260; no login or CAPTCHA on search page; displays BS&A Online Terms of
+  Use notice). Supports searching Business Licensing records by License Number,
+  Address or Parcel Number. Confirm in a browser whether Blair's annual
+  contractor registrations are indexed alongside general business licenses and
+  which fields appear in search results.
+enabled: false

@@ -1,0 +1,13 @@
+id: mo-st-louis-master-plumbers
+name: Licensed Master Plumbers
+records: licenses
+trades:
+  - plumbing
+url: https://stlouiscountymo.gov/st-louis-county-departments/transportation-and-public-works/plumbing-licensing/plumbing-licensed-contractors/licensed-master-plumbers/
+parent_url: https://stlouiscountymo.gov/st-louis-county-departments/transportation-and-public-works/plumbing-licensing/plumbing-licensed-contractors/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Direct PDF (application/pdf) published by St. Louis County Department of Transportation and Public Works listing licensed Master Plumbers. About 350 rows, dated March 11, 2022 (stale; a separate 2026 Plumbing Contractors PDF under backflow-testing lists 134 backflow-certified plumbing firms). Fields are Company Name, First Name, Last Name, Mailing Address, City, State, Zip Code, and Contact #. No license numbers or expiration dates."
+enabled: false

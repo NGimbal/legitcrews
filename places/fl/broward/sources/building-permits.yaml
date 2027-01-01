@@ -1,0 +1,14 @@
+id: fl-broward-building-permits
+name: BCS Building Permit Search
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://dpepp.broward.org/BCS/Default.aspx?PossePresentation=SearchForMasterPermit
+parent_url: https://dpepp.broward.org/BCS/default.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened on December 29, 2026. Public POSSE permit lookup portal (no login required) operated by the Broward County Building Code Division for unincorporated Broward County (Broward Municipal Services District), Fort Lauderdale-Hollywood International Airport, and contracted municipalities. Search by Permit Number (e.g., 12-09876), or use the sibling ParcelSearchByAddress presentation (https://dpepp.broward.org/BCS/Default.aspx?PossePresentation=ParcelSearchByAddress) to search by Street Number, Street Name, Street Type and City, Folio Number, or Parcel ID. Incorporated municipalities in Broward County issue their own building permits (many coordinated with county approvals via ePermits OneStop at https://www.broward.org/epermits). Broward County GeoHub has no public bulk building permit dataset; the BCS ArcGIS REST folder on bcgishub.broward.org returns error 499 (Token Required)."
+enabled: false

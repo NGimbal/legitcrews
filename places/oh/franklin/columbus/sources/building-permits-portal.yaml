@@ -1,0 +1,21 @@
+id: oh-franklin-columbus-building-permits-portal
+name: Citizen Access building permits search
+records: permits
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - roofing
+  - construction-trades
+url: https://portal.columbus.gov/permits/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://www.columbus.gov/Business-Development/Get-a-Permit/Get-or-Track-a-Building-Permit
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Accela Citizen Access Building module, opened December 29, 2026. Public search requires no login. Searchable by Application/Permit Number, Record Type, Date Range, Parcel Number (no dashes), Street Address (street number and name only), First/Last Name, City License Number and Name of Business. Displays full record details including assigned Licensed Professional, inspection history and status; useful for live single-record lookups and details not included in the nightly Open Data FeatureServer."
+enabled: false

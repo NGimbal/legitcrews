@@ -1,0 +1,20 @@
+id: oh-franklin-dublin-contractor-registrations
+name: City of Dublin Contractor Registrations (Accela)
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - landscaping
+  - construction-trades
+url: "https://aca-prod.accela.com/dublinoh/Cap/CapHome.aspx?module=Licenses"
+parent_url: "https://dublinohiousa.gov/applications-permits/contractor-registration/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Accela Citizen Access 'Search for Contractor Registration Records' (Licenses module) for the City of Dublin, no login or CAPTCHA required. Supports General Search by Registration Number, Registration Type, and Start/End Date (plus Search All Records). Covers General Contractors, Excavators, Mechanicals (electrical, HVAC, fire protection, plumbing), Concrete, Landscaping, and Structural (framing) registrations required under Dublin Codified Ordinances 150.140–150.146."
+enabled: false

@@ -1,0 +1,18 @@
+id: pa-delaware-springfield-opengov-contractor-registrations
+name: Springfield Township OpenGov Contractor Registrations
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - contractor
+url: https://springfielddelco.portal.opengov.com/search
+parent_url: https://springfielddelco.portal.opengov.com/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. OpenGov (ViewPoint Cloud) public records search for Springfield Township Building Department Contractor Registrations and Fire Marshal Annual Fire Prevention Licenses. No login required to open public search; backed by search.viewpointcloud.com/graphql and records.viewpointcloud.com/graphql. Portal configuration includes Google reCAPTCHA and Cloudflare Turnstile keys."
+enabled: false

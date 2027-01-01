@@ -1,0 +1,16 @@
+id: id-dopl-trade-permits
+name: "DOPL online services trade permit search"
+records: permits
+trades:
+  - electrical
+  - plumbing
+  - hvac
+  - registered-installer
+url: "https://edopl.idaho.gov/OnlineServices/"
+parent_url: "https://dopl.idaho.gov/purchase-a-trade-permit/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Idaho DOPL issues state electrical, plumbing, and HVAC permits (plus modular and manufactured home installation permits) outside cities and counties that operate their own trade inspection programs. Under Public Searches on the Online Services home page, 'Search for Permits' covers current permits and 'Search Permits Finaled Prior to Nov 2024' covers historical eTRAKiT records (the legacy web.dbs.idaho.gov/etrakit3/ server no longer responds). No login is required for public permit searches."
+enabled: false

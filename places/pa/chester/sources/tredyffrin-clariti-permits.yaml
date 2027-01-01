@@ -1,0 +1,17 @@
+id: pa-chester-tredyffrin-clariti-permits
+name: Tredyffrin Township Clariti Permit Portal
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - contractor
+url: https://app.oncamino.com/tredyffrin/login
+parent_url: https://www.tredyffrin.gov/Residents/Building-Construction-Permits
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Clariti Launch online permitting portal for Tredyffrin Township (roughly 2,400 permits annually) covering residential and commercial building permits, stormwater/grading permits and local contractor registrations. Login-gated; no anonymous public permit or contractor lookup is exposed on the landing page."
+enabled: false

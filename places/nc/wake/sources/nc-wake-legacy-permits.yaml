@@ -1,0 +1,18 @@
+id: nc-wake-legacy-permits
+name: Wake County Legacy Permit Database (Pre-July 2018)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://permitsearch.wake.gov/
+parent_url: https://www.wake.gov/departments-government/permits-and-inspections/search-permit-records
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Static archive of Wake County building, trade, planning, and environmental permit records prior to July 1, 2018 (last refreshed July 13, 2018). Public filter search with no login or CAPTCHA required.
+enabled: false

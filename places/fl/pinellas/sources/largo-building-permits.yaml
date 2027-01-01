@@ -1,0 +1,20 @@
+id: fl-pinellas-largo-building-permits
+name: Largo Civic Access Portal (Building Permits)
+records: permits
+trades:
+  - construction-trades
+  - electrical
+  - fire-protection
+  - gas
+  - general
+  - hvac
+  - plumbing
+  - roofing
+url: https://cityoflargofl-energovweb.tylerhost.net/apps/selfservice#/search
+parent_url: https://www.largo.com/building_services/index.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self Service portal (Largo Civic Access Portal / LCAP) for the City of Largo Building Division. Public search page loads without login or CAPTCHA (JavaScript SPA) and covers building permits, inspections, and municipal contractor registrations."
+enabled: false

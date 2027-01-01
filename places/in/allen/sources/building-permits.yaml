@@ -1,0 +1,13 @@
+id: in-allen-building-permits
+name: Allen County and Fort Wayne building permit search
+records: permits
+trades:
+  - contractor
+url: https://aca-prod.accela.com/ACFW/Cap/CapHome.aspx?module=Building
+parent_url: https://www.allencounty.in.gov/234/Building-Department
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Joint Allen County and City of Fort Wayne Accela Citizen Access (ACA) portal (aca-prod.accela.com/ACFW) covering Building, Planning, Health, City Utilities, Historic Preservation, ROW/Public Works, County Highway, and Neighborhood Code records. Effective November 12, 2026, ACA requires signing in with a free registered Accela CommunityView account to run any permit search; unauthenticated requests to Cap/CapHome.aspx?module=Building redirect to Login.aspx. Because search is login-gated, exact permit fields (such as contractor name, license number, valuation, and date range) were not directly inspected. Allen County's public iMap ArcGIS REST server (gis.acimap.us/reference/rest/services/Accela) only exposes Addresses, Parcel_Point, and Parcel_Poly layers and no public building permit FeatureServer or bulk CSV dataset was found.
+enabled: false

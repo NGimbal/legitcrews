@@ -1,14 +1,22 @@
 id: mi-state-license-search
-name: State license search
+name: "LARA Bureau of Construction Codes license search"
+records: licenses
 trades:
   - general
   - home-improvement
+  - roofing
   - electrical
+  - low-voltage
   - plumbing
   - hvac
-url: https://aca-prod.accela.com/LARA/
+  - gas
+  - fire-protection
+  - construction-trades
+url: "https://aca-prod.accela.com/LARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO"
+parent_url: "https://www.michigan.gov/lara/i-need-to/find-or-verify-a-licensed-professional-or-business"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Public Accela Citizen Access licensee lookup for LARA Bureau of Construction Codes (no login required). Searches residential builders, maintenance and alteration contractors, electrical contractors and electricians, fire alarm contractors and technicians, sign specialists, plumbing contractors and plumbers, mechanical contractors (HVAC, refrigeration, gas piping, fire suppression), boiler installers/repairers, elevator contractors, and code officials by license type, license number, name, business name, or city/state. BCC does not post a free bulk CSV/Excel download; full licensee lists require a LARA FOIA request."
 enabled: false

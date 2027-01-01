@@ -1,13 +1,20 @@
 id: wi-state-license-search
-name: State license search
+name: "DSPS credential and license search"
+records: licenses
 trades:
+  - general
   - home-improvement
   - electrical
   - plumbing
   - hvac
-url: https://licensesearch.wi.gov/
+  - fire-protection
+  - registered-installer
+  - construction-trades
+  - state-occupations
+url: "https://license.wi.gov/s/license-lookup"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Official DSPS LicensE public lookup (replaced the retired licensesearch.wi.gov domain). Covers all DSPS-regulated trades and professions, including Dwelling Contractors, Dwelling Contractor Qualifiers, electricians, electrical contractors, plumbers, utility contractors, HVAC contractors and qualifiers, automatic fire sprinkler contractors and fitters, and manufactured home installers. Displays credential number, profession, license type, name, DBA, city, state, zip, grant date, and status. A multi-credential lookup by credential number is also available at https://license.wi.gov/s/multiplecredentialsearch."
 enabled: false

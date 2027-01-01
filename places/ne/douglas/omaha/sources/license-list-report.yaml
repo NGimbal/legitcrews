@@ -1,0 +1,23 @@
+id: ne-douglas-omaha-license-list-report
+name: Omaha Accela list of licenses report
+records: licenses
+trades:
+  - construction-trades
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - landscaping
+url: https://aca-prod.accela.com/OMAHA/Report/ReportParameter.aspx?module=Licenses&reportID=439&reportType=LINK_REPORT_LIST
+parent_url: https://aca-prod.accela.com/OMAHA/Cap/CapHome.aspx?module=Licenses&TabName=Licenses
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Accela SSRS report parameter page ('List of Licenses', reportID=439), opened December 29, 2026. Linked directly from the Accela Licenses search page without login. Requires selecting Trade(s) and License Type(s) from ASP.NET dropdowns populated via postback. A companion report ('City of Omaha License Search', reportID=1998 at https://aca-prod.accela.com/OMAHA/Report/ReportParameter.aspx?module=Permits&reportID=1998&reportType=LINK_REPORT_LIST) accepts First Name, Last Name and Business Name with '%' wildcards. Verify output format (PDF/CSV) and full-roster behavior in a browser."
+enabled: false

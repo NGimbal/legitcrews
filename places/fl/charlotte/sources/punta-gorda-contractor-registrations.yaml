@@ -1,0 +1,19 @@
+id: fl-charlotte-punta-gorda-contractor-registrations
+name: City of Punta Gorda Contractor Competency Registration Search (Click2GovOL)
+records: licenses
+trades:
+  - contractor
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+url: https://punt-egov.aspgov.com/Click2GovOL/businesslicensesearch.html
+parent_url: https://www.ci.punta-gorda.fl.us/services/contractor
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. CentralSquare Click2GovOL public inquiry portal for City of Punta Gorda Business Tax Receipts and Contractor Competency Registrations. Opens without login or CAPTCHA; session navigation passes an OWASP_CSRFTOKEN query parameter. View-only lookup covering contractors with active City of Punta Gorda Certificates of Competency and annual registrations."
+enabled: false

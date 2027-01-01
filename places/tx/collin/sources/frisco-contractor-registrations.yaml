@@ -1,0 +1,25 @@
+id: tx-collin-frisco-contractor-registrations
+name: Frisco eTRAKiT Registered Contractors Portal
+records: licenses
+trades:
+  - general
+  - contractor
+  - electrical
+  - hvac
+  - plumbing
+  - landscaping
+  - construction-trades
+url: https://etrakit.friscotexas.gov/etrakit/
+parent_url: https://www.friscotexas.gov/1521/Contractor-Registration-Information
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare eTRAKiT portal for City of Frisco
+  registered contractors (R-Numbers covering general, electrical, HVAC, plumbing,
+  pool, sign, fence, and 3rd-party rater contractors, tied to general liability
+  insurance expiration) and building permit searches. Direct subpage requests to
+  Search/aec.aspx failed, while root /etrakit/ loaded via stealth proxy; requires
+  browser session navigation to reach the contractor search module.
+enabled: false

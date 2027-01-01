@@ -1,0 +1,12 @@
+id: nj-bergen-sdl-portal-directory
+name: Spatial Data Logic Bergen County municipal portals
+records: permits
+trades:
+  - contractor
+url: https://www.sdlportal.com/towns/nj/bergen
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Directory of all 70 Bergen County municipalities on Spatial Data Logic (SDL Portal). Most participating towns (including Teaneck, Ridgewood, Saddle River, Ramsey, Glen Rock, and Closter) redirect permit searches to /login and require a free SDL Portal account; Paramus and Englewood allow public permit search without login and are tracked in separate source files."
+enabled: false

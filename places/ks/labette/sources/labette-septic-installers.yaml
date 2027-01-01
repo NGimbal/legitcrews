@@ -1,0 +1,14 @@
+id: ks-labette-septic-installers
+name: Labette County Certified Onsite Wastewater System Installers and Pumpers
+records: licenses
+trades:
+  - plumbing
+  - construction-trades
+url: https://labettecounty.com/documents/260/LB_Co_Septic_Installers.pdf
+parent_url: https://labettecounty.com/environmental-health
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Direct 1-page PDF hosted on labettecounty.com with no login or CAPTCHA. Lists certified onsite wastewater/septic system installers and pumpers in two sections (10 entries total, with some businesses listed under both Installers and Pumpers). Fields per entry: business or individual name, street or PO box address, city/state/ZIP, and phone number. Footer notes the list was last updated 9-22-22."
+enabled: false

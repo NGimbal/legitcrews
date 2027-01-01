@@ -1,0 +1,12 @@
+id: va-dcjs-electronic-security-lookup
+name: "DCJS electronic security license lookup"
+records: licenses
+trades:
+  - low-voltage
+url: "https://www.dcjs.virginia.gov/division-licensure-and-regulatory-services/external-verification-tool"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Department of Criminal Justice Services External Verification Tool for searching individual private security registrations (including electronic security technicians) and licensed electronic security businesses by name, DCJS number, credential number, or zip code."
+enabled: false

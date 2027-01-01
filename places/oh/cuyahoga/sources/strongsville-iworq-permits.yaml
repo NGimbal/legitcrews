@@ -1,0 +1,22 @@
+id: oh-cuyahoga-strongsville-iworq-permits
+name: Strongsville Building Permits (iWorQ)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://strongsville.portal.iworq.net/STRONGSVILLE/permits/600
+parent_url: https://strongsville.gov/departments/building
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public iWorQ building permits search portal for the City of
+  Strongsville; no login or CAPTCHA required. Sortable/searchable HTML table with columns:
+  Permit #, Date, Permit Type, Parcel Address, Parcel #, Project Type, Business Name
+  (contractor), Status, and View.
+enabled: false

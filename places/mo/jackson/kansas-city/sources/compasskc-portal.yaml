@@ -1,0 +1,21 @@
+id: mo-jackson-kansas-city-compasskc-portal
+name: CompassKC public records search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - low-voltage
+  - construction-trades
+url: https://compasskc.kcmo.org/EnerGov_Prod/SelfService#/search
+parent_url: https://www.kcmo.gov/city-hall/departments/city-planning-development/permits-division
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Tyler EnerGov Citizen Self Service portal (CompassKC) for Kansas City, MO City Planning and Development, checked December 29, 2026. Public search supports looking up building and trade permits, plans, inspections, code cases, and contractor licenses without an account."
+enabled: false

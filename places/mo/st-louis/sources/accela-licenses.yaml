@@ -1,0 +1,17 @@
+id: mo-st-louis-accela-licenses
+name: St. Louis County Permitting and Contractor Licensing Portal (Licenses)
+records: licenses
+trades:
+  - electrical
+  - low-voltage
+  - plumbing
+  - hvac
+  - fire-protection
+url: https://aca-prod.accela.com/slc/Cap/CapHome.aspx?module=Licenses&TabName=Licenses
+parent_url: https://aca-prod.accela.com/SLC/Default.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Accela Citizen Access portal for St. Louis County Department of Transportation and Public Works contractor licenses (electrical, communication, plumbing, drainlayer, pipefitter, sprinkler fitter, and mechanical/HVAC). Searching existing licenses redirects to Login.aspx ('This feature requires registration and/or login, please login to continue') and displays a notice prohibiting commercial use without prior written permission of St. Louis County."
+enabled: false

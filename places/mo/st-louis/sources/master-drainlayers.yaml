@@ -1,0 +1,13 @@
+id: mo-st-louis-master-drainlayers
+name: Licensed Master Drainlayers
+records: licenses
+trades:
+  - plumbing
+url: https://stlouiscountymo.gov/st-louis-county-departments/transportation-and-public-works/plumbing-licensing/plumbing-licensed-contractors/master-drainlayers/
+parent_url: https://stlouiscountymo.gov/st-louis-county-departments/transportation-and-public-works/plumbing-licensing/plumbing-licensed-contractors/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Direct PDF (application/pdf) published by St. Louis County Department of Transportation and Public Works listing licensed Master Drainlayers (sewer and water service line contractors). About 273 rows, dated March 10, 2022. Fields are Company Name, First Name, Last Name, Mailing Address, City, State, Zip Code, and Contact Number. No license numbers or expiration dates."
+enabled: false

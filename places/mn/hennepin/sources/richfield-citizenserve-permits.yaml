@@ -1,0 +1,23 @@
+id: mn-hennepin-richfield-citizenserve-permits
+name: Richfield Citizenserve Online Inspections Portal
+records: permits
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://www5.citizenserve.com/Portal/?installationid=420
+parent_url: https://www.richfieldmn.gov/688/Permits-Inspections-Licenses
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Citizenserve portal (installationid=420) providing historical
+  and active Richfield building, mechanical, and plumbing permit search (electrical
+  permitting transferred to Minnesota DLI on November 1, 2024). Automated requests hit an
+  anti-bot verification challenge ("Verifying your request...").
+enabled: false

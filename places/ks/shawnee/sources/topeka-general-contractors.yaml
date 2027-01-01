@@ -1,0 +1,15 @@
+id: ks-shawnee-topeka-general-contractors
+name: City of Topeka Licensed General Contractors Roster (PDF)
+records: licenses
+trades:
+  - general
+  - light-commercial
+  - construction-trades
+url: https://files.topeka.gov/business/general/contractor_information/licensed_generalcontractors.pdf
+parent_url: https://topeka.gov/business/contractor_information/index.php
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. 10-page PDF roster ('City of Topeka Licensed Contractors as of 8/6/2024') linked under Related Links on Topeka's Contractor Information page; no login or CAPTCHA. Lists 421 licensed companies across Residential Contractors, Commercial Contractors, and Concrete Contractors with columns: company name, PHONE_WORK, and license category. Snapshot predates Topeka's September 2026 Tyler EnerGov migration; check periodically for refreshed exports."
+enabled: false

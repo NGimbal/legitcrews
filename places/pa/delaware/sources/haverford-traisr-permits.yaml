@@ -1,0 +1,18 @@
+id: pa-delaware-haverford-traisr-permits
+name: Haverford Township TRAISR Permit Portal
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - contractor
+url: https://portal.traisr.com/landing.aspx?OrganizationId=586
+parent_url: https://haverfordtownship.org/Building_and_Codes_Department.html
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. TRAISR Citizens Portal (OrganizationId=586) for Haverford Township residential and trade permits (plumbing, electrical, mechanical, roofing/siding, fences, sheds). Landing page shows Apply For A New Permit and Search For An Existing Permit Application alongside a Sign in to continue prompt; verify in a browser whether anonymous permit search is allowed."
+enabled: false

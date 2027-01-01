@@ -1,0 +1,26 @@
+id: pa-northampton-bethlehem-building-permits
+name: City of Bethlehem Monthly Permit Activity Reports (PDF)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://www.bethlehem-pa.gov/community-economic-development/code-enforcement/permits-issued/
+parent_url: https://www.bethlehem-pa.gov/community-economic-development/code-enforcement/permit-information/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public HTML archive page (no login or CAPTCHA)
+  linking monthly Permit Activity Report PDFs issued by the City of Bethlehem
+  Bureau of Code Enforcement from February 2011 through November 2026, grouped
+  by Building, Mechanical, Plumbing, and Electrical permits. Inspected
+  Building-2026.pdf (Nov 2026) and Plumbing-04-2026.pdf (Apr 2026): fixed-width
+  table fields are ACTIVITY/ (permit number), DATE-2/ (issue date), OWNERS
+  NAME, DESCRIPTION, STATUS, TYPE (e.g., BCOMALT, B2FDD, PCPLUMB), PARCEL, and
+  SITE ADDRESS. Reports do not include contractor names or license numbers and
+  span both Northampton and Lehigh County portions of the city.
+enabled: false

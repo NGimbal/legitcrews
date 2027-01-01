@@ -1,0 +1,23 @@
+id: ct-elicense-roster-downloads
+name: "State eLicense roster downloads"
+records: licenses
+trades:
+  - home-improvement
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - gas
+  - low-voltage
+  - construction-trades
+  - state-occupations
+url: "https://elicense.ct.gov/Lookup/GenerateRoster.aspx"
+parent_url: "https://www.elicense.ct.gov/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Self-service roster download page on eLicense covering grouped credential rosters including Home Improvement Contractors/Inspectors, Trade Licenses and Registrations (Electricians, Plumbers, HVAC, etc.), Cranes/Hoisting/Demolition, Asbestos Abatement, Lead Consulting and Abatement, and Subsurface Sewage Professionals. Also points users to data.ct.gov (ngch-56tr) for self-service filtering and bulk export."
+enabled: false

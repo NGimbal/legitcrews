@@ -1,0 +1,13 @@
+id: il-cook-chicago-building-permits
+name: DOB building permits
+records: permits
+trades:
+  - contractor
+url: https://data.cityofchicago.org/resource/ydr8-5enu.json?$limit=1000&$order=issue_date%20DESC
+parent_url: https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Chicago Data Portal Socrata API (dataset ydr8-5enu, Building Permits), updated daily. Verified December 29, 2026: 856,246 rows from 2006 through December 28, 2026 (117 columns). Key fields include id, permit_, permit_status, permit_milestone, permit_type, review_type, application_start_date, issue_date, street_number, street_direction, street_name, work_type, work_description, reported_cost, total_fee, latitude, longitude, and up to 15 contractor/contact slots (contact_1_type through contact_15_type and contact_1_name through contact_15_name, including CONTRACTOR-GENERAL CONTRACTOR, ELECTRICAL CONTRACTOR, CONTRACTOR-PLUMBER/PLUMBING and CONTRACTOR-MASON). Page with $limit and $offset or filter on issue_date; CSV export is also available on the catalog page."
+enabled: false

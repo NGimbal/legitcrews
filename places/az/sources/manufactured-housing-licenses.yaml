@@ -1,0 +1,13 @@
+id: az-manufactured-housing-licenses
+name: Manufactured housing installer and dealer license search
+records: licenses
+trades:
+  - registered-installer
+url: https://arizonahousing.my.site.com/MHD/s/search-license
+parent_url: https://housing.az.gov/programs/office-of-manufactured-housing/licensing
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Arizona Department of Housing, Office of Manufactured Housing public Salesforce lookup for licensed installers, manufacturers, dealers, and brokers of manufactured homes, mobile homes, and factory-built buildings. Search by license type, classification, salesperson, city, county, qualifying party, company name, or DBA, with a Valid-only filter."
+enabled: false

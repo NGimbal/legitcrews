@@ -1,0 +1,15 @@
+id: or-multnomah-county-land-use-permits
+name: "Multnomah County EnerGov Land Use & Zoning Search"
+records: permits
+trades:
+  - contractor
+  - general
+  - construction-trades
+url: "https://multnomahcountyor-energovweb.tylerhost.net/apps/SelfService#/search"
+parent_url: "https://multco.us/info/submitting-building-plan-zoning-review"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self Service portal for Multnomah County Land Use Planning, covering zoning plan reviews and land use permits in unincorporated Multnomah County. Public Information search loads without login or CAPTCHA and includes filter and export options. Structural building and trade permits for unincorporated properties are issued separately by Portland Permitting & Development or the City of Gresham."
+enabled: false

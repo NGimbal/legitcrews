@@ -1,0 +1,17 @@
+id: oh-portage-kent-building-permits
+name: City of Kent Building Permits Search (EnerGov)
+records: permits
+trades: [general, electrical, hvac, plumbing, roofing, construction-trades]
+url: https://cityofkentoh-energovweb.tylerhost.net/apps/selfservice#/search
+parent_url: https://www.kentohio.gov/business-building-development/permits-inspections-contractor-registrations/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler EnerGov Citizen Self-Service "Public
+  Information" search page (no login or CAPTCHA observed on load; includes Filter
+  Results and Export Options) covering City of Kent residential and commercial
+  building, electrical, HVAC, plumbing and zoning permits. Confirm whether
+  exported permit rows include contractor name and license number before enabling.
+enabled: false

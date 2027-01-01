@@ -1,0 +1,13 @@
+id: ks-radon-technicians
+name: "Certified radon measurement and mitigation technicians"
+records: licenses
+trades:
+  - construction-trades
+url: "https://www.kdhe.ks.gov/DocumentCenter/View/9343/List-of-Kansas-Certified-Radon-Measurement-and-Mitigation-Technicians-PDF"
+parent_url: "https://www.kdhe.ks.gov/1061/Kansas-Radon"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Thirty-page PDF published by the KDHE Kansas Radon Program, grouped by county. Includes company name, technician name, address, certification type and certificate numbers (KS-MS for measurement, KS-MI for mitigation), email, and phone. KDHE also offers an interactive map at https://www.kdhe.ks.gov/1895/Certified-Radon-Professionals-Map."
+enabled: false

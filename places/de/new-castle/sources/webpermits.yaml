@@ -1,0 +1,17 @@
+id: de-new-castle-webpermits
+name: WebPermits inspection and permit lookup
+records: permits
+trades:
+  - contractor
+  - general
+  - plumbing
+  - hvac
+  - gas
+url: https://inspections.newcastlede.gov/
+parent_url: https://www.newcastlede.gov/2503/Permits-Inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Selectron WebPermits portal for unincorporated New Castle County, checked December 29, 2026. Provides public lookup of building, plumbing and HVAC permit details, statuses and inspection results by permit number, project name, contractor number or permit address, including permits submitted through ePlans."
+enabled: false

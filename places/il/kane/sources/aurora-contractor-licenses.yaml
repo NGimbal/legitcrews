@@ -1,0 +1,18 @@
+id: il-kane-aurora-contractor-licenses
+name: Aurora eTRAKiT contractor license and registration search
+records: licenses
+trades:
+  - general
+  - electrical
+  - hvac
+  - roofing
+  - plumbing
+  - contractor
+url: https://auro-trk.aspgov.com/eTRAKiT/Search/license2.aspx
+parent_url: https://www.aurora.il.us/Property-Business/Business/Licenses-and-Registration/Licensing-for-Contractors
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. CentralSquare eTRAKiT license/registration search for the City of Aurora (covers contractors registered under Sec. 12-16.4 across general, electrical, mechanical/HVAC, roofing, plumbing and other trades). Redirects to login.aspx?lt=either&rd=~/Search/license2.aspx; requires a free Public or Contractor account login before searching. No CAPTCHA observed on login page.
+enabled: false

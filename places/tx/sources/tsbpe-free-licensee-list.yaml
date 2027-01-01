@@ -1,0 +1,14 @@
+id: tx-tsbpe-free-licensee-list
+name: "TSBPE Responsible Master Plumber and plumber CSV lists"
+records: licenses
+trades:
+  - plumbing
+  - gas
+url: "https://tsbpe.texas.gov/download-csv/RMP/"
+parent_url: "https://tsbpe.texas.gov/free-licensee-list/"
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened parent page December 29, 2026. Free CSV downloads updated daily (current as of the previous workday). The Responsible Master Plumber file (download-csv/RMP/) lists RMPs authorized to contract plumbing work to the public, including last known company name and endorsements. The parent page also links daily CSV/ZIP files for Master Plumbers (download-csv/MP/), Journeyman Plumbers (JP.csv.zip), Tradesman Plumber-Limited (download-csv/TP/), Apprentices (PA.csv.zip) and Plumbing Inspectors (download-csv/PI/)."
+enabled: false

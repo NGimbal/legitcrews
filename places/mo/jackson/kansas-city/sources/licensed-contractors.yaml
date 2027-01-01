@@ -1,0 +1,21 @@
+id: mo-jackson-kansas-city-licensed-contractors
+name: Find KCMO Licensed Contractors
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - low-voltage
+  - construction-trades
+url: https://city.kcmo.org/kc/Codes/LicensedContractors
+parent_url: https://www.kcmo.gov/city-hall/departments/city-planning-development/contractor-licensing
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "ASP.NET WebForms lookup hosted by City Planning and Development, checked December 29, 2026. Select a license type from ddlLicenseType and submit btnSearch to retrieve active licensed contractors. Dropdown lists 16 license types: Demolition Contractor Class I and II, Electrical Contractor Class I, II, and III, Elevator Contractor Class I and II, Fire Protection Contractor Class I, II, and III, Gas-fired Appliance Contractor, Mechanical Contractor, Pipe Fitting Contractor, Plumbing Contractor, Residential Building Contractor, and Sign Contractor."
+enabled: false

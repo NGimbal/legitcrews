@@ -1,0 +1,31 @@
+id: co-douglas-building-permits-api
+name: Douglas County Building Permits (ArcGIS FeatureServer)
+records: permits
+trades:
+  - general
+  - roofing
+  - hvac
+  - electrical
+  - plumbing
+  - gas
+  - construction-trades
+url: https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0
+parent_url: https://dcdata-dougco.opendata.arcgis.com/datasets/f9716c6c495a4c7cb9429678df00e43d_0/about
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public ArcGIS REST FeatureServer table
+  (All_Permits_View) published on DougCo Hub with 287,999 building permit
+  records for unincorporated Douglas County, updated nightly. No login and no
+  CAPTCHA required; supports JSON, GeoJSON, and PBF queries with pagination.
+  Fields include OBJECTID, PERMIT_JOB_TYPE, PERMIT_NUMBER,
+  CONSTRUCTION_CATEGORY, DESCRIPTION, APPLIED_DATE, ISSUED_DATE,
+  COMPLETED_DATE, STATUS_CURRENT, ORIGINAL_ADDRESS_1, ORIGINAL_ADDRESS_2,
+  ORIGINAL_CITY, ORIGINAL_STATE, ORIGINAL_ZIP, FILING_NUMBER, JOB_VALUATION,
+  SCOPE_OF_WORK, BUILDING_CODE, SUBDIVISION_NAME, LEGAL_DESCRIPTION,
+  JURISDICTION, LOCATION, and CREATED_DATE_TIME. Does not include contractor
+  name or registration number; join with POSSE Advanced Permit Search for
+  contractor linkage.
+enabled: false

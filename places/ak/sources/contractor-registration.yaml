@@ -1,11 +1,21 @@
 id: ak-contractor-registration
-name: Contractor registration
+name: "Professional license search"
+records: licenses
 trades:
   - general
   - home-improvement
-url: https://www.commerce.alaska.gov/cbp/main/search/professional
+  - handyman
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - low-voltage
+  - construction-trades
+  - state-occupations
+url: "https://www.commerce.alaska.gov/cbp/main/search/professional"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Unified CBPL search covering general, residential, specialty, mechanical, electrical, and handyman construction contractors, residential contractor endorsements, and electrical and mechanical administrators. Individual records show license status, specialty trades, and links to PDF disciplinary actions."
 enabled: false

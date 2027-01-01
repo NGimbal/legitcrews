@@ -1,0 +1,20 @@
+id: nc-alamance-mebane-govwell-active-permits
+name: City of Mebane Active Building Permits (GovWell)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://app.govwell.com/mebane-nc/public-records/68201a70-3714-4648-94a3-e2ebf1d76e0a
+parent_url: https://app.govwell.com/mebane-nc/public-records
+format: dashboard
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. GovWell public records dashboard for City of Mebane active building and trade permits (Building, Electrical, Mechanical, HVAC Changeout, Plumbing); no login or CAPTCHA required.
+  Renders live permit table with Record #, Record Type, Address, Parcel, Submittal Date (current through December 29, 2026), and Status.
+  Individual record pages include Issued Date, Expiration Date, Project Type, Brief Description, Total Cost, Applicant Is (Contractor/Owner), and a downloadable Building Permit PDF; contractor name and state license number are not shown in the summary HTML fields.
+enabled: false

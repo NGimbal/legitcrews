@@ -1,14 +1,24 @@
 id: nm-state-license-search
-name: State license search
+name: "Construction Industries and Manufactured Housing license search"
+records: licenses
 trades:
   - general
+  - contractor
   - electrical
   - plumbing
   - hvac
   - roofing
-url: https://www.rld.nm.gov/
+  - gas
+  - fire-protection
+  - low-voltage
+  - landscaping
+  - registered-installer
+  - construction-trades
+url: "https://public.psiexams.com/search.jsp"
+parent_url: "https://www.rld.nm.gov/about-us/public-information-hub/verify-a-license/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Hosted by PSI Services for the New Mexico Construction Industries Division (CID) and Manufactured Housing Division (MHD). Covers state contractor licenses, qualifying parties, journeyman certificates, and manufactured housing installers/dealers. Provides Search Individual (certificate number, first/last name, city, ZIP) and Search Company (company type, license number, business name, city, ZIP). Requires at least 3 characters and a CAPTCHA. No free public bulk CSV download is offered; bulk lists require an IPRA request to NM RLD."
 enabled: false

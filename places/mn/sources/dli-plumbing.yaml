@@ -1,0 +1,13 @@
+id: mn-dli-plumbing
+name: "DLI plumbing licenses bulk CSV"
+records: licenses
+trades:
+  - plumbing
+url: "https://secure.doli.state.mn.us/ccld/data/MNDLILicRegCertExport_Plumbing.csv"
+parent_url: "https://www.dli.mn.gov/license-and-registration-lookup"
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free nightly CSV export (~37,236 rows, ~8.4 MB) using DLI's 18-column schema. Covers plumbing contractors, restricted plumbing contractors, pipelaying bonds, master and journeyworker plumbers, registered unlicensed plumbers, and backflow and medical gas certifications. Active records have Status 'Issued' or 'LICENSED'."
+enabled: false

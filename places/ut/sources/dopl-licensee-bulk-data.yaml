@@ -1,0 +1,25 @@
+id: ut-dopl-licensee-bulk-data
+name: "Utah List Service — Licensed Professionals"
+records: licenses
+trades:
+  - general
+  - light-commercial
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - low-voltage
+  - landscaping
+  - fire-protection
+  - registered-installer
+  - handyman
+  - construction-trades
+  - state-occupations
+url: "https://secure.utah.gov/datarequest/professionals/index.html"
+parent_url: "https://secure.utah.gov/datarequest/index.html"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Paid GRAMA bulk list builder run by Utah.gov for DOPL licensees. Filterable by profession and exact contractor classification (B100, B200, E100, E200, E201, P200, P201, R100, R101, R200, S202-S700), Electrician, Plumber, Handyman Exemption Registration, Burglar Alarm, Elevator Mechanic, Factory Built Housing, ZIP code, dates, and status (Active/Expired). Includes name, license type, and status; address, phone, and email require DOPL approval under Utah Code 58-1-106(2). Pricing: $5.00 minimum for first 200 records, $0.03 per additional record, or $0.01 per record for a full list."
+enabled: false

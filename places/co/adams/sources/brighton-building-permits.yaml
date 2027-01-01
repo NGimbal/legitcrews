@@ -1,0 +1,23 @@
+id: co-adams-brighton-building-permits
+name: City of Brighton OpenGov Public Records Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://brightonco.portal.opengov.com/search
+parent_url: https://www.brightonco.gov/222/Permitting
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (ViewPoint Cloud) public records search portal
+  for the City of Brighton (Adams County seat). No login required to search public
+  building permit and contractor license records by address or record number.
+  Client config includes reCAPTCHA/Turnstile keys and GraphQL endpoints
+  (search.viewpointcloud.com/graphql, records.viewpointcloud.com/graphql).
+enabled: false

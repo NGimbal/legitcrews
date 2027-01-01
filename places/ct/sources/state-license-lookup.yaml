@@ -1,13 +1,27 @@
 id: ct-state-license-lookup
-name: State license lookup
+name: "State eLicense lookup"
+records: licenses
 trades:
   - home-improvement
+  - general
+  - contractor
   - electrical
   - plumbing
   - hvac
-url: https://www.elicense.ct.gov/
+  - fire-protection
+  - gas
+  - low-voltage
+  - roofing
+  - handyman
+  - mold
+  - landscaping
+  - construction-trades
+  - state-occupations
+url: "https://www.elicense.ct.gov/Lookup/LicenseLookup.aspx"
+parent_url: "https://www.elicense.ct.gov/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Real-time primary-source verification portal covering over 800 Connecticut state credential types across DCP (home improvement, new home construction, major contractors, electricians, plumbers, HVAC, fire sprinkler, solar, gas hearth, swimming pool), DAS (demolition, cranes/hoisting), and DPH (asbestos, lead, subsurface sewage). Searchable by license type, license number, subcategory, status, business/DBA name, individual name, address, city, state, and ZIP. No login required."
 enabled: false

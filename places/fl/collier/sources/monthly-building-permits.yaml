@@ -1,0 +1,31 @@
+id: fl-collier-monthly-building-permits
+name: Collier County Monthly Building Permit Reports (XLSX)
+records: permits
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - gas
+  - construction-trades
+  - contractor
+url: https://www.collier.gov/Business-Resources/Building-Permits-Construction/Meetings-Advisory-Boards-Reports/Monthly-Building-Permit-Reports
+parent_url: https://www.collier.gov/Business-Resources/Building-Permits-Construction
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 (including sample workbook
+  2026-8-issued-permits.xlsx). OpenCities page with yearly accordion sections
+  (2020–2026) publishing separate monthly Excel (.xlsx) files for Issued
+  Permits and Applied Permits. No login or CAPTCHA required. The August 2026
+  issued-permits workbook contains 4,734 rows and 23 columns: Permit Number,
+  Declared Value, Building Type, Permit Class, Permit Type Desc, Permit Status,
+  Site Address, Property ID, Date Issued, Date Applied, Total SF, Total Units,
+  Const Type, Owner Name, City, State, Zip, Contractor Type (Contractor or
+  Owner Builder), License Number (local/state numbers such as C16559 or
+  LCC20250003385), Contractor Name, City 1, State 1, and Zip 1. Best bulk
+  source for unincorporated Collier County and Everglades City permits.
+enabled: false

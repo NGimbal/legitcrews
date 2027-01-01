@@ -1,0 +1,17 @@
+id: sc-beaufort-hilton-head-legacy-permits
+name: Town of Hilton Head Island Historical Building Permits (1984–2014)
+records: permits
+trades: [contractor, general, electrical, plumbing, hvac, roofing, construction-trades]
+url: https://site-o84cc.powerappsportals.us/Search-for-Building-Permits-and-Flood-Elevation-Certificates/
+parent_url: https://hiltonheadislandsc.gov/services/building/building_records.php
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 from the Town of Hilton Head Island Building Records page. Runs on
+  Microsoft Power Apps Portals and archives historical building permits and flood elevation
+  certificates issued prior to the April 2014 EnerGov migration (portal notice states 1984–2008;
+  Town Building Records page lists 1984–April 2014). No login or CAPTCHA observed; static archive
+  suitable for one-time historical backfill.
+enabled: false

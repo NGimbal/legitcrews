@@ -1,0 +1,24 @@
+id: id-bonneville-idaho-falls-cityworks-licenses
+name: City of Idaho Falls Cityworks Contractor Licensing Portal
+records: licenses
+trades:
+  - contractor
+  - general
+  - light-commercial
+  - public-work
+  - roofing
+url: https://app04.cityworksonline.com/CLIENT_IdahoFallsID-public/login
+parent_url: https://www.idahofallsidaho.gov/1366/Contractor-Licensing
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Cityworks PublicAccess v7.10.1 portal (replaced
+  eTRAKiT on April 1, 2024) used to apply for and renew City of Idaho Falls
+  Class A/B/C/D building contractor licenses and Public Works Right-of-Way
+  contractor licenses. Account login is required (self-registration available);
+  no anonymous public license lookup or bulk roster is exposed on the login
+  page. Active contractor lists may be requested via the city's JustFOIA public
+  records portal.
+enabled: false

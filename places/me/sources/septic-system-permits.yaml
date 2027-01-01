@@ -1,0 +1,13 @@
+id: me-septic-system-permits
+name: "State septic system permit search (HHE-200)"
+records: permits
+trades:
+  - plumbing
+  - construction-trades
+url: "https://www.maine.gov/dhhs/mecdc/services/business-services/hydrology-and-wastewater/a-b-c-d-resources"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Maine CDC / DHHS Subsurface Wastewater Unit page linking to the free DocuWare online database of scanned HHE-200 (subsurface wastewater disposal system) and HHE-200A (replacement septic tank) permit applications statewide. Not all municipal septic designs appear in the state archive; towns also keep local copies."
+enabled: false

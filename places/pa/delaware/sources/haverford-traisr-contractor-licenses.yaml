@@ -1,0 +1,17 @@
+id: pa-delaware-haverford-traisr-contractor-licenses
+name: Haverford Township TRAISR Contractor Registration Portal
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - contractor
+url: https://portal.traisr.com/ContractorRegistration/login.aspx?OrganizationId=586
+parent_url: https://haverfordtownship.org/Building_and_Codes_Department.html
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. TRAISR Contractor Registration portal (OrganizationId=586) for Haverford Township general, electrical, plumbing and mechanical/HVAC contractor licenses. Login-gated via TRAISR account sign-in; no unauthenticated public contractor lookup or bulk roster is exposed."
+enabled: false

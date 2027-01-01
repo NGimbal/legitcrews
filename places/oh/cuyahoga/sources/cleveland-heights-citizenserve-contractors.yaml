@@ -1,0 +1,22 @@
+id: oh-cuyahoga-cleveland-heights-citizenserve-contractors
+name: Cleveland Heights Registered Contractors (Citizenserve)
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://www4.citizenserve.com/Portal/PortalController?Action=getQuery&portalPageDisplay=true&report_ID=464&installationID=280&ctzPagePrefix=Portal_
+parent_url: https://clevelandheights.gov/154/Contractors
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Direct Citizenserve public contractor query (installationID=280,
+  report_ID=464) linked from the City of Cleveland Heights Contractors page. Automated scrape
+  encountered Citizenserve's "Verifying your request..." browser verification interstitial;
+  verify query columns and terms in an interactive browser before enabling.
+enabled: false

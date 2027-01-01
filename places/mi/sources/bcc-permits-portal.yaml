@@ -1,0 +1,17 @@
+id: mi-bcc-permits-portal
+name: "LARA Bureau of Construction Codes permits and plan review portal"
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: "https://aca-prod.accela.com/LARA/"
+parent_url: "https://www.michigan.gov/lara/bureau-list/bcc/sections/permit-section"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. LARA Accela Citizen Access portal for state-issued building, electrical, mechanical, plumbing, boiler, and elevator permits and plan reviews in municipalities where BCC enforces the construction code instead of a local or county agency. Opening the BCC Permits application search (module=Building) redirects to Accela Citizen Access login (free account registration required). BCC does not publish a bulk permit download; permit lists require a LARA FOIA request."
+enabled: false

@@ -1,0 +1,20 @@
+id: wi-esla-permit-plan-review-lookup
+name: "DSPS eSLA permit and plan review lookup"
+records: permits
+trades:
+  - general
+  - light-commercial
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - registered-installer
+  - construction-trades
+url: "https://esla.wi.gov/publiclookup"
+parent_url: "https://dsps.wi.gov/a-z-programs-list/udc/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Wisconsin DSPS Electronic Safety and Licensing Application (eSLA) public lookup for state-issued Uniform Dwelling Code (UDC) permits (in municipalities without a delegated local inspection agent), commercial building plan reviews, HVAC and fire protection plan reviews, municipal data, and product approvals. Most building permits in delegated cities, villages, towns, and counties are issued locally and do not appear in this portal."
+enabled: false

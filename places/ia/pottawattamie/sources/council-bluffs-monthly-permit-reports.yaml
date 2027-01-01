@@ -1,0 +1,29 @@
+id: ia-pottawattamie-council-bluffs-monthly-permit-reports
+name: Council Bluffs Monthly Building Permit Detail Reports
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - home-improvement
+  - construction-trades
+url: https://www.councilbluffs-ia.gov/2531/Monthly-Permit-Reports
+parent_url: https://www.councilbluffs-ia.gov/2273/Building-Department
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Official City of Council Bluffs Building Division page
+  publishing 36 monthly `Building Permits Detail by Report Code` PDFs covering
+  January 2023 through December 2025 (no login, no CAPTCHA; CivicPlus
+  `DocumentCenter/View/<id>` links). Verified December 2025 PDF
+  (`DocumentCenter/View/10641`): tabular permit listings grouped by Report Code
+  (commercial and residential building, electrical, mechanical, plumbing, roofing,
+  siding, demolition, etc.) with columns `Permit Number`, `Issued Date`, `Address`,
+  `Owner`, `Contractor` (contractor name included, no license number column),
+  `Square Feet`, `Nature of Project`, `Fees Paid`, and `Valuation`.
+enabled: false

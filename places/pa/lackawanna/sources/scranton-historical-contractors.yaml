@@ -1,0 +1,21 @@
+id: pa-lackawanna-scranton-historical-contractors
+name: City of Scranton Historical Contractor Data (2006–2021)
+records: licenses
+trades:
+  - general
+  - contractor
+url: https://www.arcgis.com/sharing/rest/content/items/557973d290d64793867fe845fced7b1d/data?f=json
+parent_url: https://scranton-open-data-scrantonplanning.hub.arcgis.com/apps/2f5cc5419860442eaa9461971cb1f75d/about
+format: api
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public ArcGIS Online Web Map JSON (PDDL 1.0 license,
+  no login or CAPTCHA) embedding the General_Contractor_Geocoded
+  FeatureCollection layer with 181 historical general contractor records from
+  Scranton's legacy Community+ system (2006–2021). Fields: BUSINESS_ID, YEAR,
+  BUSINESS_STATUS, BUSINESS_NAME_ADDRESS, Address, lat, long. Static historical
+  archive (last updated January 16, 2023); superseded for active licenses by
+  scrantonpa.gov/find-a-licensed-contractor/.
+enabled: false

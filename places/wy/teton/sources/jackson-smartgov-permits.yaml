@@ -1,0 +1,26 @@
+id: wy-teton-jackson-smartgov-permits
+name: Town of Jackson SmartGov Permit Search
+records: permits
+trades:
+  - general
+  - light-commercial
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://twn-jackson-wy.smartgovcommunity.com/ApplicationPublic/ApplicationSearchAdvanced
+parent_url: https://www.jacksonwy.gov/181/Building
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Granicus SmartGov public portal for Town of Jackson
+  commercial, residential, mechanical, and plumbing permits. No login or CAPTCHA
+  required to run Advanced Search. Search fields include Application Number, Type,
+  Child Licenses, Process Status, Submitted On, Issued On, Finaled On, Site Address,
+  Site City, Site Zip, Parcel Number, Primary Contact, and Primary Contractor
+  (enabling direct lookup by contractor name). Companion public ReportsView
+  (twn-jackson-wy.smartgovcommunity.com/Public/ReportsView) lists Issued Permits By
+  Department and Inspection History reports.
+enabled: false

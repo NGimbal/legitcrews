@@ -1,0 +1,18 @@
+id: wa-king-renton-permits
+name: Renton online permitting portal
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+url: https://permitting.rentonwa.gov/#/search
+parent_url: https://permitting.rentonwa.gov/#/home
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self Service (CSS) portal for City of Renton building, mechanical, electrical, plumbing, and re-roof permits. Public Information search at #/search loads without login or CAPTCHA (applying and requesting inspections require an account).
+enabled: false

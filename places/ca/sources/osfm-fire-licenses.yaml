@@ -1,0 +1,13 @@
+id: ca-osfm-fire-licenses
+name: "CAL FIRE OSFM license lookup"
+records: licenses
+trades:
+  - fire-protection
+url: "https://calfire.govmotus.org/PublicTools"
+parent_url: "https://osfm.fire.ca.gov/what-we-do/fire-engineering-and-investigations/automatic-fire-extinguishing-systems"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public GOVmotus//FIRE license verification portal for the CAL FIRE Office of the State Fire Marshal, covering Automatic Extinguishing Systems licenses, fire sprinkler fitter certifications, and related fire safety licenses. Searchable by program, category, license type, license number, person name, or company name; returns license type, number, name, company, mailing/physical addresses, expiration date, and status."
+enabled: false

@@ -1,0 +1,25 @@
+id: tx-williamson-round-rock-permits
+name: City of Round Rock building permit search
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - electrical
+  - general
+  - hvac
+  - landscaping
+  - plumbing
+  - roofing
+url: https://permits.roundrocktexas.gov/portal/GuestAccess/Index
+parent_url: https://www.roundrocktexas.gov/city-departments/planning-and-development-services/building-inspection/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public guest permit search on Round Rock's custom
+  Permit Portal (permits.roundrocktexas.gov/portal). No account login is
+  required for guest access, but the search form is gated by hCaptcha, which
+  blocks unattended scraping. Covers residential, commercial, and standalone
+  trade permits (electrical, plumbing, HVAC, irrigation).
+enabled: false

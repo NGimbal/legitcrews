@@ -1,0 +1,25 @@
+id: il-dupage-glen-ellyn-open-data
+name: Glen Ellyn LAMA Open Data Permit Reports
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - construction-trades
+url: https://glenellyn.onlama.com/Dashboard.aspx
+parent_url: https://glenellyn.onlama.com/
+format: dashboard
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Village of Glen Ellyn LAMA Open Data dashboard
+  accessible without login or CAPTCHA. Publishes downloadable standard reports
+  for Weekly Permits, Monthly Permits, Previous Year Permits, Open Permits,
+  Permit Activity, and Annual Permit Valuation Summary (comprehensive data for
+  permits applied on or after April 21, 2025). Contractor Status and Advanced
+  Search on the same portal require login.
+enabled: false

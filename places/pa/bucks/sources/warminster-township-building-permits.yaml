@@ -1,0 +1,24 @@
+id: pa-bucks-warminster-township-building-permits
+name: Warminster Township Building Permits & Licenses (OpenGov)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://warminstertownshippa.portal.opengov.com/search
+parent_url: https://warminstertownship.org/licenses-inspections/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov / ViewPoint Cloud public record search for
+  Warminster Township (backed by ViewPoint Cloud GraphQL endpoints including
+  search.viewpointcloud.com/graphql and records.viewpointcloud.com/graphql).
+  Supports public search by Locations (address) or Records without login; page
+  config embeds Cloudflare Turnstile and reCAPTCHA site keys. Covers
+  Warminster Township Licenses & Inspections permits (commercial/residential
+  building, zoning, use and occupancy, and local licenses under category 1079).
+enabled: false

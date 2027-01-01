@@ -1,0 +1,30 @@
+id: tx-midland-permits-arcgis
+name: City of Midland Building Permits (ArcGIS FeatureServer)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - landscaping
+  - roofing
+  - construction-trades
+url: "https://services.arcgis.com/0H6bQdxd9223gQB5/arcgis/rest/services/Permits/FeatureServer/0"
+parent_url: "https://www.midlandtexas.gov/1393/Permitting-Dashboards"
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public Esri ArcGIS REST FeatureServer powering the
+  City of Midland Developer Permits Dashboard; no login or CAPTCHA required
+  (maxRecordCount 2000). Returned 91,269 records as of December 30, 2026, with
+  lastEditDate December 29, 2026 (regularly synced) and DateIssued spanning
+  2000 through late 2026 across building, electrical, mechanical, plumbing,
+  driveway/sidewalk and specific-use permits. Key fields: OBJECTID,
+  PermitNumber, Name, PermitWorkClass, PermitStatus, ApplyDate, DateIssued,
+  YEAR, Address, ZIPCODE, Description, Description1, CouncilDistrict, URL
+  (direct link to the PermitMidland EnerGov record). Does not include
+  contractor name or license number (CONTACT and PHONE reflect council district
+  contact from a spatial join).
+enabled: false

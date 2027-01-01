@@ -1,0 +1,27 @@
+id: md-frederick-city-of-frederick-permits-historical
+name: City of Frederick Historical Building Permits (Pre-12/11/2023)
+records: permits
+trades:
+  - general
+  - contractor
+  - construction-trades
+  - electrical
+  - plumbing
+  - gas
+  - fire-protection
+url: https://controlpanel.opengov.com/transparency-reporting/frederickmd/835b4125-24ed-4482-9489-50288c792898/1e138f04-c518-4914-9bb0-fe47b52bce37?savedViewId=87476aa6-d708-44c3-a145-61073d2ebb5a
+parent_url: https://www.cityoffrederickmd.gov/214/Building-Permits
+format: dashboard
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov Reporting and Transparency public table for
+  City of Frederick building, electrical, plumbing/gas, and fire protection
+  permits submitted prior to December 11, 2023 (with some 2024 revisions and
+  sub-permits). No login or CAPTCHA required. Contains 122,735 rows (250 rows
+  per page across 491 pages), last updated June 12, 2025. Columns: Permit1,
+  Address, Status, Submit, Issue, Classification, Work Description, Parcel, and
+  Primary Party (contractor, developer, or owner name; no separate license
+  number column).
+enabled: false

@@ -1,0 +1,18 @@
+id: ks-shawnee-topeka-building-permits-api
+name: City of Topeka Building Permits ArcGIS MapServer
+records: permits
+trades:
+  - general
+  - light-commercial
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://maps.topeka.gov/arcgis/rest/services/CityworksViews/BuildingPermits/MapServer
+parent_url: https://topeka.gov/how_do_i/permit-license/building/index.php
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Live ArcGIS REST MapServer (JSON/GeoJSON/PBF; no login or CAPTCHA; maxRecordCount 2000; FeatureServer extension disabled—query MapServer/0/query and MapServer/1/query). Layer 0 (Commercial Building Permit) has 718 rows and Layer 1 (Residential Building Permit) has 2,454 rows, spanning July 2023 through December 2026 and actively updating. Fields: OBJECTID, Permit_Name, Permit_Number, Permit_Status, Permit_Type, Permit_Description, Date_Entered, Date_Expired, Date_Issued, DaysSinceIssued, ParcelNumber, Address_1, Address_2, Address_3, City, State, Postal_Code. Does not include contractor name or license number."
+enabled: false

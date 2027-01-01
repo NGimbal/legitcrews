@@ -1,0 +1,23 @@
+id: ks-douglas-lawrence-citizen-connect
+name: City of Lawrence Citizen Connect Permits & Licenses Dashboard
+records: permits
+trades:
+  - general
+  - contractor
+  - plumbing
+  - electrical
+  - hvac
+  - roofing
+  - construction-trades
+url: https://cityoflawrence-ks-cc.connect.socrata.com/
+parent_url: https://www.lawrenceks.gov/City/PDS/EPL
+format: dashboard
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Socrata Citizen Connect interactive map and data dashboard for Lawrence (and joint Lawrence-Douglas County planning items).
+  No login or CAPTCHA required. Displays Permits, Plans, Inspections, Business Licenses, and Code Cases with default two-year rolling date range
+  (e.g., Dec 30, 2024 to Dec 30, 2026), category filters, address or ID search, and data download capability per the city's EPL page.
+  Inspect network calls for underlying Socrata dataset IDs / JSON or CSV export endpoints before building a scraper.
+enabled: false

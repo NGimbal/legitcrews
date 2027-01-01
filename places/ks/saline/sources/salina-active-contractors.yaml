@@ -1,0 +1,21 @@
+id: ks-saline-salina-active-contractors
+name: City of Salina Active Licensed Contractors
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - landscaping
+  - construction-trades
+  - contractor
+url: https://www.salina-ks.gov/media/City%20Clerk/Active%20Contractors%20as%20of%20September%2029,%202026.pdf
+parent_url: https://www.salina-ks.gov/city-clerk
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Direct 14-page PDF hosted on salina-ks.gov with no login or CAPTCHA, linked from both the City Clerk's Office page (salina-ks.gov/city-clerk) and Building Services page (salina-ks.gov/buildingandcodeenforcement). Because the PDF filename includes the snapshot date, scrapers should discover the latest Active Contractors PDF URL from parent_url. Covers Electrical, General (Classes A, B, C, D), Mechanical, Plumbing, Specialty (Concrete, Demolition, Fire Alarm, Fire Sprinkler, Framers, Masonry, Roofing, Signs, Swimming Pools, Irrigation, etc.), Registered Craftsman, and Tree Trimming licenses (~60 rows per page, ~800 active licenses total). Columns: Contractor Name, Number, License Type, License SubType, Address, Expiration Date, Phone Number. Salina's GovBuilt table at salina.govbuilt.com/licensed-entities returned 0 entries on December 30, 2026."
+enabled: false

@@ -1,0 +1,19 @@
+id: in-st-joseph-commercial-permits
+name: St. Joseph County and South Bend Monthly Commercial Permit Report
+records: permits
+trades:
+  - contractor
+  - general
+  - roofing
+  - electrical
+  - hvac
+  - plumbing
+  - construction-trades
+url: "https://southbendin.gov/wp-content/uploads/2026/12/NOVEMBER-2026-CITY-COUNTY-COMMERCIAL.pdf"
+parent_url: "https://southbendin.gov/department/community-investment/building/"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Monthly PDF published by the joint St. Joseph County / City of South Bend Building Department under 'Housing, Commercial and Valuation Reports' on the parent page (URL changes each month, e.g., /wp-content/uploads/YYYY/MM/MONTH-YYYY-CITY-COUNTY-COMMERCIAL.pdf; scrape parent_url first to discover the current PDF link). No login or CAPTCHA. November 2026 report has 3 pages and 35 commercial permit rows covering South Bend and unincorporated St. Joseph County. Fields: permit number (BD26...), owner name and mailing address, work type/description, site address, township, zoning, contractor name ('Contractor: ...' or 'OWNER'), and valuation. Does not include contractor license numbers."
+enabled: false

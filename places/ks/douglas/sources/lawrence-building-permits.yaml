@@ -1,0 +1,23 @@
+id: ks-douglas-lawrence-building-permits
+name: City of Lawrence Civic Access Building Permit Search
+records: permits
+trades:
+  - general
+  - contractor
+  - plumbing
+  - electrical
+  - hvac
+  - roofing
+  - construction-trades
+url: https://lawrenceks-energovweb.tylerhost.net/apps/civic-access-public/public-records
+parent_url: https://www.lawrenceks.gov/City/PDS/EPL
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies Enterprise Permitting & Licensing (EnerGov / Civic Access) portal, updated December 22, 2026.
+  Public search requires no login and no CAPTCHA. Select category "Permit" (also supports Plan, Inspection, Request, License, and Project) and use Advanced Search
+  to query residential and commercial building and trade permits by permit number, address, parcel, status, and date ranges. Includes a built-in Export button
+  ("Export first 1000 Results" or "Export Current View"). JS-rendered SPA; inspect underlying Tyler EnerGov public search API endpoints or use browser automation.
+enabled: false

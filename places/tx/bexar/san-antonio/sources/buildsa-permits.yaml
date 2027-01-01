@@ -1,0 +1,19 @@
+id: tx-bexar-san-antonio-buildsa-permits
+name: BuildSA building permits portal
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - general
+  - home-improvement
+  - electrical
+  - hvac
+  - plumbing
+url: https://aca-prod.accela.com/COSA/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://aca-prod.accela.com/COSA
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Accela Citizen Access (BuildSA) public Building Permits search; no login required. Searchable by Application Number, Application Type, Project Name, License Type, State License Number, Business Name, Business License #, Street Address, City Parcel Number and date range. Shows live permit status, plan review, inspections and associated licensed contractor details not included in the Open Data SA CSV extract."
+enabled: false

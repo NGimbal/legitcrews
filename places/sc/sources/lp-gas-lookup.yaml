@@ -1,0 +1,13 @@
+id: sc-lp-gas-lookup
+name: "Liquefied petroleum gas licensees lookup"
+records: licenses
+trades:
+  - gas
+url: "https://verify.llronline.com/LicLookup/LPGAS/LPGas.aspx?div=80"
+parent_url: "https://llr.sc.gov/lp/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Official SC Liquefied Petroleum Gas Board lookup covering licensed LP gas dealers, resellers, transporters, installers, and appliance service contractors. Search by company/last name, first name, license number, or city. Updated nightly."
+enabled: false

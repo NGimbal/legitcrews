@@ -1,0 +1,14 @@
+id: oh-stark-canton-licensed-sewer-contractors
+name: City of Canton Licensed Sewer Contractors
+records: licenses
+trades:
+  - plumbing
+  - construction-trades
+url: https://cantonohio.gov/2026/Licensed-Sewer-Contractors
+parent_url: https://www.cantonohio.gov/227/Permits-Fees
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Redirects to a public 2-page PDF (2027 Sewer Licenses, updated December 11, 2026, no login or CAPTCHA) listing 32 contractors licensed under Canton Ordinance 939 for sanitary and storm sewer connections and repairs. Multi-line text blocks per contractor containing company name, street address, city/state/ZIP, and phone number."
+enabled: false

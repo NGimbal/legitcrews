@@ -1,0 +1,21 @@
+id: ky-fayette-agencycounter-permits
+name: Lexington-Fayette AgencyCounter Development & Permit Map
+records: permits
+trades:
+  - general
+  - home-improvement
+  - contractor
+url: https://lexingtonky.agencycounter.com/
+parent_url: https://www.lexingtonky.gov/working/development-records
+format: dashboard
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Official LFUCG public map portal (AgencyCounter,
+  linked from Accela and lexingtonky.gov/working/development-records)
+  displaying building permits and planning applications across Fayette County
+  without requiring an account or CAPTCHA. Terms of Use
+  (lexingtonky.agencycounter.com/doc/terms) must be reviewed before any
+  automated access.
+enabled: false

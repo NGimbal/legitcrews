@@ -1,0 +1,18 @@
+id: il-will-romeoville-building-permits
+name: Romeoville OpenGov building permits search
+records: permits
+trades:
+  - construction-trades
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://romeovilleil.portal.opengov.com/search
+parent_url: https://romeovilleil.portal.opengov.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Village of Romeoville Public Portal (OpenGov / ViewpointCloud). Public record search loads without login and searches 48+ Permits record types (Accessory Structure Residential, Basement Remodel, trade permits, etc.) by address or record number via ViewpointCloud GraphQL endpoints.
+enabled: false

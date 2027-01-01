@@ -1,0 +1,15 @@
+id: tx-tarrant-arlington-issued-permits-api
+name: Arlington Issued Permits (ArcGIS REST API)
+records: permits
+trades:
+  - contractor
+  - general
+  - home-improvement
+url: https://gis2.arlingtontx.gov/agsext2/rest/services/OpenData/OD_Property/MapServer/1
+parent_url: https://opendata.arlingtontx.gov/datasets/issued-permits
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public ArcGIS REST Feature Layer (OD_Property/MapServer/1), no login or CAPTCHA. 18,377 rows covering a rolling 3-year window of residential, commercial, sign, fence, swimming pool, and certificate of occupancy permits; updated daily M-F; maxRecordCount 2,000 with pagination (JSON/GeoJSON/PBF). Fields: FOLDERYEAR, FOLDERSEQUENCE, FOLDERTYPE, STATUSDESC, ISSUEDATE, FINALDATE, SUBDESC, WORKDESC, FOLDERNAME (address), ConstructionValuationDeclared, MainUse, Structure, NameofBusiness, PROPGISID1. Omits standalone trade permits and contractor name/license fields (use ArlingtonPermits.com for contractor-linked permits)."
+enabled: false

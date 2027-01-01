@@ -1,0 +1,13 @@
+id: ne-water-based-fire-protection
+name: "Certified water-based fire protection contractors"
+records: licenses
+trades:
+  - fire-protection
+url: "https://sfm.nebraska.gov/sites/default/files/doc/Renewal%20Contractors%20List%202026.xlsx"
+parent_url: "https://sfm.nebraska.gov/code-enforcement/water-based-fire-protection"
+format: document
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free Excel (.xlsx) roster published by the Nebraska State Fire Marshal, last updated October 21, 2026 (57 rows). Columns: Cert. #, Last Name, First Name (Responsible Managing Employee), Company, Company Email, NICET Ex, Insurance Ex. Filename includes the year (2026); check the parent page for the updated link after annual September 30 renewals."
+enabled: false

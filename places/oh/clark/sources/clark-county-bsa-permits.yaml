@@ -1,0 +1,24 @@
+id: oh-clark-county-bsa-permits
+name: Clark County BS&A Online building department record search
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - gas
+  - fire-protection
+  - roofing
+url: https://bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=2471
+parent_url: https://bsaonline.com/?uid=2471
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. BS&A Online portal (uid=2471) for Clark County
+  Community Development Building Department. Anonymous public search works
+  without login or CAPTCHA by Record Number, Name, Address or Parcel Number;
+  redirects to AdvancedRecordSearch with applicationType=BuildingDepartment.
+  Covers unincorporated Clark County, villages and New Carlisle (not City of
+  Springfield). Review BS&A Online Terms of Use before scraping.
+enabled: false

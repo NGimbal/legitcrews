@@ -1,0 +1,25 @@
+id: tx-collin-cad-building-permits
+name: Collin CAD Building Permits (Texas Open Data Portal)
+records: permits
+trades:
+  - general
+  - contractor
+  - construction-trades
+url: https://data.texas.gov/resource/82ee-gbj5.json
+parent_url: https://data.texas.gov/dataset/Collin-CAD-Building-Permits/82ee-gbj5
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Live Socrata JSON API (also downloadable as CSV at
+  /api/views/82ee-gbj5/rows.csv?accessType=DOWNLOAD) published by Collin Central
+  Appraisal District on data.texas.gov with ~119,707 rows covering rolling 3-year
+  building permits across Collin County municipalities (Frisco, McKinney, Allen,
+  Plano, Lavon, Lucas, Richardson, etc.) and unincorporated Collin County. Updated
+  daily (datadate 2026-12-30); no login or CAPTCHA required. 31 fields including
+  permitid, permitnum, permittypecode, permittypedescr, permitsubtypecode,
+  permitsubtypedescr, permitissueddate, permitissuedby, permitissuedto,
+  permitvalue, permitbldgarea, permitcomments, permitbuildername, propid,
+  proprescom, propownername, situs address fields, and datadate.
+enabled: false

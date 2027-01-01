@@ -1,0 +1,14 @@
+id: sd-minnehaha-brandon-irrigation-contractors
+name: Brandon licensed landscape irrigation contractors
+records: licenses
+trades:
+  - landscaping
+  - registered-installer
+url: https://cityofbrandon.org/vertical/sites/%7B23CB10F0-8C35-4CA4-9AD1-B693F0F58E76%7D/uploads/2026_License_s__-_Landscape_Irrigation_Contractors_-_for_website.pdf
+parent_url: https://cityofbrandon.org/index.asp?SEC=15C9A23F-7801-4A9E-9BF3-8F9E15394EF3
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Direct 1-page PDF table linked from the City of Brandon Contractors List and Licensing page (no login or CAPTCHA; filename is year-stamped, so resolve the current link from parent_url each calendar year after December 31 renewals). Contains 14 active 2026 licensed landscape irrigation contractors. Columns: Lic. #, Contractor Name, Address, Phone #, Fax #."
+enabled: false

@@ -1,14 +1,23 @@
 id: va-state-license-lookup
-name: State license lookup
+name: "DPOR license lookup"
+records: licenses
 trades:
   - general
   - home-improvement
+  - roofing
   - electrical
   - plumbing
   - hvac
-url: https://www.dpor.virginia.gov/LicenseLookup
+  - gas
+  - fire-protection
+  - low-voltage
+  - landscaping
+  - registered-installer
+  - construction-trades
+url: "https://www.dpor.virginia.gov/LicenseLookup"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Interactive lookup backed by https://dporweb.dpor.virginia.gov/LicenseLookup/AdvancedSearch. Searches by license number, name, location, board, and license type across all DPOR boards, including the Board for Contractors (Class A, B, and C contracting businesses, specialties, individual electricians, plumbers, HVAC tradesmen, gas fitters, fire sprinkler inspectors, elevator mechanics, and water well providers) and the Board for Asbestos, Lead, and Home Inspectors. Displays license status, class, specialties, expiration date, and disciplinary history. Updated daily."
 enabled: false

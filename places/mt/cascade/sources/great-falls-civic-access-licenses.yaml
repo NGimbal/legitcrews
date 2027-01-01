@@ -1,0 +1,20 @@
+id: mt-cascade-great-falls-civic-access-licenses
+name: City of Great Falls Civic Access Portal — License Search
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - construction-trades
+url: https://greatfallsmt-energovpub.tylerhost.net/apps/civic-access-public/public-records
+parent_url: https://greatfallsmt-energovpub.tylerhost.net/apps/civic-access-public/home
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler Enterprise Permitting & Licensing (EnerGov) Civic Access Public portal (version 2026.3.1.44, tenantId greatfallsmtprod). Public landing page (redirectToSignIn: false, no CAPTCHA observed) provides Search Public Records covering permits, plans, inspections, code cases, requests, and municipal licenses (including City of Great Falls business licenses, Contractor License Verifications, and local Gas Fitter licenses) with Advanced filters and an Export action. Single-page app requires interactive search submission (or backend search API discovery) to enumerate license records and confirm exact exported fields and row counts."
+enabled: false

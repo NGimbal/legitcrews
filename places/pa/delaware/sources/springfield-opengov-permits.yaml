@@ -1,0 +1,18 @@
+id: pa-delaware-springfield-opengov-permits
+name: Springfield Township OpenGov Building Permits
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - contractor
+url: https://springfielddelco.portal.opengov.com/search
+parent_url: https://springfielddelco.portal.opengov.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. OpenGov (ViewPoint Cloud) public records search for Springfield Township Building Department permits (building, electrical, plumbing, mechanical, fire prevention) and Code Enforcement records. No login required to search by address or record number; backed by search.viewpointcloud.com/graphql and records.viewpointcloud.com/graphql. Portal configuration includes Google reCAPTCHA and Cloudflare Turnstile keys."
+enabled: false

@@ -1,0 +1,14 @@
+id: fl-palm-beach-building-permits
+name: iPZB Building Permits & Inspections Search
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://pbc.gov/iPZB.Building/guest/searchpermits
+parent_url: https://discover.pbc.gov/pzb/building/Pages/Permit-Center.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened on December 29, 2026. Public guest portal (no login required) for unincorporated Palm Beach County building permits and inspections. Search tabs: App/Permit, Address, Company, Contractor, HistoricalPermit, Owner, and PCN (Parcel Control Number), plus Status filter. Permits issued on or after December 7, 2009 use a 15-digit format (e.g., B-2009-003333-0000); earlier records are under Historical Permit with 9-digit numbers (e.g., B09002133). Covers unincorporated Palm Beach County only; the county's 39 municipalities issue permits separately. Palm Beach County Open Data Hub (opendata2-pbcgov.opendata.arcgis.com) and ArcGIS REST OpenData folder (maps.co.palm-beach.fl.us/arcgis/rest/services/OpenData) were checked on December 29, 2026 and do not publish a raw building permits dataset."
+enabled: false

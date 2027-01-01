@@ -1,0 +1,27 @@
+id: fl-flagler-building-permits-oprs
+name: Flagler County Online Plan Review System (OPRS) Permit Portal
+records: permits
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - low-voltage
+  - gas
+  - construction-trades
+  - contractor
+url: https://cdpweb.flaglercounty.gov/oprs_pt_prod/oprswebv2.dll/
+parent_url: https://www.flaglercounty.gov/Growth-Building/Central-Permitting
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Unincorporated Flagler County Central Permitting
+  Online Plan Review System (OPRS), hosted on Central Data Processing (CDP)
+  ISAPI DLL (oprswebv2.dll). Used for online permit submittals and permit status
+  checks. Gated immediately on entry by Google reCAPTCHA v2 ("Recaptcha requires
+  verification / I'm not a robot"), blocking automated scraping. Flagler County
+  does not publish a bulk building permit CSV or ArcGIS permit FeatureServer.
+enabled: false

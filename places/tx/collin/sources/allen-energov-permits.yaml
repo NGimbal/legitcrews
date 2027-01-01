@@ -1,0 +1,22 @@
+id: tx-collin-allen-energov-permits
+name: Allen Citizen Self-Service Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - construction-trades
+url: https://cityofallentx-energovweb.tylerhost.net/apps/selfservice#/search
+parent_url: https://www.cityofallen.org/departments/community_development/building_and_permitting/citizen_self_servicecss.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self-Service (CSS)
+  Angular portal for City of Allen building permits, plan reviews, and contractor
+  registrations. Public #/search route loads with HTTP 200 and no CAPTCHA; verify
+  whether detailed contractor contact fields require a free CSS login.
+enabled: false

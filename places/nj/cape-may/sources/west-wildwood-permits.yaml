@@ -1,0 +1,23 @@
+id: nj-cape-may-west-wildwood-permits
+name: West Wildwood Permit & Property Search (SDL Portal)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - home-improvement
+url: https://www.sdlportal.com/towns/nj/capemay/westwildwood
+parent_url: https://wildwoodnj.gov/construction
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Spatial Data Logic (SDL Portal) for West Wildwood
+  Borough (administered via shared services with the City of Wildwood
+  Construction Office); redirects unauthenticated visitors to
+  sdlportal.com/login (free citizen account required to view permit records).
+  Verify contractor fields and review SDL Portal terms of use before enabling.
+enabled: false

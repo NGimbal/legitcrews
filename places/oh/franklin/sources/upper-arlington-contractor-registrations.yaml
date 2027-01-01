@@ -1,0 +1,18 @@
+id: oh-franklin-upper-arlington-contractor-registrations
+name: City of Upper Arlington Contractor Registrations (OpenGov)
+records: licenses
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: "https://upperarlingtonoh.portal.opengov.com/"
+parent_url: "https://www.upperarlingtonoh.gov/235/Community-Development-Department"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. OpenGov (ViewpointCloud) Permit and Registration Portal for the City of Upper Arlington. Landing page exposes a public Search bar without login (Cloudflare Turnstile and reCAPTCHA keys present in portal config; backed by ViewpointCloud GraphQL endpoints). Covers annual Contractor Registration alongside building and trade permits."
+enabled: false

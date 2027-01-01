@@ -1,0 +1,16 @@
+id: ar-contractors-roster-csv
+name: Arkansas Contractors Licensing Board nightly roster CSV
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - contractor
+url: "https://aclb.labor.arkansas.gov/latestroster.csv"
+parent_url: "https://aclb.labor.arkansas.gov/clbsearch.php"
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: "Linked directly from the opened ACLB search page on December 29, 2026 as a complete contractor roster generated nightly. Covers commercial, residential, home improvement, and roofing licensees and registrants. Direct headless-browser scrape returned ERR_EMPTY_RESPONSE; verify direct HTTP download and column headers before enabling."
+enabled: false

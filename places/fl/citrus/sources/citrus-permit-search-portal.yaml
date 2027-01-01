@@ -1,0 +1,29 @@
+id: fl-citrus-permit-search-portal
+name: Citrus County Historic and Current Permit Search Portal
+records: permits
+trades:
+  - contractor
+  - general
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - construction-trades
+url: https://apps.citrusbocc.com/permitsearch/
+parent_url: https://www.citruscounty.gov/departments/growth_management/building/index.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Custom Citrus County BOCC Permit Search Portal
+  covering both Current and Historic (legacy Infor) building permit application
+  types. No login or CAPTCHA. Searchable by Permit Number(s) (supports
+  comma-delimited list), Issue Date, Certified Occupancy Date, Application
+  Status, Current/Historic Application Types (New Sfd, Commercial, Roof,
+  Electrical, Mechanical, Plumbing/Irrigation/Solar, Swimming Pool/Spa,
+  Demolition, Fire, Gas/Fuel, etc.), Contractor (min 3 chars, multi-select),
+  Address, Subdivision, and Development Area.
+enabled: false

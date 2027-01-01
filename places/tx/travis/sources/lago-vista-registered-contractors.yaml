@@ -1,0 +1,19 @@
+id: tx-travis-lago-vista-registered-contractors
+name: Lago Vista registered contractors list
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - hvac
+  - plumbing
+  - landscaping
+  - contractor
+url: https://www.lagovistatexas.gov/DocumentCenter/View/14969/Contractor-Registration-List-Dec-2026
+parent_url: https://www.lagovistatexas.gov/165/Permitting
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Monthly PDF roster (Contractor-Registration-List-Dec-2026) published by City of Lago Vista Development Services; no login or CAPTCHA required. Contains 212 registered contractor rows grouped by Contractor Type (Electrical, General Contractor / Builder, Home Improvement, Mechanical (HVAC), Plumbing, Swimming Pool / Spa, Tree Removal) and Business Name. DocumentCenter file ID changes monthly, so scrapers should discover the latest PDF link from parent_url.
+enabled: false

@@ -1,0 +1,21 @@
+id: wa-contractor-insurance-data
+name: L&I Contractor License Data - Insurance
+records: licenses
+trades:
+  - general
+  - contractor
+  - roofing
+  - hvac
+  - landscaping
+  - electrical
+  - low-voltage
+  - plumbing
+  - construction-trades
+url: https://data.wa.gov/api/v3/views/ciwg-agsx/export.csv
+parent_url: https://data.wa.gov/d/ciwg-agsx
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free Socrata dataset on data.wa.gov (ID ciwg-agsx, Public Domain), updated three times daily (8:00 a.m., 12:15 p.m., 5:15 p.m.). About 77,400 rows and 18 columns joining on ContractorLicenseNumber: BusinessName, ContractorLicenseNumber, ContractorLicenseTypeCode/Desc, LicenseStatus/Desc, UBI, InsuranceCompany, InsurancePolicyNo, InsuranceAmt, EffectiveDate, ExpirationDate, CancelDate, CreateDate, LastUpdateDate, and InsuranceAgencyName. Also available via Socrata JSON API at https://data.wa.gov/resource/ciwg-agsx.json."
+enabled: false

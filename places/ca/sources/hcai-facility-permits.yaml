@@ -1,0 +1,13 @@
+id: ca-hcai-facility-permits
+name: "HCAI healthcare facility building permits"
+records: permits
+trades:
+  - general
+  - construction-trades
+url: "https://esp.hcai.ca.gov/citizenaccess/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Accela Citizen Access public portal for the Department of Health Care Access and Information (HCAI, formerly OSHPD), which issues state building permits and plan reviews for California hospitals and skilled nursing facilities. Supports public project lookup by project number or professional license number without login. Residential and ordinary commercial building permits are issued locally by cities and counties."
+enabled: false

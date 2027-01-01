@@ -1,0 +1,23 @@
+id: md-talbot-circuit-court-business-licenses
+name: Maryland Judiciary Business Licenses Online (Talbot County)
+records: licenses
+trades:
+  - general
+  - contractor
+  - construction-trades
+url: https://jportal.mdcourts.gov/license/index_disclaimer.jsp
+parent_url: https://www.mdcourts.gov/clerks/talbot/business
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Maryland Judiciary public search portal for Clerk
+  of the Circuit Court business licenses, including Talbot County Construction
+  Firm and Out-of-State Contractor licenses (commercial and new-building work
+  only; May 1–April 30 license year). No login or CAPTCHA on the landing page,
+  but requires accepting a disclaimer governed by Maryland Rules 16-1001
+  through 16-1011. Talbot County does not publish a standalone public directory
+  or bulk CSV/PDF roster of locally registered Master Electricians, Limited
+  Electricians, or County-licensed Plumbers.
+enabled: false

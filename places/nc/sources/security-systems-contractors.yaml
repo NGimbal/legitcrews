@@ -1,0 +1,12 @@
+id: nc-security-systems-contractors
+name: "Security and alarm systems licensees"
+trades:
+  - low-voltage
+url: "https://aslbapplication.permitium.com/publicapp/actives/home"
+parent_url: "https://www.ncdps.gov/about-dps/boards-and-commissions/security-systems-licensing-board"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Permitium active licensee search for the NC Security Systems Licensing Board (formerly Alarm Systems Licensing Board). Search by name, company name, license number or license type. No bulk download link is posted on the portal."
+enabled: false

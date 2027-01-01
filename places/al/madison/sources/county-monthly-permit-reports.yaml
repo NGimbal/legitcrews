@@ -1,0 +1,17 @@
+id: al-madison-county-monthly-permit-reports
+name: Madison County Monthly Permit Issuance Reports
+records: permits
+trades:
+  - general
+  - home-improvement
+  - light-commercial
+  - construction-trades
+url: https://www.madisoncountyal.gov/departments/inspection/monthly-permit-reports
+parent_url: https://www.madisoncountyal.gov/departments/inspection
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Official Madison County Building and Fire Inspection index page linking to monthly Tax Assessor permit issuance PDFs for unincorporated Madison County (January through November 2026 posted; no login or CAPTCHA). Opened November 2026 PDF (240 permits across the inspected pages): tabular fields are Application Type, Permit Number (e.g. PRNR/PRBD prefixes), Date Entered, Date Issued, Issued To (contractor or owner name), Address, PIN, Valuation, and Total Square feet. Includes contractor names but no state license number column.
+enabled: false

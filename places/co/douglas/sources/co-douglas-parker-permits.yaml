@@ -1,0 +1,27 @@
+id: co-douglas-parker-permits
+name: Town of Parker Building Permits (eTRAKiT)
+records: permits
+trades:
+  - general
+  - roofing
+  - hvac
+  - electrical
+  - plumbing
+  - gas
+  - low-voltage
+  - construction-trades
+url: https://prkc-trk.aspgov.com/eTRAKiT/Search/permit.aspx
+parent_url: https://prkc-trk.aspgov.com/eTRAKiT/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare eTRAKiT building permit search for the
+  Town of Parker. Redirects to login
+  (login.aspx?lt=either&rd=~/Search/permit.aspx); requires a free registered
+  public account (PublicUserAccount.aspx?action=npa) or contractor account
+  before searching. Note that Parker's legacy Socrata dataset
+  (parkeronline.data.socrata.com/dataset/Parker-Building-Permits/f6vi-7y2m) has
+  not been updated since December 2017.
+enabled: false

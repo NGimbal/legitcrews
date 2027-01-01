@@ -1,0 +1,17 @@
+id: tx-travis-pflugerville-building-permits
+name: Pflugerville Public Access permit portal
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - contractor
+url: https://ams.pflugervilletx.gov/PublicAccess
+parent_url: https://www.pflugervilletx.gov/building-inspections-permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. City of Pflugerville CityWorks PLL (PublicAccess v6.3.0) permitting portal covering residential and commercial building, electrical, mechanical and plumbing permits. Redirects to /PublicAccess/login, requiring a registered user account (no anonymous public permit search observed).
+enabled: false

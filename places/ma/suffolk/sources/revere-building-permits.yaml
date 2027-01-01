@@ -1,0 +1,18 @@
+id: ma-suffolk-revere-building-permits
+name: Revere Citizenserve Permitting Portal
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - gas
+  - hvac
+  - construction-trades
+url: "https://www.citizenserve.com/Portal/?installationid=258"
+parent_url: "https://www.revere.org/departments/building-division"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026 via https://www.revere.org/permitting redirect. Citizenserve online permitting portal (installationid=258) for Revere Inspectional Services Department Building Division. Per the Building Division, all building, electrical, plumbing, gas, mechanical, and sheet metal permit applications, reviews, inspections, and documents submitted since March 2018 are available for public view online; contractors must upload a valid MA license and Workers' Compensation Affidavit. Automated scraping currently hits a Citizenserve 'Verifying your request...' anti-bot interstitial."
+enabled: false

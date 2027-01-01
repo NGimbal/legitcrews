@@ -1,0 +1,23 @@
+id: co-adams-thornton-building-permits
+name: City of Thornton CityView Permit & Property Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://cityviewportal.thorntonco.gov/Property/Locate
+parent_url: https://www.thorntonco.gov/business-development/city-development/building-permits-inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CityView public property and permit lookup for the
+  City of Thornton; no login or CAPTCHA on initial address/parcel search form.
+  Supports street address and parcel number autocomplete to inspect property
+  permit records. Note that Thornton's direct /Permit/Locator and /License/Locator
+  endpoints redirect to /Account/Logon and require login.
+enabled: false

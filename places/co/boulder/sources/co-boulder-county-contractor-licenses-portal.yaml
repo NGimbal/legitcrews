@@ -1,0 +1,22 @@
+id: co-boulder-county-contractor-licenses-portal
+name: Boulder County Accela Contractor License Search
+records: licenses
+trades:
+  - general
+  - hvac
+  - roofing
+  - construction-trades
+url: https://aca-prod.accela.com/BOCO/Cap/CapHome.aspx?module=Licensing&TabName=Licensing
+parent_url: https://aca-prod.accela.com/BOCO/Customization/common/search.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access (BOCO) Licensing module; no
+  login and no CAPTCHA required for public search. Returns applications, active,
+  and inactive contractor licenses (plus short-term rental licenses) for
+  unincorporated Boulder County. Search fields include License Number (with
+  leading zeros, e.g. CON-25-0185), License Type, Street No/Name, Parcel No, and
+  date range.
+enabled: false

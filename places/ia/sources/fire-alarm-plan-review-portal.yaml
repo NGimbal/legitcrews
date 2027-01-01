@@ -1,0 +1,15 @@
+id: ia-fire-alarm-plan-review-portal
+name: Fire protection, alarm, and manufactured housing lookup
+records: licenses
+trades:
+  - fire-protection
+  - low-voltage
+  - registered-installer
+url: https://iowa.imagetrendlicense.com/lms/public/portal#/lookup
+parent_url: https://dial.iowa.gov/i-need/records
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. DIAL ImageTrend License Management System public lookup. Real-time search for fire protection system contractors and technicians, alarm system contractors and technicians, and manufactured home installers, retailers, and approved manufacturers."
+enabled: false

@@ -1,0 +1,24 @@
+id: id-dopl-bulk-license-list
+name: "DOPL public bulk license list search"
+records: licenses
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - low-voltage
+  - plumbing
+  - hvac
+  - gas
+  - public-work
+  - registered-installer
+  - state-occupations
+url: "https://edopl.idaho.gov/OnlineServices/?link=PubListSearch"
+parent_url: "https://dopl.idaho.gov/public-records-request/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free bulk list generator for all Idaho DOPL boards (single-board or multi-board queries) with Excel export. Exported files include extra fields not shown in the initial results table, such as city and state. Filters include board, license type, status, specialty, privilege, discipline, county, city, state, ZIP, and original issue date range. Updated on weekday mornings and evenings."
+enabled: false

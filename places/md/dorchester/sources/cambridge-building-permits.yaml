@@ -1,0 +1,27 @@
+id: md-dorchester-cambridge-building-permits
+name: City of Cambridge OpenGov Public Permit Search
+records: permits
+trades:
+  - general
+  - contractor
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://cicambridgemd.portal.opengov.com/search
+parent_url: https://cicambridgemd.portal.opengov.com/categories/1071
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Cambridge Building Safety Services OpenGov
+  (ViewpointCloud) portal. Public search at /search supports unauthenticated
+  lookup by Location (address) or Record number via GraphQL backends
+  (search.viewpointcloud.com/graphql and records.viewpointcloud.com/graphql).
+  Covers Building, Demolition, Electrical, Grading, HVAC, Plumbing, Roofing and
+  Siding, Shed, and Sign permits within Cambridge city limits; storefront config
+  includes reCAPTCHA and Cloudflare Turnstile keys, and no bulk export is
+  available.
+enabled: false

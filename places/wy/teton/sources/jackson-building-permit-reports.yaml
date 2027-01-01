@@ -1,0 +1,22 @@
+id: wy-teton-jackson-building-permit-reports
+name: Town of Jackson Annual Building Permit Reports (PDF)
+records: permits
+trades:
+  - general
+  - light-commercial
+  - construction-trades
+url: https://www.jacksonwy.gov/195/Reports
+parent_url: https://www.jacksonwy.gov/181/Building
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Town of Jackson Building Division reports index linking
+  annual SmartGov issued-permit PDFs (verified 2024 report at /DocumentCenter/View/7969,
+  4 pages, 111 building permits issued 01/01/2024-12/31/2024; also links 2023 report
+  and the current licensed contractors PDF). No login or CAPTCHA. Annual permit PDFs
+  list Permit, Date Issued, Site Address, Project Description, Total Fees Paid, and
+  Total Valuations (no contractor name column; pair with SmartGov Advanced Search for
+  contractor attribution).
+enabled: false

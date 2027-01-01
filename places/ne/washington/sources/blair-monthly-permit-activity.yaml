@@ -1,0 +1,25 @@
+id: ne-washington-blair-monthly-permit-activity
+name: City of Blair monthly building permit activity archive
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://www.blairne.gov/Archive.aspx
+parent_url: https://blairne.gov/2162/Building-Permit-Inspection-Information
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CivicPlus Archive Center on blairne.gov (no login,
+  no CAPTCHA) hosting the Building Department Activity archive with monthly
+  permit tables exported from Monthly Activity YYYY-MM.xlsx (covering December
+  2024 through June 2026 on the archive index). Sample monthly files contain
+  Issued, Number, Type, Classification, Location, Owner, Contractor and
+  Valuation columns.
+enabled: false

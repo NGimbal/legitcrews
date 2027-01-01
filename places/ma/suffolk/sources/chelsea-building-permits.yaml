@@ -1,0 +1,18 @@
+id: ma-suffolk-chelsea-building-permits
+name: Chelsea OpenGov Permitting & Public Records Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - gas
+  - hvac
+  - construction-trades
+url: "https://chelseama.portal.opengov.com/search"
+parent_url: "https://www.chelseama.gov/departments/inspectional_services/online_permitting.php"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. OpenGov (ViewPoint Cloud) public records search portal for Chelsea Inspectional Services Department (replaced PermitEyes). Allows public lookup by Locations (address) or Records without logging in; covers building, electrical, plumbing, gas, mechanical, and dumpster permits plus parcel permitting history. Frontend uses OpenGov GraphQL APIs (search.viewpointcloud.com/graphql, records.viewpointcloud.com/graphql) and embeds Cloudflare Turnstile and reCAPTCHA keys in storefront config; account registration is only required to apply for permits."
+enabled: false

@@ -1,11 +1,14 @@
 id: al-plumbers-and-gas-fitters
-name: Plumbers and gas fitters
+name: "Plumbers and gas fitters"
+records: licenses
 trades:
   - plumbing
   - gas
-url: https://pgfb.alabama.gov/
+url: "https://alpgfb.igovsolution.net/online/Lookups/Individual.aspx"
+parent_url: "https://pgfb.alabama.gov/consumers/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Plumbers and Gas Fitters Examining Board individual lookup (master, journeyman and apprentice plumbers and gas fitters) searchable by license number, name, county, license type and status, protected by an image CAPTCHA. A separate CAPTCHA-protected business registration lookup is at https://alpgfb.igovsolution.net/online/Lookups/Business.aspx. No bulk download is listed."
 enabled: false

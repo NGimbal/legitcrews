@@ -1,0 +1,27 @@
+id: tx-taylor-abilene-mygov-tcad-building-permits-xlsx
+name: City of Abilene Building Permits with Project Info (MyGov XLSX)
+records: permits
+trades:
+  - general
+  - contractor
+  - construction-trades
+  - light-commercial
+  - home-improvement
+url: https://public.mygov.us/tx_abilene/downloadReport?moduleName=pi&id=371
+parent_url: https://public.mygov.us/tx_abilene/templates?module=reports
+format: document
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via firecrawl_scrape. Direct Excel workbook download
+  (TCADBuildingPermitsWithProjInfo.xlsx) from City of Abilene MyGov Reports
+  with no login or CAPTCHA. Last generated 12/28/2026; 541 permit rows spanning
+  March-December 2026. Fields include Permit Number, Template name, Issued By,
+  Date Time Started, Date Completed, Project Valuation, Project Square Feet,
+  Declared Value, Issued To (contractor/permittee individual and company name),
+  Permit Title, Permit Description, Project Address, Status (Project), Property
+  Contacts, Permit Issued Date Time, CO Issued Date, Expire Date, Project Fees
+  Paid, Property ID, Zoning, and Flood Zone. Does not include state license
+  numbers. Review MyGov Terms of Service before enabling.
+enabled: false

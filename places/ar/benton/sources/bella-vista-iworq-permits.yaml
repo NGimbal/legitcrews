@@ -1,0 +1,17 @@
+id: ar-benton-bella-vista-iworq-permits
+name: Bella Vista iWorQ Building Permits Search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://portal.iworq.net/BELLAVISTA/permits/600
+parent_url: https://www.bellavistaar.gov/city_departments/fire___ems/building/index.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Bella Vista iWorQ public permit search portal with no login and no CAPTCHA. Searchable table includes Permit #, Permit Type, Permit Description, Property Address, Permit Status/Issued date, Status, and View links to individual permit records."
+enabled: false

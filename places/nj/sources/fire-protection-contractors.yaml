@@ -1,0 +1,12 @@
+id: nj-fire-protection-contractors
+name: Fire protection equipment contractor permitted businesses
+records: licenses
+trades:
+  - fire-protection
+url: https://www.nj.gov/dca/dfs/offices/contractor.shtml
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. DCA Division of Fire Safety Contractor Certification page linking to the monthly 'Fire Protection Equipment Contractor - Permitted Business' PDF (November 2026 edition posted November 23, 2026; PDF filename changes monthly). Lists business name, permit number, expiration date, address, and permit classes (C1 all systems, C2 fire sprinklers, C3 special hazard, C4 fire alarm, C5 portable extinguishers, C6 kitchen suppression)."
+enabled: false

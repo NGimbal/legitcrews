@@ -1,0 +1,18 @@
+id: wi-milwaukee-oak-creek-bsa-permits
+name: Oak Creek BS&A Online building permit search
+records: permits
+trades: [general, home-improvement, electrical, plumbing, hvac]
+url: https://bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=2459
+parent_url: https://www.oakcreekwi.gov/718/Online-Permit-Services
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. BS&A Online Building Department
+  record search for the City of Oak Creek (uid=2459). Public search by Record
+  Number, Name, Address, or Parcel Number loads without login; applying for
+  permits requires a linked account. Subject to BS&A Online Terms of Use; verify
+  whether permit detail views include contractor name and DSPS credential
+  numbers before enabling.
+enabled: false

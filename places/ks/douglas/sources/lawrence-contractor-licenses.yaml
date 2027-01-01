@@ -1,0 +1,26 @@
+id: ks-douglas-lawrence-contractor-licenses
+name: City of Lawrence Civic Access Contractor & Tradesperson License Search
+records: licenses
+trades:
+  - general
+  - contractor
+  - roofing
+  - plumbing
+  - electrical
+  - hvac
+  - construction-trades
+url: https://lawrenceks-energovweb.tylerhost.net/apps/civic-access-public/public-records
+parent_url: https://www.lawrenceks.gov/City/PDS/EPL
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies Enterprise Permitting & Licensing (EnerGov / Civic Access) portal, updated December 22, 2026.
+  Public search requires no login and no CAPTCHA. Per the city's public search guide (assets.lawrenceks.gov/pds/epl/public-search.pdf), select
+  category "License" and use Advanced Search to filter by License Type (Class A General, Class B Building, Class C Residential, Class D Framing/Concrete/Roofing/Swimming Pool,
+  Class E Mechanical/Plumbing/Electrical/Fireplace, Class L Limited Specialty, plus Master/Journeyman tradespersons), License Status ("Issued"), and Expiration Date.
+  Result fields include License Number (BCL:...), Company Name, DBA, License Type, License Status, Applied Date, Period Start Date, Expiration Date, Company Type,
+  Business Status, Industry Classification, Address, Main Parcel, Opened Date, Closed Date, and Last Audit Date. Includes a built-in Export button ("Export first 1000 Results" or "Export Current View").
+  JS-rendered Angular/Tyler SPA (headless browser or API inspection needed for automated scraping).
+enabled: false

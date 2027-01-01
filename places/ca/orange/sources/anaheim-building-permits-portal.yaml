@@ -1,0 +1,11 @@
+id: ca-orange-anaheim-building-permits-portal
+name: City of Anaheim — Anaheim Next (Accela Citizen Access)
+records: permits
+trades: [general, electrical, plumbing, hvac, roofing, fire-protection, construction-trades]
+url: "https://aca-prod.accela.com/ANAHEIM/Default.aspx"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Anaheim Next Accela Citizen Access portal covering Building, Fire, Planning, Public Works, Utilities, Enforcement, and Licenses modules. Public Building search is linked without login at Cap/CapHome.aspx?module=Building&TabName=Building (login required for filing or payments). Prefer the Anaheim ArcGIS FeatureServer API for bulk scraping."
+enabled: false

@@ -1,0 +1,17 @@
+id: oh-fairfield-pickerington-building-permits
+name: City of Pickerington OpenGov Building Permits
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - construction-trades
+url: https://pickeringtonoh.portal.opengov.com/search
+parent_url: https://www.ci.pickerington.oh.us/departments/building/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. OpenGov (ViewPoint Cloud) public record search portal for City of Pickerington (no login required to search; uses ViewPoint Cloud GraphQL backend with reCAPTCHA/Turnstile configured on storefront). Covers existing residential, new residential, commercial building, and plumbing permits; records include permit number, type, work description, status, applied/issued/completed dates, address, parcel ID, job value, and contractor."
+enabled: false

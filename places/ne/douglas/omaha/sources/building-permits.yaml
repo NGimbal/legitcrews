@@ -1,0 +1,20 @@
+id: ne-douglas-omaha-building-permits
+name: Omaha Permits (Accela) building and trade permits
+records: permits
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+url: https://aca-prod.accela.com/OMAHA/Cap/CapHome.aspx?module=Permits&TabName=Permits
+parent_url: https://planning.omaha.gov/building-and-development-division/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Accela Citizen Access public Permits General Search, opened December 29, 2026. No login required. Search fields: Permit Number (e.g. BLD-26-13976, PLB-26-09322, MEC-26-11616, SGN-25-00320), Permit Type, Record Status, Start Date, End Date, Street No/Range, Street Name, Street Type, Direction, Parcel No., First Name, Last Name and Name of Business. Defaults to displaying the past five years of applications. Note: Omaha's legacy CivicData.com permit CSVs reached end-of-life on June 30, 2026 (the 2018-to-current resource returns 404 and the site is scheduled for removal after December 31, 2026), and no live DOGIS ArcGIS building permits FeatureServer was found as of December 29, 2026."
+enabled: false

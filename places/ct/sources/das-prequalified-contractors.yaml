@@ -1,0 +1,15 @@
+id: ct-das-prequalified-contractors
+name: "DAS Prequalified Construction Contractors Directory"
+records: licenses
+trades:
+  - public-work
+  - general
+  - construction-trades
+url: "https://www.biznet.ct.gov/PQSearch/"
+parent_url: "https://portal.ct.gov/das/procurement-programs-and-services/contractor--prequalification"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Redirects to CT Gateway (FormVerse) search form for contractors prequalified by DAS under CGS § 4a-100 to bid on state-funded public works over $1,000,000. Searchable by Business Name, Aggregate Work Capacity (AWC) Limit, and Classification; records retained for 5 years."
+enabled: false

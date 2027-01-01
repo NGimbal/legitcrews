@@ -1,0 +1,21 @@
+id: md-montgomery-fire-alarm-permits
+name: Fire alarm permits
+records: permits
+trades:
+  - fire-protection
+  - low-voltage
+url: https://data.montgomerycountymd.gov/Licenses-Permits/Fire-Alarm-Permits/6m7h-b5eg
+parent_url: https://www.montgomerycountymd.gov/department-permitting-services
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Socrata open-data dataset on DataMontgomery (JSON/CSV
+  export via /resource/6m7h-b5eg.json), public domain, no login or CAPTCHA.
+  Maintained by Montgomery County DPS, updated daily (last updated December 30,
+  2026; 5,227 rows). Public columns do not include contractor name or license
+  number. Fields: application_type, permit_no, work_type, use_code, added_date,
+  issued_date, final_date, expired_date, status, building_area, description,
+  st_no, pre_dir, st_name, suffix.
+enabled: false

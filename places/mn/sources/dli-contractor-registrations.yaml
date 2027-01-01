@@ -1,0 +1,15 @@
+id: mn-dli-contractor-registrations
+name: "DLI construction contractor registrations bulk CSV"
+records: licenses
+trades:
+  - contractor
+  - construction-trades
+  - light-commercial
+url: "https://secure.doli.state.mn.us/ccld/data/MNDLILicRegCertExport_Contractor_Registrations.csv"
+parent_url: "https://www.dli.mn.gov/license-and-registration-lookup"
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free nightly CSV export (~22,053 rows, ~5.4 MB) using DLI's 18-column schema. Covers Minn. Stat. 326B.701 construction contractor registrations (business entities and sole proprietors), including commercial contractors, subcontractors and single-skill residential specialty contractors. Active records have Status 'Issued'."
+enabled: false

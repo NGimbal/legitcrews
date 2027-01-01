@@ -1,10 +1,14 @@
 id: wy-electrical-licenses
-name: Electrical licenses
+name: "Electrical licensees and contractors lookup"
+records: licenses
 trades:
   - electrical
-url: https://wsfm.wyo.gov/
+  - low-voltage
+url: "https://wyelectrician.imagetrendlicense.com/lms/public/portal#/lookup"
+parent_url: "https://wsfm.wyo.gov/electrical-safety/licensing"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. ImageTrend public lookup hosted by the Wyoming Department of Fire Prevention and Electrical Safety (State Fire Marshal). No login required; filter fields search licensed electrical contractors, master and journeyman electricians, low-voltage and limited electrical contractors and technicians, and registered apprentices. The portal displays a notice that eLicensing migration is ongoing and not all licensed electricians may appear. No bulk CSV or PDF download is posted on wsfm.wyo.gov."
 enabled: false

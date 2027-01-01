@@ -16,6 +16,13 @@ offices:
   - name: Clayton
     topic: permits
     url: "https://ecode360.com/31909221"
+photos:
+  - file: ./photo-1.jpg
+    alt: "Boldt Castle on Heart Island"
+    author: "Jiri Eischmann/ Sesivany"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    source_url: "https://commons.wikimedia.org/wiki/File:Boldtcastle.jpg"
 ---
 
 We found no countywide contractor license in Jefferson County. Local governments set their own rules, and Watertown licenses trades.

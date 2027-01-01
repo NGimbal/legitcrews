@@ -1,0 +1,26 @@
+id: pa-montgomery-lower-merion-contractor-licenses
+name: Lower Merion Township Licensed Contractor List
+records: licenses
+trades:
+  - contractor
+  - general
+  - plumbing
+  - electrical
+  - hvac
+  - fire-protection
+  - low-voltage
+url: https://www.lowermerion.org/departments/building-and-planning-department/building-division/licensed-contractor-list
+parent_url: https://www.lowermerion.org/departments/building-and-planning-department/building-division/permits-licensing
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public web lookup tool on lowermerion.org with no
+  login or CAPTCHA required. Selecting a contractor type from the dropdown lists
+  currently licensed commercial contractors, residential home builders, and
+  mechanical/trade contractors (plumbing, electrical, heating, HVAC, burglar/fire
+  alarm, and fire protection). Updates every 24 hours and provides Printable PDF
+  and Export to CSV downloads for each contractor category. Distinct from PA
+  state HICPA registration.
+enabled: false

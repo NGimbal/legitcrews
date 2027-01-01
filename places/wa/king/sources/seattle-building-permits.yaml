@@ -3,10 +3,13 @@ name: Seattle building permits
 records: permits
 trades:
   - contractor
+  - general
+  - roofing
 url: https://data.seattle.gov/d/76t5-zqzr
+parent_url: https://data.seattle.gov/Built-Environment/Building-Permits/76t5-zqzr/about_data
 format: csv
 schedule: weekly
 access: unchecked
-checked: seen
-notes: Trade permits are in c87v-5hwh and electrical permits in c4tj-daue. Lists contractors
+checked: opened
+notes: Opened December 30, 2026. Socrata open-data dataset (76t5-zqzr, Public Domain, refreshed daily, ~195,000 rows, 41 columns) via data.seattle.gov; CSV export and SODA JSON API (/resource/76t5-zqzr.json) require no login or CAPTCHA. Fields include permitnum, permitclass, permitclassmapped, permittypemapped, permittypedesc, description, estprojectcost, applieddate, issueddate, expiresdate, completeddate, statuscurrent, originaladdress1/city/state/zip, contractorcompanyname (when assigned), link (direct Accela URL), and lat/lon.
 enabled: false

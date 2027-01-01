@@ -1,0 +1,21 @@
+id: fl-pasco-contractor-licenses
+name: PascoGateway Contractor License Search
+records: licenses
+trades:
+  - construction-trades
+  - contractor
+  - electrical
+  - gas
+  - general
+  - hvac
+  - low-voltage
+  - plumbing
+  - roofing
+url: https://aca-prod.accela.com/PASCO/Cap/CapHome.aspx?module=Licenses&TabName=Licenses
+parent_url: https://www.pascocountyfl.gov/services/building_construction/contractors_licensing.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public Accela Citizen Access (PascoGateway) 'Search for License Records' portal operated by Pasco County Building Construction Services; no login or CAPTCHA required. Covers county Certificates of Competency and registered Florida state-certified contractors authorized to pull permits in unincorporated Pasco County (also utilized by the City of New Port Richey). Search fields include License Number, Record Type, Business Name, Start Date, End Date, License Type, Licensed Professional #, First/Last Name, Name of Business, Business License #, Street Address, Parcel No., City, State and Zip. Pasco County's ArcGIS Hub (data-pascocounty.opendata.arcgis.com) and legacy CKAN portal (pascocountyflprod.ogopendata.com) do not publish a bulk contractor license dataset."
+enabled: false

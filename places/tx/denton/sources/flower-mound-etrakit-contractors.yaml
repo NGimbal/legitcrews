@@ -1,0 +1,18 @@
+id: tx-denton-flower-mound-etrakit-contractors
+name: Town of Flower Mound Contractor Search (eTRAKiT)
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+url: "https://flmd.csqrcloud.com/community-etrakit/Search/aec.aspx"
+parent_url: "https://flmd.csqrcloud.com/community-etrakit/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. CentralSquare Community eTRAKiT public contractor lookup (`Search Contractors`) accessible without login or CAPTCHA. Supports Search By, Search Operator, and Search Value queries across Town-registered general and trade contractors."
+enabled: false

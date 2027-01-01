@@ -1,0 +1,14 @@
+id: fl-polk-lakeland-permits-api
+name: City of Lakeland iMS Projects & Permits ArcGIS FeatureServer
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://arcgis.lakelandgov.net/maps/rest/services/IMS/IMS_Projects_Permits/FeatureServer/6
+parent_url: https://www.lakelandgov.net/departments/community-economic-development/building-inspection/
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public ArcGIS REST FeatureServer (layer 6: IMS_Projects_Permits) requiring no login or CAPTCHA, with maxRecordCount 200,000 and supportedExportFormats sqlite,filegdb,shapefile,csv,geojson. Contains 112,061 total features as of December 30, 2026, including 110,046 records where TYPE='Permit' (plus planning projects where TYPE='Project'). 24 fields: OBJECTID, TYPE, PERMIT_NO, DESCRIPTION, SITE_ADDR, SITE_CITY, SITE_STATE, SITE_ZIP, ADDRESSID, XCOORD, YCOORD, PERMITORPROJECTTYPE, APPLICANT_NAME (contains contractor/company names on permit rows), APPLIED, APPROVED, ISSUED, JOBVALUE, ICON, APPLIEDFY, GLOBALID, CREATED_USER, CREATED_DATE, LAST_EDITED_USER, LAST_EDITED_DATE. No contractor license number field."
+enabled: false

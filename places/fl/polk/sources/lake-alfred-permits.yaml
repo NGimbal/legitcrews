@@ -1,0 +1,14 @@
+id: fl-polk-lake-alfred-permits
+name: City of Lake Alfred Accela Citizen Access Building Permit Search
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://aca-prod.accela.com/COLA/Cap/CapHome.aspx?module=Building
+parent_url: https://www.polkflpa.gov/permitagencies.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public Accela Citizen Access portal (agency COLA) for City of Lake Alfred building permits requiring no login or CAPTCHA. Searchable by Record Number, Record Type, Project Name, Start Date, End Date, License Type, State License Number, Contractor First/Last Name, Name of Business, Business License #, Site Address, and Parcel No."
+enabled: false

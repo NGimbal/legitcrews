@@ -1,0 +1,12 @@
+id: al-baldwin-county-permits-citizenserve
+name: Baldwin County Building Permits (CitizenServe, Nov 2020+)
+records: permits
+trades: [general, home-improvement, electrical, plumbing, gas, hvac, fire-protection, roofing]
+url: https://www7.citizenserve.com/Portal/PortalController?Action=showSearchPage&ctzPagePrefix=Portal_&installationID=363&original_iid=0&original_contactID=0
+parent_url: https://baldwincountyal.gov/services/building-dept-home/search-permits---reports
+format: portal
+schedule: weekly
+access: unchecked
+checked: seen
+notes: "Checked December 30, 2026. Linked from Baldwin County's Search Permits & Reports page for permits issued on or after November 1, 2020, along with CitizenServe Portal Reports (Action=showPortalReports&installationID=363), Certificates of Occupancy (report_ID=580), and Elevation Certificates (report_ID=1032). Opening the portal root (www6.citizenserve.com/BaldwinCountyAL -> installationid=363) returned a 'Verifying your request...' anti-bot check; verify public search fields and terms of use in a real browser before enabling."
+enabled: false

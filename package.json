@@ -8,6 +8,11 @@
     "deploy": "npm run check && npm test && wrangler deploy",
     "build": "astro build",
     "market": "node scripts/market.mjs",
+    "db:migrate:local": "wrangler d1 migrations apply legitcrews --local",
+    "db:migrate:remote": "wrangler d1 migrations apply legitcrews --remote",
+    "ingest:ny": "node scripts/ingest/run-ny.mjs",
+    "ingest:ny:all": "node scripts/ingest/run-ny.mjs && node scripts/ingest/run-ny-rosters.mjs && node scripts/ingest/run-ny-hudson-valley.mjs && node scripts/ingest/run-ny-westchester.mjs && node scripts/ingest/build-search-index.mjs && node scripts/ingest/export-place-counts.mjs",
+    "db:push:ny": "node scripts/ingest/export-sql.mjs data/ny-chunks 6 && node scripts/ingest/push-remote.mjs data/ny-chunks",
     "preview": "npm run build && wrangler dev",
     "check": "astro check"
   },

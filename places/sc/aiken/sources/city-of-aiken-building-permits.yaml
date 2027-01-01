@@ -1,0 +1,19 @@
+id: sc-aiken-city-building-permits
+name: City of Aiken Click2Gov Building Permits Portal
+records: permits
+trades: [contractor, general, electrical, plumbing, gas, hvac, roofing, construction-trades]
+url: https://aken-egov.aspgov.com/Click2GovBP/index.html
+parent_url: https://www.cityofaikensc.gov/offices/building-inspection-division/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 (both landing page and selectpermit.html?initialSearchView=true
+  returned HTTP 200). Runs on CentralSquare Click2Gov Building Permit (Click2GovBP) for permits
+  and inspections inside City of Aiken limits. No CAPTCHA observed on load and no user account
+  is required to look up permit inspection status/results via Select Permit using a permit or
+  application number; uses session-scoped OWASP CSRF tokens and dynamically loaded Search Method
+  criteria. Inspection results update within 24 hours; contractor name/license fields and bulk
+  searchability need live query testing after checking terms of use.
+enabled: false

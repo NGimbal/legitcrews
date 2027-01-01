@@ -1,0 +1,12 @@
+id: pa-philadelphia-philadelphia-trade-licenses
+name: L&I trade licenses
+trades:
+  - construction-trades
+url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+trade_licenses&filename=trade_licenses&format=csv&skipfields=cartodb_id,the_geom,the_geom_webmercator
+parent_url: https://opendataphilly.org/datasets/licenses-and-inspections-trade-licenses
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Carto SQL API, table trade_licenses. About 54,000 rows on December 29, 2026, with issue dates up to December 28. Fields are licensenumber, licensetype, licensestatus, issuedate, expirationdate, contactname, companyname, revenuecode and icccategory. Filter on licensetype. The main types are CONTRACTOR, ELECTRICAL CONTRACTOR, PLUMBER MASTER, PLUMBER JOURNEYMAN, PLUMBER APPRENTICE, SHEET METAL TECHNICIAN, FIRE SUPPRESSION CONTRACTOR, FIRE SUPPRESSION WORKER, DEMOLITION and EXCAVATION CONTRACTOR. The table also holds engineers, expediters, inspectors and attorneys, so drop those. Inactive licenses are included."
+enabled: false

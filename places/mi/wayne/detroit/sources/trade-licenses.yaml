@@ -1,0 +1,19 @@
+id: mi-wayne-detroit-trade-licenses
+name: BSEED eLAPS contractor and trade license search
+records: licenses
+trades:
+  - electrical
+  - construction-trades
+  - contractor
+  - general
+  - home-improvement
+  - hvac
+  - plumbing
+url: https://aca-prod.accela.com/DETROIT/Cap/CapHome.aspx?module=Licenses&TabName=Licenses
+parent_url: https://detroitmi.gov/departments/buildings-safety-engineering-and-environmental-department-bseed/bseed-divisions/construction-inspection/bseed-contractor-license-application
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened on December 29, 2026. Public Accela Citizen Access (eLAPS) license search works without login when opened directly via the Licenses module URL (the main portal root and BSEED Connect redirect to Accela SSO login). Supports searching by Contractor License Information, Record Information, or Contact Information using license number, license type, project name, issue date range, or address. Covers Detroit-issued trade licenses (electrical, wrecking/demolition, boiler/refrigeration, elevator, sign/awning erector) and local contractor registrations. Detroit Open Data Portal does not publish a bulk trade or contractor license dataset (its Business Licenses dataset covers retail, food, lodging, and consumer-service establishments only)."
+enabled: false

@@ -1,0 +1,24 @@
+id: co-boulder-county-building-permits-portal
+name: Boulder County Accela Building Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://aca-prod.accela.com/BOCO/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://aca-prod.accela.com/BOCO/Customization/common/search.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access (BOCO) Building module; no
+  login and no CAPTCHA required for public search. Covers unincorporated Boulder
+  County (and Town of Jamestown). Permit numbers follow BP-YY-NNNN format with
+  records back to the 1970s. Searchable by Permit Number, Permit Type, Street
+  No/Name, 12-digit Parcel No, date range, and Additional Criteria; individual
+  permit pages list associated contractors and permit status.
+enabled: false

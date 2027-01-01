@@ -1,0 +1,24 @@
+id: oh-seneca-fostoria-permits
+name: City of Fostoria Permits Search (iWorQ)
+records: permits
+trades:
+  - general
+  - contractor
+  - construction-trades
+url: https://portal.iworq.net/FOSTORIA/permits/600
+parent_url: https://www.fostoriaohio.gov/QuickLinks.aspx?CID=28
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl (linked from fostoria_permit.portal.iworq.net,
+  which redirects to portal.iworq.net/FOSTORIA/permits/600). iWorQ Permits portal
+  for City of Fostoria zoning permits (structures, fences, driveways, sidewalks,
+  pools) and sewer/water line inspections. Public search form allows filtering by
+  Permit #, Primary Contractor, or Company, plus Start Date and End Date. Results
+  table columns: Permit #, Date, Permit Type, Company, Address, City State Zip,
+  Phone Number, Billing Email, Cell Phone, Status, Request An Inspection, and View.
+  Protected by Google reCAPTCHA on search; inspection requests require an Access
+  Code. No bulk download observed.
+enabled: false

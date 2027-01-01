@@ -1,0 +1,22 @@
+id: co-el-paso-contractor-licenses
+name: PPRBD Contractor and Mechanic Search
+records: licenses
+trades:
+  - general
+  - light-commercial
+  - home-improvement
+  - roofing
+  - hvac
+  - gas
+  - fire-protection
+  - electrical
+  - plumbing
+  - construction-trades
+url: https://www.pprbd.org/Search/ContractorAndMechanic
+parent_url: https://www.pprbd.org/Licensing/LicenseTypes
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Interactive Pikes Peak Regional Building Department lookup checked December 29, 2026 (account.pprbd.org/PublicAccess/LicenseSearch.aspx redirects here). Search by contractor, licensee or business name, or filter by department (Building Contractors, Electrical Contractors, Fire Contractors, Fire Technicians/Installers, Heating Mechanics, Mechanical Contractors, Plumbing Contractors, Sign Contractors) and license type. Displays Active, Expired/Inactive, Locked, Provisional, Suspended, Voluntary Suspension and Revoked/Admin-Revoked statuses. No free bulk CSV download of the contractor directory is published."
+enabled: false

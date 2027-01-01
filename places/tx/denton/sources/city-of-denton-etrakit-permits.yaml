@@ -1,0 +1,20 @@
+id: tx-denton-city-etrakit-permits
+name: City of Denton Building Permit Search (eTRAKiT)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - landscaping
+url: "https://dntn.csqrcloud.com/community-etrakit/Search/permit.aspx"
+parent_url: "https://dntn.csqrcloud.com/community-etrakit/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. CentralSquare Community eTRAKiT public permit search accessible without login or CAPTCHA. Supports Search By, Search Operator, and Search Value queries across City of Denton residential, commercial, and trade permits. Note: the sibling contractor search (`Search/aec.aspx`) redirects to contractor login."
+enabled: false

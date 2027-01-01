@@ -1,0 +1,14 @@
+id: oh-franklin-fcph-plumbing-registrations
+name: Franklin County Public Health Plumbing & Medical Gas Contractor Registrations (Accela)
+records: licenses
+trades:
+  - plumbing
+  - gas
+url: "https://aca-prod.accela.com/FCPH/Cap/CapHome.aspx?module=EnvHealth"
+parent_url: "https://myfcph.org/plumbing-and-medical-gas/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Accela Citizen Access EnvHealth General Search for Franklin County Public Health, accessible without login or CAPTCHA. Search fields include Record Number, Record Type, License Type, First/Last name, Name of Business, Start/End Date, Street Address, and Parcel No. Covers annual plumbing and medical gas contractor registrations across unincorporated Franklin County and contract municipalities including Reynoldsburg, Gahanna, and New Albany (migrated to Accela April 14, 2025)."
+enabled: false

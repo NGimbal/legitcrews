@@ -1,0 +1,19 @@
+id: va-roanoke-cityworks-public-access
+name: Roanoke County Cityworks Public Access Portal
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+url: "https://cityworksprod.roanokecountyva.gov/publicaccess"
+parent_url: "https://www.roanokecountyva.gov/2597/Public-Access-Portal"
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Cityworks Public Access 7.7.0 online permitting portal used by Roanoke County for permit applications and plan uploads. Redirects to /publicaccess/login and requires a registered account (no anonymous public permit lookup). Use permits.roanokecountyva.gov or the public ArcGIS MapServer API for unauthenticated permit searches."
+enabled: false

@@ -1,0 +1,25 @@
+id: il-cook-schaumburg-building-permits
+name: Village of Schaumburg OpenGov Permit Portal
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - construction-trades
+url: https://schaumburgil.portal.opengov.com/
+parent_url: https://www.villageofschaumburg.com/government/community-development/permit-services
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (ViewPoint Cloud) public storefront for the
+  Village of Schaumburg covering Building Permits, Fire Permits, and Clerk /
+  Licensing. Loads without login; frontend uses ViewPoint Cloud GraphQL
+  endpoints (search.viewpointcloud.com/graphql and
+  records.viewpointcloud.com/graphql) and embeds reCAPTCHA/Turnstile keys for
+  submissions. Verify public search coverage and contractor fields before
+  enabling.
+enabled: false

@@ -1,0 +1,22 @@
+id: de-new-castle-contractor-licenses
+name: Licensed Contractor Search
+records: licenses
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - plumbing
+  - hvac
+  - gas
+  - handyman
+  - roofing
+  - landscaping
+  - registered-installer
+url: https://www3.newcastlede.gov/contractorlicense/search/
+parent_url: https://www.newcastlede.gov/180/Contractor-Licensing
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "ASP.NET search portal for active New Castle County Department of Land Use contractor licenses, checked December 29, 2026. Searchable by Company Name (Starts With or Contains) with configurable Results Per Page; displays only currently licensed contractors and their authorized trades across permit-endorsed building classes (U, A, B, C), permit-endorsed utility classes (HVACR, Master Plumber, Decorative Appliance, Sewer & Drain Cleaner, Outside Utility) and non-permit-endorsed NAICS Sector 23 licenses. County processes roughly 3,100 contractor licenses per year; no bulk CSV or open-data API export was found on the county GIS hub or Delaware Open Data Portal."
+enabled: false

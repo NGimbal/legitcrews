@@ -1,0 +1,24 @@
+id: co-adams-contractor-licenses
+name: Adams County Accela Contractor License Lookup
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://aca-prod.accela.com/ADAMSCO/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y
+parent_url: https://adamscountyco.gov/our-county/community-economic-development/building-safety/permit-fees-contractor-registration/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access (ACA) public Licensee/Contractor
+  lookup for unincorporated Adams County; no login or CAPTCHA on initial form.
+  Searchable by License Type, State License Number, License State, First/Last Name,
+  Business Name, Business License #, Address, Contractor's License #, and
+  Contractor's Business Name. Covers Class A–D general contractors and registered
+  electrical, plumbing, mechanical, and specialty trades.
+enabled: false

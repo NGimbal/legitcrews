@@ -1,0 +1,21 @@
+id: tx-collin-prosper-energov-permits
+name: Prosper Citizen Self-Service Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - construction-trades
+url: https://prospertx-energovweb.tylerhost.net/apps/SelfService#/search
+parent_url: https://prospertx.gov/332/Building-Inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self-Service (CSS)
+  portal for Town of Prosper building, right-of-way, land disturbance, and health
+  permits. Public #/search route loads with HTTP 200 and no CAPTCHA.
+enabled: false

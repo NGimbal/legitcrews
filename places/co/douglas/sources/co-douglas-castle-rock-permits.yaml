@@ -1,0 +1,25 @@
+id: co-douglas-castle-rock-permits
+name: Town of Castle Rock Building Permits (eTRAKiT)
+records: permits
+trades:
+  - general
+  - roofing
+  - hvac
+  - electrical
+  - plumbing
+  - gas
+  - construction-trades
+url: https://etrakitt9.crgov.com/Search/permit.aspx
+parent_url: https://etrakitt9.crgov.com/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare eTRAKiT building permit search for the
+  Town of Castle Rock. Redirects to login
+  (login.aspx?lt=either&rd=~/Search/permit.aspx); requires a free registered
+  public account (PublicUserAccount.aspx?action=npa) or contractor account
+  before searching permits. Monthly Excel permit snapshots on
+  crgov.com/1896/Building-Reports were last updated August 2024.
+enabled: false

@@ -1,0 +1,22 @@
+id: ks-sedgwick-mabcd-portal-contractor-licenses
+name: MABCD Online LookUp contractor licenses
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - gas
+  - registered-installer
+  - construction-trades
+url: https://mabcdportal.sedgwickcounty.org/Views/CDR/CDRLookUpMain.aspx
+parent_url: https://www.sedgwickcounty.org/mabcd/contractor-licensing/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Infor DynamicPortal 8 public lookup portal operated by MABCD, checked December 29, 2026. Provides no-login contractor license search by license number (GeneralLookup.aspx?tab=0&apID=7) or applicant name (tab=1&apID=7) covering Wichita, unincorporated Sedgwick County, and MABCD-contracted small cities. Also serves as the main hub for building permit, plan review, planning, and elevator/wastewater use permit lookups."
+enabled: false

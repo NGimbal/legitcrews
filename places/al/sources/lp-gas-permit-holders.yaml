@@ -1,0 +1,13 @@
+id: al-lp-gas-permit-holders
+name: "Liquefied petroleum gas permit holders"
+records: licenses
+trades:
+  - gas
+url: "https://lpgb.alabama.gov/PermitSearch.aspx"
+parent_url: "https://lpgb.alabama.gov/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Alabama Liquefied Petroleum Gas Board search for active LP gas permit holders by permit holder name. No bulk download is linked."
+enabled: false

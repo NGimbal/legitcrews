@@ -1,0 +1,17 @@
+id: co-summit-frisco-permit-reports
+name: Town of Frisco Monthly Building Permit Reports
+records: permits
+trades:
+  - contractor
+  - general
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: "https://www.friscogov.com/departments/community-development/building-permits-and-plan-review/"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Town of Frisco publishes monthly issued building permit PDFs for 2026 (January-November 2026) and combined annual PDFs for 2012-2025 directly on this page with no login or CAPTCHA (Frisco's live CommunityCore portal at app.communitycore.com is login-gated). Verified November 2026 PDF (1 page, 44 permits across BLDG-IBC, BLDG-IRC, MECHANICAL, PLUMBING, RE-ROOF, WINDOW/DOOR, HOT TUB and OCC CHANGE; electrical/solar permits are issued by Summit County): clean table with columns Permit Number, Permit Type, Issued Date, Valuation, Address, Primary Contractor Company Name and Notes."
+enabled: false

@@ -1,0 +1,18 @@
+id: il-kane-aurora-building-permits
+name: Aurora eTRAKiT building permit search
+records: permits
+trades:
+  - construction-trades
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://auro-trk.aspgov.com/eTRAKiT/Search/permit.aspx
+parent_url: https://auro-trk.aspgov.com/eTRAKiT/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. City of Aurora CentralSquare eTRAKiT building permit search. Redirects to login.aspx?lt=either&rd=~/Search/permit.aspx; requires a free Public or Contractor account login before searching permits. No CAPTCHA observed on login page.
+enabled: false

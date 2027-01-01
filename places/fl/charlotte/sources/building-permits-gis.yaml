@@ -1,0 +1,18 @@
+id: fl-charlotte-building-permits-gis
+name: Charlotte County Building Permits ArcGIS REST API
+records: permits
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+url: https://agis3.charlottecountyfl.gov/arcgis/rest/services/Internal/CCGIS_ComDev_Internal/MapServer/159
+parent_url: https://www.charlottecountyfl.gov/departments/community-development/maps-addressing/interactive-maps.stml
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public ArcGIS REST MapServer layer 159 (BuildingPermits) with no login or CAPTCHA; supports JSON, GeoJSON, and PBF queries with pagination and maxRecordCount 1000. Contains 108,592 total Community Development records (including code compliance cases), of which 40,748 rows have LICENSE_NBR populated; updated nightly with newest permits dated December 28, 2026. Key fields: RECORD_ID, RECORD_TYPE, RECORD_STATUS, DESCRIPTION, DATE_OPENED, DATE_STATUS, BUSINESS_NAME, LICENSE_NBR, PRIMARY_, STANDARD, POSTOFFICE, ZIPCODE, ACCOUNT, AGENCY_ID, UPDATED."
+enabled: false

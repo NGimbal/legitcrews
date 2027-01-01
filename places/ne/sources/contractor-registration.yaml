@@ -1,10 +1,19 @@
 id: ne-contractor-registration
-name: Contractor registration
+name: "Contractor registration search"
+records: licenses
 trades:
+  - contractor
   - general
-url: https://dol.nebraska.gov/conreg
+  - home-improvement
+  - roofing
+  - plumbing
+  - hvac
+  - construction-trades
+url: "https://dol.nebraska.gov/ConReg/Search"
+parent_url: "https://dol.nebraska.gov/conreg"
 format: portal
 schedule: weekly
 access: unchecked
-checked: seen
+checked: opened
+notes: "Opened December 29, 2026. Nebraska Department of Labor Contractor Registration public search portal (JavaScript-rendered app; no bulk CSV or open-data download is published). Covers contractors and subcontractors registered under the Contractor Registration Act (Neb. Rev. Stat. §§ 48-2101 to 48-2117), shared with the Department of Revenue. Contractors whose workers' compensation insurance expires are removed from the registered list until an updated ACORD 25 certificate is filed."
 enabled: false

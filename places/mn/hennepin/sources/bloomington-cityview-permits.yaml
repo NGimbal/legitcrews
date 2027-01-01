@@ -1,0 +1,24 @@
+id: mn-hennepin-bloomington-cityview-permits
+name: Bloomington CityView Online Service Center Permit Search
+records: permits
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://permits.bloomingtonmn.gov/prodportal
+parent_url: https://www.bloomingtonmn.gov/bldg/permit-status-inspection-results-and-monthly-building-reports
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CityView portal covering Bloomington permits processed since
+  January 30, 2017 (13-character PR application numbers). Anonymous access to Application
+  Search by Property Address (/Permit/Locator) requires solving a BotDetect image CAPTCHA;
+  use the monthly .xlsx building permit reports for automated ingestion.
+enabled: false

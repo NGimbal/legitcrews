@@ -1,0 +1,27 @@
+id: co-adams-building-permits-arcgis
+name: Adams County Building Permits ArcGIS FeatureServer (Eye on Adams)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://services3.arcgis.com/4PNQOtAivErR7nbT/arcgis/rest/services/Building_Permits_Eye_On_Adams/FeatureServer/0
+parent_url: https://data-adcogov.opendata.arcgis.com/
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public ArcGIS REST FeatureServer (JSON/GeoJSON, no
+  login or CAPTCHA, maxRecordCount 2,000) backing Adams County's Eye on Adams map
+  for unincorporated Adams County. 72,691 records spanning 2011-01-03 through
+  2026-12-29 (last edited 2026-12-30; updated daily). Fields: ObjectID, RecordID_,
+  StreetDirection, HouseNumber, StreetName, StreetSuffix, Subdivision, Parcel_,
+  Description, ApplicationStatus, TypeOfWork, ClassOfWork, BuildingUse, TotalSQFT,
+  CensusCode, BDL, CaseOpened, REC_STATUS, CombinedAddress, Year, X, Y, and
+  LinkToAccela. Contractor name/license are not directly in the FeatureServer
+  attributes, but LinkToAccela provides the direct Accela CapDetail URL per permit.
+enabled: false

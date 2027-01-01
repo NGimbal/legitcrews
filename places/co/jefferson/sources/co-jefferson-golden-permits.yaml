@@ -1,0 +1,23 @@
+id: co-jefferson-golden-permits
+name: City of Golden Building Permit Search (Accela)
+records: permits
+trades:
+  - general
+  - hvac
+  - roofing
+  - electrical
+  - plumbing
+  - construction-trades
+url: https://aca-prod.accela.com/GOLDEN/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://www.cityofgolden.gov/business/building_construction/building_permit.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access building permit search
+  accessible publicly without login or CAPTCHA. Searchable by Start/End Date,
+  Record Number, Record Type, Street Address, License Type, Business License #,
+  First/Last Name, and Name of Business (links permit records to contractor
+  license information).
+enabled: false

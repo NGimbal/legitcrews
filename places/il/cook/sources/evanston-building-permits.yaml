@@ -1,0 +1,24 @@
+id: il-cook-evanston-building-permits
+name: City of Evanston Building Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://aca-prod.accela.com/EVANSTON/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://www.cityofevanston.org/departments/community_development/building_development_services/building_permits/index.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access building permit search for the
+  City of Evanston; no login or CAPTCHA required for public search. Supports
+  filtering by Street No./Name, Permit Number, Permit Type, Start/End Date,
+  Contractor Registration #, Registration Type, First/Last Name, Name of
+  Business, and Parcel No. Includes contractor registration information linked
+  to building permit records.
+enabled: false

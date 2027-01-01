@@ -1,0 +1,26 @@
+id: il-cook-skokie-registered-contractors
+name: Village of Skokie Registered Contractors Directory
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - low-voltage
+  - construction-trades
+url: https://www.skokie.org/1669/Registered-Contractors
+parent_url: https://www.skokie.org/204/Building-Renovation-Permits
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 (page notes last updated December 2026). CivicPlus
+  web page rendering full HTML tables of all registered contractors in the
+  Village of Skokie without login or CAPTCHA. Contains 937 contractor rows
+  across 15 trade tabs (Carpenter, Cement and Mason, Demolition, Dumpster,
+  Electrical, Fire Alarm, Fire Equipment Distributors, Fire Sprinkler, General,
+  HVAC, Paving, Plumbing, Sign, Solar, Utility) with columns: Contractor Name,
+  City, Phone, and Email.
+enabled: false

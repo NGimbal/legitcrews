@@ -1,0 +1,13 @@
+id: mo-lead-abatement-contractors
+name: "Licensed lead abatement contractors"
+records: licenses
+trades:
+  - construction-trades
+url: "https://experience.arcgis.com/experience/f78023576a6d460fa3f7324849cbdba8/page/Licensed-Occupation-Professionals/"
+parent_url: "https://health.mo.gov/business-professionals/lead-licensing/missouri-licensed-lead-professionals"
+format: dashboard
+schedule: monthly
+access: unchecked
+checked: seen
+notes: "Parent page opened December 29, 2026; ArcGIS Experience Builder directory not opened directly. Lists Missouri DHSS licensed lead abatement contractors, supervisors, workers, inspectors, risk assessors, and project designers."
+enabled: false

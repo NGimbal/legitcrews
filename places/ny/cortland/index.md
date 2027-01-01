@@ -9,6 +9,13 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+photos:
+  - file: ./photo-1.jpg
+    alt: "Cortland apple"
+    author: "No machine-readable author provided. Abrahami assumed..."
+    license: "CC BY-SA 2.5"
+    license_url: "https://creativecommons.org/licenses/by-sa/2.5"
+    source_url: "https://commons.wikimedia.org/wiki/File:Cortland_apples.jpg"
 ---
 
 We found no countywide contractor license in Cortland County. Local governments set their own rules, and Cortland licenses trades.

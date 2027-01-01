@@ -1,0 +1,13 @@
+id: ia-manufactured-home-installers
+name: Licensed manufactured home installers roster
+records: licenses
+trades:
+  - registered-installer
+url: https://dial.iowa.gov/media/8261/download?inline
+parent_url: https://dial.iowa.gov/licenses/building/manufactured
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Two-page PDF roster of licensed manufactured home installers published by DIAL Factory Built Structures. Columns: Installer #, Installer Name, Company Working For, and Expires."
+enabled: false

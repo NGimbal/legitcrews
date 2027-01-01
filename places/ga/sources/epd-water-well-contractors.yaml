@@ -1,0 +1,13 @@
+id: ga-epd-water-well-contractors
+name: "EPD licensed water well contractors"
+records: licenses
+trades:
+  - construction-trades
+url: "https://epd.georgia.gov/document/document/licensed-water-well-contractorspdf-2/download"
+parent_url: "https://epd.georgia.gov/water-well-standards-act-contractors"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened parent page December 29, 2026. Free downloadable PDF (~269 KB, updated September 2, 2026) listing active licensed water well contractors maintained by the Georgia Environmental Protection Division for the Water Well Standards Advisory Council. The parent page also posts separate PDFs for certified pump contractors and bonded drilling contractors."
+enabled: false

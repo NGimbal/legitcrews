@@ -1,0 +1,21 @@
+id: md-harford-epermit-center-licenses
+name: Harford County ePermit Center — Trade Registrations & Licenses
+records: licenses
+trades: [electrical, low-voltage, plumbing, gas, hvac]
+url: https://epermitcenter.harfordcountymd.gov/energov_prod/selfservice#/search
+parent_url: https://www.harfordcountymd.gov/974/LicensingRegistrations
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler EnerGov Citizen Self Service (CSS) public
+  search portal; no login or CAPTCHA required to search. Under Public
+  Information, filter by License to search Harford County trade registrations
+  (Master, Limited, Limited Journeyperson, and Restricted Electricians;
+  Master/Journeyman/Apprentice Plumbers, Gas Fitters, Propane Gas Fitters,
+  On-Site Utility, Septic, and Mechanical/HVACR contractors). Results can be
+  sorted by License Number, Company Name, Applied Date, and Address, with
+  built-in Export (first 1,000 results or current view) and a 10,000-result
+  query cap.
+enabled: false

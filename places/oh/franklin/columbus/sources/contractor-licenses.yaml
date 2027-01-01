@@ -1,0 +1,21 @@
+id: oh-franklin-columbus-contractor-licenses
+name: Citizen Access contractor licenses & registrations
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - roofing
+  - construction-trades
+url: https://portal.columbus.gov/permits/Cap/CapHome.aspx?module=Licenses&TabName=Licenses
+parent_url: https://www.columbus.gov/Business-Development/Business-Licenses-Resources/Contractor-Licenses
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Accela Citizen Access Contractor Lic./Reg. portal, opened December 29, 2026. Public lookup requires no login; offers 'Search Applications' (License Applications & Renewals) and 'Search for a Licensed Professional'. Searchable by Application Number, License Type, City License No, First Name, Last Name, Business Name and date range. Covers all BZS Chapter 4114 licenses and registrations: General Contractor, Home Improvement General Contractor, Home Improvement Limited Contractor, Demolition Contractor, OCILB trade registrations (electrical, plumbing, HVAC, hydronics, refrigeration), Journeyperson Plumber, General/Limited Sign Erector, Sewer/Water Contractor, Fire Contractor and Special Inspectors. Columbus Open Data (opendata.columbus.gov, 473 datasets checked December 29, 2026) does not publish a bulk contractor license dataset; only an outdated May 2023 PDF snapshot exists on columbus.gov."
+enabled: false

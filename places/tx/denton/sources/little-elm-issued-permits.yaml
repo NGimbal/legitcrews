@@ -1,0 +1,20 @@
+id: tx-denton-little-elm-issued-permits
+name: Town of Little Elm Issued Building Permits (MyGov)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - landscaping
+url: "https://public.mygov.us/little_elm_tx/downloadReport?moduleName=pi&id=15"
+parent_url: "https://public.mygov.us/little_elm_tx/templates?module=reports"
+format: document
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Direct Excel (.xlsx) download from Town of Little Elm MyGov public reports (`All Issued Permits - Commercial, Residential, and Pools (Within One Month)`) with no login or CAPTCHA; weekly report also available at `id=16`. Verified 2,371 rows; last generated 12/01/2026. Columns: Template name, Permit Number, Permit Description, Project Address, Status (Project), Credential Contacts (with contractor trade roles), Permit Issued Date, Project Fees Charged, Project Valuation, Project Square Feet, Contractor Contact, Contractor Email, Contractor Name, Contractor Phone Number, Total Square Footage, Property ID, Subdivision, Place name."
+enabled: false

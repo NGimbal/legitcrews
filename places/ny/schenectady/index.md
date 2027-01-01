@@ -9,6 +9,13 @@ researched: 2026-12-29
 reviewed: false
 rules: []
 todo: []
+photos:
+  - file: ./photo-1.jpg
+    alt: "View of the Nott Memorial and Memorial Chapel on the campus of Union College in Schenectady , New York , United States"
+    author: "UpstateNYer"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:Nott_and_Chapel.JPG"
 ---
 
 We found no countywide contractor license in Schenectady County. Local governments set their own rules, and Schenectady licenses trades.

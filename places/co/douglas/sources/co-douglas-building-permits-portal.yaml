@@ -1,0 +1,26 @@
+id: co-douglas-building-permits-portal
+name: Douglas County Advanced Permit Search (POSSE)
+records: permits
+trades:
+  - general
+  - roofing
+  - hvac
+  - electrical
+  - plumbing
+  - gas
+  - construction-trades
+url: https://apps.douglas.co.us/building/services/Default.aspx?PossePresentation=AdvancedPermitSearch
+parent_url: https://apps.douglas.co.us/building/services/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Douglas County POSSE Building Services Advanced
+  Permit Search for unincorporated Douglas County (also available via
+  SimplePermitSearch). No login and no CAPTCHA required. Filterable by Permit
+  Number, Permit Type (Building, Demolition, Driveway, Electrical, Mechanical,
+  Roofing), Status, Project Type, Description/Scope of Work, date range,
+  address, subdivision, and contractor company; supports data export and links
+  permits to registered contractors.
+enabled: false

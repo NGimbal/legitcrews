@@ -1,0 +1,18 @@
+id: co-larimer-county-monthly-issued-permits
+name: Larimer County monthly issued building permits (PDF reports)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - gas
+  - hvac
+  - roofing
+  - construction-trades
+url: https://www.larimer.gov/building/activity-reports
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026 (including sample nov-2026-issued-permits.pdf, 91 pages). Index page publishes monthly Issued Permits, Applied Permits, and Certificate of Occupancy PDFs (rolling 13-month archive, Nov 2025–Nov 2026) with no login or CAPTCHA. Each permit record includes Permit #, Permit Type, Permit Status, Parcel #, Work Class, Issued Date, Address, Inspection Area, Valuation, Square Feet, Fees, Owner(s), Engineer(s), Applicant(s), and Contractor(s) name (no license number).
+enabled: false

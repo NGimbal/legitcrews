@@ -1,0 +1,18 @@
+id: tx-travis-manor-building-permits
+name: Manor building permits
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - landscaping
+  - contractor
+url: https://app.govwell.com/manor/public-records/f2794d62-cf5b-41d4-b43e-0133234b0e0e
+parent_url: https://www.manortx.gov/187/Building-Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Public GovWell Building Records dashboard for City of Manor (active since May 27, 2026; historical permits from July 2016 to May 2026 remain on MGO Connect). No login or CAPTCHA required. Lists permits in real time with Record #, Record Type (Residential Single-Family New Building, Commercial New, Foundation, Irrigation, Sign, trade permits), Address, Parcel, Submittal Date and Status; detail pages expose project valuation, square footage, description of work and expiration date (contractor name is not shown on the public permit detail page).
+enabled: false

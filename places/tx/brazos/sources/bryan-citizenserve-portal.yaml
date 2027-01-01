@@ -1,0 +1,29 @@
+id: tx-brazos-bryan-citizenserve-portal
+name: City of Bryan Citizenserve Online Permitting & Contractor Portal
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - construction-trades
+url: https://www.citizenserve.com/cityofbryantx
+parent_url: https://www.bryantx.gov/development-services/online-permitting/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via firecrawl_scrape (redirected to
+  https://www4.citizenserve.com/Portal/default.html?installationID=411).
+  Citizenserve portal used by City of Bryan Development Services and Engineering
+  Services for building permits (launched June 2023), development/engineering
+  plan reviews (launched June 2024), roofing permits, and building/public
+  infrastructure contractor registrations. Automated scrape hit a "Verifying
+  your request..." anti-bot verification page, and account login is required for
+  applications and status tracking. Bryan's ArcGIS REST server (maps.bryantx.gov)
+  does not expose an individual building-permits layer.
+enabled: false

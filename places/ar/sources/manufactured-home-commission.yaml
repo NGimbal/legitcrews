@@ -1,0 +1,13 @@
+id: ar-manufactured-home-commission
+name: Arkansas Manufactured Home Commission license search
+records: licenses
+trades:
+  - registered-installer
+url: "https://search.statesolutions.us/?A=AMHC&AID=RS&GUID=1745775163B14B6A8A4AB55C09AC6A5D"
+parent_url: "https://labor.arkansas.gov/licensing/manufactured-home-commission/key-services/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Official StateSolutions public license verification portal linked from the Arkansas Manufactured Home Commission Key Services page. Covers licensed manufactured home installers, retailers, manufacturers, and salespersons; requires at least one search field."
+enabled: false

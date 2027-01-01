@@ -1,0 +1,25 @@
+id: co-jefferson-wheat-ridge-permits
+name: City of Wheat Ridge Permit & Licensing Search (OpenGov)
+records: permits
+trades:
+  - general
+  - hvac
+  - roofing
+  - electrical
+  - plumbing
+  - construction-trades
+url: https://wheatridgeco.portal.opengov.com/search
+parent_url: https://www.wheatridge.gov/282/Building-Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (ViewPoint Cloud) public record search
+  launched in January 2025 for Wheat Ridge building permits and contractor
+  licenses (no login required to search; GraphQL search backend at
+  search.viewpointcloud.com/graphql; reCAPTCHA and Turnstile keys configured on
+  the portal). Searchable by Locations (address) or Records. Active permits
+  issued in 2024 or earlier remain in the legacy eGov portal
+  (egov.ci.wheatridge.co.us/mp).
+enabled: false

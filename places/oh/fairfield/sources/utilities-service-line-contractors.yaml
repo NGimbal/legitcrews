@@ -1,0 +1,13 @@
+id: oh-fairfield-utilities-service-line-contractors
+name: Fairfield County Utilities Approved Water/Sewer Service Line Contractors
+records: licenses
+trades:
+  - plumbing
+  - construction-trades
+url: https://www.co.fairfield.oh.us/util/FC-Service-Line-Contractors.html
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Static HTML list on co.fairfield.oh.us (no login or CAPTCHA). Lists 48 contractors approved by Fairfield County Utilities for 2026 water and sanitary sewer service line installations (revised December 6, 2026). Fields: company name, street address, city, and phone."
+enabled: false

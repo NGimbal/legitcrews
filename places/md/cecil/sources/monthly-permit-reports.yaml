@@ -1,0 +1,12 @@
+id: md-cecil-monthly-permit-reports
+name: Cecil County Permits & Inspections Monthly Reports (PDF Archive)
+records: permits
+trades: [general, contractor, construction-trades]
+url: "https://www.cecilcountymd.gov/Archive.aspx?AMID=44"
+parent_url: "https://www.cecilcountymd.gov/387/Permits-Inspections-Division"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026 (archive index and October 2026 PDF Archive.aspx?ADID=741). CivicPlus Archive Center with 110 monthly PDFs spanning January 2017 through November 2026, no login and no CAPTCHA. Each PDF lists monthly fee totals plus itemized building permits issued in OpenGov grouped by type (Addition, Agricultural, Change of Use, Commercial/Industrial, Decks, Demolitions, Footer/Foundation, In-Water Projects, Manufactured Home, Residential Accessory, Sign/Tanks/Towers, Retaining Wall, Single Family Dwelling). Columns: AP NO., APPLICANT (contractor or homeowner name; no license number), DECL. VALUE, SQ FT and ADDRESS (~90+ permits in October 2026). Electrical, plumbing and HVAC permits appear only as aggregate fee totals."
+enabled: false

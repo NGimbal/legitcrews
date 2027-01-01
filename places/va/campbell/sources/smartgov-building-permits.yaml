@@ -1,0 +1,31 @@
+id: va-campbell-smartgov-building-permits
+name: Campbell County SmartGov Permit Search
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+url: https://co-campbell-va.smartgovcommunity.com/ApplicationPublic/ApplicationSearchAdvanced
+parent_url: https://co-campbell-va.smartgovcommunity.com/Public/Home
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Granicus SmartGov public advanced permit search
+  portal for Campbell County Community Development (covering the county and the
+  incorporated towns of Altavista and Brookneal). Publicly accessible with no
+  login and no CAPTCHA required. Search form fields include Application Number,
+  Type, Process Status, Submitted On, Issued On, Finaled On, Site Address, Site
+  City, Site Zip, Parcel Number, Primary Contact, Primary Contractor, and Permit
+  Project Name. Companion parcel lookup is available at /Parcels/ParcelHome.
+  Date coverage, row counts, and whether contractor license numbers appear on
+  detail pages require interactive search testing; review terms before enabling.
+enabled: false

@@ -1,0 +1,14 @@
+id: de-business-license-search
+name: "Delaware business license search"
+records: licenses
+trades:
+  - contractor
+  - general
+  - construction-trades
+url: "https://revenue.delaware.gov/business-license-search/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Division of Revenue web search for active Delaware business licenses showing business name, license number, business activity (including resident and nonresident contractors), valid dates and location. Backed by the daily Delaware Business Licenses open dataset (5zy2-grhr)."
+enabled: false

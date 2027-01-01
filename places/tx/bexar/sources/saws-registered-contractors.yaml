@@ -1,0 +1,16 @@
+id: tx-bexar-saws-registered-contractors
+name: SAWS Contractors and Plumbers Insurance Registry
+records: licenses
+trades:
+  - plumbing
+  - contractor
+  - public-work
+  - fire-protection
+url: https://apps.saws.org/Business_Center/Developer/plumbers/index.cfm?ltr=ALL
+parent_url: https://apps.saws.org/Business_Center/Developer/plumbers/index.cfm
+format: web-page
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public HTML table of utility contractors and plumbers whose liability insurance is registered with the San Antonio Water System (SAWS) to pull water, reuse, sewer and fire-line counter permits across Bexar County. No login or CAPTCHA required; ?ltr=ALL returns all 115 active entries on one page (also paginated A-Z). Fields: company name, address/city/ZIP, office phone/fax, scope (Residential & Commercial / Commercial / Residential), contact name, email and contact phone."
+enabled: false

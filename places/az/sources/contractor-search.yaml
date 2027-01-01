@@ -1,14 +1,23 @@
 id: az-contractor-search
 name: Contractor search
+records: licenses
 trades:
   - general
+  - light-commercial
+  - home-improvement
   - electrical
   - plumbing
   - hvac
   - roofing
+  - gas
+  - fire-protection
+  - low-voltage
+  - landscaping
+  - construction-trades
 url: https://roc.az.gov/contractor-search
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Redirects to the Salesforce portal at azroc.my.site.com/AZRoc/s/contractor-search. Covers all Arizona Registrar of Contractors commercial, residential, and dual licenses across general building, engineering, remodeling, electrical, plumbing, gas piping, HVAC, roofing, fire protection systems, low-voltage communication, hardscaping and irrigation, and specialty trades. Search by 6-digit license number, business or person name, city, license type, classification, or status; returns qualifying parties, officers, former names, DBAs, bond details, and complaint history."
 enabled: false

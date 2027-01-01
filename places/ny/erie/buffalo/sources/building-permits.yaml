@@ -3,10 +3,11 @@ name: Building permits
 records: permits
 trades:
   - contractor
-url: https://data.buffalony.gov/d/9p2d-f3yt
-format: csv
+url: https://data.buffalony.gov/resource/9p2d-f3yt.json
+parent_url: https://data.buffalony.gov/d/9p2d-f3yt
+format: api
 schedule: weekly
-access: unchecked
-checked: seen
-notes: Permits since 2007
-enabled: false
+access: allowed
+checked: opened
+notes: Permits since 2007. Lists apno, aptype, issued, stname, applicant, licno, lictype, value, descofwork. Verified robots.txt and Socrata JSON API on December 30, 2026.
+enabled: true

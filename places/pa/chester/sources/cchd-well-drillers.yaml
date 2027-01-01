@@ -1,0 +1,14 @@
+id: pa-chester-cchd-well-drillers
+name: Chester County Health Department Licensed Well Drillers
+records: licenses
+trades:
+  - construction-trades
+  - contractor
+url: https://www.chesco.org/DocumentCenter/View/75804
+parent_url: https://www.chesco.org/983/Licensed-Contractors
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. 2-page PDF revised 11-17-26 published by Chester County Health Department Environmental Services listing 39 county-licensed well drillers under Chapter 500 regulations. Direct download with no login or CAPTCHA. Table columns: CCHD Nr (WPG-*), Business Name, Address, City, State, Zip, Phone, Desc (e.g., Well Driller, Well Driller/Pump Installer/GEO)."
+enabled: false

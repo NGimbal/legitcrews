@@ -1,0 +1,20 @@
+id: il-will-shorewood-licensed-contractors
+name: Shorewood registered contractors roster (PDF)
+records: licenses
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - landscaping
+  - construction-trades
+url: https://shorewoodil.gov/Departments/Building%20Department/Licensed%20Contractors/2026LicensedContractorByTrade110226.pdf?t=202611030927070
+parent_url: https://shorewoodil.gov/departments/building_department/contractor_registration.php
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Village of Shorewood Building Department bulk PDF roster of currently registered contractors grouped by trade (a companion PDF sorted by company name is also linked on parent_url). Direct PDF download without login or CAPTCHA. Columns: Type, Contractor Name, Address, City/State, Phone, License No. Because the PDF filename includes a date stamp (e.g., 2026LicensedContractorByTrade110226.pdf), the scraper should discover the current PDF link from parent_url."
+enabled: false

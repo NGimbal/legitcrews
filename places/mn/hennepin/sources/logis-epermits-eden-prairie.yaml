@@ -1,0 +1,23 @@
+id: mn-hennepin-logis-epermits-eden-prairie
+name: Eden Prairie LOGIS ePermits Search
+records: permits
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://epermits.logis.org/search.aspx?city=ep
+parent_url: https://www.edenprairiemn.gov/city-government/departments/fire-department/building-inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. LOGIS ePermits ASP.NET public search portal (no login or
+  CAPTCHA). Searchable by Permit #, House Number, Street Name, Unit, Contractor, Permit
+  Type, Sub Type, Work Type, Issued Date From/To, and Applied Date From/To.
+enabled: false

@@ -1,0 +1,19 @@
+id: va-roanoke-building-inspections-arcgis
+name: Roanoke County Building Inspection Data (ArcGIS REST API)
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+url: "https://arcgis.roanokecountyva.gov/arcgisweb/rest/services/Cityworks/Cityworks_Dashboards/MapServer/3"
+parent_url: "https://www.roanokecountyva.gov/301/Building-Safety"
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public ArcGIS Server 11.5 REST MapServer layer ('Building Inspection Data') requiring no login, token, or CAPTCHA. Contains 68,598 inspection records as of December 30, 2026. Supports Map,Query,Data in JSON, GeoJSON, and PBF with maxRecordCount 2000. Fields: CA_TASK_ID, CASE_TYPE, CASE_TYPE_DESC, SUB_TYPE, SUB_TYPE_DESC, CASE_NUMBER, PROJECT_DESC, CASE_NAME, CASE_STATUS, DATE_ACCEPTED, CX, CY, LOCATION, ParcelID, OBJECTID, Inspection_Type, Result, Inspection_Date, Inspected_By. Does not include contractor name or state license number fields."
+enabled: false

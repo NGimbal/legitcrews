@@ -1,0 +1,21 @@
+id: co-arapahoe-littleton-building-permits
+name: City of Littleton eTRAKiT Permit Search
+records: permits
+trades:
+  - general
+  - light-commercial
+  - home-improvement
+  - roofing
+  - hvac
+  - electrical
+  - plumbing
+  - public-work
+  - construction-trades
+url: https://permit9.littletonco.gov/eTRAKiT/Search/permit.aspx
+parent_url: https://www.littletonco.gov/Government/Departments/Community-Development/Building-Services-Permit-Center
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. CentralSquare eTRAKiT public permit search (Search By / Search Operator / Search Value) with no login and no CAPTCHA. Also offers an active-permit map view at EtrakitMap2.aspx?activegrp=permit. Covers building, roofing, mechanical, plumbing, electrical, fence and right-of-way permits within Littleton city limits."
+enabled: false

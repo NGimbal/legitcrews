@@ -1,0 +1,14 @@
+id: ut-statewide-building-permits-bulk-data
+name: "Utah List Service — Building Permits Issued in Utah"
+records: permits
+trades:
+  - general
+  - construction-trades
+url: "https://secure.utah.gov/datarequest/buildingpermits/index.html"
+parent_url: "https://secure.utah.gov/datarequest/index.html"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Paid statewide bulk download of building permits submitted to the state by Utah cities and counties. Filterable by ZIP code, permit issue date, and date sent to state. Fields include owner name and address, general contractor name and address, property address, permit number, issuing municipality, estimated project cost, and phone numbers if available. Pricing: $5.00 minimum (first 5 records), $1.05 per additional record, or $4,000 for the full list with daily or weekly updates. Records are submitted by local jurisdictions and may be incomplete or delayed 2 to 4 weeks."
+enabled: false

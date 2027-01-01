@@ -1,0 +1,21 @@
+id: oh-cuyahoga-rocky-river-citizenserve-contractors
+name: Rocky River Licensed Contractor Search (Citizenserve)
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://www6.citizenserve.com/Portal/PortalController?Action=getQuery&portalPageDisplay=true&report_ID=1233&installationID=460&ctzPagePrefix=Portal_
+parent_url: https://www.rockyriverohio.gov/building-department
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Direct Citizenserve "Licensed Contractor Search" query form
+  (installationID=460, report_ID=1233) linked from the Rocky River Building Department page.
+  Loaded directly without login or CAPTCHA.
+enabled: false

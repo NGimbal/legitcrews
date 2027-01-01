@@ -1,0 +1,18 @@
+id: co-summit-etrakit-permits
+name: Summit County eTRAKiT Permit Search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: "https://commdev.summitcountyco.gov/eTRAKiT3/Search/permit.aspx"
+parent_url: "https://www.summitcountyco.gov/services/community_development/building_inspection/index.php"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. CentralSquare eTRAKiT3 public Permit Search for Summit County Building Inspection Department (covers unincorporated Summit County, Dillon, Keystone, Montezuma, electrical permits in Frisco and Silverthorne, and pre-Feb 2022 Silverthorne permits). Loads without login or CAPTCHA; ASP.NET WebForms search by address, permit number (e.g., B26-0001) or parcel/schedule number. Permit pages include Permit Info, Site Info, Contacts (including contractor), Linked Activities and Inspections."
+enabled: false

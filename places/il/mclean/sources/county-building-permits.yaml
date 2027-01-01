@@ -1,0 +1,17 @@
+id: il-mclean-county-building-permits
+name: McLean County Unincorporated Building Permit Points (ArcGIS REST API)
+records: permits
+trades:
+  - general
+  - construction-trades
+url: https://gis.mcleancountyil.gov/arcgis/rest/services/BnZ/PermitPoints/MapServer/0
+parent_url: https://www.mcleancountyil.gov/78/Building-Zoning
+format: api
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via ArcGIS REST MapServer query (no login, no CAPTCHA, anonymous JSON/GeoJSON/PBF query; maxRecordCount 1000).
+  Layer "Permit Points" ("permit points created from export from iWorq software") has 15,288 point features for unincorporated McLean County, though highest PERMIT_NUM observed is 2019253 (historical export through 2019).
+  Does NOT include contractor name or license number. Fields: OBJECTID, PIN, PERMIT_NUM, DESCRIPTION, INSPECTION_1, INSPECTION_2, INSPECTION_3, PURPOSE, ADDRESS, ORIG_FID, Notes, plus point geometry (WKID 3443).
+enabled: false

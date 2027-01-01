@@ -1,0 +1,17 @@
+id: tx-dallas-dallas-building-permits
+name: Dallas OpenData building permits
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://www.dallasopendata.com/resource/e7gq-4sah.json
+parent_url: https://www.dallasopendata.com/Services/Building-Permits/e7gq-4sah
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Checked December 29, 2026. Socrata SODA API for dataset e7gq-4sah (full CSV export at https://www.dallasopendata.com/api/v3/views/e7gq-4sah/export.csv). 403,178 rows from January 2018 through December 29, 2026, updated daily via automated feed under the Open Data Commons Attribution License (ODC-By 1.0). Fields are permit_number, permit_type, issued_date, mapsco, contractor (single text string containing company name, street address and phone), value, area, work_description, land_use, street_address and zip_code. Covers issued building, electrical, plumbing, mechanical, demolition, solar and alteration permits."
+enabled: false

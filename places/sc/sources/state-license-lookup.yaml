@@ -1,5 +1,6 @@
 id: sc-state-license-lookup
-name: State license lookup
+name: "LLR licensee lookup main menu"
+records: licenses
 trades:
   - general
   - home-improvement
@@ -7,9 +8,15 @@ trades:
   - plumbing
   - hvac
   - roofing
-url: https://verify.llronline.com/LicLookup/
+  - fire-protection
+  - low-voltage
+  - gas
+  - registered-installer
+  - construction-trades
+url: "https://verify.llronline.com/LicLookup/LookupMain.aspx"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Main board-selection menu for all South Carolina LLR licensee lookups (the directory root /LicLookup/ returns HTTP 403; use LookupMain.aspx or the direct board URLs). Requires cookies and popups in a browser; each board search page is updated nightly from LLR's licensing and enforcement database."
 enabled: false

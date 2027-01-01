@@ -1,0 +1,20 @@
+id: co-larimer-fort-collins-building-permits-api
+name: City of Fort Collins current building permits (ArcGIS FeatureServer)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - gas
+  - hvac
+  - roofing
+  - fire-protection
+  - construction-trades
+url: https://services1.arcgis.com/dLpFH5mwVvxSN4OE/arcgis/rest/services/Building_Permits/FeatureServer/0
+parent_url: https://city-of-fort-collins-gis-fcgov.hub.arcgis.com/datasets/building-permits
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Public ArcGIS REST FeatureServer (layer 0, Current Building Permits) with no login or CAPTCHA; 2,111 rows as of December 30, 2026 (last edited December 28, 2026), maxRecordCount 2000 with pagination and JSON/GeoJSON/PBF/CSV query support. Fields include PERMITNUM, PERMITTYPE, B1_PER_GROUP, B1_APPL_STATUS, B1_WORK_DESC, ADDRESS, SUBDIVISIONNAME, CITY, ZIP, B1_PER_ID1/2/3, LINK, and WEB (URL to Accela record). Does not include contractor name or license number directly; join via PERMITNUM/WEB to Fort Collins Accela.
+enabled: false

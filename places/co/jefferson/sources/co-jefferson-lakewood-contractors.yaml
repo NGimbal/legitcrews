@@ -1,0 +1,22 @@
+id: co-jefferson-lakewood-contractors
+name: City of Lakewood Contractor Search (eTRAKiT)
+records: licenses
+trades:
+  - general
+  - hvac
+  - roofing
+  - electrical
+  - plumbing
+  - construction-trades
+url: https://lakw-trk.aspgov.com/eTRAKiT/Search/aec.aspx
+parent_url: https://www.lakewoodco.gov/Local-Government/Departments/Public-Works/Contractor-Registration
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare eTRAKiT contractor search redirects to
+  login (login.aspx?lt=either&rd=~/Search/aec.aspx), requiring a registered
+  contractor or public account; no CAPTCHA observed on the login page. Covers
+  building contractors registered with City of Lakewood Public Works.
+enabled: false

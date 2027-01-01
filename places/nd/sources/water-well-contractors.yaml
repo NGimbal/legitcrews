@@ -1,0 +1,13 @@
+id: nd-water-well-contractors
+name: Certified well drillers database
+records: licenses
+trades:
+  - construction-trades
+url: https://www.swc.nd.gov/welllink/4dcgi/contractsearchform/NDContractors
+parent_url: https://www.swc.nd.gov/reg_approp/water_well_contractor/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Department of Water Resources search portal for licensed water well contractors, water well pump and pitless unit installers, monitoring well contractors and geothermal system drillers."
+enabled: false

@@ -1,0 +1,15 @@
+id: de-business-licenses-open-data
+name: "Delaware business licenses open data"
+records: licenses
+trades:
+  - contractor
+  - general
+  - construction-trades
+url: "https://data.delaware.gov/resource/5zy2-grhr.json"
+parent_url: "https://data.delaware.gov/Licenses-and-Certifications/Delaware-Business-Licenses/5zy2-grhr"
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened catalog page December 29, 2026 (data last updated December 29, 2026). Socrata open-data dataset published daily by the Division of Revenue under a Public Domain license (~75.8K active business rows, 13 columns; CSV also downloadable via Socrata export). Filter the category field for contractor activities such as RESIDENT CONTRACTOR and NON-RESIDENT CONTRACTOR. Columns include business_name, trade_name, category, current_license_valid_from, current_license_valid_to, address_1, address_2, city, state, zip, country, license_number and geocoded_location."
+enabled: false

@@ -1,0 +1,17 @@
+id: co-weld-johnstown-building-permits
+name: Town of Johnstown — Public Dashboards (GovWell)
+records: permits
+trades: [general, construction-trades, electrical, plumbing, hvac, roofing, home-improvement]
+url: https://app.govwell.com/johnstown-co/public-records
+parent_url: https://app.govwell.com/johnstown-co
+format: dashboard
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. Town of Johnstown migrated building permits,
+  inspections, and contractor registrations to GovWell on December 7, 2026. The Public
+  Dashboards page opens without login and provides an address and parcel search for
+  public permit records; legacy permits prior to December 7, 2026 remain in eTRAKiT
+  (which requires login for permit search).
+enabled: false

@@ -1,0 +1,19 @@
+id: nc-wake-morrisville-permit-portal
+name: Town of Morrisville Customer Self Service Portal (EnerGov)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - construction-trades
+url: https://morrisvillenc-energovweb.tylerhost.net/Apps/selfservice#/home
+parent_url: https://www.morrisvillenc.gov/Government/Departments-Services/Inspections
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self-Service portal for Town of Morrisville building and trade permits. Includes public Search Public Records without login or CAPTCHA; login required for applications and inspections.
+enabled: false

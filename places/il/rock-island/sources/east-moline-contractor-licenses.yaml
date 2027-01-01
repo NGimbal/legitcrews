@@ -1,0 +1,25 @@
+id: il-rock-island-east-moline-contractor-licenses
+name: East Moline & Carbon Cliff Registered Contractor Search (iWorQ)
+records: licenses
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - fire-protection
+url: https://eastmolinecontractors.portal.iworq.net/EASTMOLINE/entities/1101
+parent_url: https://eastmolinecontractors.portal.iworq.net/portalhome/eastmolinecontractors
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. iWorQ Entities public search portal covering
+  registered contractors for both the City of East Moline and the Village of
+  Carbon Cliff. No login or CAPTCHA on the search table; sortable columns are
+  Entity #, Company Name, Contractor Type, Registration City, Status, and View.
+  Opening full entity details/renewals requires an Access Code, so verify
+  whether public search queries return the summary rows directly without an
+  access code before enabling.
+enabled: false

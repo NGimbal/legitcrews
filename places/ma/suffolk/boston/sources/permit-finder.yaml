@@ -1,0 +1,18 @@
+id: ma-suffolk-boston-permit-finder
+name: Boston Permit Finder
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - gas
+  - fire-protection
+url: https://permitfinder.boston.gov/
+parent_url: https://www.boston.gov/boston-permitting
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Public status lookup portal for active City of Boston Inspectional Services Department (ISD) and Boston Fire Department permits. Checked December 29, 2026. Lookups require an exact permit number (such as SF1183515 or E1930789) and display the current review or inspection phase; does not support browsing or searching by contractor name or address."
+enabled: false

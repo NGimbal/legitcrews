@@ -1,0 +1,17 @@
+id: sd-minnehaha-sioux-falls-building-permits-database
+name: Building Services five-year permit database
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://epldata.siouxfalls.gov/Permits.aspx
+parent_url: https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits
+format: web-page
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. ASP.NET WebForms searchable table maintained by Building Services covering the last five years of permits, with records up to December 23, 2026. Filterable by Permit Type, House #, Street Name, Month and Year. Columns: Date, Permit #, House #, Street, Type, Description, Contractor (populated with company or individual name and occasional license numbers such as MCL#) and Value."
+enabled: false

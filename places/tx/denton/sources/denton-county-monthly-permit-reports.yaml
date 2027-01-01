@@ -1,0 +1,15 @@
+id: tx-denton-county-monthly-permit-reports
+name: Denton County Development Services Monthly Permit Reports (CSV)
+records: permits
+trades:
+  - general
+  - contractor
+  - construction-trades
+url: "https://www.dentoncounty.gov/2052/Development-Services-Permit-Reports"
+parent_url: "https://www.dentoncounty.gov/667/Development-Services"
+format: csv
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. CivicPlus index page publishing monthly CSV downloads (`January 2026` through `November 2026`, added at the start of each month) for unincorporated Denton County Development Services permits; no login or CAPTCHA. Verified November 2026 CSV (`DocumentCenter/View/15447/November-2026`): 376 rows covering residential development, water well, culvert, and accessory structure permits. Columns: Permit Number, Permit Type, Permit Work Class, Address, Parcel Number, Permit Status, Permit Application Date, Permit Issue Date, Contact First Name, Contact Last Name, Permit Valuation, Permit Balance Due."
+enabled: false

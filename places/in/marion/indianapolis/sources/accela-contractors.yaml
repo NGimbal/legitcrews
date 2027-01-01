@@ -1,0 +1,17 @@
+id: in-marion-indianapolis-accela-contractors
+name: Accela Citizen Access contractor lookup
+records: licenses
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - construction-trades
+url: https://aca-prod.accela.com/INDY/Cap/CapHome.aspx?module=Permits
+parent_url: https://www.indy.gov/activity/licensed-contractors
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Accela Citizen Access (ACA) Permits and Contractors search; no account required for public lookups. Contractor listings and licenses live under the Permits module (not Business Licenses). Searchable by License Type, License Number, First/Last Name, Name of Business, Case Number, and Start/End Date, returning license records and linked permit histories. The older aca.indy.gov hostname no longer resolves; use aca-prod.accela.com/INDY/."
+enabled: false

@@ -1,0 +1,19 @@
+id: fl-indian-river-building-permits-mgo
+name: Indian River County / Vero Beach Building Permits Search (MGO Connect)
+records: permits
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+url: https://mgoconnect.org/cp/advanced-reporting/228/178?report=General%20Permit%20Search
+parent_url: https://www.indianriver.gov/services/community_development/building_division/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Official 'Search Open and Expired Permits' link from the Indian River County Building Division (covers unincorporated Indian River County and City of Vero Beach; MGO Connect JID=228, report 178 'General Permit Search'). County migrated to MGO Connect on July 10, 2023. Angular SPA redirects to /cp/home?returnUrl=... requiring state/jurisdiction selection and free MGO customer portal login (no CAPTCHA observed). Verify whether permit records expose contractor name, license number, and date range after sign-in.
+enabled: false

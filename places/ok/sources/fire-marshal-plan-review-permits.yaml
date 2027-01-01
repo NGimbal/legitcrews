@@ -1,0 +1,16 @@
+id: ok-fire-marshal-plan-review-permits
+name: "State Fire Marshal Plan Review & Permit Search"
+records: permits
+trades:
+  - general
+  - fire-protection
+  - low-voltage
+  - light-commercial
+url: "https://aca-prod.accela.com/OKSFM/Cap/CapHome.aspx?module=Fire&TabName=Fire"
+parent_url: "https://oklahoma.gov/fire/plan-reviews.html"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public Accela Citizen Access search for Oklahoma State Fire Marshal building construction plan reviews, safe rooms/storm shelters, fire alarm and fire sprinkler permits. Searchable without login by record number, project name, record type, start/end date, street address, city, zip or county."
+enabled: false

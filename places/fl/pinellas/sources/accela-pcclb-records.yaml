@@ -1,0 +1,21 @@
+id: fl-pinellas-accela-pcclb-records
+name: Pinellas County Access Portal (PCCLB Licensing Records)
+records: licenses
+trades:
+  - construction-trades
+  - contractor
+  - electrical
+  - gas
+  - general
+  - hvac
+  - low-voltage
+  - plumbing
+  - roofing
+url: https://aca-prod.accela.com/PINELLAS/Cap/CapHome.aspx?module=PCCLB&TabName=PCCLB
+parent_url: https://pinellas.gov/contractor-licensing-department/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Accela Citizen Access portal (PINELLAS agency, PCCLB module) with public search available without login or CAPTCHA. Holds PCCLB county-certified contractor (C-) and journeyman (J-) license records, annual renewals (expiring September 30), and PCCLB enforcement/fine records. Insurance expiration details require account login."
+enabled: false

@@ -1,0 +1,19 @@
+id: tx-bexar-san-antonio-building-permits
+name: Open Data SA building permits issued
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - general
+  - home-improvement
+  - electrical
+  - hvac
+  - plumbing
+url: https://data.sanantonio.gov/dataset/05012dcb-ba1b-4ade-b5f3-7403bc7f52eb/resource/c21106f9-3ef5-4f3a-8604-f992b4db7512/download/permits_issued.csv
+parent_url: https://data.sanantonio.gov/dataset/building-permits
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened via CKAN API on December 29, 2026. Open Data SA dataset building-permits, resource c21106f9-3ef5-4f3a-8604-f992b4db7512 (PERMITS ISSUED), also queryable via CKAN Datastore API at https://data.sanantonio.gov/api/3/action/datastore_search?resource_id=c21106f9-3ef5-4f3a-8604-f992b4db7512. 161,049 rows on December 29, 2026 (2025 through December 11, 2026; last modified December 27, 2026; updated weekly by OpenGov ETL). Fields are PERMIT TYPE, PERMIT #, PROJECT NAME, WORK TYPE, ADDRESS, LOCATION, X_COORD, Y_COORD, DATE SUBMITTED, DATE ISSUED, DECLARED VALUATION, AREA (SF), PRIMARY CONTACT, CD, NCD and HD. Covers commercial and residential building, demolition and MEP trade permits plus garage sales (filter out PERMIT TYPE = 'Garage Sale'). The dataset page also links historical PERMITS ISSUED 2020-2024 (resource c22b1ef2-dcf8-4d77-be1a-ee3638092aab, 368,297 rows) and current-year APPLICATIONS SUBMITTED (resource fbb7202e-c6c1-475b-849e-c5c2cfb65833, 73,931 rows)."
+enabled: false

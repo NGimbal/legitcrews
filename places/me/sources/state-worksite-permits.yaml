@@ -1,0 +1,14 @@
+id: me-state-worksite-permits
+name: "State worksite permits search (ALMSOnline)"
+records: permits
+trades:
+  - electrical
+  - fire-protection
+url: "https://www.pfr.maine.gov/ALMSOnline/ALMSQuery/SearchLocation.aspx"
+parent_url: "https://www.pfr.maine.gov/ALMSOnline/ALMSQuery/Welcome.aspx"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. ALMSOnline Search Worksite Permits portal, linked from the State Fire Marshal Fire Sprinklers page (board=5031) and OPOR Regulatory Licensing & Permitting. Covers state-issued worksite permits such as fire sprinkler system permits and state electrical permits where no municipal electrical permit ordinance applies."
+enabled: false

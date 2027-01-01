@@ -1,0 +1,14 @@
+id: ks-lead-activity-firms
+name: "Licensed lead activity firms"
+records: licenses
+trades:
+  - home-improvement
+  - construction-trades
+url: "https://www.kdhe.ks.gov/DocumentCenter/View/2473/Licensed-Lead-Activity-Firms-PDF"
+parent_url: "https://www.kdhe.ks.gov/567/Contact-Lead-Professionals"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Seven-page PDF published by KDHE Residential Lead Hazard Prevention (active as of 12/9/2026). Columns: Firm Name (with address and phone), Certification Number (KS prefix), Certificate Expiration Date, Services (Lead Abatement, Risk Assessments, Lead Inspections), and Certified Employees with expiration dates. Parent page follows a statutory anti-solicitation disclaimer (K.S.A. 21-3914) at https://www.kdhe.ks.gov/453/Find-a-Licensed-Lead-Contractor."
+enabled: false

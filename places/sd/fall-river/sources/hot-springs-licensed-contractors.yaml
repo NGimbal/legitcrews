@@ -1,0 +1,18 @@
+id: sd-fall-river-hot-springs-contractors
+name: "Hot Springs licensed contractors roster"
+records: licenses
+trades:
+  - general
+  - construction-trades
+  - roofing
+  - hvac
+  - landscaping
+  - home-improvement
+url: "https://hotspringssd.gov/Documents/Departments/Building%20Development/Contractor%20Licensing/Types%20Of%20Contractor%20Licenses%20&%20Applications/04152026%20contractor%20list.pdf?t=202604151757350"
+parent_url: "https://hotspringssd.gov/departments/building_development/types_of_contractor_licenses_applications.php"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. 1-page PDF exported from (1)ANNUAL Contractor List.xlsx and posted in the Revize Document Center on the Hot Springs Contractor Licensing page, dated April 15, 2026. No login or CAPTCHA required. 84 rows covering Class A2 (9), Class A (26), Class B (9), Class C (38) and Class TC (2) licensed contractors. Columns: BUSINESS, CONTACT, ADDRESS, PHONE, EXCISE TAX, LICENSE CLASS, LICENSE #, INSR (insurance expiration date). Filename includes the posting date, so the scraper should discover the latest 'Contractors List' PDF link from parent_url."
+enabled: false

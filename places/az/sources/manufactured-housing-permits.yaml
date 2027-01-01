@@ -1,0 +1,13 @@
+id: az-manufactured-housing-permits
+name: Manufactured housing installation permit search
+records: permits
+trades:
+  - registered-installer
+url: https://arizonahousing.my.site.com/MHD/s/permit-search
+parent_url: https://housing.az.gov/programs/office-of-manufactured-housing/installation-permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Arizona Department of Housing, Office of Manufactured Housing public permit search for manufactured home, mobile home, and factory-built building installation permits (20,477 entries live on check date). Search by keyword, owner, permit type, status, issue date, or expiration date; results list permit number, permit type, site address, status, issue and expiration dates, owner, and installer or dealer. Covers state-issued permits and Inspection Service Agreement (ISA) local jurisdictions; conventional site-built building permits are local and not in this portal."
+enabled: false

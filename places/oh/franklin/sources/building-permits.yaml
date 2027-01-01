@@ -1,0 +1,16 @@
+id: oh-franklin-building-permits
+name: Franklin County Building Permits (SmartGov)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - hvac
+  - construction-trades
+url: "https://co-franklin-oh.smartgovcommunity.com/ApplicationPublic/ApplicationSearch"
+parent_url: "https://www.franklincountyohio.gov/Business-Development/Development-Planning/Building-Permits"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Granicus SmartGov Public Portal for unincorporated Franklin County Economic Development & Planning. Advanced Search loads without login or CAPTCHA and accepts permit or license number, address, or name (minimum 2 characters). Covers 1-, 2-, and 3-family residential building, HVAC, and zoning compliance permits (commercial building permits in unincorporated areas are issued by the State of Ohio, electrical permits by Columbus, and plumbing permits by Franklin County Public Health)."
+enabled: false

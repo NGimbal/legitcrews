@@ -1,0 +1,17 @@
+id: oh-fairfield-pickerington-contractor-registrations
+name: City of Pickerington OpenGov Contractor Registrations
+records: licenses
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - fire-protection
+url: https://pickeringtonoh.portal.opengov.com/search
+parent_url: https://www.ci.pickerington.oh.us/departments/building/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. OpenGov (ViewPoint Cloud) public record search portal for City of Pickerington (no login required to search; uses ViewPoint Cloud GraphQL backend at search.viewpointcloud.com/graphql and records.viewpointcloud.com/graphql with reCAPTCHA/Turnstile configured on storefront). Covers annual contractor registrations (record type 6482) across general, electrical, mechanical/refrigeration, plumbing/hydronics, and fire protection trades."
+enabled: false

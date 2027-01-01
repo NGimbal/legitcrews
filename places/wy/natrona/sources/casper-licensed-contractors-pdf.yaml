@@ -1,0 +1,20 @@
+id: wy-natrona-casper-licensed-contractors-pdf
+name: City of Casper Currently Licensed Contractors (PDF)
+records: licenses
+trades:
+  - general
+  - electrical
+  - low-voltage
+  - plumbing
+  - hvac
+  - gas
+  - roofing
+  - construction-trades
+url: "https://www.casperwy.gov/Community%20Development/Licensed%20Contractos/November%201,%202026%20License%20Contractors.pdf?t=202611091053530"
+parent_url: "https://www.casperwy.gov/services/building_and_inspections/index.php"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. 37-page PDF (~700+ rows, ~20 rows per page) titled 'CURRENTLY LICENSED CONTRACTORS' dated November 9, 2026. No login or CAPTCHA. Columns: LICENSE NUMBER (CONT-*/RCONT-*), LICENSE HOLDER, LICENSE TYPE, and RENEWED/EXPIRED. Covers Class I/IIA/IIB/III/IV general, demolition, electrical, low voltage, mechanical, mobile home, plumbing, roofing, and utility contractors. Note: PDF URL includes date stamp and folder typo ('Licensed%20Contractos'); scrape parent_url to discover the current PDF link."
+enabled: false

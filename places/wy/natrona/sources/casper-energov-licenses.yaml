@@ -1,0 +1,20 @@
+id: wy-natrona-casper-energov-licenses
+name: City of Casper EnerGov CSS Contractor & Trade License Search
+records: licenses
+trades:
+  - general
+  - electrical
+  - low-voltage
+  - plumbing
+  - hvac
+  - gas
+  - roofing
+  - construction-trades
+url: "https://eg.casperwy.gov/EnerGov_Prod/SelfService#/search"
+parent_url: "https://eg.casperwy.gov/EnerGov_Prod/SelfService#/home"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler EnerGov Citizen Self-Service (CSS) portal for the City of Casper. Homepage confirms 'Search Public Records' covers permits, plans, inspections, code cases, requests, and licenses. Search page loads Public Information with Filter Results and Export Options without login or CAPTCHA; Angular SPA requires headless browser or backing EnerGov search endpoints."
+enabled: false

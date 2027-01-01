@@ -1,0 +1,17 @@
+id: mo-cass-belton-licenses
+name: City of Belton Contractor and Business License Search (eTRAKiT)
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://belt.csqrcloud.com/community-etrakit/Search/license2.aspx
+parent_url: https://belt.csqrcloud.com/community-etrakit/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. CentralSquare eTRAKiT public License Search for the City of Belton, MO. No login or CAPTCHA required to search (Search By, Search Operator, Search Value form). Belton's eTRAKiT home page explicitly instructs contractors to apply for business licenses under Licenses rather than AEC, and all general contractors and subcontractors must hold a Belton business license (with master certification/exam or MO statewide electrical license for MEP trades).
+enabled: false

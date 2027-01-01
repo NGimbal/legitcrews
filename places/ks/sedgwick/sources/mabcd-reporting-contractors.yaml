@@ -1,0 +1,22 @@
+id: ks-sedgwick-mabcd-reporting-contractors
+name: MABCD Reporting contractor lookup
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - gas
+  - registered-installer
+  - construction-trades
+url: https://ssc.sedgwickcounty.org/MabcdReporting/Contractor
+parent_url: https://www.sedgwickcounty.org/mabcd/contractor-licensing/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Public server-rendered HTML search table with no login required, checked December 29, 2026. Accepts GET query parameters Keywords (contractor name or license number), page (10 rows per page, verified on page=2), and sortOrder. Columns are License # (e.g., BUS2019-10273, BUS-1308), Address, First Name, Last Name (company name, often tagged with trade suffixes such as EC, PC, Class B, Elec, Mech, Plmb, FS, WW), and License Expiry. Includes both active and historical expired licenses dating back to at least the 1990s; general contractor licenses expire December 31 of even years and trade contractor licenses expire December 31 of odd years."
+enabled: false

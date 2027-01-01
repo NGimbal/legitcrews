@@ -1,0 +1,13 @@
+id: tn-state-electrical-permits
+name: "State Fire Marshal electrical permits search"
+records: permits
+trades:
+  - electrical
+url: "https://www.tn.gov/commerce/fire/permits-licensing/fire-electrical-permits/permit-search.html"
+parent_url: "https://www.tn.gov/commerce/fire/permit/electrical.html"
+format: dashboard
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public Tableau dashboard (Fire Permitting Public Dashboard) for electrical permits and inspections issued by the Tennessee State Fire Marshal's Office in non-exempt jurisdictions. Supports View Data and CSV export. Exempt cities and counties issue and track their own electrical permits."
+enabled: false

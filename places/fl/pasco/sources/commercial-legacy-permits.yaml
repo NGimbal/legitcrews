@@ -1,0 +1,14 @@
+id: fl-pasco-commercial-legacy-permits
+name: PascoGateway Commercial & Legacy Permits Search
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://aca-prod.accela.com/PASCO/Cap/CapHome.aspx?module=Permits&TabName=Permits
+parent_url: https://aca-prod.accela.com/PASCO/Default.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public Accela Citizen Access (PascoGateway) Permits module search operated by Pasco County Building Construction Services covering commercial building permits and legacy building permits in unincorporated Pasco County; no login or CAPTCHA required. Supports '%' wildcard searches across Record Number, Record Type, Project Name, Start/End Date (record creation date), License Type, License Number, Contractor First/Last Name, Name of Business, Business License #, Site Address and Parcel No. Also links to archived pre-April 2016 Certificate of Occupancy PDFs."
+enabled: false

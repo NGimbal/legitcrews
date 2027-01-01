@@ -1,0 +1,32 @@
+id: mo-cape-girardeau-jackson-contractor-licenses
+name: City of Jackson Current Contractor Licenses (CSV)
+records: licenses
+trades:
+  - general
+  - contractor
+  - electrical
+  - low-voltage
+  - plumbing
+  - hvac
+  - roofing
+  - landscaping
+  - construction-trades
+url: https://www.cityofjacksonmo.gov/DocumentCenter/View/1512
+parent_url: https://www.cityofjacksonmo.gov/193/Issued-Permits
+format: csv
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via CivicPlus DocumentCenter (redirects to
+  Current-Contractor-Licenses-10-14-2026?bidId=, served as
+  application/octet-stream CSV). No login and no CAPTCHA required. Contains 397
+  active calendar-year contractor licenses (expiring Dec 31, 2026) across
+  General Contractor (264), Electrical Contractor (41), Plumbing Contractor
+  (35), Concrete Contractor (19), Building Contractor (13), Excavation
+  Contractor (9), Landscaping (6), Roofing Contractor (5), Painting Contractor
+  (3), and Drywall Contractor (2). Columns: Business Name, Dba Name, Business
+  Subtype, Description, Address, City, State, Zip, Mailing Address, Mailing
+  City, Mailing State, Mailing Zip, Phone, Issue Date, Expiration Date, Email,
+  Contact Email.
+enabled: false

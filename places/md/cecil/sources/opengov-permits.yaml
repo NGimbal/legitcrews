@@ -1,0 +1,12 @@
+id: md-cecil-opengov-permits
+name: Cecil County OpenGov Public Permit Search
+records: permits
+trades: [general, contractor, construction-trades, electrical, plumbing, gas, hvac, low-voltage]
+url: "https://cecilcountymd.portal.opengov.com/search"
+parent_url: "https://www.cecilcountymd.gov/387/Permits-Inspections-Division"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. OpenGov / ViewPoint Cloud SPA covering Cecil County building, addition, commercial/industrial, deck, demolition, electrical, plumbing/gas, HVACR, pool, retaining wall and single-family dwelling permits issued since July 3, 2023 (excludes incorporated Town of Elkton and Town of Rising Sun). Public search by address/location requires no login; frontend calls ViewPoint Cloud GraphQL endpoints (search.viewpointcloud.com/graphql, records.viewpointcloud.com/graphql, locations.viewpointcloud.com/graphql). Turnstile/reCAPTCHA keys appear in app config for form submissions; test public search fields (including contractor name/license) and terms of use before enabling."
+enabled: false

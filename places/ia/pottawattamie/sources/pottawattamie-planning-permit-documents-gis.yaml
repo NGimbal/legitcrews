@@ -1,0 +1,31 @@
+id: ia-pottawattamie-planning-permit-documents-gis
+name: Pottawattamie County Planning Permit Documents (ArcGIS FeatureServer)
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://gis.pottcounty-ia.gov/arcgis/rest/services/PublicDataEnterprise/PublicData_Planning_Permit_Documents/FeatureServer/0
+parent_url: https://open-data-pottcounty.hub.arcgis.com/
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public Pottawattamie County ArcGIS Enterprise 12.2 REST
+  FeatureServer layer (`Planning Permit Documents`, no login, no CAPTCHA,
+  `maxRecordCount: 2000`, supports JSON/CSV/GeoJSON via Query and Extract). Contains
+  31,775 parcel-linked permit document records across 35 `DocType` categories
+  including `Building Permit`, `Electrical Permit`, `Mechanical Permit`, `Plumbing
+  Permit`, `Residential New Single Family Dwelling Combination`, `Commercial New
+  Combination Construction`, `Residential Addition`, `Residential Non-Structural
+  Re-Roofing`, `Demolition Permit`, `Grading Permit`, `Retaining Wall`, `Swimming
+  Pool Permit`, `Septic Permit`, and `Well Permit`. Fields: `OBJECTID`, `TAXPIN`,
+  `PermitNum`, `DocType`, `DocumentID`, `URL` (links to CitizenServe permit PDFs),
+  `TCM`, and `GlobalID`. Contractor name and license number are not separate GIS
+  attributes and appear only inside linked permit documents.
+enabled: false

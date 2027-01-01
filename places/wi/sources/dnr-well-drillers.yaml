@@ -1,0 +1,13 @@
+id: wi-dnr-well-drillers
+name: "DNR licensed well drillers directory"
+records: licenses
+trades:
+  - construction-trades
+url: "https://dnr.wisconsin.gov/sites/default/files/topic/Wells/WellDrillers.xlsx"
+parent_url: "https://dnr.wisconsin.gov/topic/Wells/contacts.html"
+format: document
+schedule: monthly
+access: unchecked
+checked: seen
+notes: "Opened parent directory page December 29, 2026. Free Microsoft Excel (XLSX) roster of water well drilling businesses and individuals authorized by the Wisconsin Department of Natural Resources. The parent page also hosts separate free XLSX directories for pump installers (PumpInstallers.xlsx), heat exchange drillers, well filling/sealing services, and property transfer well inspectors."
+enabled: false

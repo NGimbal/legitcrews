@@ -1,0 +1,19 @@
+id: fl-indian-river-sebastian-building-permits-mgo
+name: City of Sebastian Building Permits Portal (MGO Connect)
+records: permits
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+url: https://www.mgoconnect.org/cp?JID=201
+parent_url: https://cityofsebastian.org/189/Online-Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Official City of Sebastian MGO Connect portal (JID=201) for building permits, property record search, inspections, and contractor registration. Angular SPA redirects to /cp/portal and requires a free MGO Connect customer portal account login (no CAPTCHA observed on landing page). Verify public permit search fields (contractor name, license number, date range) after sign-in.
+enabled: false

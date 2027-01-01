@@ -1,0 +1,17 @@
+id: ar-benton-bentonville-building-activity-reports
+name: Bentonville Building Activity Reports (Permits Issued)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://www.bentonville.ar.gov/152/Building-Activity-Reports
+parent_url: https://www.bentonville.ar.gov/Archive.aspx?AMID=39
+format: document
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Bentonville Building Inspection publishes public bi-weekly and monthly Permits Issued Reports (Excel/PDF exports via CivicPlus DocumentCenter) without login or CAPTCHA, plus annual archives (Archive.aspx?AMID=39). Reports include Permit Number, Applied Date, Issued Date, Address, Parcel Number, Subdivision, Permit Type/Subtype, Status, Valuation, Total Fees/Paid, and Contact Type/Name (Contractor, Plumber, Applicant, Owner). Verified live through the December 1–15, 2026 bi-weekly report and November 2026 monthly report."
+enabled: false

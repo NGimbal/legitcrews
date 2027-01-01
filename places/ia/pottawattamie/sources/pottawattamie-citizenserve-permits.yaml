@@ -1,0 +1,26 @@
+id: ia-pottawattamie-citizenserve-permits
+name: Pottawattamie County CitizenServe Permit Portal
+records: permits
+trades:
+  - general
+  - contractor
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://www.citizenserve.com/Portal/PortalController?Action=showHomePage&ctzPagePrefix=Portal_&installationID=220
+parent_url: https://www.pottcounty-ia.gov/planning_and_development/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Official Pottawattamie County Office of Planning and
+  Development CitizenServe online portal (`installationID=220`, redirects to
+  `www4.citizenserve.com`) for unincorporated county building, plumbing, mechanical,
+  grading, demolition, floodplain, septic, and well permits. Automated fetch hit
+  CitizenServe's `"Verifying your request..."` browser/anti-bot verification
+  interstitial, so public search fields and contractor visibility could not be
+  verified automatically. Prefer the county's public ArcGIS
+  `PublicData_Planning_Permit_Documents` FeatureServer API for bulk permit indexing.
+enabled: false

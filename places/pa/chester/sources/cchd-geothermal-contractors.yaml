@@ -1,0 +1,15 @@
+id: pa-chester-cchd-geothermal-contractors
+name: Chester County Health Department Licensed Geothermal Contractors
+records: licenses
+trades:
+  - construction-trades
+  - hvac
+  - contractor
+url: https://www.chesco.org/DocumentCenter/View/75803
+parent_url: https://www.chesco.org/983/Licensed-Contractors
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. 1-page PDF revised 11-17-26 published by Chester County Health Department Environmental Services listing 14 county-licensed geothermal well installation contractors under Chapter 500 regulations. Direct download with no login or CAPTCHA. Table columns: CCHD Nr (WPG-*), Business Name, Address, City, State, Zip, Phone, Desc."
+enabled: false

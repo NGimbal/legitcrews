@@ -1,0 +1,13 @@
+id: nj-public-works-contractors
+name: Registered public works contractors
+records: licenses
+trades:
+  - public-work
+url: https://app.powerbigov.us/view?r=eyJrIjoiZmY1YmVjMzktMjc5ZS00NzQxLWFkMWQtYjYzZGRmN2JhNTViIiwidCI6IjUwNzZjM2QxLTM4MDItNGI5Zi1iMzZhLWUwYTQxYmQ2NDJhNyJ9
+parent_url: https://www.nj.gov/labor/wageandhour/registration-permits/register/publicworksregistration.shtml
+format: dashboard
+schedule: weekly
+access: unchecked
+checked: seen
+notes: "Parent page opened December 29, 2026. NJ Department of Labor and Workforce Development Power BI dashboard listing registered public works contractors with certificate numbers and registration effective and expiration dates."
+enabled: false

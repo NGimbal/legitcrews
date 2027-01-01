@@ -1,0 +1,17 @@
+id: co-summit-silverthorne-smartgov-permits
+name: Town of Silverthorne SmartGov Public Portal
+records: permits
+trades:
+  - contractor
+  - general
+  - plumbing
+  - hvac
+  - construction-trades
+url: "https://twn-silverthorne-co.smartgovcommunity.com/Public/PortalDashboard"
+parent_url: "https://www.silverthorne.org/town-government/community-development/building-copy"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Granicus SmartGov Public Portal for Town of Silverthorne building, mechanical, plumbing, window, fireplace, hot tub, demo and sign permits (issued since Feb 1, 2022; electrical permits go through Summit County). Public pages include Parcel Search (/Parcels/ParcelHome), Inspection Schedule, Public Notices, Reports and Documents without login or CAPTCHA."
+enabled: false

@@ -1,0 +1,24 @@
+id: il-cook-assessor-building-permits
+name: Cook County Assessor Permits (Open Data API)
+records: permits
+trades:
+  - general
+  - construction-trades
+url: https://datacatalog.cookcountyil.gov/resource/6yjf-dfxs.json
+parent_url: https://datacatalog.cookcountyil.gov/Property-Taxation/Assessor-Permits/6yjf-dfxs
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Unauthenticated Socrata JSON API (CSV and XLSX bulk
+  exports also available at /api/v3/views/6yjf-dfxs/export.csv) published by the
+  Cook County Assessor's Office. Approximately 792,000 rows and 22 columns
+  covering countywide municipal and township building permits from 2000 to
+  present; updated bi-weekly (last updated December 17, 2026). Key fields: pin,
+  year, permit_number, local_permit_number, date_issued,
+  estimated_date_of_completion, status, assessable, amount, municipality,
+  township, property_address, mailing_address, applicant_name,
+  job_code_primary, work_description, improvement_code_1, row_id. Includes
+  applicant_name rather than a dedicated licensed contractor column.
+enabled: false

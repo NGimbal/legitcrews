@@ -1,0 +1,15 @@
+id: pa-delaware-dchd-pump-installers
+name: Delaware County Health Department Licensed Pump Installers
+records: licenses
+trades:
+  - construction-trades
+  - plumbing
+  - contractor
+url: https://delcopa.gov/sites/default/files/2024-09/pumpinstallers.pdf
+parent_url: https://delcopa.gov/health/license-permits-inspections/sewage-water/licensed-contractors
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. 2-page PDF published by Delaware County Health Department listing 13 county-licensed pump installers (WPG-0002 through WPG-0028) under Chapter 500 regulations. Direct download with no login or CAPTCHA. Table columns: Contact Name First and Last, Phone, Street Address 1, Street Address 2, City, State, Zip, License."
+enabled: false

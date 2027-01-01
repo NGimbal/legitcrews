@@ -1,0 +1,28 @@
+id: pa-northampton-easton-building-permits
+name: City of Easton Building and Trade Permits (OpenGov)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://eastonpa.portal.opengov.com/search
+parent_url: https://eastonpa.portal.opengov.com/categories/1071
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (ViewPoint Cloud) public search portal for
+  the City of Easton, PA. Public search by address (Locations) or record number
+  (Records) loads without login; portal config includes reCAPTCHA and
+  Cloudflare Turnstile keys and GraphQL endpoints
+  (search.viewpointcloud.com/graphql, records.viewpointcloud.com/graphql).
+  Covers Permits and Inspections category 1071 including UCC Permits (Building,
+  Mechanical, Electrical, Plumbing), Demolition, Solar, Antenna, Certificate of
+  Occupancy, and Zoning permits. Verify during scraper build whether public
+  permit records include contractor name and license number and total record
+  counts.
+enabled: false

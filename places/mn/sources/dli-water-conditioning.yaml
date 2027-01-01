@@ -1,0 +1,13 @@
+id: mn-dli-water-conditioning
+name: "DLI water conditioning bulk CSV"
+records: licenses
+trades:
+  - plumbing
+url: "https://secure.doli.state.mn.us/ccld/data/MNDLILicRegCertExport_Water_Conditioning.csv"
+parent_url: "https://www.dli.mn.gov/license-and-registration-lookup"
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free nightly CSV export (~1,083 rows, ~275 KB) using DLI's 18-column schema. Covers water conditioning contractors and master, journeyworker and registered unlicensed water conditioning installers."
+enabled: false

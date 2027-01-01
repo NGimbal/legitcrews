@@ -1,0 +1,16 @@
+id: tn-state-residential-permits
+name: "State Fire Marshal residential building permits search"
+records: permits
+trades:
+  - general
+  - plumbing
+  - hvac
+  - construction-trades
+url: "https://www.tn.gov/commerce/fire/residential-permits/permit-search.html"
+parent_url: "https://www.tn.gov/commerce/fire/residential-permits.html"
+format: dashboard
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public Tableau dashboard (Legacy and CORE Residential Permits) for one- and two-family dwelling and townhouse building permits issued by the Tennessee State Fire Marshal's Office in areas that have neither a local building code exemption nor a local opt-out. Supports View Data and CSV export."
+enabled: false

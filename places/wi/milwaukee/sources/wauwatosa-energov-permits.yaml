@@ -1,0 +1,19 @@
+id: wi-milwaukee-wauwatosa-energov-permits
+name: Wauwatosa EnerGov Self-Service permit search
+records: permits
+trades: [general, home-improvement, electrical, plumbing, hvac]
+url: https://services.wauwatosa.net/EnerGov_prod/SelfService#/search
+parent_url: https://wauwatosa.gov/license-permit/building-permits/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl (with JS wait). Tyler Technologies
+  EnerGov Citizen Self Service portal for the City of Wauwatosa. Public
+  Information search loads without login and exposes Filter Results and Export
+  Options for residential and commercial building, electrical, mechanical/HVAC,
+  plumbing, and occupancy permits. Inspect the EnerGov search API response to
+  confirm whether contractor names, state credential numbers, and full permit
+  history are returned.
+enabled: false

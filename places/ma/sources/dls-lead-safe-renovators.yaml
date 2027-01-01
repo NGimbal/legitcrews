@@ -1,0 +1,13 @@
+id: ma-dls-lead-safe-renovators
+name: "DLS licensed lead-safe renovation contractors"
+records: licenses
+trades:
+  - home-improvement
+  - construction-trades
+url: "https://www.mass.gov/info-details/find-a-lead-safe-renovation-contractor"
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Department of Labor Standards table of all licensed Lead-Safe Renovation Contractors (1,158 entries as of December 18, 2026) with a direct CSV download link (dated filename updated monthly) and a separate XLSX download for moderate-risk deleading contractors. Columns: License Number, Expiration Date, Company Name, Street Address, City or Town, State, ZIP Code."
+enabled: false

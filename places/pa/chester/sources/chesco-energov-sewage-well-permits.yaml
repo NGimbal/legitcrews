@@ -1,0 +1,15 @@
+id: pa-chester-chesco-energov-sewage-well-permits
+name: Chesco Self Service (EnerGov) Sewage and Well Permits
+records: permits
+trades:
+  - plumbing
+  - construction-trades
+  - contractor
+url: https://energovprod.chesco.org/energov_prod/SelfService#/search
+parent_url: https://www.chesco.org/365/Sewage-Water
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler EnerGov Citizen Self Service portal (ChesterCountyPAProd) providing public search for Chester County Health Department on-lot sewage disposal and water/geothermal/monitoring well permits from 2000 to present, plus plans, inspections, code cases and licenses. Accessible without login or CAPTCHA; supports searching by UPI/parcel number, permit number or address, with export options and downloadable PDF copies of issued permits."
+enabled: false

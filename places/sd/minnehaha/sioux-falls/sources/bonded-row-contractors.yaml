@@ -1,0 +1,14 @@
+id: sd-minnehaha-sioux-falls-bonded-row-contractors
+name: Bonded right-of-way contractors
+records: licenses
+trades:
+  - public-work
+  - construction-trades
+url: https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/row-contractors/bonded_row_contractor_list
+parent_url: https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/row-contractors
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. HTML table published by City Engineering listing 135 active bonded right-of-way (ROW) contractors authorized for public right-of-way work (sidewalk/driveway approach, sewer/water excavation, or ROW Contractor Both). Columns: Business Name, Phone, Address, License Classification and License Expiration Date."
+enabled: false

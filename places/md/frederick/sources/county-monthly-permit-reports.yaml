@@ -1,0 +1,24 @@
+id: md-frederick-county-monthly-permit-reports
+name: Frederick County Monthly Building Permit Applications Reports
+records: permits
+trades:
+  - general
+  - contractor
+  - construction-trades
+  - home-improvement
+url: https://frederickcountymd.gov/7988/Data-and-Mapping
+parent_url: https://frederickcountymd.gov/7974/Permits-and-Inspections
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: >-
+  Checked December 30, 2026 via government index (direct scrape of
+  /7988/Data-and-Mapping blocked). Links to Monthly Building Permit
+  Applications Report PDFs hosted under frederickcountymd.gov/DocumentCenter/View/
+  (for example, the May 2023 report is 409 pages). Each record includes A/P #,
+  Type of Work, Date Processed, Declared Value, Application Type, Building Sq.
+  Ft, Town Name, Primary Applicant (contractor company name, contact name,
+  address, phone, and email), Tax ID Number, Street Address, Subdivision, Lot
+  Number, and Description of Work (frequently including MHIC license numbers).
+enabled: false

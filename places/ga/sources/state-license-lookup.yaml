@@ -1,14 +1,20 @@
 id: ga-state-license-lookup
-name: State license lookup
+name: "GOALS professional licensee search"
+records: licenses
 trades:
   - general
+  - light-commercial
   - electrical
   - plumbing
   - hvac
   - low-voltage
-url: https://verify.sos.ga.gov/verification/
+  - public-work
+  - construction-trades
+url: "https://goals.sos.ga.gov/GASOSOneStop/s/licensee-search"
+parent_url: "https://sos.ga.gov/goals"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Primary source verification portal under the Secretary of State's GOALS system (replaced the legacy verify.sos.ga.gov lookup for contractor boards). Covers Residential-Basic, Residential-Light Commercial, Commercial General Contractor (unlimited and limited tier), Electrical, Plumbing (master and journeyman), Conditioned Air (HVAC), Low Voltage, and Utility contractors. Supports Individual or Business/Facility search and requires completing at least two fields (Profession Type, License Type, License Number, First Name, Last Name)."
 enabled: false

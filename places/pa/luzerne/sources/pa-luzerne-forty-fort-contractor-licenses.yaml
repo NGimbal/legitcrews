@@ -1,0 +1,21 @@
+id: pa-luzerne-forty-fort-contractor-licenses
+name: Forty Fort Borough Contractor & Business Licenses (iWorQ)
+records: licenses
+trades:
+  - contractor
+  - general
+url: https://fortyfort.portal.iworq.net/FORTYFORT/entities/1100
+parent_url: https://fortyfort.portal.iworq.net/portalhome/fortyfort
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. iWorQ Citizen Portal license/entity lookup for
+  Forty Fort Borough covering Contractor Licenses (including dumpster and
+  refuse hauler contractors) and Fire & Safety Certificates of Occupancy. No
+  login required to search existing licenses by business address (an access
+  code is only required for inspection requests). Table columns include Date
+  and View; verify in a live browser whether search triggers CAPTCHA and which
+  contractor license fields appear on detail pages.
+enabled: false

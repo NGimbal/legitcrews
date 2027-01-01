@@ -1,0 +1,24 @@
+id: mo-cole-opengov-permits
+name: Cole County OpenGov Building Permits Search
+records: permits
+trades:
+  - general
+  - contractor
+url: https://countyofcolemo.portal.opengov.com/search
+parent_url: https://www.colecounty.org/280/Building-Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (Viewpoint Cloud) public record search
+  portal for Cole County Public Works ("Search for public records: Look up an
+  address or a record to see activity and information"), backed by Viewpoint
+  Cloud GraphQL endpoints (search.viewpointcloud.com/graphql and
+  records.viewpointcloud.com/graphql). No login required to open search; client
+  config includes reCAPTCHA and Cloudflare Turnstile keys. Covers
+  unincorporated Cole County residential, commercial, addition, remodel,
+  accessory, manufactured home, and right-of-way permits. Verify returned
+  fields (contractor name, status, dates, valuation) via live query before
+  enabling.
+enabled: false

@@ -1,0 +1,28 @@
+id: mn-st-louis-duluth-eplace-permits
+name: City of Duluth ePlace Building Permit Search
+records: permits
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - hvac
+  - gas
+  - plumbing
+  - contractor
+url: https://eplace.duluthmn.gov/energov_prod/selfservice#/search
+parent_url: https://duluthmn.gov/csi/permits-applications/permit-or-property-history/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self Service
+  portal (tenant DuluthMN_PROD). Guest-accessible Public Information search
+  with no login or CAPTCHA required (signing in unlocks additional property
+  and application details). Filter by Permit, Plan, Inspection, or Project;
+  covers building, HVAC/mechanical, gas piping, plumbing, roofing, siding,
+  deck, garage, and demolition permits back to 1992 (electrical permits are
+  issued by MN DLI). Sortable by Permit Number, Project, Address, Issued Date,
+  and Finalized Date; built-in Export supports up to 1,000 results per export
+  (10,000 result cap, up to 100 per page).
+enabled: false

@@ -1,0 +1,24 @@
+id: co-jefferson-golden-contractors
+name: City of Golden Licensed Contractor Search (Accela)
+records: licenses
+trades:
+  - general
+  - hvac
+  - roofing
+  - electrical
+  - plumbing
+  - construction-trades
+url: https://aca-prod.accela.com/GOLDEN/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y
+parent_url: https://www.cityofgolden.gov/business/building_construction/contractor_license.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access licensee search accessible
+  publicly without login or CAPTCHA. Searchable by License Type, State License
+  Number, License State, First/Last Name, Business Name, Business License #,
+  Address, City, State, Zip, Contractor's License #, and Contractor's Business
+  Name. Covers contractors licensed or registered with the City of Golden for
+  permitted work, including registered state-licensed plumbers and electricians.
+enabled: false

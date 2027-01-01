@@ -1,0 +1,17 @@
+id: pa-bucks-solebury-township-building-permits
+name: Solebury Township Building Permits (TRAISR)
+records: permits
+trades:
+  - general
+  - construction-trades
+url: https://portal.traisr.com/landing.aspx?OrganizationId=410
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. TRAISR Citizens Portal (OrganizationId=410) for
+  Solebury Township. Landing page lists "Apply For A New Permit" and "Search For
+  An Existing Permit Application" with a "Sign in to continue" heading,
+  indicating account login is required for full permit lookup.
+enabled: false

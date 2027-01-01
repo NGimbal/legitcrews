@@ -1,10 +1,14 @@
 id: nd-electrical-licenses
-name: Electrical licenses
+name: Licensed or registered electrician lookup
+records: licenses
 trades:
   - electrical
-url: https://www.ndseb.com/
+  - low-voltage
+url: https://www.ndseb.com/search-1/lookup-a-licensedorregistered-electrician/
+parent_url: https://www.ndseb.com/search-1/
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. North Dakota State Electrical Board individual lookup for master, journeyman, Class B and power-limited electricians and registered apprentices. Searches by last name only or 4- to 5-digit license/registration number. NDSEB is migrating to a new iMS online system launching February 3, 2027 (legacy system shuts down January 29, 2027)."
 enabled: false

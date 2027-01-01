@@ -1,0 +1,24 @@
+id: va-dpor-class-c-contractors
+name: "DPOR Class C contractors bulk list (2705 C)"
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - low-voltage
+  - landscaping
+  - registered-installer
+  - construction-trades
+url: "https://www.dpor.virginia.gov/sites/default/files/Records%20and%20Documents/Regulant%20List/2705c__crnt.txt"
+parent_url: "https://www.dpor.virginia.gov/RegulantLists"
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: "Parent catalog page opened December 29, 2026; schema verified against sibling file 2703__crnt.txt on the same date. Free ASCII tab-delimited text file for active Class C contractors (over $1,000 to under $30,000 per contract), updated every 5 business days (usually Mondays; last updated December 22, 2026). Same 20-column tab-delimited layout including LICENSE RANK, LICENSE SPECIALTY, expiration date, address, and email; phone numbers omitted."
+enabled: false

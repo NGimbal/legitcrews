@@ -1,0 +1,21 @@
+id: co-arapahoe-aurora-contractor-licenses
+name: City of Aurora Online Contractor Lookup
+records: licenses
+trades:
+  - general
+  - light-commercial
+  - home-improvement
+  - roofing
+  - hvac
+  - fire-protection
+  - public-work
+  - registered-installer
+  - construction-trades
+url: https://coaapps.auroragov.org/OnlineContractorLookup/
+parent_url: https://www.auroragov.org/business_services/building_division/contractor_licensing_and_lookup
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public ASP.NET directory with no login and no CAPTCHA. Renders a full HTML table of Commercial Building Contractors by default (hundreds of rows per category) and supports searching by business name or filtering by license type (Commercial/Residential/Limited Commercial Building, Mechanical Systems, Roofing, Remodeling, Demolition, Sign, Swimming Pool, Mobile Home Installer, Right of Way, Fire Alarm/Extinguishing/Sprinkler/Underground Fire, Fuel Tank, Emergency Responder Radio). Fields: Business, License, Street, City_Zip, Phone_Number, Email. Does not include state-licensed electricians or plumbers."
+enabled: false

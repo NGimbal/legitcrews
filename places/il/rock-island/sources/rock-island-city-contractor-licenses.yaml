@@ -1,0 +1,26 @@
+id: il-rock-island-city-contractor-licenses
+name: City of Rock Island Contractor License Search (Tyler Civic Access)
+records: licenses
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - construction-trades
+url: https://cityofrockislandil-energovweb.tylerhost.net/apps/civic-access-public/public-records
+parent_url: https://cityofrockislandil-energovweb.tylerhost.net/apps/civic-access-public/home
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies EnerGov / Civic Access Public
+  Records search for the City of Rock Island (home page states tool searches
+  permits, plans, inspections, code cases, requests, and licenses, with Advanced
+  search and Export button; no login required to view search page, no CAPTCHA
+  observed). Covers registered General, Mechanical/HVAC, Electrical, and
+  Plumbing contractors. Initial empty load displayed an error banner in headless
+  scrape; test an interactive keyword/license search in a browser to confirm
+  exposed fields and export behavior before enabling.
+enabled: false

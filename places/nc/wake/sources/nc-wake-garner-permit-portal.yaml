@@ -1,0 +1,19 @@
+id: nc-wake-garner-permit-portal
+name: Town of Garner SmartGov Permit and Inspection Portal
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - construction-trades
+url: https://twn-garner-nc.smartgovcommunity.com/Public/Home
+parent_url: https://www.garnernc.gov/departments/inspections/required-building-inspections
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Granicus SmartGov Public Portal for Town of Garner building and trade permits. Public Parcel Search (/Parcels/ParcelHome) and public permit Reports (/Public/ReportsView, including Issued Permits with Valuation, Applications Received, and Permit Detail Statistics) are accessible without login or CAPTCHA; My Portal requires login.
+enabled: false

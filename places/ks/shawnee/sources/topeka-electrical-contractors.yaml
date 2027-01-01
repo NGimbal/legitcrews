@@ -1,0 +1,13 @@
+id: ks-shawnee-topeka-electrical-contractors
+name: City of Topeka Licensed Electrical Contractors Roster (PDF)
+records: licenses
+trades:
+  - electrical
+url: https://files.topeka.gov/business/general/contractor_information/licensed_electricalcontractors.pdf
+parent_url: https://topeka.gov/business/contractor_information/index.php
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. 5-page PDF roster ('City of Topeka Licensed Contractors as of 8/6/2024') linked under Related Links on Topeka's Contractor Information page; no login or CAPTCHA. Lists ~214 Electrical Contractors with columns: company name, PHONE_WORK, and license category. Snapshot dated August 6, 2024."
+enabled: false

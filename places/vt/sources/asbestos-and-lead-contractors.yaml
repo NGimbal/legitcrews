@@ -1,0 +1,14 @@
+id: vt-asbestos-and-lead-contractors
+name: "Asbestos and lead licensed contractors"
+records: licenses
+trades:
+  - home-improvement
+  - construction-trades
+url: "https://vtalrp.imagetrendlicense.com/lms/public/portal#/lookup"
+parent_url: "https://www.healthvermont.gov/environment/asbestos-lead-requirements/look-licensed-asbestos-and-lead-contractors"
+format: portal
+schedule: weekly
+access: unchecked
+checked: seen
+notes: "Parent lookup guide on healthvermont.gov opened December 29, 2026. Links to the Vermont Department of Health Asbestos and Lead Regulatory Program (ALRP) ImageTrend portal for searching licensed asbestos abatement, consulting and analytical companies, lead abatement and consulting companies, and Lead-Safe RRPM firms and supervisors."
+enabled: false

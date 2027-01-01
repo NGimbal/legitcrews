@@ -1,10 +1,20 @@
 id: mt-contractor-registration
-name: Contractor registration
+name: DLI Citizen Portal and Licensee Mailing Lists
+records: licenses
 trades:
+  - contractor
   - general
-url: https://erd.dli.mt.gov/
+  - roofing
+  - hvac
+  - electrical
+  - plumbing
+  - fire-protection
+  - construction-trades
+url: https://aca-prod.accela.com/POL/Default.aspx
+parent_url: https://boards.bsd.dli.mt.gov/_global-pages/additional-license-information/licensee-mailing-lists
 format: portal
 schedule: weekly
 access: unchecked
-checked: seen
+checked: opened
+notes: "Opened December 29, 2026. DLI Accela Citizen Access portal (reached via ebiz.mt.gov/POL/home.aspx) for Professional and Occupational Licensing. Per the DLI Licensee Mailing Lists parent page, users can search licensees and download bulk lists of license holders by license type; phone numbers are excluded from downloadable lists. Covers CCL, ICEC, electrical, plumbing, fire protection, elevator, and other DLI programs."
 enabled: false

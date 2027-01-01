@@ -1,0 +1,26 @@
+id: fl-hillsborough-tampa-accela-building-permits
+name: City of Tampa Accela Building Permit Search
+records: permits
+trades:
+  - contractor
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+url: https://aca-prod.accela.com/Tampa/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://www.tampa.gov/guide/permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access Building module public search
+  for City of Tampa residential, commercial, and utility permits. No login or
+  CAPTCHA required on initial search form. Searchable by Record Number (e.g.,
+  BLD-XX-XXXXXXX), Record Type, Project Name, Start/End Date, License Type,
+  State License Number, First/Last Name, Name of Business, Business License #,
+  Street Address, and Parcel No.; supports % wildcards and includes contractor
+  license details.
+enabled: false

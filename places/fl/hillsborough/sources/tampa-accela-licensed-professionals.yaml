@@ -1,0 +1,25 @@
+id: fl-hillsborough-tampa-accela-licensed-professionals
+name: City of Tampa Accela Licensed Professional Search
+records: licenses
+trades:
+  - contractor
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+url: https://aca-prod.accela.com/Tampa/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y
+parent_url: https://www.tampa.gov/construction-services/contractor-resources
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access public licensee search for
+  contractors registered with the City of Tampa Construction Services Division.
+  No login or CAPTCHA required on initial search form. Searchable by License
+  Type, License Number, License State, First/Last Name, Business Name, Business
+  License #, City, State, Zip, Phone, Contractor's License #, and Contractor's
+  Business Name.
+enabled: false

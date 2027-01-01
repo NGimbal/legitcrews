@@ -1,0 +1,25 @@
+id: ky-fayette-building-permits
+name: Lexington-Fayette Accela Citizen Access Building Permits Search
+records: permits
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - contractor
+url: https://aca-prod.accela.com/LEXKY/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://aca-prod.accela.com/LEXKY/Default.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Live Accela Citizen Access (LEXKY) Building
+  Inspection "Search for Records" portal; public search works without login or
+  CAPTCHA. Supports date-range queries (Start Date / End Date), Record Number,
+  Record Type, Project Name, License Type, Registration Number, Contractor
+  First/Last Name, Name of Business, Business License #, Street Address and
+  Parcel No. Covers residential and commercial building permits, electrical
+  permits, certificates of occupancy and contractor registration applications
+  across Fayette County. No bulk building permits FeatureServer or CSV is
+  published on data.lexingtonky.gov.
+enabled: false

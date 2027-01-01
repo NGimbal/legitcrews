@@ -1,0 +1,20 @@
+id: mo-cole-jefferson-city-plumbing-contractors
+name: Jefferson City Licensed Plumbing Contractors Roster
+records: licenses
+trades:
+  - plumbing
+url: https://www.jeffersoncitymo.gov/List%20of%20Plumbing%20%20Contractors%20July%201%202026.pdf?t=202607011609110
+parent_url: https://www.jeffersoncitymo.gov/government/building_regulations/contractor_licensing/plumbing.php
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Three-page public PDF roster titled "City of
+  Jefferson City Licensed Plumbing Contractors 2026" (updated July 1, 2026),
+  no login or CAPTCHA required. Lists 44 licensed plumbing contractors with
+  PC-prefixed license numbers (PC00xxxx), company name, scope (R=Residential,
+  C=Commercial, B=Both), owner, master plumber, mailing address, business and
+  cell phone numbers, and email. Because the PDF filename embeds the update
+  month and year, discover the current PDF link dynamically from parent_url.
+enabled: false

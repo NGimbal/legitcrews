@@ -1,0 +1,12 @@
+id: fl-contractor-discipline
+name: "Licensed contractor discipline"
+trades:
+  - construction-trades
+url: "https://www2.myfloridalicense.com/pro/cilb/reports/contractor_disc_lic_2627.csv"
+parent_url: "https://www2.myfloridalicense.com/construction-industry/public-records/"
+format: csv
+schedule: monthly
+access: unchecked
+checked: seen
+notes: "Linked from the construction public records page, one file per fiscal year from 2021-22 to 2026-27. The same page links unlicensed activity (contractor_disc_ula_YYYY.csv) and recovery fund (contractor_disc_rf_YYYY.csv) discipline files. File contents not read."
+enabled: false

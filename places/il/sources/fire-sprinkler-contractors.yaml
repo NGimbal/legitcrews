@@ -1,0 +1,13 @@
+id: il-fire-sprinkler-contractors
+name: OSFM licensed fire sprinkler contractors
+records: licenses
+trades:
+  - fire-protection
+url: https://sfm.illinois.gov/content/dam/soi/en/web/sfm/sfmdocuments/documents/firepreventiondocs/fp-licensedfiresprinklercontractors.pdf
+parent_url: https://sfm.illinois.gov/iam/business/fire-sprinkler-contractor-information.html
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free PDF roster published by the Office of the State Fire Marshal listing active Fire Sprinkler Contractor Licenses (FSC prefix) and Fire Sprinkler Inspector Licenses (FSI prefix). Grouped by company name and mailing address with columns for license number, start date, expiration date and license type (including inspector name for FSI rows)."
+enabled: false

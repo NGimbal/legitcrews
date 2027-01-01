@@ -1,0 +1,25 @@
+id: co-douglas-lone-tree-permits
+name: City of Lone Tree Building Permits (Accela)
+records: permits
+trades:
+  - general
+  - roofing
+  - hvac
+  - electrical
+  - plumbing
+  - gas
+  - construction-trades
+url: https://aca-prod.accela.com/LONETREE/Cap/CapHome.aspx?module=Permits&TabName=Home
+parent_url: https://aca-prod.accela.com/LONETREE/Default.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access portal for City of Lone Tree
+  Building Permits. Anonymous public search is available without login or
+  CAPTCHA; searchable by Site Address, Licensed Professional/Contractor
+  Information, Parcel Number, Record Information, or Contact. Note that Lone
+  Tree does not issue local trade contractor licenses, only municipal business
+  licenses.
+enabled: false

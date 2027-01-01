@@ -1,0 +1,16 @@
+id: oh-portage-water-sewer-contractors
+name: Portage County Water Resources Registered Sewer & Water Contractors
+records: licenses
+trades: [plumbing, construction-trades]
+url: https://www.portagecounty-oh.gov/water-resources/files/2026-2027-registered-contractor-list-0
+parent_url: https://www.portagecounty-oh.gov/water-resources/pages/permits-rates
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Direct 4-page PDF (no login or CAPTCHA) updated
+  November 16, 2026 listing roughly 62 paid 2026-2027 sewer builders and water
+  contractors registered with Portage County Water Resources. Each entry includes
+  company name, county Cert #, street address, city/state/ZIP and phone number.
+enabled: false

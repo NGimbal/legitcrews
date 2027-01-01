@@ -1,0 +1,18 @@
+id: ky-jefferson-louisville-accela-building-permits
+name: Metro Business Portal building permit search
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - general
+  - electrical
+  - hvac
+  - fire-protection
+url: https://aca-prod.accela.com/LJCMG/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://louisvilleky.gov/government/construction-review/search-permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Live Accela Citizen Access (LJCMG) public search for Louisville Metro building, electrical, mechanical, fire and wrecking permits, checked December 29, 2026. No login required; supports searching by Record Number, Record Type, License Type, License Number, Name of Business, Site Address, Parcel Number and date range. Covers both active and historical permits, complementing the active-only ArcGIS open data layer and the frozen 437,035-row historical LOJIC permits layer last edited June 19, 2022."
+enabled: false

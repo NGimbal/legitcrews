@@ -1,6 +1,6 @@
 ---
 title: "How to check a contractor's license in Westchester County"
-description: "Which Westchester County lookup to use for plumbers, electricians and home improvement contractors, and what a license leaves out."
+description: "We show you which Westchester County lookup to use for plumbers, electricians and home improvement contractors, and what a license doesn't tell you."
 updated: 2026-12-29
 ---
 

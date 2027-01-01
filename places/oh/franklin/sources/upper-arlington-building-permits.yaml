@@ -1,0 +1,19 @@
+id: oh-franklin-upper-arlington-building-permits
+name: City of Upper Arlington Building Permits (OpenGov)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - construction-trades
+url: "https://upperarlingtonoh.portal.opengov.com/"
+parent_url: "https://www.upperarlingtonoh.gov/235/Community-Development-Department"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. OpenGov (ViewpointCloud) Permit and Registration Portal for the City of Upper Arlington. Landing page exposes a public Search bar without login (Cloudflare Turnstile and reCAPTCHA keys present in portal config; backed by ViewpointCloud GraphQL endpoints). Covers residential and commercial building permits, trade permits, zoning, right-of-way, and commercial fire permits."
+enabled: false

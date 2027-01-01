@@ -1,0 +1,21 @@
+id: fl-pinellas-pcclb-contractor-search
+name: PCCLB Contractor Search
+records: licenses
+trades:
+  - construction-trades
+  - contractor
+  - electrical
+  - gas
+  - general
+  - hvac
+  - low-voltage
+  - plumbing
+  - roofing
+url: https://contractorsearch.pcclb.com/
+parent_url: https://www.pcclb.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public WordPress/AccelaConnect lookup portal (no login or CAPTCHA required) operated by the Pinellas County Construction Licensing Board (PCCLB). Supports searching by Name, Organization/Establishment Name, License Number, City, or License Type. Results table columns: License Type, Contractor, Business Name, Contact Info, Status (A=Active, I=Inactive, P=Pending, R=Revoked, S=Suspended, E=Expired, O=On Hold), License, and Expiration Date. Covers county-certified contractors (C-) and journeymen (J-) across Pinellas County and all 24 municipalities; state-certified contractors no longer register with PCCLB under 2024 HB 1483."
+enabled: false

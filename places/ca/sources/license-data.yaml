@@ -1,16 +1,23 @@
 id: ca-license-data
-name: License data downloads
+name: "CSLB master list of licensed contractors"
+records: licenses
 trades:
   - general
+  - home-improvement
   - electrical
   - plumbing
   - hvac
   - roofing
   - landscaping
-url: https://www.cslb.ca.gov/onlineservices/dataportal/
+  - low-voltage
+  - fire-protection
+  - registered-installer
+  - construction-trades
+url: "https://www.cslb.ca.gov/onlineservices/dataportal/ContractorList"
+parent_url: "https://www.cslb.ca.gov/onlineservices/dataportal/"
 format: csv
 schedule: weekly
 access: unchecked
-checked: unverified
-notes: Bulk list by license class and county. Try this source before the lookup
+checked: opened
+notes: "Opened December 29, 2026. Free bulk downloads in CSV or Excel (.xls) format split into three statewide files: License Master (license number, business name, address, phone, status, issue/expiration dates, classifications, bond, and workers' comp), Personnel (associated names, titles, classifications, bond), and Workers' Compensation (coverage type, insurer, policy number, dates). Covers currently renewed and expired-but-renewable (within 5 years) licenses; cancelled, revoked, and non-renewable expired licenses are excluded. The parent Data Portal also offers county and classification filtered Excel downloads."
 enabled: false

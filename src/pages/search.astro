@@ -1,0 +1,15 @@
+---
+import Site from '../layouts/Site.astro'
+---
+
+<Site title="Search contractors, licenses and places" description="Search verified contractors, trade licenses, building permits and places across the United States." hidden={true}>
+<div class="wrap page-wide">
+<h1>Search LegitCrews</h1>
+<p class="lede">Look up licensed contractors, trade license numbers, building permits and local licensing rules.</p>
+<form class="search-form-lg" action="/search/" method="get" role="search">
+<input type="search" name="q" placeholder="Business name, license number, city, or county…" aria-label="Search">
+<button type="submit" class="button">Search</button>
+</form>
+<p class="note">Start with <a href="/ny/">New York State</a>, <a href="/ny/new-york-city/">New York City</a>, or <a href="/ny/erie/buffalo/">Buffalo</a>. That's where we have live contractor records.</p>
+</div>
+</Site>

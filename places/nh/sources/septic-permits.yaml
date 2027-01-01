@@ -1,0 +1,13 @@
+id: nh-septic-permits
+name: "Subsurface septic system permit search"
+records: permits
+trades:
+  - construction-trades
+url: "https://onestop.des.nh.gov/ords/r/apex_whs/ssbonestop/ssbquery"
+parent_url: "https://www.des.nh.gov/land/septic-systems/septic-designer-and-installer"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. NHDES Subsurface Applications Status Query (SSBOneStop) covering state septic system approvals from 1967-1986 and 2016-present (1986-2016 records are being digitized). Searchable by property owner, address, designer, installer or approval number. Direct requests redirect to /ssbonestop/home to initialize an APEX session."
+enabled: false

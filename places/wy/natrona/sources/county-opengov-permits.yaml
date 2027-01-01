@@ -1,0 +1,19 @@
+id: wy-natrona-county-opengov-permits
+name: Natrona County OpenGov Building Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - roofing
+  - construction-trades
+url: "https://natronacountywy.portal.opengov.com/search"
+parent_url: "https://www.natronacounty-wy.gov/170/Building-Inspection"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. OpenGov (ViewPoint Cloud) public records search for unincorporated Natrona County building permits (commercial, residential, electrical, plumbing, mechanical, roof, demolition, mobile home, deck, propane dispenser, sign, and tower permits). Public search by address (Locations) or record number (Records) loads without login; verify whether detail views expose contractor name, license number, and historical date range, and check for Turnstile/reCAPTCHA triggers on automated queries."
+enabled: false

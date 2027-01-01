@@ -8,7 +8,7 @@ trades:
 url: https://data.buffalony.gov/resource/xu7s-vsr5.json
 format: api
 schedule: weekly
-access: unchecked
+access: allowed
 checked: opened
-notes: Updated December 29, 2026. Type, status, expiry, business name, applicant, day phone
-enabled: false
+notes: Updated December 29, 2026. Type, status, expiry, business name, applicant, day phone. Verified robots.txt and Socrata JSON API on December 30, 2026.
+enabled: true

@@ -1,12 +1,14 @@
 id: co-license-data
-name: State license data
+name: "State license data"
+records: licenses
 trades:
   - electrical
   - plumbing
-url: https://data.colorado.gov/d/7s5z-vewr
+url: "https://data.colorado.gov/api/v3/views/7s5z-vewr/export.csv"
+parent_url: "https://data.colorado.gov/d/7s5z-vewr"
 format: csv
 schedule: weekly
 access: unchecked
-checked: seen
-notes: Covers contractors and individuals. Reloads daily
+checked: opened
+notes: "Opened December 29, 2026. Public-domain Colorado Information Marketplace (Socrata) dataset of all DORA Division of Professions and Occupations licenses (about 1.63M rows, 24 columns), updated nightly after midnight. Also queryable via Socrata API at https://data.colorado.gov/resource/7s5z-vewr.json and filtered CSV at https://data.colorado.gov/resource/7s5z-vewr.csv (filter by licensetype such as EC, ME, JW, RW, APE, PC, MP, JP, RP, AP, WC, WI, WP). Columns include lastName, firstName, middleName, suffix, entityName, city, state, mailZipCode, licensePrefix (licensetype), subCategory, licenseNumber, licenseFirstIssueDate, licenseLastRenewedDate, licenseExpirationDate, and licenseStatusDescription."
 enabled: false

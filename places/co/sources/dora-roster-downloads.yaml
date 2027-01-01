@@ -1,0 +1,13 @@
+id: co-dora-roster-downloads
+name: "DORA licensee and discipline roster downloads"
+records: licenses
+trades:
+  - electrical
+  - plumbing
+url: "https://apps2.colorado.gov/dora/licensing/Lookup/GenerateRoster.aspx"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free on-demand roster generator for DORA licensees with public disciplinary actions (case number, public action description, effective date, end date). Includes all Electrical codes (EC, ME, JW, RW, APE, and work permits) and Plumbers codes (PC, MP, JP, RP, AP, WC, WI, WP, and work permits) at no fee."
+enabled: false

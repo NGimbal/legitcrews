@@ -1,0 +1,13 @@
+id: ks-johnson-lenexa-building-permits
+name: Lenexa Licensing and Permitting Portal (Accela)
+records: permits
+trades:
+  - contractor
+url: https://aca-prod.accela.com/LENEXA/Default.aspx
+parent_url: https://www.lenexa.com/Business-Development/Design-Construction/Residential-Construction
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "City of Lenexa Accela Citizen Access portal for building permits, planning applications, inspection scheduling, and Lenexa business licenses (checked December 29, 2026). No public bulk permit download or open-data API was found for Lenexa."
+enabled: false

@@ -1,0 +1,27 @@
+id: mo-newton-neosho-building-permits
+name: City of Neosho CivicGov Public Records Search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://www.civicgov4.com/mo_neosho/portal/index.php?r=publicRecordsSearch/index
+parent_url: https://neoshomo.gov/170/Building-Inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CivicPlus Community Development 4.0 (CivicGov)
+  Citizen Portal public records search. No login and no CAPTCHA required to
+  search (account registration is only required to submit permit applications).
+  Searches permits, licenses, projects, complaints, and violations by street
+  address (Location) or Parcel Number; paginated results table shows Parcel
+  Number, Location, City, State, Zip, and record detail links. No bulk export or
+  date-range filter on the search page; verify whether detail views include
+  contractor name and permit issue dates before enabling.
+enabled: false

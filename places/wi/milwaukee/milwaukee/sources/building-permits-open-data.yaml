@@ -1,0 +1,15 @@
+id: wi-milwaukee-milwaukee-building-permits-open-data
+name: Open Data residential and commercial permit work data
+records: permits
+trades:
+  - contractor
+  - general
+  - construction-trades
+url: https://data.milwaukee.gov/dataset/buildingpermits/resource/828e9630-d7cb-42e4-960e-964eae916397
+parent_url: https://data.milwaukee.gov/dataset/buildingpermits
+format: csv
+schedule: monthly
+access: unchecked
+checked: seen
+notes: "CKAN Open Data portal dataset maintained by DNS, updated monthly. On December 29, 2026, automated fetch of data.milwaukee.gov hit a browser-verification challenge (HTTP 403), so marked seen rather than opened. Published columns include _id, Date Opened, Address, Record ID, Permit Type, Status, Date Issued, Construction Total Cost, Use of Building, and Dwelling units impact; use Accela LMS for contractor details."
+enabled: false

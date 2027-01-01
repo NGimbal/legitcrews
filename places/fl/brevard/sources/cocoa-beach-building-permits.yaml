@@ -1,0 +1,24 @@
+id: fl-brevard-cocoa-beach-building-permits
+name: City of Cocoa Beach OpenGov Permitting Portal
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+  - contractor
+url: https://cocoabeachfl.portal.opengov.com/
+parent_url: https://www.cityofcocoabeach.com/135/Development-Services
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (ViewPoint Cloud) portal for City of Cocoa
+  Beach Development Services (BLDG - Building Permit and related permits). Public
+  search bar is available without login backed by ViewPoint Cloud GraphQL API
+  (search.viewpointcloud.com/graphql); portal config includes reCAPTCHA and
+  Cloudflare Turnstile keys for form submissions.
+enabled: false

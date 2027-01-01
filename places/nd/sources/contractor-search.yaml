@@ -1,10 +1,18 @@
 id: nd-contractor-search
 name: Contractor search
+records: licenses
 trades:
+  - contractor
   - general
+  - home-improvement
+  - roofing
+  - hvac
+  - public-work
 url: https://firststop.sos.nd.gov/search/contractor
+parent_url: https://www.sos.nd.gov/business/licensing-registration/contractors
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Public FirstStop portal run by the North Dakota Secretary of State; no login required. Covers active Class A, B, C and D contractors licensed under NDCC ch. 43-07 for jobs exceeding $4,000. The Secretary of State plans a FirstStop portal upgrade in Spring 2027."
 enabled: false

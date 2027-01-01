@@ -1,0 +1,21 @@
+id: mn-hennepin-brooklyn-center-ims-contractors
+name: Brooklyn Center iMS Business and Contractor Registration Search
+records: licenses
+trades:
+  - hvac
+  - gas
+  - contractor
+  - construction-trades
+url: https://brooklyncenter.ims16.com/ims/Account/Anonymous
+parent_url: https://www.brooklyncentermn.gov/government/departments/community-development/building-construction-regulations-permits/contractor-license-requirements
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Intuitive Municipal Solutions (iMS) guest-accessible portal
+  (no login or CAPTCHA after loading the anonymous entry URL, which establishes a guest
+  session and exposes Search Business/Contractors at /ims/Find3?cat=Pros). Covers Brooklyn
+  Center locally licensed mechanical and signhanger contractors as well as registered
+  permit contractors.
+enabled: false

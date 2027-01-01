@@ -1,0 +1,19 @@
+id: ma-suffolk-boston-historical-permit-documents
+name: ISD ScerIS historical permit document search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - gas
+  - fire-protection
+  - hvac
+url: https://scerisecm.boston.gov/ScerIS/CmPublic/#/SearchCriteria?f=11
+parent_url: https://www.boston.gov/departments/inspectional-services/how-find-historical-permit-records
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Public ScerIS ECM document repository for scanned Boston ISD permit records (short form, long form, erect, foundation, demolition, electrical, fire warning, plumbing, gas, sprinkler, sheet metal, certificates of occupancy, and Board of Appeal decisions). Checked December 29, 2026. Searchable by street number, street name, ward, parcel, document type, permit date, and permit number; returns scanned document images rather than structured tabular data."
+enabled: false

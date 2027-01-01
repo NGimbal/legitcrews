@@ -1,0 +1,26 @@
+id: nj-burlington-mount-laurel-permits
+name: Mount Laurel Township Construction Permit Search (FastTrackGov)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - home-improvement
+url: https://mountlaureltwpnj.portal.fasttrackgov.com/Permits/Search.aspx?microapp=c
+parent_url: https://mountlaureltwpnj.portal.fasttrackgov.com/Common/ApplicationLinks.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Mitchell Humphrey FastTrackGov public UCC
+  construction permit search portal for Mount Laurel Township — no login and no
+  CAPTCHA required. Searchable by Permit Type, Open/Closed/All status,
+  Application Date range, Application ID or Permit Number, Violation ID,
+  Contractor/Agent, Street Number, Street Name, City, Block, Lot, Qualifier, and
+  Postal Code. Search results and detail pages (Inquiry.aspx) include permit
+  number, permit type, work description, status, site address, contractor name,
+  and application date.
+enabled: false

@@ -1,0 +1,19 @@
+id: ky-state-permits
+name: "DHBC SmartGov permitting portal"
+records: permits
+trades:
+  - general
+  - plumbing
+  - hvac
+  - electrical
+  - fire-protection
+  - registered-installer
+  - construction-trades
+url: "https://dept-hbc-ky.smartgovcommunity.com/Public/Home"
+parent_url: "https://dhbc.ky.gov/newstatic_Info.aspx?static_ID=625&menuid=63"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Granicus SmartGov portal for Department of Housing, Buildings and Construction permit applications and plan reviews across Building Code Enforcement, Plumbing, HVAC, Electrical (state-owned or leased properties only; private-property electrical permits are local), Manufactured Housing and Fire Prevention. Applying or viewing project status requires a Kentucky Online Gateway account. The public Documents tab hosts the Expanded Jurisdiction Roster PDF; the public Reports tab listed no public permit extracts when checked."
+enabled: false

@@ -1,0 +1,27 @@
+id: il-dupage-naperville-civic-access
+name: Naperville Civic Access Permitting & Licensing Portal
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - fire-protection
+  - low-voltage
+  - construction-trades
+url: https://napervilleil-energovweb.tylerhost.net/apps/SelfService#/search
+parent_url: https://www.naperville.il.us/181/Building-Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self-Service
+  (Angular SPA) for the City of Naperville covering residential and commercial
+  building permits, trade permits, inspections, and electrical contractor
+  registrations. Requires JS rendering to inspect exact searchable fields and
+  confirm whether contractor names or electrical registrations are publicly
+  queryable without login.
+enabled: false

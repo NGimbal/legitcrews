@@ -1,0 +1,24 @@
+id: co-jefferson-building-permits-portal
+name: Jefferson County Citizen Portal Permit Search (AMANDA)
+records: permits
+trades:
+  - general
+  - hvac
+  - roofing
+  - electrical
+  - plumbing
+  - construction-trades
+url: https://citizenportal.jeffco.us/citizenportal/app/public-search
+parent_url: https://www.jeffco.us/2195/Online-Services
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Unincorporated Jefferson County AMANDA 7 Citizen
+  Portal public search SPA (returns HTTP 404 on deep link while rendering the
+  full Angular search app; no login or CAPTCHA required for public search).
+  Provides Address, Permit, Advanced, and Reports tabs ("Search for a Licence or
+  Permit by property") covering unincorporated Jeffco permit history, inspection
+  results, and contractor license records.
+enabled: false

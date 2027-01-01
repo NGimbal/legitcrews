@@ -1,0 +1,14 @@
+id: ar-plumbing-and-natural-gas
+name: ADH Plumbing and Natural Gas licensees lookup
+records: licenses
+trades:
+  - plumbing
+  - gas
+url: "https://adhplumbinghvacrlookup.arkansas.gov/"
+parent_url: "https://healthy.arkansas.gov/programs-services/licensing-military-member-licensure-permits-plan-reviews/plumbing-natural-gas-health-code/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Official Arkansas Department of Health lookup for licensed master and journeyman plumbers, gas fitters, and apprentices. Displays Licensee Name, License Type, License Number, Expiration Date, Phone Number, Address 1, Address 2, City, State, and Zip Code."
+enabled: false

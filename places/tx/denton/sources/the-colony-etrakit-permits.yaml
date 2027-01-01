@@ -1,0 +1,18 @@
+id: tx-denton-the-colony-etrakit-permits
+name: City of The Colony Building Permit Search (eTRAKiT)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: "https://tcol-trk.aspgov.com/eTrakit/Search/permit.aspx"
+parent_url: "https://tcol-trk.aspgov.com/eTrakit/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. CentralSquare eTRAKiT public permit search accessible without login or CAPTCHA. Supports Search By, Search Operator, and Search Value queries across City of The Colony permits."
+enabled: false

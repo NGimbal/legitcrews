@@ -1,13 +1,21 @@
 id: hi-state-license-search
-name: State license search
+name: "MyPVL public license search"
+records: licenses
 trades:
   - general
   - electrical
   - plumbing
+  - hvac
   - roofing
-url: https://mypvl.dcca.hawaii.gov/public-license-search/
+  - fire-protection
+  - gas
+  - landscaping
+  - low-voltage
+  - construction-trades
+url: "https://mypvl.dcca.hawaii.gov/public-license-search/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Unified DCCA Professional and Vocational Licensing Division lookup covering the Contractors License Board (Class A, B and C contractors), Board of Electricians and Plumbers, and Elevator Mechanics Licensing Board. Search by name, license number (supports comma-separated lists of license numbers) or license type; returns name, license number, license type and location. Updated daily Monday through Friday except state holidays."
 enabled: false

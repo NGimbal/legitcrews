@@ -1,0 +1,29 @@
+id: mo-miller-osage-beach-building-permits
+name: Osage Beach Monthly Building Permit Valuation & Fee Reports
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://osagebeach-mo.gov/Archive.aspx?AMID=93
+parent_url: https://osagebeach-mo.gov/859/Building-Department
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CivicPlus Archive Center listing monthly Tyler
+  Incode "Project Valuation and Fee Report" PDFs from January 2011 through
+  September 2025 (176+ monthly PDFs; no login or CAPTCHA required). Verified
+  the September 2025 PDF (Archive.aspx?ADID=4321, 5 pages, 25 projects / 35
+  segments, $3,180,113 valuation). Each report contains fixed-width tabular
+  rows with PROJECT (permit number), ISSUE DATE, NAME (owner/project),
+  LOCATION (street address), CONTRACTOR (short name/code or OWNER),
+  DESCRIPTION, PROJ TYPE, SEGMENT, SEGMENT DT, BUILDING CODE, SEG. CONT.,
+  VALUATION, and FEE. Covers residential and commercial building, electrical,
+  mechanical/HVAC, plumbing, excavating/grading, sign, right-of-way, water, and
+  sewer permits. Note: Osage Beach straddles Camden and Miller counties.
+enabled: false

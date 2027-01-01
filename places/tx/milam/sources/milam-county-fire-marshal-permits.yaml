@@ -1,0 +1,31 @@
+id: tx-milam-fire-marshal-permits
+name: Milam County Fire Marshal Construction Permits
+records: permits
+trades:
+  - contractor
+  - fire-protection
+  - general
+  - light-commercial
+  - low-voltage
+url: https://www.milamcountypermits.com/public/permits/list
+parent_url: https://www.milamcountypermits.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. FireInspection360 public web portal for the Milam
+  County Fire Marshal's Office; no login or CAPTCHA required to browse or view
+  permit details. Displays construction permits in unincorporated Milam County
+  with activity within the past 36 months (37 permits total across paginated
+  15-row pages as of December 30, 2026), covering commercial, public, and
+  multi-family building permits, site/civil, bulk fuel/storage tanks,
+  standpipes, fire sprinkler systems, fire alarm systems, and ERRCS/DAS
+  installations. Summary table fields: Type, Property or Project, Address,
+  Permit #, Permit Type, Status, Status Date. Each Permit # links to a public
+  detail page (/public/permits/details/<id>) with Property, Address, Municipal
+  Jurisdiction, ESD Jurisdiction, Fire Response Area, Project, Scope of Work,
+  Applicant (contractor or company name), Fire Code (2024 IFC), Submitted,
+  Approved, and Expired dates, and Inspection statuses. Does not include
+  contractor license numbers or single-family residential permits.
+enabled: false

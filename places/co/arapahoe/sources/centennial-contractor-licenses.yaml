@@ -1,0 +1,23 @@
+id: co-arapahoe-centennial-contractor-licenses
+name: City of Centennial EnerGov Self-Service Portal — Contractor Licenses
+records: licenses
+trades:
+  - general
+  - light-commercial
+  - home-improvement
+  - roofing
+  - hvac
+  - low-voltage
+  - landscaping
+  - public-work
+  - electrical
+  - plumbing
+  - construction-trades
+url: https://cityofcentennialco-energovweb.tylerhost.net/apps/selfservice#/search
+parent_url: https://www.centennialco.gov/Online-Services/Apply-or-Renew-a-Contractor-License
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self Service SPA ('Public Information' search) with no login required and built-in Filter Results and Export Options. Covers Centennial General Contractor Classes A/B/C, HVAC, Roofing/Carpentry/Trade Contractors, Low Voltage, Asphalt Paving, Concrete & Form, Demolition, Excavating, Utility, Master Plumber Class A, and Electrical registrations."
+enabled: false

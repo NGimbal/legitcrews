@@ -1,0 +1,13 @@
+id: ar-electrical-roster
+name: State Board of Electrical Examiners roster search
+records: licenses
+trades:
+  - electrical
+url: "https://labor.arkansas.gov/licensing/board-of-electrical-examiners/state-board-of-electrical-examiners-roster/"
+parent_url: "https://labor.arkansas.gov/resources/rosters/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free online search for Arkansas master, journeyman, residential master, residential journeyman, air conditioning, industrial maintenance, and sign electricians plus registered apprentices. Supports report export up to 3,000 records per query (narrow search criteria if results exceed 3,000)."
+enabled: false

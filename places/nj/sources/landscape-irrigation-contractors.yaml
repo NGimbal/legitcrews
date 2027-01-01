@@ -1,0 +1,13 @@
+id: nj-landscape-irrigation-contractors
+name: Landscape irrigation contractor business permits
+records: licenses
+trades:
+  - landscaping
+url: https://njdca.blob.core.windows.net/lic/reports/permits.pdf
+parent_url: https://www.nj.gov/dca/codes/advisory/Landscp_Irr_Cont.shtml
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: "Parent page opened December 29, 2026. DCA Board of Landscape Irrigation Contractors PDF listing active landscape irrigation business permits. A companion PDF of individually certified landscape irrigation contractors is posted at https://njdca.blob.core.windows.net/lic/reports/licenses.pdf."
+enabled: false

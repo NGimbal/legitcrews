@@ -1,0 +1,23 @@
+id: tx-collin-plano-contractor-registrations
+name: Plano eTRAKiT Registered Contractors Search
+records: licenses
+trades:
+  - general
+  - contractor
+  - electrical
+  - hvac
+  - plumbing
+  - construction-trades
+url: https://trakit.plano.gov/etrakit_prod/Search/aec.aspx
+parent_url: https://www.plano.gov/contractors-architects
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare eTRAKiT registered contractor lookup
+  (Search/aec.aspx) for the City of Plano. Redirects anonymous requests to
+  login.aspx?lt=either&rd=~/Search/aec.aspx; requires a free Public User account
+  or Contractor Login to search registered general contractors, trade contractors,
+  and subcontractors.
+enabled: false

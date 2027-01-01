@@ -1,0 +1,17 @@
+id: wa-king-bellevue-permits
+name: Bellevue open data building and development permits
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - fire-protection
+url: https://city-of-bellevue-open-data-cobgis.hub.arcgis.com/datasets/bellevue-permits
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. City of Bellevue ArcGIS Hub open-data dataset (cobgis::bellevue-permits, 448,466 records, 1998 to present, refreshed daily around 6 AM PT); no login or CAPTCHA. Includes permit number, permit type/description, address, parcel, status, dates, applicant, owner, contractor/company, and direct link to MyBuildingPermit permit details; supports CSV/GeoJSON export and ArcGIS REST queries.
+enabled: false

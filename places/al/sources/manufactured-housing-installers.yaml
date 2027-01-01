@@ -1,0 +1,13 @@
+id: al-manufactured-housing-installers
+name: "Manufactured housing licensees and installers"
+records: licenses
+trades:
+  - registered-installer
+url: "https://licensesearch.alabama.gov/amhc"
+parent_url: "https://amhc.alabama.gov/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Alabama Manufactured Housing Commission roster search hosted on the state OIT license search platform covering certified manufactured and modular home installers, manufacturers and retailers."
+enabled: false

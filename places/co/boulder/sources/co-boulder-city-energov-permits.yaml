@@ -1,0 +1,24 @@
+id: co-boulder-city-energov-permits
+name: City of Boulder EnerGov CSS Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - construction-trades
+url: https://energovcss.bouldercolorado.gov/EnerGov_Prod/SelfService/#/search
+parent_url: https://bouldercolorado.gov/services/building-permits-and-inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler EnerGov Customer Self-Service (CSS) SPA for
+  City of Boulder building permits, inspections, and case status lookups.
+  Rendered without login wall or CAPTCHA on initial load, though SPA search
+  results load dynamically via XHR. Prefer the public ArcGIS FeatureServer APIs
+  (Construction_Permits and Licensed_Contractors) for bulk automated scraping.
+enabled: false

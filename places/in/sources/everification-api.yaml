@@ -1,0 +1,13 @@
+id: in-everification-api
+name: License verification API
+trades:
+  - plumbing
+  - registered-installer
+url: https://gov.anypoint.mulesoft.com/exchange/portals/state-of-in-iot-ela/2685cd49-8ffb-48ff-ac98-a7940e4dafe1/pla-everification-api
+parent_url: https://www.in.gov/pla/license/download-license-files
+format: api
+schedule: manual
+access: unchecked
+checked: seen
+notes: A search returned this State of Indiana API exchange page for the licensing agency's verification API. The page answers 200 but loads by script, so the terms, the sign-up steps and the fields were not read. The state lookup lists "Verification API User" as a registration type, so expect to need an account.
+enabled: false

@@ -1,0 +1,24 @@
+id: fl-hillsborough-plant-city-maintstar-permits
+name: City of Plant City MaintStar Permitting Portal
+records: permits
+trades:
+  - contractor
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+url: https://h8.maintstar.co/plantcity/portal/#/
+parent_url: https://www.plantcitygov.com/departments/development/building/index.php
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. MaintStar public permitting portal (v26.11) for
+  City of Plant City building, engineering, and planning permits. SPA interface
+  loads without login or CAPTCHA and provides Search (#search) and Map (#map)
+  views; contractor credential approval is required only for permit
+  submissions.
+enabled: false

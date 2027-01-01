@@ -1,0 +1,26 @@
+id: pa-lancaster-east-lampeter-permits
+name: East Lampeter Township Quarterly Building Permits Reports
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+url: https://eastlampetertownship.org/departments/buildingzoning/
+parent_url: https://eastlampetertownship.org/about/archive/building-permits-issued/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 (verified index page and 2026-Q3-Permits-Report.pdf, 5 pages).
+  East Lampeter Township publishes quarterly and annual Building Permits Issued reports from
+  2013 through 2026 Q3 as clean tabular PDFs exported from Excel with no login and no CAPTCHA.
+  Verified columns: Permit #, Type (RBP, CBP, RZBP, CZBP, COM/Fire sprink, COM SIGN), Address,
+  Applicant (lists contractor company names and owner names), Cost of project, Code Fees,
+  L & I, Zoning Permit Fee, Township Admin, Misc, Total Fees, Description, Parcel ID, and Paid
+  date. Does not include contractor license numbers.
+enabled: false

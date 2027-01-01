@@ -1,0 +1,14 @@
+id: mo-mopro-license-downloads
+name: "MO PRO downloadable licensee listings"
+records: licenses
+trades:
+  - electrical
+  - state-occupations
+url: "https://mopro.mo.gov/license/s/license-downloads"
+parent_url: "https://pr.mo.gov/electricalcontractors.asp"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Missouri Division of Professional Registration downloadable listings for active licenses only, updated nightly. Built as a Salesforce Lightning app; selecting a profession (such as Electrical Contractor) to download its file requires interactive browser steps."
+enabled: false

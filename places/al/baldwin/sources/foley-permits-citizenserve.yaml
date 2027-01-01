@@ -1,0 +1,12 @@
+id: al-baldwin-foley-permits-citizenserve
+name: City of Foley Permitting and Licensing (CitizenServe)
+records: permits
+trades: [general, home-improvement, electrical, plumbing, hvac, roofing, construction-trades]
+url: https://www5.citizenserve.com/Portal/?installationid=400
+parent_url: https://cityoffoley.org/building-department/
+format: portal
+schedule: weekly
+access: unchecked
+checked: seen
+notes: "Checked December 30, 2026. Linked from City of Foley Building Department and Revenue Department pages (also via https://www5.citizenserve.com/foley) for permitting, business licensing, code enforcement, engineering, and fire services. Automated scrape of www5.citizenserve.com/foley was blocked; verify in a browser whether public permit search or reports are exposed without login."
+enabled: false

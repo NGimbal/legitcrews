@@ -1,0 +1,13 @@
+id: pa-allegheny-plumbing-licenses-portal
+name: ACHD Citizen Access Portal (Plumbing Licenses)
+records: licenses
+trades:
+  - plumbing
+url: https://aca-prod.accela.com/ALLEGHENYCO/Default.aspx
+parent_url: https://www.alleghenycounty.us/Services/Health-Department/Plumbing-Program/Licensing-Information
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Allegheny County Health Department Accela Citizen Access portal covering countywide Master Plumber, Journeyman Plumber and Apprentice Plumber licenses under Article XV (replaced legacy webapps.achd.net/Plumbing/ search, which now returns 404, after the October 2025 software migration). Navigating to the Professional Licenses module (module=EHLicense) redirects to Login.aspx and requires a free account; the Environmental Health module (module=EnvHealth) supports anonymous public search including by Contractor License Information."
+enabled: false

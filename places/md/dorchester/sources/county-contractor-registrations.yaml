@@ -1,0 +1,21 @@
+id: md-dorchester-county-contractor-registrations
+name: Dorchester County OpenGov Contractor Registrations
+records: licenses
+trades:
+  - plumbing
+  - contractor
+  - construction-trades
+url: https://countyofdorchestermd.portal.opengov.com/
+parent_url: https://www.dorchestermd.gov/185/Planning-Zoning
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Dorchester County Planning & Zoning OpenGov
+  (ViewpointCloud) portal hosts the Licensing & Registration (Contractors
+  Registration) workflow, including county plumbing licenses required under
+  Chapter 119. Public record lookup is available at /search by location or
+  record number without login (reCAPTCHA/Turnstile configured), with no
+  browseable contractor roster or bulk download.
+enabled: false

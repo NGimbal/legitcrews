@@ -1,0 +1,21 @@
+id: tx-denton-little-elm-registered-contractors
+name: Town of Little Elm Registered Contractors List (MyGov)
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - landscaping
+  - registered-installer
+url: "https://public.mygov.us/little_elm_tx/downloadReport?moduleName=crm&id=14"
+parent_url: "https://public.mygov.us/little_elm_tx/templates?module=reports"
+format: document
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Direct Excel (.xlsx) download (`Contractors List.xlsx`) from Town of Little Elm MyGov public reports with no login or CAPTCHA. Contains 1,409 active contractor rows across General Contractor - Other (421), Plumbing (214), Electrical (171), Mechanical (152), Roofing (71), Project Manager (86), Fire (66), Backflow Tester (60), Irrigation (38), Utility (33), New Home Builder (27), Foundation Repair (26), Electrical Sign (23), Fence (8), Sign (6), Septic System Installers (4), and Customer Service Inspector (3). Columns: Date Started, Template Name, Name, Business Name, Phone, Mobile, E-mail, Website, Mailing Address, Status, Issue Date, Date Created, Status Date. Last generated 12/01/2026."
+enabled: false

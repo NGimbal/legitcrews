@@ -1,0 +1,27 @@
+id: il-dupage-naperville-permits-api
+name: Naperville Building Permits (ArcGIS FeatureServer)
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - construction-trades
+url: https://services1.arcgis.com/rXJ6QApc2sOtl1Pd/arcgis/rest/services/Building_Permits_View/FeatureServer/0
+parent_url: https://data.naperville.il.us/
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Naperville public ArcGIS REST FeatureServer
+  (CC0 license, no login or CAPTCHA). Contains 41,165 building permit records
+  spanning January 2010 through November 2026. Fields: PERMITNUMBER,
+  PERMITWORKCLASS, DESCRIPTION, APPLYDATE, ISSUEDATE, EXPIREDATE, FINALIZEDATE,
+  PERMITSTATUS, STREETNUMBER, PREDIRECTION, STREETNAME, STREETTYPE,
+  UNITORSUITE, CITY, STATE, POSTALCODE, PARCELNUMBER, PERMITVALUATION,
+  SQUAREFEET, PERMITTYPE, TOWNSHIP, OBJECTID. Does not include contractor name
+  or license number.
+enabled: false

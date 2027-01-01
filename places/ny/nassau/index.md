@@ -107,6 +107,25 @@ offices:
   - name: Westbury
     topic: permits
     url: "https://villageofwestbury.gov/building"
+photos:
+  - file: ./photo-1.jpg
+    alt: "Belmont Park td (2021-12-19) 017 - UBS Arena"
+    author: "Tdorante10"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:Belmont_Park_td_(2021-12-19)_017_-_UBS_Arena.jpg"
+  - file: ./photo-2.jpg
+    alt: "Main Street, Port Washington, NY September 31, 2022 C"
+    author: "AITFFan1"
+    license: "CC0"
+    license_url: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    source_url: "https://commons.wikimedia.org/wiki/File:Main_Street,_Port_Washington,_NY_September_31,_2022_C.jpg"
+  - file: ./photo-3.jpg
+    alt: "Looking northwest at south entrance of courthouse."
+    author: "Jim.henderson"
+    license: "CC BY 3.0"
+    license_url: "https://creativecommons.org/licenses/by/3.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:NC_courthouse_262_OCR_south_face_jeh.jpg"
 ---
 
 Nassau County licenses home improvement contractors through its Department of Consumer Affairs. The county doesn't license plumbers or electricians.

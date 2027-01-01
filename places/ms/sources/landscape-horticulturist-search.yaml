@@ -1,0 +1,13 @@
+id: ms-landscape-horticulturist-search
+name: Landscape horticulturist and tree surgeon search
+records: licenses
+trades:
+  - landscaping
+url: https://www.kellysolutions.com/ms/PCO/index.htm
+parent_url: https://www.mdac.ms.gov/bureaus-departments/bpi/regulation-of-professional-services/landscape-horticulturist-licensing/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Official search hosted by Kelly Registration Systems for the MDAC Bureau of Plant Industry covering licensed landscape horticulturists, tree surgeons, and pest or weed control operators under Miss. Code Ann. §§ 69-19-1 through 69-19-11. Searchable by company name, license holder last name, license number, city/county/ZIP, license category, or permit category. No bulk download link is offered on the page."
+enabled: false

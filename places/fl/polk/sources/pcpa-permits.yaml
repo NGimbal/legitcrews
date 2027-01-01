@@ -1,0 +1,14 @@
+id: fl-polk-pcpa-permits
+name: Polk County Property Appraiser Bulk Permit Extract (ftp_permit.zip)
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://polkflpa.gov/FTPPage/downloader.ashx?filename=ftp_permit.zip&dir=%5CAppraisalData%5C
+parent_url: https://polkflpa.gov/FTPPage/ftpdefault.aspx?url=%5CAppraisalData
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026 via PCPA FTP web directory (polkflpa.gov/FTPPage/ftpdefault.aspx?url=%5CAppraisalData) and schema page (polkflpa.gov/PCPA_FTP_DATA_HELP/FTP_PERMITFileLayout.html). Direct public download (no login or CAPTCHA), updated daily (directory timestamps show 12/30/2026 5:35 AM). Comma-quote-delimited CSV inside ZIP (also available as ftp_permit_dbf.zip). Covers permits collected from all permitting agencies in Polk County (unincorporated county plus cities), but excludes permits that do not affect taxable property value (such as residential fences, re-roofs, and driveways) and does NOT include contractor name or license number. 18 columns: PARCEL_ID, ID, AGENCY_NAME, PERMIT_NUM, STATUS (S/C), STATUS_DSCR, DSCR, PERMIT_TYPE, ISSUE_DT, FINAL_DT, YR, EST_VAL, CO_DT, SITE_NUM, SITE_PFX, SITE_STR, SITE_TP, SITE_APT."
+enabled: false

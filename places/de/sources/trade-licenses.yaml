@@ -1,12 +1,17 @@
 id: de-trade-licenses
-name: Trade licenses
+name: "DELPROS professional license lookup"
+records: licenses
 trades:
   - electrical
   - plumbing
   - hvac
-url: https://delpros.delaware.gov/
+  - registered-installer
+  - state-occupations
+url: "https://delpros.delaware.gov/OH_VerifyLicense"
+parent_url: "https://delpros.delaware.gov/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Real-time primary source verification for Division of Professional Regulation individual and facility licenses, including electricians, master plumbers, HVACR licensees, manufactured home installers and home inspectors. Displays license status and downloadable disciplinary orders. Daily bulk extracts are published separately on data.delaware.gov (dataset pjnv-eaih)."
 enabled: false

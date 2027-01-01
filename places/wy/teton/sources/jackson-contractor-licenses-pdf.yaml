@@ -1,0 +1,25 @@
+id: wy-teton-jackson-contractor-licenses-pdf
+name: Town of Jackson Current Licensed Contractors Roster (PDF)
+records: licenses
+trades:
+  - general
+  - light-commercial
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://www.jacksonwy.gov/DocumentCenter/View/8533
+parent_url: https://www.jacksonwy.gov/184/Contractor-Licensing
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via direct CivicPlus DocumentCenter link (redirects to
+  Current-Contractor-Licenses-2026). No login or CAPTCHA. 15-page tabular SmartGov
+  export (office.smartgovcommunity.com/Licenses/LicenseList/Print, ~250 active rows)
+  listing valid Town of Jackson contractor licenses across Class A General, Class B/Br
+  Building, Class C Residential, Plumbing, HVAC, Gas Service, and Specialty trades.
+  Columns: License Number, Doing Business As, Type, License Status, Expires, Primary
+  Contact Phone, Site Address, Site City, Site Zip.
+enabled: false

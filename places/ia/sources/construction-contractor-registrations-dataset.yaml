@@ -1,0 +1,16 @@
+id: ia-construction-contractor-registrations-dataset
+name: Active Iowa Construction Contractor Registrations (Iowa Data Hub)
+records: licenses
+trades:
+  - contractor
+  - general
+  - roofing
+  - home-improvement
+  - construction-trades
+url: https://data.iowa.gov/catalog/dataset/1052
+format: web-page
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Iowa Data Hub dataset 'active_construction_contractors' published by DIAL Building & Construction Division under CC BY. Updated weekly; showed 18,654 rows last updated December 23, 2026. Covers all active individual and business construction contractors registered under Iowa Code Chapter 91C ($2,000/year threshold), classified by NAICS 23xxxx codes (general building, residential remodelers, roofing, electrical, plumbing/HVAC, concrete, framing, masonry, siding, painting, flooring, and specialty trades). Supports bulk export in CSV, JSON, and XML."
+enabled: false

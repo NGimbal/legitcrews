@@ -1,0 +1,20 @@
+id: oh-franklin-grove-city-building-permits
+name: City of Grove City Building Permits (GovWell)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - construction-trades
+url: "https://app.govwell.com/grove-city-oh/public-records"
+parent_url: "https://app.govwell.com/grove-city-oh"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. GovWell Public Dashboards for the City of Grove City, accessible without login or CAPTCHA. Provides 'Search for Addresses or Parcels' to inspect building, plumbing, mechanical (HVAC), electrical, fire protection, demolition, and sign permits alongside the Active Contractors dashboard."
+enabled: false

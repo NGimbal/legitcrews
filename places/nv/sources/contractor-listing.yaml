@@ -1,0 +1,21 @@
+id: nv-contractor-listing
+name: "Active contractor listing search"
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - low-voltage
+  - landscaping
+  - fire-protection
+  - construction-trades
+url: "https://app.nvcontractorsboard.com/Clients/nvscb/Public/ContractorListing/ListingSearch.aspx"
+parent_url: "https://www.nvcontractorsboard.com/wp-content/uploads/2023/06/Contractor-List-Request.pdf"
+format: portal
+schedule: weekly
+access: unchecked
+checked: seen
+notes: "Checked December 29, 2026. Per the NSCB Contractor List Request form (opened December 29, 2026), active licensed contractor listings are available free through this portal. Custom lists (including inactive, revoked, surrendered, or cancelled licenses) can be ordered in Excel or PDF for $100 (up to 500 records) or $200 (over 500 records) containing business name, license number, status, expiration date, classification, monetary limit, mailing address, and phone. Host app.nvcontractorsboard.com is behind an Azure WAF bot challenge; verify export options in a browser."
+enabled: false

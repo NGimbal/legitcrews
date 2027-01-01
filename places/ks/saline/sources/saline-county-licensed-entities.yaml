@@ -1,0 +1,14 @@
+id: ks-saline-county-licensed-entities
+name: Saline County Environmental Health Licensed Contractors
+records: licenses
+trades:
+  - plumbing
+  - construction-trades
+url: https://www.salinecountyks.gov/licensed-entities
+parent_url: https://www.salinecountyks.gov/environmental-health
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Live GovBuilt HTML DataTable hosted on salinecountyks.gov with no login or CAPTCHA. Lists 27 active Environmental Services Business License holders (Wastewater System Installer, Alternative Wastewater System Installer & Maintenance, Waterwell Pump Installer, and Septage Haulers) serving Saline, Ellsworth, and Lincoln counties. Fields: Business Name, Number, License Type, Sub Type, Address, Name, Email, Phone Number. Table paginates client-side (default 10 entries per page of 27 total)."
+enabled: false

@@ -1,0 +1,20 @@
+id: oh-cuyahoga-ccbh-sewage-installers
+name: Cuyahoga County Board of Health Registered Sewage Installers
+records: licenses
+trades:
+  - registered-installer
+  - plumbing
+url: https://ccbh.net/wp-content/uploads/2026/09/2026-Registered-Installers-9.15.26.pdf
+parent_url: https://ccbh.net/sewage-haulers-installers-and-service-providers/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. 1-page PDF table of 2026 Household Sewage Treatment System (STS)
+  Registered Installers maintained by the Cuyahoga County Board of Health (last updated 9/1/2026;
+  41 rows). No login or CAPTCHA. Columns: Company Name, Address, City, Zip, Owner Name, Phone,
+  Fax, Email. Because the PDF URL includes a date stamp, check parent_url periodically for
+  updated annual rosters (parent_url also links separate PDFs for Registered Haulers and
+  Registered Service Providers).
+enabled: false

@@ -1,0 +1,18 @@
+id: oh-cuyahoga-cleveland-active-contractor-registrations
+name: Active Contractor Registrations (Cleveland Open Data)
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://services3.arcgis.com/dty2kHktVXHrqO8i/ArcGIS/rest/services/Active_Contractor_Registrations/FeatureServer/0
+parent_url: https://data.clevelandohio.gov/datasets/active-contractor-registrations/about
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "ArcGIS FeatureServer layer Active_Contractor_Registrations (layer 0), opened December 29, 2026. 725 active rows as of December 27, 2026; updated weekly on Sundays at 7 AM EST (6 AM DST) from Accela. Trade breakdown by CONTRACTOR_LICENSE_TYPE: General Contractor (498), Electrical Contractor (72), HVAC Contractor (52), Plumbing Contractor (39), Demo Contractor (28), Sewer Contractor (27), Journeyman Plumber (9). Fields: ObjectId, B1_APPL_STATUS_DATE, B1_ALT_ID, BUSINESS_NAME, CONTRACTOR_LICENSE_TYPE, RRP_CERTIFICATION_NO, STATUS, B1_ADDRESS1, B1_ADDRESS2, B1_CITY, B1_STATE, B1_ZIP, B1_PHONE1, ACCELA_CITIZEN_ACCESS_URL. maxRecordCount is 1000; supports JSON queries and CSV download via Cleveland Open Data (ODbL 1.0)."
+enabled: false

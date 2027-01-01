@@ -10,23 +10,27 @@ const trades = z.array(trade).min(1)
 
 const places = defineCollection({
   loader: glob({ base: './places', pattern: '**/index.md', generateId: ({ entry }) => entry.replace('/index.md', '') }),
-  schema: ({ image }) => z.strictObject({
-    place: z.string(),
-    // Parishes, boroughs, census areas and independent cities use county too.
-    kind: z.enum(['state', 'county', 'city', 'town', 'village']),
-    county: z.string().nullable(),
-    wikipedia: z.url({ hostname: /^en\.wikipedia\.org$/ }),
-    wikimedia_search: z.url({ hostname: /^commons\.wikimedia\.org$/ }),
-    status: z.enum(['confirmed', 'unconfirmed']),
-    researched: z.date().nullable(),
-    reviewed: z.boolean(),
-    licensed_by: z.string().optional(),
-    rules: z.array(z.strictObject({ trades, url: z.url(), note: z.string().optional() })),
-    offices: z.array(z.strictObject({ name: z.string(), topic: z.enum(['permits', 'licenses']), url: z.url() })).default([]),
-    todo: z.array(z.string()),
-    resources: z.array(z.strictObject({ name: z.string(), url: z.string(), description: z.string() })).default([]),
-    photo: z.strictObject({ file: image(), alt: z.string(), author: z.string(), license: z.string(), license_url: z.url(), source_url: z.url() }).optional(),
-  }).refine(place => !place.reviewed || place.researched, 'Research a place before you mark it reviewed'),
+  schema: ({ image }) => {
+    const photo = z.strictObject({ file: image(), alt: z.string(), author: z.string(), license: z.string(), license_url: z.url(), source_url: z.url() })
+    return z.strictObject({
+      place: z.string(),
+      // Parishes, boroughs, census areas and independent cities use county too.
+      kind: z.enum(['state', 'county', 'city', 'town', 'village']),
+      county: z.string().nullable(),
+      wikipedia: z.url({ hostname: /^en\.wikipedia\.org$/ }),
+      wikimedia_search: z.url({ hostname: /^commons\.wikimedia\.org$/ }),
+      status: z.enum(['confirmed', 'unconfirmed']),
+      researched: z.date().nullable(),
+      reviewed: z.boolean(),
+      licensed_by: z.string().optional(),
+      rules: z.array(z.strictObject({ trades, url: z.url(), note: z.string().optional() })),
+      offices: z.array(z.strictObject({ name: z.string(), topic: z.enum(['permits', 'licenses']), url: z.url() })).default([]),
+      todo: z.array(z.string()),
+      resources: z.array(z.strictObject({ name: z.string(), url: z.string(), description: z.string() })).default([]),
+      photo: photo.optional(),
+      photos: z.array(photo).min(1).max(4).optional(),
+    }).refine(place => !place.reviewed || place.researched, 'Research a place before you mark it reviewed')
+  },
 })
 
 const sources = defineCollection({

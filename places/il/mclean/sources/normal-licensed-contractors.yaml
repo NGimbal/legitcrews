@@ -1,0 +1,24 @@
+id: il-mclean-normal-licensed-contractors
+name: Town of Normal Licensed Contractors (ArcGIS REST API)
+records: licenses
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - fire-protection
+  - low-voltage
+  - construction-trades
+url: https://gispub.normal.org/tongis/rest/services/OpenData/Contractors_Public/FeatureServer/0
+parent_url: https://town-of-normal-open-data-tongis.hub.arcgis.com/datasets/tongis::licensed-contractors/about
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via ArcGIS REST FeatureServer query (no login, no CAPTCHA, anonymous JSON/GeoJSON/PBF/CSV export).
+  Table "ContractorsPublic" has 967 rows with maxRecordCount 2000 (all rows return in a single query).
+  Distinct licenseType values: Plumbing, HVAC, Electrical, General Contractor (which also covers excavation, roofing, fire alarm, fire suppression and low-voltage registrations).
+  Fields: OBJECTID, licenseNo, licenseType, LicenseSubtype, status, licenseExpires (epoch ms), location, licensedWithTown, company.
+enabled: false

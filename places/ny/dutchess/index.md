@@ -19,6 +19,25 @@ offices:
   - name: Red Hook
     topic: permits
     url: "https://ecode360.com/5087282"
+photos:
+  - file: ./photo-1.jpg
+    alt: "Looking northeast at Poughkeepsie Railroad Bridge from Johnson-Iorio Park, Highland, NY"
+    author: "Mfwills ( talk"
+    license: "CC BY 3.0"
+    license_url: "https://creativecommons.org/licenses/by/3.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:PokRailBridgeWest.jpg"
+  - file: ./photo-2.jpg
+    alt: "People having fun on a ride at the Dutchess County Fair in August, 2012"
+    author: "Anthony22"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:Fun_at_the_Dutchess_County_Fair_August_21,_2012.jpg"
+  - file: ./photo-3.jpg
+    alt: "Cairn and windsock atop Brace Mountain along the South Taconic Trail ."
+    author: "Zeete"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:Brace_Mountain,_cairn_and_windsock,_NY.jpg"
 ---
 
 We found no countywide contractor license in Dutchess County. The cities of Poughkeepsie and Beacon license trades inside their own limits.

@@ -1,0 +1,23 @@
+id: co-adams-westminster-contractor-licenses
+name: City of Westminster eTRAKiT Contractor Search
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://develop.cityofwestminster.us/etrakit/Search/aec.aspx
+parent_url: https://www.westminsterco.gov/621/Building
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare eTRAKiT public contractor (AEC) search
+  portal for the City of Westminster (Adams and Jefferson counties); no login or
+  CAPTCHA on initial form. Supports Search By, Search Operator, and Search Value
+  queries. Westminster requires local licenses for general and trade contractors
+  and enforces ICC certification starting January 1, 2027.
+enabled: false

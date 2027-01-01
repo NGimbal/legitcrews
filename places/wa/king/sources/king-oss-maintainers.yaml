@@ -1,0 +1,14 @@
+id: wa-king-oss-maintainers
+name: King County certified on-site system maintainers
+records: licenses
+trades:
+  - registered-installer
+  - plumbing
+url: https://cdn.kingcounty.gov/-/media/king-county/depts/dph/documents/health-safety/environmental-health/oss/lists-of-professionals/onsite-system-maintainers.pdf?rev=253559790cff4711a0d73512cf8c480e&hash=B54DBEE6E309BE85510428A3CF64B1AC
+parent_url: https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/on-site-sewage-systems/maintaining-your-system/professionals-who-can-help
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public Health - Seattle & King County PDF directory of certified On-Site System Maintainers (OSM) authorized to inspect, maintain, and make limited repairs to septic systems (valid through 2026-12-31, 111 rows). No login or CAPTCHA. Columns: First Name, Last Name, License #, Company Name, Address, City, Zip Code, Phone Number. Parent page also hosts PDFs for OSS designers/PEs and certified liquid waste pumper/haulers."
+enabled: false

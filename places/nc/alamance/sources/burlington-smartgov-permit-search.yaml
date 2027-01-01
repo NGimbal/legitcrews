@@ -1,0 +1,20 @@
+id: nc-alamance-burlington-smartgov-permit-search
+name: City of Burlington SmartGov Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://ci-burlington-nc.smartgovcommunity.com/ApplicationPublic/ApplicationSearchAdvanced
+parent_url: https://ci-burlington-nc.smartgovcommunity.com/Public/Home
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Granicus SmartGov Public Portal ("Burlington Smart") Advanced Search for the City of Burlington.
+  No login or CAPTCHA required for public permit search.
+  Searchable by Application Number, Type, Process Status, Submitted On, Issued On, Finaled On, Site Address, Site City, Site Zip, Parcel Number, Primary Contact, and Primary Contractor.
+enabled: false

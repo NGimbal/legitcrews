@@ -1,0 +1,24 @@
+id: tx-collin-plano-building-permits-arcgis
+name: Plano Building Inspection Permits (ArcGIS Open Data)
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - construction-trades
+url: https://maps.planogis.org/arcgiswad/rest/services/OpenData/BuildingInspectionPermits/FeatureServer/0
+parent_url: https://www.plano.gov/building-inspections
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Live public ArcGIS FeatureServer (v11.5, supports JSON,
+  GeoJSON, PBF, and pagination; maxRecordCount 2000; no login or CAPTCHA) for City
+  of Plano building inspection permits. Fields: OBJECTID, PERMIT_NO, PermitType,
+  PermitSubType, STATUS, Description, APPLIED, APPROVED, ISSUED, FINALED, EXPIRED,
+  SITE_ADDR, SITE_UNIT_NO, YRMO. Does not include contractor name or license number
+  (those require Plano eTRAKiT).
+enabled: false

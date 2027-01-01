@@ -1,0 +1,18 @@
+id: il-kane-batavia-contractor-status
+name: Batavia One-Stop Shop (LAMA) contractor status portal
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://batavia.onlama.com/Account/ContractorStatus.aspx
+parent_url: https://batavia.onlama.com/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. City of Batavia One-Stop Shop (LAMA) contractor status lookup. Redirects to /Account/Login.aspx ("You must login to check your status"); login-gated and intended primarily for registered contractors checking their own status rather than a public directory.
+enabled: false

@@ -1,0 +1,14 @@
+id: hi-electricians-plumbers-current-licenses
+name: "Current licensed electricians and plumbers roster"
+records: licenses
+trades:
+  - electrical
+  - plumbing
+url: "https://cca.hawaii.gov/wp-content/uploads/2026/04/PVL_Report_Electricians_Plumbers_Current_Licenses-2026-04-06.xlsx"
+parent_url: "https://cca.hawaii.gov/pvl/hire-a-licensed-contractor/"
+format: document
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free Excel (.xlsx) bulk roster of current, valid Board of Electricians and Plumbers individual licensees, with about 5,106 rows covering journey-worker, supervising, specialty, industrial and maintenance electricians plus journey-worker and master plumbers. Columns: License Type Description, License Number, Licensee, Status and Effective Expire Date. Filename is date-stamped (April 6, 2026 snapshot at check); discover the latest file URL from parent_url."
+enabled: false

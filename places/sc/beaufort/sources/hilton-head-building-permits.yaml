@@ -1,0 +1,17 @@
+id: sc-beaufort-hilton-head-building-permits
+name: Town of Hilton Head Island Citizen Self Service — Building Permits (EnerGov)
+records: permits
+trades: [contractor, general, electrical, plumbing, hvac, roofing, construction-trades]
+url: https://hiltonheadislandsc-energovweb.tylerhost.net/apps/SelfService#/search
+parent_url: https://hiltonheadislandsc.gov/services/citizen_self_service/index.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Runs on Tyler Technologies EnerGov Citizen Self Service
+  (HiltonHeadIslandSCProd) and covers Town of Hilton Head Island building permits, development
+  approvals, plans, inspections, and code cases from April 2014 onward. No login or CAPTCHA
+  required to search; sortable by Permit Number, Project, Address, Issued Date, and Finalized
+  Date, with built-in Export (first 1,000 results per export, 10,000-result search cap).
+enabled: false

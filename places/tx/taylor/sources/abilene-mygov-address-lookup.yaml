@@ -1,0 +1,26 @@
+id: tx-taylor-abilene-mygov-address-lookup
+name: City of Abilene MyGov Address & Permit Lookup Portal
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - landscaping
+  - construction-trades
+url: https://public.mygov.us/tx_abilene/lookup
+parent_url: https://abilenetx.gov/428/Building-Inspections
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via firecrawl_scrape. City of Abilene MyGov Public
+  Portal Address Lookup with no login or CAPTCHA required. Searching any
+  Abilene address (3+ characters) displays permits, licenses, code cases, and
+  amounts due at that location. No bulk export on the lookup screen; use the
+  MyGov Reports downloads for bulk permit datasets. Review MyGov Terms of
+  Service before automating.
+enabled: false

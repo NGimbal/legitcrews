@@ -1,0 +1,17 @@
+id: ct-home-improvement-contractors-csv
+name: "Home Improvement Contractor Licenses (bulk CSV)"
+records: licenses
+trades:
+  - home-improvement
+  - roofing
+  - handyman
+  - mold
+  - landscaping
+url: "https://data.ct.gov/api/v3/views/5r9m-qgni/export.csv"
+parent_url: "https://data.ct.gov/Business/Home-Improvement-Contractor-Licenses-Includes-Acti/5r9m-qgni"
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public Domain filtered view of ngch-56tr on data.ct.gov (Socrata view 5r9m-qgni; SODA API at https://data.ct.gov/resource/5r9m-qgni.json) covering active and inactive Home Improvement Contractor registrations. Updated daily (last updated December 29, 2026). About 136K rows and 20 columns including CredentialId, Name, Type, BusinessName, DBA, FullCredentialCode, CredentialType, CredentialNumber, CredentialSubCategory, Credential, Status, StatusReason, Active, IssueDate, and EffectiveDate."
+enabled: false

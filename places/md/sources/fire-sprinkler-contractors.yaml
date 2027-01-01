@@ -1,0 +1,13 @@
+id: md-fire-sprinkler-contractors
+name: "Maryland State Licensed Fire Sprinkler Contractors directory"
+records: licenses
+trades:
+  - fire-protection
+url: "https://onestop.md.gov/list_views/61701893a0c8d4019fc56757"
+parent_url: "https://onestop.md.gov/verified_professionals"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public Maryland OneStop directory maintained for the Office of the State Fire Marshal showing 372 fire sprinkler contractor records with sortable columns. Fields include business name, phone, email, license number (MSC-###), license status, approval date, expiration date, license class(es), Designated Qualified Individual(s) and business address. Supports filtering by business name, DQI, license number, location and active-only status."
+enabled: false

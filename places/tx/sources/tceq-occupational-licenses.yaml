@@ -1,0 +1,14 @@
+id: tx-tceq-occupational-licenses
+name: "TCEQ occupational licensing search"
+records: licenses
+trades:
+  - landscaping
+  - construction-trades
+url: "https://www2.tceq.texas.gov/lic_dpa/index.cfm"
+parent_url: "https://www.tceq.texas.gov/licensing/authorized-contact-info"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Search active individual licenses and company registrations for TCEQ-regulated trades, including Landscape Irrigators (LI), Irrigation Technicians and Inspectors, On-Site Sewage Facility (OSSF/septic) installers, Backflow Prevention Assembly Testers (BPAT) and UST/LPST contractors. The parent page also links an Excel file (list-of-authorized-released-data.xlsx), but under Public Information Act Section 552.11765 it only includes licensees who opted in to public contact release."
+enabled: false

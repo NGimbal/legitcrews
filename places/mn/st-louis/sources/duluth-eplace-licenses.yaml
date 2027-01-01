@@ -1,0 +1,21 @@
+id: mn-st-louis-duluth-eplace-licenses
+name: City of Duluth ePlace License Search
+records: licenses
+trades:
+  - landscaping
+  - contractor
+url: https://eplace.duluthmn.gov/energov_prod/selfservice#/search
+parent_url: https://duluthmn.gov/eplace/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self Service
+  portal (tenant DuluthMN_PROD). Guest-accessible Public Information search
+  with no login or CAPTCHA required. Filter by License module to search
+  City Clerk licenses including Tree Service Contractor Licenses; sortable by
+  License Number, Company Name, Applied Date, and Address. Supports built-in
+  Export (first 1,000 results or current view; search capped at 10,000 results,
+  up to 100 per page).
+enabled: false

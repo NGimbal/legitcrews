@@ -1,0 +1,14 @@
+id: mi-wayne-detroit-building-permits
+name: BSEED building permits
+records: permits
+trades:
+  - general
+  - contractor
+url: https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_building_permits/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=1000&f=json
+parent_url: https://data.detroitmi.gov/datasets/detroitmi::building-permits/about
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "ArcGIS FeatureServer REST API (layer 0, maxRecordCount 1,000; page with resultOffset). 48,496 rows on December 29, 2026, covering issued residential (RES-prefix) and commercial (BLD-prefix) building permits from January 1, 2019 through December 28, 2026 (updated daily). Key fields: record_id, address, submitted_date, issued_date, work_description, permit_type, construction_type, current_use_type, proposed_use_type, use_group, zoning_designation, amt_permit_cost, amt_estimated_contractor_cost, parcel_id, neighborhood, zip_code, longitude, and latitude. Does not include contractor names; join by parcel_id or address with BSEED Trades Permits for trade contractor names."
+enabled: false

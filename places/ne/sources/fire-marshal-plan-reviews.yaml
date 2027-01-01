@@ -1,0 +1,16 @@
+id: ne-fire-marshal-plan-reviews
+name: "State Fire Marshal plan review submissions"
+records: permits
+trades:
+  - general
+  - light-commercial
+  - fire-protection
+  - construction-trades
+url: "https://sfm.nebraska.gov/plans/check-your-submission-status"
+parent_url: "https://sfm.nebraska.gov/plans"
+format: web-page
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Landing page linking to a weekly Excel (.xlsx) workbook updated Mondays (observed Plans Update 12.28.26.xlsx, 284 rows across four sheets: Plans Under Review, Plans Awaiting Assignment, Awaiting Payment, and Completed Plans within the last month). Columns: Plan Number, Payment Date, Facility Name, Company Name, Status, Address, City, Submittal Date. Covers commercial, public, multi-family (3+ units) and fire protection system plan reviews statewide. Scrape the current dated .xlsx URL from this page."
+enabled: false

@@ -1,0 +1,14 @@
+id: mi-wayne-detroit-demolition-permits
+name: BSEED demolition permits
+records: permits
+trades:
+  - construction-trades
+  - contractor
+url: https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_demolition_permits/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=1000&f=json
+parent_url: https://data.detroitmi.gov/datasets/detroitmi::demolition-permits/about
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "ArcGIS FeatureServer REST API (layer 0, maxRecordCount 1,000; page with resultOffset). 16,352 rows on December 29, 2026, covering issued demolition (wrecking) permits from January 5, 2019 through December 21, 2026. Key fields: record_id, address, issued_date, work_description, owner_name, demolition_contractor, demolition_contractor_address, is_open_to_elements, has_change_in_units, parcel_id, neighborhood, zip_code, longitude, and latitude."
+enabled: false

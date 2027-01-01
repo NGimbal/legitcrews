@@ -1,0 +1,13 @@
+id: nj-atlantic-ventnor-permits
+name: Ventnor City building permits (SDL Portal)
+records: permits
+trades:
+  - contractor
+url: https://www.sdlportal.com/towns/nj/atlantic/ventnor
+parent_url: https://www.ventnorcity.org/departments/code-enforcement/building-construction-infopermits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Spatial Data Logic (SDL Portal) for Ventnor City. Redirects to /login requiring a free SDL citizen portal account; no CAPTCHA observed on the login page. Verify post-login permit search fields (contractor name, license number, dates) and SDL terms before enabling."
+enabled: false

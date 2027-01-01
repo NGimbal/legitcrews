@@ -1,0 +1,21 @@
+id: nj-dca-bulk-roster-portal
+name: Division of Consumer Affairs per-profession roster download
+records: licenses
+trades:
+  - home-improvement
+  - roofing
+  - handyman
+  - electrical
+  - low-voltage
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://newjersey.mylicense.com/Verification_Bulk/
+parent_url: https://newjersey.mylicense.com/verification/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Real-time bulk roster download portal linked from the MyLicense verification page. Split into Business Download Search and Person Download Search for free per-profession exports."
+enabled: false

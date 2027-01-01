@@ -1,0 +1,25 @@
+id: mn-hennepin-brooklyn-park-monthly-permit-reports
+name: Brooklyn Park Monthly Building Permit Reports
+records: permits
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://www.brooklynpark.org/building-permits-and-inspections/building-permit-reports/
+parent_url: https://www.brooklynpark.org/permits-and-licenses/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. No login or CAPTCHA required. Publishes monthly PDF reports
+  (January 2025 through November 2026) in two series: Monthly Permit Valuation Report
+  (Permit Number, Status, Created Date, Issued To contractor/applicant name, Service
+  Address, Fees Paid, Square Footage, Improvement Value, Permit Type) and Monthly Permit
+  Event Report (permit date, number, type, address, and comments).
+enabled: false

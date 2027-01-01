@@ -1,0 +1,21 @@
+id: al-madison-new-hope-iworq-permits
+name: City of New Hope Permit Portal (iWorQ)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - light-commercial
+  - electrical
+  - plumbing
+  - gas
+  - hvac
+  - construction-trades
+url: https://newhopeal.portal.iworq.net/NEWHOPEAL/permits/600
+parent_url: https://newhopeal.portal.iworq.net/portalhome/newhopeal
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. iWorQ Citizen Portal for City of New Hope building, electrical, mechanical/HVAC, plumbing, remodeling, demolition, and pool permits. Public search page loads without login or CAPTCHA (CSRF-protected form) with Search by, Start Date, and End Date filters and table columns Permit #, Date, Permit Type, Status, Request An Inspection, and View. Companion parcel/permit map is at https://newhopeal.portal.iworq.net/NEWHOPEAL/map/600. Verify whether permit detail pages expose contractor names before enabling.
+enabled: false

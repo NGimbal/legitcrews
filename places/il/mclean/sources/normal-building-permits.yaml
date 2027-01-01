@@ -1,0 +1,21 @@
+id: il-mclean-normal-building-permits
+name: Town of Normal Building Permits (ArcGIS REST API)
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - construction-trades
+url: https://gispub.normal.org/tongis/rest/services/OpenData/Permits_Public/FeatureServer/0
+parent_url: https://town-of-normal-open-data-tongis.hub.arcgis.com/datasets/tongis::permits-1/about
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via ArcGIS REST FeatureServer query (no login, no CAPTCHA, anonymous JSON/GeoJSON/PBF query; supports pagination via resultOffset/resultRecordCount with maxRecordCount 2000).
+  Feature layer "Permits Public" has 13,179 point features covering January 4, 2022 through November 30, 2026.
+  Includes contractor name (no license number). Fields: OBJECTID, permitNo, issued (epoch ms), permitType, subType, category, parentPermit, status, sitePin, address, description, owner, contractor, valuation, primaryKey, plus point geometry (WKID 3443).
+enabled: false

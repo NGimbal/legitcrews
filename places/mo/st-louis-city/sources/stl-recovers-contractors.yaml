@@ -1,0 +1,16 @@
+id: mo-st-louis-city-stl-recovers-contractors
+name: STL Recovers Contractor Registry
+records: licenses
+trades:
+  - general
+  - roofing
+  - mold
+  - contractor
+url: https://www.stlcitypermits.com/stlrecoversregistry
+parent_url: https://stlcitypermits.com/STLRecoversRegistration
+format: web-page
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Paginated HTML table on STL City Permits listing 143 registered tornado-recovery contractors across 15 pages, filterable by company name and work type. Columns are Registration Number (e.g., STLR-002-25), Company Name, Status (Approved or Submitted, Not Verified), Work Types Performed (General Contractor, Roofing, Demolition, Mold Remediation, Asbestos Abatement, Tuckpointing, Cleanup & Debris Removal, Roof Tarping, Window & Door Board-Up, Minor Structural Stabilization), and a View Details link per contractor."
+enabled: false

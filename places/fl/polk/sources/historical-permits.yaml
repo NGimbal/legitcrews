@@ -1,0 +1,14 @@
+id: fl-polk-historical-permits
+name: Polk County Building Historical Permit Lookup
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://apps.polk-county.net/CMSLookup/ExternalHansenDetail
+parent_url: https://www.polkfl.gov/services/building/permitting/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public web lookup (legacy Hansen/CMS app) requiring no login or CAPTCHA. Holds historical unincorporated Polk County building permits dating back 15 years per Florida's record retention schedule (for permits prior to the 2010 Accela cutover). Search fields: Permit Number, Parcel #, RTS (Range-Township-Section), and Site Address. Links to apps.polk-county.net/ERecords for archived permit documents."
+enabled: false

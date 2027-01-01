@@ -1,0 +1,16 @@
+id: co-weld-greeley-contractor-licenses
+name: City of Greeley — Contractor Lookup (eTRAKiT)
+records: licenses
+trades: [general, construction-trades, roofing, hvac, electrical, plumbing]
+url: https://trakit.greeleygov.com/etrakit/Search/aec.aspx
+parent_url: https://trakit.greeleygov.com/etrakit/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. CentralSquare eTRAKiT "Search Contractors"
+  URL redirects to login.aspx (requires a free public user account login; no CAPTCHA
+  observed on login screen). City of Greeley begins requiring a city contractor license
+  for all general and specialty trades on January 1, 2027.
+enabled: false

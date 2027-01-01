@@ -1,0 +1,13 @@
+id: nv-well-driller-search
+name: "Licensed water well drillers"
+records: licenses
+trades:
+  - construction-trades
+url: "https://tools.water.nv.gov/DrillerSearch.aspx"
+parent_url: "https://water.nv.gov/index.php/programs/well-drilling"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Live Nevada Division of Water Resources search portal for state-licensed water well drillers (NRS 534.160). Filterable by driller name, company, city, or license number; dropdown menus enumerate all active licensees directly in the HTML."
+enabled: false

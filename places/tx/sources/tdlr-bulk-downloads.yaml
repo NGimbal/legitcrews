@@ -1,0 +1,15 @@
+id: tx-tdlr-bulk-downloads
+name: "TDLR direct CSV license downloads"
+records: licenses
+trades:
+  - electrical
+  - hvac
+  - mold
+  - construction-trades
+url: "https://www.tdlr.texas.gov/LicenseSearch/licfile.asp"
+format: web-page
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026 (files updated daily around 6:15–6:30 AM). Direct CSV download index under /dbproduction2/. Includes All Licenses (ltlicfile.csv, ~191 MB), All Electricians (Ltelcall.csv, ~73 MB), Electrical Contractors (Lteecele.csv, ~3.8 MB), Airconditioning Contractors (ltairref.csv, ~3.7 MB), All A/C Technicians (ltactech.csv, ~10.5 MB), Elevator Contractors (ltelectr.csv, ~0.11 MB), plus Versa-hosted trade CSVs not in ltlicfile.csv: Mold Remediation Companies (vsMoldRemediationCompany.csv), Mold Remediation Contractors (vsMoldRemediationContractor.csv), Mold Assessment Companies (vsMoldAssessmentCompany.csv) and Residential Solar Retailers (vsResidentialSolarRetailers.csv). Format docs at lrformat.txt and healthprofessionsformat.txt."
+enabled: false

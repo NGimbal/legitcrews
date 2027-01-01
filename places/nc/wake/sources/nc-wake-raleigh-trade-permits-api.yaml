@@ -1,0 +1,18 @@
+id: nc-wake-raleigh-trade-permits-api
+name: City of Raleigh Permits Other Than Buildings (ArcGIS FeatureServer)
+records: permits
+trades:
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - construction-trades
+url: https://services.arcgis.com/v400IkDOw1ad7Yad/arcgis/rest/services/Permits_Other_Than_Buildings/FeatureServer/0
+parent_url: https://data-ral.opendata.arcgis.com/
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026 via ArcGIS REST API (Open Data Raleigh, org v400IkDOw1ad7Yad). No login or CAPTCHA. 739,954 records as of Dec 30, 2026 covering electrical, plumbing, mechanical/HVAC, gas, and other non-building trade permits; maxRecordCount 2000. Key fields: permitnum, permittype, permittypemapped, workclass, permitclass, issueddate, perm_final_date, coissueddate, statuscurrent, originaladdressfull, originaladdress1, originalcity, originalzip, pin, jurisdiction, contractorcompanyname, contractorlicnum, contractortype, contractorphone, contractoremail, parcelownername."
+enabled: false

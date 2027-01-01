@@ -1,0 +1,30 @@
+id: tx-brazos-college-station-building-permits-issued-xlsx
+name: City of College Station Building Permits Issued (Weekly XLSX Reports)
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - landscaping
+  - construction-trades
+url: https://www.cstx.gov/your-government/departments/planning-development-services-department/building-permits-issued/
+parent_url: https://www.cstx.gov/living-here/building-and-renovating/building-permits/
+format: document
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via firecrawl_scrape (index page and January 2026
+  XLSX at /media/aevcng21/01_january-building-permits-issued.xlsx). Public HTML
+  index with no login or CAPTCHA linking monthly Excel (.xlsx) workbooks for
+  2026 (Jan–Dec) updated weekly with permits issued the previous week, plus past
+  years back to 2017 (/past-building-permits-issued/). Unlike the Socrata Master
+  Dataset, each workbook includes CONTRACTOR NAME and OWNER NAME alongside
+  ISSUED, Permit Type, Permit Sub Type, DESCRIPTION, PERMIT NO, SITE ADDR, SITE
+  SUBDIVISION, NUM OF UNITS, TOTAL SQ FT, HEATED SQ FT, and VALUATION. Does not
+  include state license numbers.
+enabled: false

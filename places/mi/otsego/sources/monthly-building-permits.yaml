@@ -1,0 +1,24 @@
+id: mi-otsego-monthly-building-permits
+name: Otsego County Monthly Building Activity Reports
+records: permits
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - construction-trades
+url: https://otsegocountymi.gov/540/Monthly-Building-Permits
+parent_url: https://otsegocountymi.gov/206/Building-Department
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. CivicPlus index page publishing
+  downloadable PDF Building Activity Reports with no login or CAPTCHA. Lists
+  monthly PDFs for January-November 2025 (e.g., October 2025 at View/3412,
+  3 pages, 57 permits) plus annual compiled PDFs for 2024 (View/3073) and 2023
+  (View/3072). Verified October 2025 PDF columns: Address, Category, Issued
+  Date, Contractor (populated when contractor-pulled; blank for homeowner
+  permits), and Phone. Summary tables omit permit numbers and state license
+  numbers.
+enabled: false

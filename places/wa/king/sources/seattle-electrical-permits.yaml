@@ -1,0 +1,14 @@
+id: wa-king-seattle-electrical-permits
+name: Seattle electrical permits
+records: permits
+trades:
+  - electrical
+  - low-voltage
+url: https://data.seattle.gov/d/c4tj-daue
+parent_url: https://data.seattle.gov/Built-Environment/Electrical-Permits/c4tj-daue/about_data
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Socrata open-data dataset (c4tj-daue, Public Domain, refreshed daily, 20 columns) for all electrical permits issued or in process in Seattle (a self-permitting electrical jurisdiction outside L&I); no login or CAPTCHA. Fields include contractorcompanyname, permitnum, permitclass, permittypemapped, description, estprojectcost, applieddate, issueddate, expiresdate, completeddate, statuscurrent, address, link, and lat/lon; SODA JSON API at /resource/c4tj-daue.json.
+enabled: false

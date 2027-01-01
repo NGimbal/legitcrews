@@ -1,0 +1,26 @@
+id: oh-cuyahoga-university-heights-registered-contractors-pdf
+name: University Heights Registered Contractors Roster (PDF)
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - roofing
+  - landscaping
+  - construction-trades
+url: https://universityheightsoh.gov/wp-content/uploads/2026/05/Registered-Contractors-5-5-2026.pdf
+parent_url: https://universityheightsoh.gov/departments/building/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Bulk PDF roster dated May 5, 2026 containing 365 registered
+  contractor rows across Electrician, Fire Suppression/Alarms, General Contractor (with
+  detailed trade specialties), HVAC, Plumber, and Refrigeration. Columns: Specialities,
+  Company Name, City & State, Primary Phone. No login or CAPTCHA. Dated URL path should be
+  re-checked on parent_url for newer exports.
+enabled: false

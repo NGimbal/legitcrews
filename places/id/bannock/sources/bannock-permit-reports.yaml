@@ -1,0 +1,25 @@
+id: id-bannock-permit-reports
+name: Bannock County Monthly Building Permit Reports
+records: permits
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - light-commercial
+  - construction-trades
+url: https://www.bannockcounty.gov/planningo/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 (verified index page and October 2024 PDF). Bannock
+  County Planning & Development posts monthly Building Permit Report PDFs
+  (January 2023 through October 2024 currently linked, ~25-30 rows/month) with
+  no login or CAPTCHA. Columns in OCTOBER-2024.pdf: Record Type (Residential
+  Dwelling, Residential Accessory Structure, Finish/Remodel, Solar, Inkom
+  Building Permit), Record #, Issued Date, Applicant Name (mix of owners and
+  contractors; no license number column), Parcel #, Project Description,
+  Structure Classification, and Estimated Building Cost.
+enabled: false

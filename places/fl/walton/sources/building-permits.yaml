@@ -1,0 +1,14 @@
+id: fl-walton-building-permits
+name: Walton County EnerGov Building Permits & Inspections Search
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://waltoncountyfl-energovweb.tylerhost.net/apps/SelfService#/search
+parent_url: https://www.mywaltonfl.gov/74/Building-Division
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler EnerGov Citizen Self Service (CSS) public information search portal (Angular SPA backed by /apps/selfservice/api/energov/search/search JSON API). No login or CAPTCHA required to search public records. Public search modules enabled: Permit, Plan, Inspection, Code Case, Request, and Project (License is not exposed in the public search dropdown despite boilerplate text on #/home). Supports keyword and exact-phrase search, pagination up to 100 results/page (10,000-result query cap), sorting by Permit Number, Project, Address, Issued Date, or Finalized Date, and built-in Export (first 1,000 results or current view). Permit records include permit number (e.g. RB-26-2354, CB-26-0261, PL-23-6443, MH-26-0204), permit type, status, address, parcel ID, dates, work description, and contractor business name. Covers unincorporated Walton County plus county-issued permits for DeFuniak Springs, Paxton, and Freeport (after city zoning review). Also checked Walton County ArcGIS REST services (services1.arcgis.com/TaXHPwWfIMuzJ7Ov/arcgis/rest/services, 190 services) and GIS Data Downloads (mywaltonfl.gov/910/GIS-Data) on December 30, 2026; neither publishes a raw building permits FeatureServer or bulk CSV."
+enabled: false

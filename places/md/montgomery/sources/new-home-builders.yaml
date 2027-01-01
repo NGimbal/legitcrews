@@ -1,0 +1,22 @@
+id: md-montgomery-new-home-builders
+name: Montgomery County New Home Builders
+records: licenses
+trades:
+  - general
+  - contractor
+url: https://data.montgomerycountymd.gov/Consumer-Housing/New-Home-Builders/c7hs-c9qq
+parent_url: https://www.montgomerycountymd.gov/office-consumer-protection/business-education-registration-unit-bear/new-home-builders-new-home-sellers
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Socrata open-data dataset on DataMontgomery (JSON/CSV
+  export via /resource/c7hs-c9qq.json), no login or CAPTCHA. Maintained by
+  Montgomery County Office of Consumer Protection (OCP), updated daily (last
+  updated December 23, 2026; 2,582 rows, 15 columns). Covers active New Home
+  Builder license holders under County Code Chapter 31C. Fields: licensetype,
+  licenseno, issueddate, expiredate, applicant, additionalapplicant,
+  organization, businessname, addr1, addr2, city, state, zip, telephone,
+  geolocation.
+enabled: false

@@ -1,0 +1,23 @@
+id: fl-brevard-satellite-beach-building-permits
+name: City of Satellite Beach BS&A Online Building Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+  - contractor
+url: https://bsaonline.com/?uid=2759
+parent_url: https://www.satellitebeach.gov/departments/community-development/permit-information/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. BS&A Online portal (uid=2759) for City of Satellite
+  Beach building permits and licensing records. Public search available by
+  Address, Name, Parcel Number, or Detailed Record Search without login; displays
+  a Terms of Use dialog and may require browser rendering or stealth proxy.
+enabled: false

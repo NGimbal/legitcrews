@@ -1,0 +1,12 @@
+id: de-fire-protection-companies
+name: "Licensed public fire protection companies"
+records: licenses
+trades:
+  - fire-protection
+url: "https://statefiremarshal.delaware.gov/plan-review-and-inspections/licensed-public-fire-protection-companies-testing-applications/"
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026 (page last modified November 16, 2026). Office of the State Fire Marshal hub linking to monthly-updated PDF rosters of licensed Fire Alarm Companies, Fire Suppression Companies (sprinklers and standpipes), Fire Extinguisher License Holders, and Central/Remote Station Companies. PDF filenames include the year and month (e.g., 2026/11/publicFSSListPdfNOV.pdf), so scrape links from this stable index page."
+enabled: false

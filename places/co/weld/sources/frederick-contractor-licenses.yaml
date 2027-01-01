@@ -1,0 +1,18 @@
+id: co-weld-frederick-contractor-licenses
+name: Town of Frederick — Licensed Contractor Lookup (Accela)
+records: licenses
+trades: [general, construction-trades, roofing, hvac, electrical, plumbing]
+url: https://aca-prod.accela.com/FREDERICK/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=Home
+parent_url: https://www.frederickco.gov/904/Contractor-License
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. Accela Citizen Access "Search for Licensee"
+  page opens without login and with no CAPTCHA. Search fields include License Type,
+  State License Number, Business Name, Business License #, Contractor's License #, and
+  Contractor's Business Name. Note: Frederick moved new contractor license applications
+  to OpenGov (https://frederickco.portal.opengov.com/), so verify whether newly issued
+  licenses sync back to Accela.
+enabled: false

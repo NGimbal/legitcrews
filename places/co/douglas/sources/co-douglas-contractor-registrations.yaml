@@ -1,0 +1,26 @@
+id: co-douglas-contractor-registrations
+name: Douglas County Registered Contractor Search
+records: licenses
+trades:
+  - general
+  - roofing
+  - hvac
+  - electrical
+  - plumbing
+  - gas
+  - construction-trades
+url: https://apps.douglas.co.us/building/services/Default.aspx?PossePresentation=ContractorBasicSearch
+parent_url: https://apps.douglas.co.us/building/services/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Douglas County POSSE Building Services Simple
+  Contractor Search for unincorporated Douglas County. No login and no CAPTCHA
+  required. Supports partial-match searches by DC Registration Number or Company
+  Name (pop-ups must be enabled to view results and registration certificates
+  via Report.aspx?PosseReport=CertOfContractorRegistration). Covers general
+  (Classes A-D), mechanical (MA/MB), roofing (R), electrical, and plumbing
+  contractors.
+enabled: false

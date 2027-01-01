@@ -1,0 +1,24 @@
+id: pa-luzerne-kingston-building-permits
+name: Kingston Borough Building Permits (iWorQ)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://portal.iworq.net/KINGSTONPA/permits/600
+parent_url: https://portal.iworq.net/portalhome/kingstonpa_permit
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. iWorQ public permit search portal for Kingston
+  Borough covering building, dumpster, right-of-way, and related permits.
+  Search page loads without login (contractor access code is only noted on the
+  portal home for inspection requests). Results table columns: Date, Permit
+  Type, Site Address, Status, Request An Inspection, View. Verify in a live
+  browser whether search queries require CAPTCHA and whether permit detail
+  views expose contractor name and license number.
+enabled: false

@@ -1,0 +1,21 @@
+id: co-arapahoe-greenwood-village-contractor-licenses
+name: City of Greenwood Village Contractor License Search Tool
+records: licenses
+trades:
+  - general
+  - light-commercial
+  - home-improvement
+  - roofing
+  - hvac
+  - landscaping
+  - electrical
+  - plumbing
+  - construction-trades
+url: https://app.powerbigov.us/view?r=eyJrIjoiNTQ5NjNjNTUtMmU0NS00ZjljLWEyODQtNDM3NmY0M2Y1Y2MxIiwidCI6IjEzMTE3YzdhLTRhZGItNDMwZS1hZTQ4LTBiYTI3YjE3ZTI2NCJ9&pageName=ReportSection
+parent_url: https://www.greenwoodvillage.com/2811/Contractor-Licensing
+format: dashboard
+schedule: weekly
+access: unchecked
+checked: seen
+notes: "Linked from Greenwood Village's Contractor Licensing page (verified December 30, 2026). Public Microsoft Power BI Government dashboard for verifying active Greenwood Village License A (Commercial), Level B (Residential), Level C (Specialized: pools, tennis courts, solar), Level D (Individual Trade: roofing, siding, framing, mechanical, plumbing, demolition, signs, landscaping, etc.) and Level E (Electrical/Plumbing) contractors. Greenwood Village's CityView PublicPortal (online.greenwoodvillage.com/PublicPortal/login) requires login."
+enabled: false

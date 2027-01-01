@@ -1,0 +1,13 @@
+id: tx-tdhca-manufactured-housing
+name: "TDHCA manufactured housing license download"
+records: licenses
+trades:
+  - registered-installer
+url: "https://mhweb.tdhca.state.tx.us/mhweb/license_download.jsp"
+parent_url: "https://www.tdhca.texas.gov/mhd-license-holders"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026 (data updated the same day). Download active TDHCA Manufactured Housing Division license holders—including Installers, Retailers, Brokers and Manufacturers—filtered by county and license type. Interactive lookup is at mhweb.tdhca.state.tx.us/mhweb/license_view.jsp."
+enabled: false

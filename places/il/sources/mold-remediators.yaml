@@ -1,0 +1,13 @@
+id: il-mold-remediators
+name: IDPH registered mold remediators
+records: licenses
+trades:
+  - mold
+url: https://app.smartsheet.com/b/publish?EQBCT=d663a3cf7fed43caa96e549705168929
+parent_url: https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/indoor-air-quality-healthy-homes/mold-remediation-registration.html
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened parent IDPH page and Smartsheet URL December 29, 2026. Public registry of state-registered mold remediation professionals under rules effective September 23, 2026 (77 Ill. Adm. Code 835). Hosted as a published Smartsheet view that loads via client-side JavaScript; needs browser inspection to confirm exact columns and export options."
+enabled: false

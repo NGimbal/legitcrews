@@ -1,0 +1,16 @@
+id: pa-allegheny-pittsburgh-trade-licenses
+name: PLI trade licenses
+records: licenses
+trades:
+  - electrical
+  - hvac
+  - fire-protection
+  - construction-trades
+url: https://data.wprdc.org/datastore/dump/51470435-a36f-4385-aee2-1c4766214a9a
+parent_url: https://data.wprdc.org/dataset/business-contractors-trades
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "WPRDC CKAN CSV dump (resource 51470435-a36f-4385-aee2-1c4766214a9a), also queryable via the CKAN datastore_search API. 4,719 rows on December 29, 2026 (1,747 Active, 2,891 Expired, 75 Closed, 3 Suspended, 3 Revoked), with issue dates through December 18, 2026; published weekly. Trade licenses are issued to individuals (stored in business_name). License types are Stationary Power Engineer (2,427), Electrical Trade (1,583), HVAC Mechanical Trade (641) and Fire Suppression Trade License (68). Fields are license_number, license_type_name, naics_code, business_name, license_state, initial_issue_date, most_recent_issue_date, effective_date and expiration_date."
+enabled: false

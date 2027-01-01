@@ -1,0 +1,20 @@
+id: pa-luzerne-hazle-township-building-permits
+name: Hazle Township Building Permits (iWorQ)
+records: permits
+trades:
+  - contractor
+  - general
+url: https://portal.iworq.net/HAZLETOWNSHIPPA/permits/600
+parent_url: https://www.hazletownship.com/services/building-department
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. iWorQ public permit search portal for Hazle
+  Township. No login required; search form (search-form-captcha) supports
+  searching by field and Start Date / End Date range with CAPTCHA protection
+  on submit. Results table columns: Permit #, Date, Permit Type, Status, View.
+  Verify in a live browser what fields (including contractor name or PA HIC /
+  township license number) appear in permit detail views.
+enabled: false

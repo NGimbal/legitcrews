@@ -1,0 +1,25 @@
+id: fl-flagler-bunnell-building-permits
+name: City of Bunnell Online Permitting Portal (CAP Government / GeoCivix)
+records: permits
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - gas
+  - construction-trades
+  - contractor
+url: https://cap.geocivix.com/secure/
+parent_url: https://www.bunnellcity.us/1210/Building-Division
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Bunnell Building Division online permitting
+  portal hosted on CAP Government / GeoCivix (cap.geocivix.com/secure/). Covers
+  plan review submittals, inspection scheduling, and submitted project status
+  within Bunnell city limits. Account/login required to view submitted projects;
+  no anonymous public permit search or bulk download is exposed.
+enabled: false

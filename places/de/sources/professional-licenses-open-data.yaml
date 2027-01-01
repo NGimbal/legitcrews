@@ -1,0 +1,17 @@
+id: de-professional-licenses-open-data
+name: "Professional and occupational licensing open data"
+records: licenses
+trades:
+  - electrical
+  - plumbing
+  - hvac
+  - registered-installer
+  - state-occupations
+url: "https://data.delaware.gov/resource/pjnv-eaih.json"
+parent_url: "https://data.delaware.gov/Licenses-and-Certifications/Professional-and-Occupational-Licensing/pjnv-eaih"
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened catalog page December 29, 2026 (data last updated December 29, 2026). Socrata open-data dataset published daily by the Division of Professional Regulation under a Public Domain license (~357K rows, 15 columns; CSV also downloadable via Socrata export). Covers Electrician, Plumbers, HVACR, Manufactured Home Installation, Home Inspectors, Homeowner Permits and other DPR boards. Columns include last_name, first_name, combined_name, license_no, profession_id, license_type, city, state, zip_code, country, issue_date, expiration_date, disciplinary_action (Y/N) and license_status."
+enabled: false

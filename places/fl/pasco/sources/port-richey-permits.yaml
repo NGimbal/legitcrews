@@ -1,0 +1,14 @@
+id: fl-pasco-port-richey-permits
+name: Port Richey iWorQ Building Permits Portal
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://portrichey.portal.iworq.net/PORTRICHEY/permits/601
+parent_url: https://portrichey.portal.iworq.net/portalhome/portrichey
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Port Richey iWorQ public building permits listing; no login or CAPTCHA required. Renders an unauthenticated sortable HTML table (live records updated through December 22, 2026) with columns: Permit #, Date, Permit Type, Parcel Address, Parcel #, Applicant Name, Status and View link (/PORTRICHEY/permit/601/<id>). Individual permit detail pages include a Contractors section with company name, license classification (e.g., AIR COND-B-CERTIFIED), mailing address and primary contact. Archived 2018-2020 permits are in sibling table /PORTRICHEY/permits/602; iWorQ 'Business Licenses' (/PORTRICHEY/entities/1100) are local Business Tax Receipts, not trade licenses."
+enabled: false

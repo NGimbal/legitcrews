@@ -1,0 +1,13 @@
+id: al-onsite-wastewater-installers
+name: "Onsite wastewater installers and pumpers"
+records: licenses
+trades:
+  - construction-trades
+url: "https://licensesearch.alabama.gov/aowb"
+parent_url: "https://aowb.alabama.gov/about.aspx"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Alabama Onsite Wastewater Board searchable roster of 1,610 licensed septic installers, pumpers and manufacturers with name, license number, license type, issued date, base county and detail/report links."
+enabled: false

@@ -1,0 +1,25 @@
+id: pa-montgomery-cheltenham-building-permits
+name: Cheltenham Township Online Permit Portal (OpenGov)
+records: permits
+trades:
+  - contractor
+  - general
+  - plumbing
+  - electrical
+  - hvac
+  - fire-protection
+url: https://cheltenhamtownship.portal.opengov.com/search
+parent_url: https://cheltenhamtownship.portal.opengov.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (ViewpointCloud) public record search
+  launched February 2025 ("Search for public records: Look up an address or a
+  record to see activity and information") accessible without login. Backend
+  uses search.viewpointcloud.com/graphql and records.viewpointcloud.com/graphql
+  with reCAPTCHA and Cloudflare Turnstile keys configured. Covers Building
+  Permits (building, demolition, trade), Fire Marshal permits, Planning &
+  Zoning, and Contractor Registration.
+enabled: false

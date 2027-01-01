@@ -1,0 +1,14 @@
+id: oh-franklin-fcph-plumbing-permits
+name: Franklin County Public Health Plumbing & Medical Gas Permits (Accela)
+records: permits
+trades:
+  - plumbing
+  - gas
+url: "https://aca-prod.accela.com/FCPH/Cap/CapHome.aspx?module=EnvHealth"
+parent_url: "https://myfcph.org/plumbing-and-medical-gas/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Accela Citizen Access EnvHealth General Search for Franklin County Public Health, no login or CAPTCHA required. Search fields include Record Number, Record Type, Project Name, Start/End Date, License Type, First/Last name, Name of Business, Street Address, and Parcel No. Covers commercial and residential plumbing and medical gas permits issued since April 14, 2025 across unincorporated Franklin County and contract cities including Reynoldsburg, Gahanna, and New Albany."
+enabled: false

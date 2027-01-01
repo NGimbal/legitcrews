@@ -1,0 +1,13 @@
+id: la-ldaf-landscape-horticulturists
+name: "Licensed landscape horticulturists"
+records: licenses
+trades:
+  - landscaping
+url: "https://assets.ctfassets.net/pc5e1rlgfrov/7zAviECpLIrCg6u7kYf9wF/a25fc98fd2cf819b946adceaf60b453b/Hort_Landscape_Horticulturist_List__5___1_.pdf"
+parent_url: "https://www.ldaf.la.gov/business/professionals"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: "Parent catalog page opened December 29, 2026. Free PDF roster of licensed landscape horticulturists published by the LDAF Horticulture Commission (dated November 2026). Check parent_url for the current Contentful asset URL when the list refreshes."
+enabled: false

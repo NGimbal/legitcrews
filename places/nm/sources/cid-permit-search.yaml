@@ -1,0 +1,20 @@
+id: nm-cid-permit-search
+name: "Construction Industries and Manufactured Housing permit portal"
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - gas
+  - registered-installer
+  - construction-trades
+url: "https://nmrld.my.site.com/MHD/s/login/"
+parent_url: "https://www.rld.nm.gov/construction-industries/apply-for-a-permit/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Salesforce portal (nmrld.my.site.com/MHD/s redirects to /MHD/s/login/) for Construction Industries Division (CID) and Manufactured Housing Division (MHD) permits and electronic plan reviews. Includes a public Search for Permits and Notices option on the landing page without login, covering state-issued building, electrical, mechanical, plumbing, elevator, and manufactured housing permits in areas outside certified local building departments."
+enabled: false

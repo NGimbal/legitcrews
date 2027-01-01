@@ -1,0 +1,14 @@
+id: mn-dli-high-pressure-piping
+name: "DLI high-pressure piping bulk CSV"
+records: licenses
+trades:
+  - construction-trades
+  - hvac
+url: "https://secure.doli.state.mn.us/ccld/data/MNDLILicRegCertExport_High_Pressure_Piping.csv"
+parent_url: "https://www.dli.mn.gov/license-and-registration-lookup"
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free nightly CSV export (~7,579 rows, ~1.8 MB) using DLI's 18-column schema. Covers high-pressure piping contractors and master, journeyworker and registered unlicensed pipefitters."
+enabled: false

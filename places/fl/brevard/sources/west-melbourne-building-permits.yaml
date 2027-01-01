@@ -1,0 +1,24 @@
+id: fl-brevard-west-melbourne-building-permits
+name: City of West Melbourne BS&A Online Building Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+  - contractor
+url: https://bsaonline.com/?uid=2531
+parent_url: https://www.westmelbourne.org/59/Building-Department
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. BS&A Online portal (uid=2531) for City of West
+  Melbourne building permits (all permit submittals online since March 5, 2024)
+  and business licensing records. Public search available by Address, Name, or
+  Building Department Record Search without login; displays a Terms of Use dialog
+  and may require browser rendering or stealth proxy.
+enabled: false

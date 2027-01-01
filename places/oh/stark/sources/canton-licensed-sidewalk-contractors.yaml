@@ -1,0 +1,13 @@
+id: oh-stark-canton-licensed-sidewalk-contractors
+name: City of Canton Licensed Sidewalk Contractors
+records: licenses
+trades:
+  - construction-trades
+url: https://cantonohio.gov/2027/Licensed-Sidewalk-Contractors
+parent_url: https://www.cantonohio.gov/227/Permits-Fees
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Redirects to a public 1-page PDF (2027 Sidewalk License list, updated December 2, 2026, no login or CAPTCHA) listing 11 concrete/sidewalk contractors licensed under Canton Ordinance 907. Multi-line text blocks per contractor containing company name, street address, city/state/ZIP, phone number, and an asterisk flag for sidewalk reimbursement program participation."
+enabled: false

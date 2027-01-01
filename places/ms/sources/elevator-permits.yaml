@@ -1,0 +1,13 @@
+id: ms-elevator-permits
+name: Elevator permits issued
+records: permits
+trades:
+  - construction-trades
+url: https://www.mid.ms.gov/wp-content/uploads/2026/10/ElevatorPermitList2026.pdf
+parent_url: https://www.mid.ms.gov/sfmo/mcsa/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Four-page PDF published by the State Fire Marshal Mississippi Conveyance Safety Act Division listing statewide elevator and conveyance installation and alteration permits issued in 2026 (prior-year PDFs for 2024 and 2025 are also linked on the parent page). Columns: row number, location name, address, city, state, ZIP, permit number, MSID number, alteration/new flag, elevator company, issue date, start date, and ASME A17.1 code edition. Direct PDF URL changes annually."
+enabled: false

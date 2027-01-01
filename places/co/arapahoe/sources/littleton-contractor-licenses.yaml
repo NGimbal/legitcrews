@@ -1,0 +1,22 @@
+id: co-arapahoe-littleton-contractor-licenses
+name: City of Littleton eTRAKiT Contractor Search
+records: licenses
+trades:
+  - general
+  - light-commercial
+  - home-improvement
+  - roofing
+  - hvac
+  - landscaping
+  - public-work
+  - electrical
+  - plumbing
+  - construction-trades
+url: https://permit9.littletonco.gov/eTRAKiT/Search/aec.aspx
+parent_url: https://www.littletonco.gov/Government/Departments/Community-Development/Building-Services-Permit-Center/Contractor-Licensing-Renewal
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. CentralSquare eTRAKiT public contractor lookup (Search By / Search Operator / Search Value) with no login and no CAPTCHA. Covers Littleton Class A/B/C/D building and specialty contractors, Class M right-of-way contractors, arborists, and registered state electrical/plumbing contractors. Littleton also publishes a public Power BI Gov Licensed Contractor List dashboard linked from its Building Services page."
+enabled: false

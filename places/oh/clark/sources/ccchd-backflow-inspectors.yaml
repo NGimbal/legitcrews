@@ -1,0 +1,19 @@
+id: oh-clark-ccchd-backflow-inspectors
+name: Clark County Combined Health District registered backflow inspectors
+records: licenses
+trades:
+  - plumbing
+url: https://ccchd.com/wp-content/uploads/2026/07/2026_BackflowInspectorsList_.pdf
+parent_url: https://ccchd.com/environmental-health/plumbing/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. One-page PDF roster published by Clark County
+  Combined Health District listing 24 businesses registered with CCCHD that
+  employ state-licensed backflow inspectors under OAC 3745-95-02. No login or
+  CAPTCHA. Fields: business name (with occasional contact/scope note) and phone
+  number. URL includes a year/month upload path, so re-discover from parent_url
+  when updated annually.
+enabled: false

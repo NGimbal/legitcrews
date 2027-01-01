@@ -1,0 +1,13 @@
+id: la-lpg-permit-holders
+name: "Liquefied petroleum gas permit holders"
+records: licenses
+trades:
+  - gas
+url: "https://lpg.dps.louisiana.gov/media/ch5gdoex/dlrlist_20260306_001500.xlsx?OpenView"
+parent_url: "https://lpg.dps.louisiana.gov/liquefied-petroleum-gas-permit-holders/"
+format: document
+schedule: monthly
+access: unchecked
+checked: seen
+notes: "Parent page opened December 29, 2026. Free Excel (.xlsx) alphabetical list of active liquefied petroleum (propane) gas dealers and permit holders published by the Louisiana Liquefied Petroleum Gas Commission. Filename is date-stamped; discover the current file URL from parent_url."
+enabled: false

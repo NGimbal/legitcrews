@@ -1,13 +1,20 @@
 id: ia-state-licensing-department
-name: State licensing department
+name: DIAL license and record lookup directory
+records: licenses
 trades:
+  - contractor
   - general
   - electrical
   - plumbing
   - hvac
-url: https://dial.iowa.gov/
-format: portal
-schedule: weekly
+  - fire-protection
+  - low-voltage
+  - registered-installer
+  - construction-trades
+url: https://dial.iowa.gov/i-need/records
+format: web-page
+schedule: monthly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Official DIAL 'Find a Record or License' directory linking to every state contractor and trade lookup portal: construction contractor registration, electrical licenses and permits, Plumbing & Mechanical Systems Board (PMSB), fire protection and alarm system contractors, building code plan reviews, and asbestos datasets. Notes Iowa Code section 10A.508 confidentiality for licensees' personal contact information."
 enabled: false

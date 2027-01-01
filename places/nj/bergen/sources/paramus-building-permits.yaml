@@ -1,0 +1,13 @@
+id: nj-bergen-paramus-building-permits
+name: Borough of Paramus building permit search
+records: permits
+trades:
+  - contractor
+url: https://www.sdlportal.com/towns/nj/bergen/paramus/search?st=permit
+parent_url: https://paramusborough.gov/188/Construction-Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public Spatial Data Logic (SDL Portal) permit search for the Borough of Paramus; accessible without login or CAPTCHA (free account optional for online applications). Supports simple search by permit number (pn:), control number (cn:), or street name, and Advanced Search by up to three keywords, permit issued dates, user groups, Block/Lot, and street location. Verify on a live search result whether contractor names appear on individual permit detail records."
+enabled: false

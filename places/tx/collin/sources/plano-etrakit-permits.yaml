@@ -1,0 +1,23 @@
+id: tx-collin-plano-etrakit-permits
+name: Plano eTRAKiT Building Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - construction-trades
+url: https://trakit.plano.gov/etrakit_prod/Search/permit.aspx
+parent_url: https://www.plano.gov/building-inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare eTRAKiT portal for City of Plano building
+  permits. Redirects anonymous requests to login.aspx?lt=either&rd=~/Search/permit.aspx;
+  requires a free Public User account or Contractor Login to search by permit number
+  or address. Individual records include permit type/subtype, job value, work
+  description, dates, site address, applicant, and contractor details.
+enabled: false

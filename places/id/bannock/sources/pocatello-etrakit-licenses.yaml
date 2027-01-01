@@ -1,0 +1,24 @@
+id: id-bannock-pocatello-etrakit-licenses
+name: City of Pocatello eTRAKiT License Search
+records: licenses
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - light-commercial
+  - construction-trades
+url: https://poca.csqrcloud.com/community-etrakit/Search/license2.aspx
+parent_url: https://pocatello.gov/166/Contractor-Licenses
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare eTRAKiT ASP.NET WebForms portal;
+  Search/license2.aspx loads without login or CAPTCHA and exposes Search By,
+  Search Operator, and Search Value controls. Note that the separate Contractors
+  (AEC) search at Search/aec.aspx redirects to a login wall (login.aspx), so
+  confirm in a browser whether Pocatello Class A-1, A-2, B, and Sign contractor
+  licenses are searchable via license2.aspx or only behind the AEC login.
+enabled: false

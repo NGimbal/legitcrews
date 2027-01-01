@@ -1,0 +1,12 @@
+id: sc-asbestos-contractors-lookup
+name: "SCDES asbestos contractors and consultants search"
+records: licenses
+trades:
+  - construction-trades
+url: "https://apps.des.sc.gov/AsbestosContractorsAndConsultants/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Official SC Department of Environmental Services directory of licensed asbestos abatement contractors and consultants. Displays company name, street address, location, phone, email, license expiration date, and email-request compliance report link. Includes an Export Data CSV link at https://apps.des.sc.gov/AsbestosContractorsAndConsultants/CSV (direct automated download returned an antibot block on 2026-12-29)."
+enabled: false

@@ -1,0 +1,12 @@
+id: sd-asbestos-services
+name: "Asbestos services directory"
+trades:
+  - construction-trades
+url: "https://danr.sd.gov/Environment/WasteManagement/Asbestos/docs/AsbestosServices.pdf"
+parent_url: "https://danr.sd.gov/Environment/WasteManagement/Asbestos/default.aspx"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. 4-page PDF published by the DANR Waste Management Program listing companies with state-certified asbestos inspection and removal personnel in South Dakota, with contact name, address, phone, website and email."
+enabled: false

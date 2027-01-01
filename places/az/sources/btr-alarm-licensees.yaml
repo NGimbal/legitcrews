@@ -1,0 +1,13 @@
+id: az-btr-alarm-licensees
+name: Board of Technical Registration licensee search
+records: licenses
+trades:
+  - low-voltage
+url: https://azbtr.portalus.thentiacloud.net/webs/portal/register/#/
+parent_url: https://btr.az.gov/public
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Arizona State Board of Technical Registration public registry covering licensed alarm businesses, certified alarm agents, home inspectors, architects, engineers, and related registrants. Search individuals or businesses by name, city, license type, or status; includes a Download CSV button for search results and displays disciplinary actions from the last five years."
+enabled: false

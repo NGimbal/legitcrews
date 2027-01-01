@@ -1,0 +1,20 @@
+id: nc-alamance-graham-iworq-permits
+name: City of Graham Permit Search (iWorQ)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://grahamnc.portal.iworq.net/GRAHAMNC/permits/600
+parent_url: https://grahamnc.portal.iworq.net/portalhome/grahamnc
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. iWorQ Citizen Portal permit search for the City of Graham; no login or CAPTCHA required.
+  Covers building, electrical, plumbing, mechanical, and insulation permits.
+  Searchable by keyword and Start/End Date; results table lists Permit #, Parcel Address, Permit Type, Owner Name, Request An Inspection, and View link.
+enabled: false

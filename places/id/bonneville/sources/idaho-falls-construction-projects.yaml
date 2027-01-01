@@ -1,0 +1,20 @@
+id: id-bonneville-idaho-falls-construction-projects
+name: City of Idaho Falls Construction Projects (ArcGIS REST)
+records: permits
+trades:
+  - contractor
+  - public-work
+url: https://cifgis.idahofalls.gov/arcgis/rest/services/ConstructionProject/MapServer
+parent_url: https://www.idahofallsidaho.gov/332/Maps
+format: api
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public, unauthenticated ArcGIS Server 11.1 MapServer
+  (capabilities: Query,Map,Data; maxRecordCount: 2000; no login or CAPTCHA) with
+  three queryable layers for municipal/public works projects in Idaho Falls:
+  Completed (10), Scheduled (12), and Active (13). Includes Contractor,
+  ContractorContact, ContractorContactPhone, ContractorContactEmail, Name, Type,
+  Status, Department, Year, Location, AnticipatedTimeline, and Funding.
+enabled: false

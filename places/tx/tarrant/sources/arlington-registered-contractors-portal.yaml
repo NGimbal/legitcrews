@@ -1,0 +1,22 @@
+id: tx-tarrant-arlington-registered-contractors-portal
+name: Arlington Permits Active Contractor Search
+records: licenses
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - hvac
+  - plumbing
+  - gas
+  - fire-protection
+  - landscaping
+url: https://ap.arlingtontx.gov/AP/sfjsp?btnclk=search&interviewID=PublicSearch#tab_d_1598890247590
+parent_url: https://www.arlingtontx.gov/Business/Planning-Development/Planning-Development/Permitting-Inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. ArlingtonPermits.com public search ('Search for a Contractor' tab); no login or CAPTCHA. Returns currently Active registered contractors (more current than the quarterly ArcGIS table) with Business Name, Address, Contact, Phone, and Registration Number, searchable by Contractor Name and Contractor Type. Displays first 200 rows on-screen and offers a full CSV download button when more than 200 records match."
+enabled: false

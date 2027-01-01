@@ -1,0 +1,12 @@
+id: sd-licensed-plumbers
+name: "Licensed plumbers roster"
+trades:
+  - plumbing
+url: "https://dlr.sd.gov/plumbing/documents/List_of_licensed_plumbers.pdf"
+parent_url: "https://dlr.sd.gov/plumbing/consumer_info.aspx"
+format: pdf
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. 74-page PDF posted on the Plumbing Commission consumer information page, dated December 21, 2026. Columns: City, License Type (Plumbing Contractor, Restricted Plumbing Contractor, Plumber, Apprentice Plumber), Name, Renewal Date and Expiration Date. Free download; custom rosters and permit records can also be requested via the Commission's request form."
+enabled: false

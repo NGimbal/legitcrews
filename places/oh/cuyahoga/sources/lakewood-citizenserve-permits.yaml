@@ -1,0 +1,22 @@
+id: oh-cuyahoga-lakewood-citizenserve-permits
+name: Lakewood Building Permits & Contractor Portal (Citizenserve)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://www.citizenserve.com/lakewoodoh
+parent_url: https://lakewoodoh.gov/housing-and-building/building-permits/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Redirects to Citizenserve installationid=279 for City of Lakewood
+  building permits and annual contractor registrations. Automated scrape encountered
+  Citizenserve's "Verifying your request..." browser verification interstitial; inspect public
+  permit and contractor search endpoints in an interactive browser before enabling.
+enabled: false

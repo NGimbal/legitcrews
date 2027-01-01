@@ -20,6 +20,25 @@ offices:
   - name: Coxsackie
     topic: permits
     url: "https://ecode360.com/13874452"
+photos:
+  - file: ./photo-1.jpg
+    alt: "I took this photo myself in October, 2006"
+    author: "KForce at English Wikipedia"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    source_url: "https://commons.wikimedia.org/wiki/File:GreeneCountyCourtHouse.jpg"
+  - file: ./photo-2.jpg
+    alt: "Kaaterskill High Peak from somewhere in the north of Red Hook, NY , USA"
+    author: "Daniel Case"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:Kaaterskill_High_Peak_from_Upper_Red_Hook,_NY.jpg"
+  - file: ./photo-3.jpg
+    alt: "Thomas Cole Mountain from nearby 3,520' (1,073 m) peak to west informally known as 'Camel's Hump', in winter."
+    author: "Daniel Case"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    source_url: "https://commons.wikimedia.org/wiki/File:Thomas_Cole_from_Camel%27s_Hump_in_winter.jpg"
 ---
 
 Greene County's Board of Electrical Examiners licenses electricians and publishes a list of active master electricians.

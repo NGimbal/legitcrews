@@ -1,0 +1,12 @@
+id: ca-orange-unincorporated-building-permits
+name: Orange County (unincorporated) — myOCeServices Permit Portal
+records: permits
+trades: [general, electrical, plumbing, hvac, roofing, fire-protection, construction-trades]
+url: "https://myoceservices.ocgov.com/"
+parent_url: "https://pwds.oc.gov/service-areas/oc-development-services/permitting-services"
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Salesforce-based myOCeServices portal for unincorporated Orange County (OC Public Works / OC Development Services). Landing page exposes 'Apply for...', 'Research Map' (service requests), and 'my OC eServices Account' login; no unauthenticated public building permit search endpoint was exposed, and bulk county permit data is not published on OC GIS Open Data."
+enabled: false

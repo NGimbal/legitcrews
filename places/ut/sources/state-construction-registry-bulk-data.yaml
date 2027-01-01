@@ -1,0 +1,14 @@
+id: ut-state-construction-registry-bulk-data
+name: "Utah List Service — State Construction Registry (SCR) Records"
+records: permits
+trades:
+  - general
+  - construction-trades
+url: "https://secure.utah.gov/datarequest/scr/index.html"
+parent_url: "https://secure.utah.gov/datarequest/index.html"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Paid bulk download of Utah State Construction Registry filings, including Building Permit filings, Notices of Commencement, Preliminary Notices, Notices of Completion, and loan filings. Filterable by county, city, ZIP code, parcel or entry number, filing type, and date range. Pricing: $0.10 per record with a $2.00 minimum."
+enabled: false

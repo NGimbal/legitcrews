@@ -1,0 +1,21 @@
+id: co-arapahoe-county-contractor-licenses
+name: Arapahoe County Accela Customer Access — Building Contractors
+records: licenses
+trades:
+  - general
+  - light-commercial
+  - home-improvement
+  - roofing
+  - hvac
+  - fire-protection
+  - electrical
+  - plumbing
+  - construction-trades
+url: https://aca-prod.accela.com/ARAPAHOE/Default.aspx
+parent_url: https://www.arapahoeco.gov/Your-County/County-Departments/Public-Works-and-Development/PWD-Divisions/Building/Contractor-Licensing
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Accela Citizen Access (ACA) portal for unincorporated Arapahoe County only. Home page lists a 'Building Contractors -> Search Applications' module, but direct module requests redirect to Login.aspx requiring a free registered account. Covers Class A/B/C/D Building, Fire Alarm, Mechanical/Radon, Roofing, Solar, Retaining Wall/Fence, Water Conditioner, and state-registered Electrical/Plumbing contractors. No public bulk roster or open-data CSV is published."
+enabled: false

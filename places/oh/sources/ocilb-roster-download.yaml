@@ -1,0 +1,15 @@
+id: oh-ocilb-roster-download
+name: "OCILB commercial contractor bulk rosters"
+records: licenses
+trades:
+  - electrical
+  - plumbing
+  - hvac
+url: "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+parent_url: "https://elicense4.com.ohio.gov/lookup/licenselookup.aspx"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free (no fee required) bulk roster generator for OCILB commercial licenses (EL, HV, HY, PL, RE, TA). Select OCILB and filter by license type, state and county, then download generated rosters in Excel or Text format at DownloadRoster.aspx."
+enabled: false

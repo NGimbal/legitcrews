@@ -1,0 +1,20 @@
+id: fl-pinellas-clearwater-building-permits
+name: Clearwater Accela Building Permits
+records: permits
+trades:
+  - construction-trades
+  - electrical
+  - fire-protection
+  - gas
+  - general
+  - hvac
+  - plumbing
+  - roofing
+url: https://aca-prod.accela.com/CLEARWATER/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://www.myclearwater.com/Business-Development/Permitting
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Accela Citizen Access portal (CLEARWATER agency, Building module) with public search available without login or CAPTCHA. General Search supports Permit Number (with dash, e.g., BCP2010-00000), Record Type, Project Name, Start/End Date, Contractor License Information (License Type, License Number, First/Last Name, Name of Business, Business License #), Site Address, and Parcel Number."
+enabled: false

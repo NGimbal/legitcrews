@@ -1,0 +1,13 @@
+id: ca-dir-certified-electricians
+name: "DIR certified electrician list"
+records: licenses
+trades:
+  - electrical
+url: "https://publish.data.ca.gov/dataset/469f1d7f-81dd-4e5b-a2db-ad4eece1134b/resource/291bacb8-2fdb-4d9c-a330-113781ce2f59/download/certified_electrician_list.csv"
+parent_url: "https://data.ca.gov/@california-department-of-industrial-relations/dir-electrician-certification-unit-ecu/r/291bacb8-2fdb-4d9c-a330-113781ce2f59"
+format: csv
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free CSV (1.9 MB, 37,372 rows, last updated October 2, 2026) and CKAN DataStore API on data.ca.gov. Columns: ELECTRICIAN_NAME, ZIP_CODE, CERTIFICATE_NUMBER, EXPIRATION_DATE. Covers individual electricians certified by the DIR Electrician Certification Unit under Labor Code 108.2. The same dataset also includes an Electrician Trainee List."
+enabled: false

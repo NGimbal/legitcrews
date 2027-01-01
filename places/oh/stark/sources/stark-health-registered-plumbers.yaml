@@ -1,0 +1,13 @@
+id: oh-stark-health-registered-plumbers
+name: Stark County Health Department Registered Plumbing Contractors
+records: licenses
+trades:
+  - plumbing
+url: https://www.starkcountyohio.gov/Stark%20County%20Health%20Department/Our%20Programs/Online%20Forms/Plumbing/plumbing-04-01-2026.pdf
+parent_url: https://www.starkcountyohio.gov/government/offices/stark_county_health_department/our_programs/environmental_health/plumbing.php
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public 14-page PDF roster (dated 2026-04-01, no login or CAPTCHA) listing 150 active registered plumbing contractors in the Stark County General Health District. Clean tabular columns: Registration #, Business Name / Address, Plumbing Contractor/State License # (includes individual name and Ohio OCILB license number), and Phone. Because the PDF filename includes a date stamp, a scraper should discover the current PDF link from parent_url."
+enabled: false

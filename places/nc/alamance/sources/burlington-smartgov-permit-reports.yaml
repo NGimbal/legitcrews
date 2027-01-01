@@ -1,0 +1,19 @@
+id: nc-alamance-burlington-smartgov-permit-reports
+name: City of Burlington SmartGov Public Permit Reports
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://ci-burlington-nc.smartgovcommunity.com/Public/ReportsView
+parent_url: https://ci-burlington-nc.smartgovcommunity.com/Public/Home
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Granicus SmartGov Public Reports View for the City of Burlington; no login or CAPTCHA required.
+  Exposes 13 public permit reports: Issued Commercial Permits (Last 7/30/60/90 days), Issued Residential Permits (Last 7/30/60/90 days), Issued Permits (Last 7/30/60 days), Permit Activity Report, and Permit Project Hierarchy.
+enabled: false

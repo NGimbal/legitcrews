@@ -1,11 +1,15 @@
 id: ak-trade-certificates
-name: Trade certificates
+name: "Mechanical Inspection trade certificates"
+records: licenses
 trades:
   - electrical
   - plumbing
-url: https://labor.alaska.gov/
-format: portal
-schedule: weekly
+  - gas
+url: "https://labor.alaska.gov/lss/plumbing_electrical.htm"
+parent_url: "https://labor.alaska.gov/lss/mihome.htm"
+format: web-page
+schedule: manual
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. DOLWD Mechanical Inspection issues individual Certificates of Fitness for electricians, plumbers, gas fitters, boiler operators, and asbestos/hazardous paint workers. No public online lookup or bulk download is published; verify individual certificates by emailing mi@alaska.gov or calling (907) 269-4925."
 enabled: false

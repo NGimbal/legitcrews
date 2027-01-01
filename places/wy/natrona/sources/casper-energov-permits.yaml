@@ -1,0 +1,18 @@
+id: wy-natrona-casper-energov-permits
+name: City of Casper EnerGov CSS Building Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: "https://eg.casperwy.gov/EnerGov_Prod/SelfService#/search"
+parent_url: "https://www.casperwy.gov/services/building_and_inspections/permit_requirements.php"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler EnerGov Citizen Self-Service (CSS) public search for City of Casper building, electrical, mechanical, plumbing, roofing, and fence/shed permits. Public search loads Filter Results and Export Options without login or CAPTCHA; verify whether search results expose contractor name, license number, and historical date range via the EnerGov search API."
+enabled: false

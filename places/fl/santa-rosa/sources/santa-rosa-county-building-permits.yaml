@@ -1,0 +1,34 @@
+id: fl-santa-rosa-building-permits
+name: Santa Rosa County Building Permits (MGO Connect)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - gas
+  - fire-protection
+  - low-voltage
+  - construction-trades
+url: https://www.mgoconnect.org/cp?JID=276
+parent_url: https://www.santarosa.fl.gov/172/Obtain-a-Permit
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. MyGovernmentOnline (MGO Connect) Customer Portal
+  for Santa Rosa County Development Services (state=FL, jurisdictionId=276),
+  adopted in May 2022 to replace the now-offline GoPermitsNew inquiry site.
+  Covers building and trade permits countywide (unincorporated Santa Rosa
+  County plus projects inside Milton, Gulf Breeze, and Jay after municipal
+  development approval). Creating a free account with automated phone-call
+  verification is required to log in and use Permits & Licensing -> Search
+  Permits (search by project number or street address; results show project
+  number, permit type, create date, status, business/applicant, and address,
+  with an authenticated link for advanced reporting or bulk downloads). No
+  public ArcGIS FeatureServer or open-data permit dataset is published on
+  cloud.santarosa.fl.gov or the county ArcGIS Hub.
+enabled: false

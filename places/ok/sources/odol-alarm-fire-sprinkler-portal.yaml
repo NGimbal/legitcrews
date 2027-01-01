@@ -1,0 +1,14 @@
+id: ok-odol-alarm-fire-sprinkler-portal
+name: "ODOL Alarm, Locksmith & Fire Sprinkler License Portal"
+records: licenses
+trades:
+  - low-voltage
+  - fire-protection
+url: "https://okdolprod.state-reg-central.tylerapp.com/portal/public"
+parent_url: "https://oklahoma.gov/labor/safety-and-health/safety-standards/alarm-locksmith-fire-sprinkler-service/licensing-requirements.html"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Oklahoma Department of Labor Tyler Technologies public licensing portal launched December 14, 2026 for Alarm, Locksmith and Fire Sprinkler (company and individual) and Welder licenses, with additional ODOL programs migrating in 2027. Searchable by name or license number for active status and expiration date."
+enabled: false

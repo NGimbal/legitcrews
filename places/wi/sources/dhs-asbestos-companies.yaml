@@ -1,0 +1,13 @@
+id: wi-dhs-asbestos-companies
+name: "DHS certified asbestos companies list"
+records: licenses
+trades:
+  - construction-trades
+url: "https://www.dhs.wisconsin.gov/asbestos/certified-asbestos-companies.xlsx"
+parent_url: "https://www.dhs.wisconsin.gov/asbestos/contractors.htm"
+format: document
+schedule: monthly
+access: unchecked
+checked: seen
+notes: "Opened parent page December 29, 2026. Free Microsoft Excel (XLSX) list of certified asbestos companies and exterior asbestos companies maintained by the Wisconsin Department of Health Services, updated monthly."
+enabled: false

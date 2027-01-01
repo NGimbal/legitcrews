@@ -1,0 +1,13 @@
+id: nj-bergen-garfield-building-permits
+name: City of Garfield construction permit search
+records: permits
+trades:
+  - contractor
+url: https://garfieldnj.portal.fasttrackgov.com/Permits/Search.aspx?microapp=c
+parent_url: https://www.garfieldnj.org/Departments/building-department
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public Mitchell Humphrey FastTrackGov (ASP.NET) construction permit search portal for the City of Garfield; no login or CAPTCHA required. Searchable by Permit Type, Open/Closed/All status, Application Date range, Application ID or Permit Number, Violation ID, Contractor/Agent, Street Number, Street Name, City, Block, Lot, Qualifier, and Postal Code. Companion zoning permit search (also searchable by contractor) is at https://garfieldnj.portal.fasttrackgov.com/Permits/Search.aspx?microapp=njlanduse."
+enabled: false

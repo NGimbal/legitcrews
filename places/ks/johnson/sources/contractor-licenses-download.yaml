@@ -1,0 +1,19 @@
+id: ks-johnson-contractor-licenses-download
+name: Johnson County Licensed Companies and Licensees List
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - construction-trades
+url: https://cls.jocogov.org/contractorlicensingdownload.txt
+parent_url: https://www.jocogov.org/department/contractor-licensing
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Semicolon-delimited (;) plain-text download from the Johnson County Contractor Licensing System (CLS). Checked December 29, 2026: 11,129 data rows covering 2026 (7,884 rows) and 2027 (3,245 rows) license years, with 9,230 Active rows and inactive statuses (Inactive: Insurance Expired, Inactive: Uninsured, Terminated, Inactive: Needs QI, License Expired). One row per company-licensee/permittee pairing. Columns: licenseeid, CompanyNumb, CompanyName, Address, City, State, ZipCode, Phone, Fax, Status, LastName, FirstName, MiddleInitial, ClassA, ClassB, ClassC, ClassDP, ClassDM, ClassDE, ClassDF, ClassDR, ClassDS, ClassDW, ClassDC, ClassDFA, Permittee. Prefer this file over the companion contractorlicensingcompanyinfo.txt (4,556 company rows), which leaves the Class* columns at 0 on virtually all rows."
+enabled: false

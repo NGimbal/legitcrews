@@ -1,0 +1,20 @@
+id: oh-clark-ccchd-plumbing-opengov-licenses
+name: Clark County Combined Health District plumbing contractor registrations (OpenGov)
+records: licenses
+trades:
+  - plumbing
+url: https://uchdoh.portal.opengov.com/categories/1099
+parent_url: https://ccchd.com/environmental-health/plumbing/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (ViewpointCloud) portal category 1099 for
+  the Clark County Plumbing Program (administered by Union County Health
+  Department since January 1, 2025). Includes Clark County Plumbing Contractor
+  Registration for Master Plumbers (state-licensed or county-only). Individual
+  registration records can be queried via the portal's public search
+  (uchdoh.portal.opengov.com/search) without login, though no bulk CSV or PDF
+  roster of registered plumbers is published.
+enabled: false

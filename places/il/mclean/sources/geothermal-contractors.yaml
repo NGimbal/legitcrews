@@ -1,0 +1,18 @@
+id: il-mclean-geothermal-contractors
+name: McLean County Health Department Registered Geothermal Contractors (PDF)
+records: licenses
+trades:
+  - registered-installer
+  - hvac
+  - construction-trades
+url: https://www.mcleancountyil.gov/DocumentCenter/View/23367
+parent_url: https://www.mcleancountyil.gov/1715/GeothermalClosed-Loop-Wells
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 (direct PDF download, no login or CAPTCHA; redirects to List-of-2026-Geothermal-Contractors).
+  Revised August 14, 2026; 1 page listing 3 closed-loop well and geothermal exchange system contractors registered by the McLean County Health Department under County Code § 310-41.
+  Fields per entry: contact name, company name, specialty, street address, city/state/ZIP, business/mobile/fax phone numbers, and email.
+enabled: false

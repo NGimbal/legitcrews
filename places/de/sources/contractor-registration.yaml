@@ -1,10 +1,18 @@
 id: de-contractor-registration
-name: Contractor registration
+name: "Registered construction contractors"
+records: licenses
 trades:
+  - contractor
   - general
-url: https://contractorregistry.delaware.gov/
+  - home-improvement
+  - roofing
+  - landscaping
+  - handyman
+  - public-work
+url: "https://contractorregistry.delaware.gov/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: seen
+checked: opened
+notes: "Opened December 29, 2026. Department of Labor public registry of construction contractors compliant with the Delaware Contractor Registration Act. Searching by Name with blank terms returns the full list of compliant registered contractors; non-compliant, suspended, revoked or pending contractors are omitted."
 enabled: false

@@ -1,0 +1,26 @@
+id: fl-bay-panama-city-building-permits
+name: Panama City Building Permits Public Records
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://us.cloudpermit.com/panamacity/public-records
+parent_url: https://www.panamacity.gov/793/Building-Services
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Panama City Cloudpermit public records
+  portal. Publicly accessible with no login and no CAPTCHA. Showed 8,264 records
+  (Building Permits and Planning Approvals) with submissions current through
+  December 30, 2026. Filterable by Location, Record type, and Category; table
+  lists Record type, Record number, Address, Category, and Submitted date.
+  Verify whether detail views expose contractor name and state license number
+  without login.
+enabled: false

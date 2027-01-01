@@ -1,0 +1,13 @@
+id: sc-well-drillers-lookup
+name: "Environmental certification and well drillers lookup"
+records: licenses
+trades:
+  - construction-trades
+url: "https://verify.llronline.com/LicLookup/Environmental/Enviro.aspx?div=70"
+parent_url: "https://llr.sc.gov/env/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Official SC Environmental Certification Board lookup covering licensed water well drillers and water/wastewater system operators. Search by last name, first name, license number, city, company name, or license type. Updated nightly."
+enabled: false

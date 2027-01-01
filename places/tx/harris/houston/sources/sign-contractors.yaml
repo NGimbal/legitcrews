@@ -1,0 +1,14 @@
+id: tx-harris-houston-sign-contractors
+name: City-registered sign contractors list
+records: licenses
+trades:
+  - contractor
+  - electrical
+url: https://www.houstonpermittingcenter.org/media/6956/download
+parent_url: https://www.houstonpermittingcenter.org/building-code-enforcement/sign-administration
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "PDF directory published by Houston Public Works Sign Administration. 360 records on December 29, 2026. Multi-line table blocks contain COMPANY, NAME, ADDRESS, CITY/ST/ZIP, LICENSE number, CONST BOND, REM BOND, PHONE, LIC EXP DATE, INS EXP DATE, LIC APP DATE, and ELECTRICAL (TDLR EMS/ESS license number when applicable). Includes both active and expired licenses (filter on LIC EXP DATE; drop VOID rows)."
+enabled: false

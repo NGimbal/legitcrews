@@ -1,0 +1,27 @@
+id: fl-flagler-flagler-beach-building-permits
+name: City of Flagler Beach Building Department Record Search (BS&A Online)
+records: permits
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - gas
+  - construction-trades
+  - contractor
+url: https://bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=2315
+parent_url: https://bsaonline.com/?uid=2315
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Flagler Beach public Building Department
+  Record Search on BS&A Online (uid=2315; redirects to AdvancedRecordSearch
+  with applicationType=BuildingDepartment). No login or CAPTCHA required to
+  search by Record Number, Name, Address, or Parcel Number. Subject to BS&A
+  Online Terms of Use (https://bsaonline.com/TermsOfUse/BsaoTermsOfUse). Note:
+  the separate BusinessLicensingRecordSearch on uid=2315 covers local business
+  tax receipts rather than construction trade licenses.
+enabled: false

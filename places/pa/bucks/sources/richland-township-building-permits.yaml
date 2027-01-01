@@ -1,0 +1,18 @@
+id: pa-bucks-richland-township-building-permits
+name: Richland Township Building Permits (CivicGov)
+records: permits
+trades:
+  - general
+  - construction-trades
+url: https://www.civicgov4.com/pa_richland/portal/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CivicGov Community Development 4.0 Citizen Portal
+  for Richland Township. Public portal landing page displays general permit
+  instructions alongside Login and Register links; root URL redirects to
+  /pa_richland/login, indicating account login is required for permit search or
+  submission.
+enabled: false

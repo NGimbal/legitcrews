@@ -1,0 +1,22 @@
+id: md-montgomery-dps-permit-search
+name: Montgomery County DPS Online Permit Data Search
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - hvac
+  - fire-protection
+url: https://permittingservices.montgomerycountymd.gov/DPS/online/eSearch.aspx?by=Address&SearchType=DataSearch
+parent_url: https://permittingservices.montgomerycountymd.gov/dps/online/eSearch2.aspx
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Montgomery County DPS ASP.NET WebForms online Data
+  Search portal. Public lookup by address or permit number without login for
+  residential, commercial, electrical, mechanical, fire protection, and
+  demolition permits across county-permitted areas (including Takoma Park;
+  excludes incorporated Rockville and Gaithersburg).
+enabled: false

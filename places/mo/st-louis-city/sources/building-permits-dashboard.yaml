@@ -1,0 +1,14 @@
+id: mo-st-louis-city-building-permits-dashboard
+name: Open Data Building Permits (Last 30 Days Dashboard)
+records: permits
+trades:
+  - contractor
+  - general
+url: https://www.stlouis-mo.gov/data/dashboards/building-permits/30-days.cfm
+parent_url: https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=1
+format: dashboard
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Real-time Building Permits dashboard covering commercial, industrial, and residential building permits (220 issued permits totaling $24.48M from Nov 29 to Dec 29, 2026). Links to CSV and JSON exports at customcf/endpoints/building-permits/building-permits-30-days-export.cfm?permitType=all&dataType=csv (direct automated fetch of the export endpoint hit anti-bot protection). Parent dataset defines 84 fields including AppNum, AppDate, IssueDate, CompleteDate, AppType, ProjectType, EstProjectCost, ContrName, ContrNum (Contractor License Number), ContrAddr, ContrPhone, OwnerName, and parcel/address fields."
+enabled: false

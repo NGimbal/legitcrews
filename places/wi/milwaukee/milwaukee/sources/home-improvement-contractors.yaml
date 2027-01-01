@@ -1,0 +1,16 @@
+id: wi-milwaukee-milwaukee-home-improvement-contractors
+name: City Clerk valid home improvement contractors
+records: licenses
+trades:
+  - home-improvement
+  - general
+  - roofing
+  - hvac
+url: https://staticwebfiles.milwaukee.gov/main/citygov/council/licreports/ValidContractorLicenseReport.pdf
+parent_url: https://city.milwaukee.gov/DNS/permits/LicensedContractors
+format: pdf
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Daily-updated PDF report published by the City Clerk License Division. Opened December 29, 2026 (dated 12/29/2026): 34 pages, ~1,235 active Home Improvement Contractor (HICN) licenses sorted by business name. Columns: Lic Number, Exp Date, Organization, Licensee (agent), Address, City, Zip, Ald, Pol, Phone."
+enabled: false

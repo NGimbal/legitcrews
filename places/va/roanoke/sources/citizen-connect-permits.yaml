@@ -1,0 +1,19 @@
+id: va-roanoke-citizen-connect-permits
+name: Roanoke County Citizen Connect Permits Portal
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+url: "https://permits.roanokecountyva.gov/"
+parent_url: "https://www.roanokecountyva.gov/302/Development-Services"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public Esri ArcGIS Experience Builder web app (launched June 1, 2024) integrated with Roanoke County's Cityworks 15.8.7 backend via a custom REST API at https://gisweb.roanokecountyva.gov/CitizensConnectApi/. No login and no CAPTCHA required. Allows searching Roanoke County and Town of Vinton permits by owner name, street address, parcel ID, or map click, displaying permit number, description, initiated date, status, and workflow task information. Check whether CitizensConnectApi exposes contractor fields not present in the ArcGIS MapServer layers."
+enabled: false

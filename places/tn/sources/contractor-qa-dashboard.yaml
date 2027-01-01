@@ -1,0 +1,19 @@
+id: tn-contractor-qa-dashboard
+name: "Contractor and qualifying agent data dashboard"
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - home-improvement
+  - construction-trades
+url: "https://www.tn.gov/commerce/regboards/contractors/consumer/verify-qa.html"
+parent_url: "https://www.tn.gov/commerce/regboards/contractors.html"
+format: dashboard
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public Tableau dashboard (Contractor and QA data) hosted via analytics.sts.tn.gov / data.tn.gov by the Board for Licensing Contractors. Provides searchable contractor license verification and associated qualifying agent records with filters for license number, licensee name, and qualifying agent name, plus View Data and CSV download options. Tennessee does not publish static bulk CSV extracts; full custom rosters otherwise require a Tennessee Public Records Act request."
+enabled: false

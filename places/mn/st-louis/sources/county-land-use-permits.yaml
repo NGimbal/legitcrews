@@ -1,0 +1,24 @@
+id: mn-st-louis-county-land-use-permits
+name: St. Louis County Land Use Permit Search
+records: permits
+trades:
+  - general
+  - construction-trades
+  - contractor
+url: https://crm.stlouiscountymn.gov/Permits/Search.aspx?microapp=pmlanduse
+parent_url: https://www.stlouiscountymn.gov/departments-a-z/planning-zoning/land-use
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Mitchell Humphrey FastTrackGov (FTG Connect)
+  ASP.NET WebForms portal; guest-accessible with no login or CAPTCHA. Covers
+  county-administered unincorporated areas for Land Use, Land Alteration,
+  Conditional Use, Performance Standard (including Short Term Rental),
+  Variance, Subdivision, Cell Tower, Borrow Pit, Home Business, and Wetland
+  permits. Search fields include Permit Type, Open/Closed/All, Application Date
+  window (Any Date, Last 30 days, Last 3 months, Last 1 year), Application ID,
+  Business Name, Violation ID, Owner Name, Contractor/Agent, Street Number,
+  Street Name, City, Parcel ID, and Postal Code.
+enabled: false

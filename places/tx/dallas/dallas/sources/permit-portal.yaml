@@ -1,0 +1,17 @@
+id: tx-dallas-dallas-permit-portal
+name: DallasNow building permit search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://aca-prod.accela.com/DALLASTX/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://dallascityhall.com/departments/sustainabledevelopment/Pages/DallasNow.aspx
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Checked December 29, 2026. DallasNow (Accela Citizen Access) public Building module record search; no login required. Searchable by record type, record number, project name, date range, contractor license type/number/name/business name, parcel number or site address. Provides real-time active permit status, plan review status and inspection history complementing the daily Dallas OpenData issued-permits feed."
+enabled: false

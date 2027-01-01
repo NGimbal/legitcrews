@@ -1,0 +1,21 @@
+id: oh-franklin-columbus-building-permits
+name: Columbus Open Data building permits
+records: permits
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - roofing
+  - construction-trades
+url: https://services1.arcgis.com/9yy6msODkIBzkUXU/arcgis/rest/services/Building_Permits/FeatureServer/0
+parent_url: https://opendata.columbus.gov/datasets/f7a785b863454d96a0fe3f5aa5368e7d_0/about
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "ArcGIS REST FeatureServer layer Building_Permits (item f7a785b863454d96a0fe3f5aa5368e7d), opened December 29, 2026. 694,689 rows from 2010 through December 27, 2026; updated nightly and dedicated to the public domain under CC0. Key fields: OBJECTID, B1_ALT_ID (permit number), B1_PER_TYPE (1,2,3 Family, Multi Family, Commercial, Graphics), B1_PER_SUB_TYPE (Structural, MEP, Fire Protection, Demolition, Sign, Special, Plans Examination), B1_PER_CATEGORY (New Structure, Alteration, Addition, Roof/Siding/Windows/Doors, Mechanical, Electrical, Plumbing, Fire Alarm, etc.), GENERAL_TYPE, B1_PARCEL_NBR, SITE_ADDRESS, B1_SITUS_ZIP, PERMIT_STATUS, B1_APPL_STATUS, APPLICANT_BUS_NAME, APPLICANT_FULL_NAME, SQFT, G3_VALUE_TTL, ISSUED_YEAR, ISSUED_DT, LAST_STATUS_DT, VALUE_DESC, UNITS and ACA_URL. maxRecordCount is 2,000; page with resultOffset/resultRecordCount or filter on ISSUED_DT / LAST_STATUS_DT, or download CSV from the ArcGIS Hub page."
+enabled: false

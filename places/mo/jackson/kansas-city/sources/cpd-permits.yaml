@@ -1,0 +1,18 @@
+id: mo-jackson-kansas-city-cpd-permits
+name: Open Data KC CPD permits (BLDS)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://data.kcmo.org/resource/ntw8-aacc.json
+parent_url: https://data.kcmo.org/d/ntw8-aacc
+format: api
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Socrata SODA API on Open Data KC (dataset ntw8-aacc) structured to the Building and Land Development Specification (BLDS) from CompassKC. 681,036 rows from December 20, 1991 through May 9, 2025 (checked December 29, 2026; metadata states daily/nightly but data has not updated since May 2025). Unlike w8jz-wjgn, includes contractor columns (contractorcompanyname, businesslicensecontractor, contractorlicnum, contractorstatelic, contractortrade) along with permitnum, permittype, permitclass, workclass, statuscurrent, applieddate, issueddate, completeddate, estprojectcost, originaladdress1, originalzip, pin, and link."
+enabled: false

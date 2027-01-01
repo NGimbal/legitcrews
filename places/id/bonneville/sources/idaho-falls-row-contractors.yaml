@@ -1,0 +1,18 @@
+id: id-bonneville-idaho-falls-row-contractors
+name: City of Idaho Falls Right-of-Way Contractor List
+records: licenses
+trades:
+  - contractor
+  - public-work
+url: https://www.idahofallsidaho.gov/DocumentCenter/View/17092/ROW-Contractor-List-
+parent_url: https://www.idahofallsidaho.gov/363/Right-Of-Way-Licenses-Permits
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public 1-page PDF table (no login, no CAPTCHA)
+  listing 28 Right-of-Way concrete and excavation contractors for curb, gutter,
+  and flat work in the City of Idaho Falls. Columns: Company, Contact Name,
+  Phone Number, Email Address, Website, Curb & Gutter, Flat Work, Spanish.
+enabled: false

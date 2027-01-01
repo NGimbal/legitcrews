@@ -1,0 +1,27 @@
+id: mn-hennepin-bloomington-historic-building-permits-api
+name: Bloomington Historic Building Permits ArcGIS API (1998-2017)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://gis.bloomingtonmn.gov/arcgis/rest/services/ComDev/Historic_Building_Permits/FeatureServer/6
+parent_url: https://gis.bloomingtonmn.gov/arcgis/rest/services/ComDev/Historic_Building_Permits/FeatureServer
+format: api
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public ArcGIS REST FeatureServer (no login or CAPTCHA; JSON,
+  GeoJSON, and PBF; MaxRecordCount 2000; supports pagination) for legacy PermitsPlus
+  permits processed December 7, 1998 through January 29, 2017. Table 6 (PermitsPlus_Permits)
+  includes NUMBER_KEY, TYPE_TITLE, DATA_STATUS, ENTERED_DATE, VAL_TOTAL, SiteAddress, PID,
+  CONST_DESC, and Description2; related Table 7 (PermitsPlus_Owner_Applicant) joins on
+  NUMBER_KEY and includes contractor/applicant NAME, RELATIONSHIP, LICENSE_NO, ADDRESS_1,
+  PHONE_1, and EMAIL_ADDR.
+enabled: false

@@ -1,0 +1,21 @@
+id: oh-cuyahoga-parma-heights-iworq-contractors
+name: Parma Heights Registered Contractors (iWorQ)
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://parmaheightscontractor.portal.iworq.net/PARMAHEIGHTS/entities/1100
+parent_url: https://parmaheightsoh.gov/building-department/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public iWorQ contractor search portal for the City of Parma
+  Heights; no login or CAPTCHA required. Searchable and sortable HTML table with Business Name
+  and View columns.
+enabled: false

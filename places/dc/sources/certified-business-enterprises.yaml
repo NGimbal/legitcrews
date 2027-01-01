@@ -1,0 +1,20 @@
+id: dc-dslbd-cbe
+name: DC Certified Business Enterprises (DSLBD)
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - plumbing
+  - electrical
+  - hvac
+  - roofing
+  - construction-trades
+  - fire-protection
+url: https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Business_Licensing_and_Grants_WebMercator/FeatureServer/33
+parent_url: https://opendata.dc.gov/datasets/DCGIS::certified-business-enterprise
+format: api
+schedule: monthly
+access: allowed
+checked: opened
+notes: DC Department of Small and Local Business Development (DSLBD) CBE register. Independent government register providing verified phones, emails, principal owners, and official business websites for DC construction and trade firms.
+enabled: true

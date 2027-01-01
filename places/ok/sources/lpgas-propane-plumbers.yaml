@@ -1,0 +1,14 @@
+id: ok-lpgas-propane-plumbers
+name: "LP Gas Administration Propane Plumbers Roster"
+records: licenses
+trades:
+  - gas
+  - plumbing
+url: "https://oklahoma.gov/content/dam/ok/en/lpgas/documents/Propane%20Plumbers%2010292026.pdf"
+parent_url: "https://oklahoma.gov/lpgas.html"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Dated PDF roster (file dated October 29, 2026; check parent page for newer filenames) published by the Oklahoma LP Gas Administration Board. Tabular columns: expire date, first name, last name, company name, low pressure, high pressure, business street, city, state, zip and telephone."
+enabled: false

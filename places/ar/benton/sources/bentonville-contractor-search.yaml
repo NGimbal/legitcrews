@@ -1,0 +1,17 @@
+id: ar-benton-bentonville-contractor-search
+name: Bentonville eTRAKiT Contractor Search
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://bent.csqrcloud.com/community-etrakit/Search/aec.aspx
+parent_url: https://bent.csqrcloud.com/community-etrakit/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. CentralSquare eTRAKiT contractor lookup module (Search/aec.aspx) for contractors registered with the City of Bentonville Building and Fire Safety Division (which verifies Arkansas state contractor licenses and liability insurance). Redirects to login.aspx?lt=either&rd=~/Search/aec.aspx and requires a free Public User or Registered User account login; no CAPTCHA observed on the login page. Business Registry lookup (Search/license2.aspx) is likewise login-gated."
+enabled: false

@@ -1,0 +1,13 @@
+id: mo-manufactured-home-installers
+name: "Active licensed manufactured home installers"
+records: licenses
+trades:
+  - registered-installer
+url: "https://psc.mo.gov/CMSInternetData/ManufacturedHousing/Installer/Installers%20-%20Active%2012-15-2026%20MH%20Webpage.pdf"
+parent_url: "https://psc.mo.gov/page/119"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Three-page PDF published by the Missouri Public Service Commission listing active licensed manufactured home installers (dated December 15, 2026). Columns: Registration #, Installers Name, Address, City St Zip, Phone, County. The PDF filename includes the update date, so check the parent page for newer releases."
+enabled: false

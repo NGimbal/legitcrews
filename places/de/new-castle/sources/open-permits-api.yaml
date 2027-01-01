@@ -1,0 +1,17 @@
+id: de-new-castle-open-permits-api
+name: GIS open building and trade permits
+records: permits
+trades:
+  - contractor
+  - general
+  - plumbing
+  - hvac
+  - gas
+url: https://gis.nccde.org/agsserver/rest/services/CustomMaps/Permits/FeatureServer/0/query?where=1%3D1&outFields=*&returnGeometry=false&resultRecordCount=1000&f=json
+parent_url: https://gis.nccde.org/agsserver/rest/services/CustomMaps/Permits/FeatureServer
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "New Castle County ArcGIS REST FeatureServer (CustomMaps/Permits, layer 0 Open Permits), checked December 29, 2026. Publicly queryable JSON API with maxRecordCount 1,000 (page with resultOffset or filter on ISSDTTM). Held 7,607 open permit records on December 29, 2026, with issue dates up to December 29, 2026 (daily updates from the county Hansen permitting system). Fields include APNO (permit number), APTYPE (COMMBLDG, COMMFITOUT, DEMOLITION, HVAC, MULTI RES, OUTOFBUSNS, PLUMBING, POOLPRVATE, POOLPUBLIC, PREUTIL, RESADDTN, SFD DEVEL, SFD NONDEV, SIGN), ISSDTTM, PARCELID, PRCLID, HANSENKEY, APKEY, PROP_CLASS, DISTRICT, DESCRIPT, COMMENTS and OBJECTID. Sibling layer 2 holds 2,343 expired permits; layers 1, 3, 4, 5 and 11 cover manufactured-home permits, new construction, ADUs and commercial building/fit-outs. Contractor name is not included in the GIS layer and must be looked up in WebPermits or the Permit Search portal."
+enabled: false

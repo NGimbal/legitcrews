@@ -1,0 +1,28 @@
+id: mi-otsego-registered-contractors
+name: Otsego County Registered Contractor Lists
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - hvac
+  - gas
+  - plumbing
+  - contractor
+url: https://otsegocountymi.gov/537/Registered-Contractor-List
+parent_url: https://otsegocountymi.gov/206/Building-Department
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. CivicPlus page listing five public PDF
+  rosters (no login, no CAPTCHA) exported from BS&A for active registered
+  contractors with issued permits (report date 10/15/2025): Building Company
+  Contractors (View/3371, 11 pages, 40 rows), Building Contractors (View/3117,
+  12 pages, 47 rows), Electrical Contractors (View/3114, 21 pages, 83 rows),
+  Mechanical Contractors (View/3115, 13 pages, 48 rows), and Plumbing
+  Contractors (View/3116, 5 pages, 20 rows). All five PDFs were opened and share
+  columns: Contractor, Licensee Name, Licensee Type, Status, State License,
+  Expires, Phone, and Email.
+enabled: false

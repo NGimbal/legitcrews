@@ -1,10 +1,13 @@
 id: nc-electrical-contractors
-name: Electrical contractors
+name: "Electrical contractors"
 trades:
   - electrical
-url: https://www.ncbeec.org/
+  - low-voltage
+url: "https://arls-public.ncbeec.org/Public/Search"
+parent_url: "https://www.ncbeec.org/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. ARLS public license search for the NC State Board of Examiners of Electrical Contractors. Covers Unlimited, Intermediate, Limited, Single Family Detached and Special Restricted classifications (including fire alarm and low-voltage). Search by license type, license number, company name, individual name, phone or address. No bulk download link is posted on the portal."
 enabled: false

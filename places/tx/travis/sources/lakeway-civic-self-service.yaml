@@ -1,0 +1,17 @@
+id: tx-travis-lakeway-civic-self-service
+name: Lakeway Civic Self Service permit portal
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - contractor
+url: https://lakewaytx-energovweb.tylerhost.net/apps/selfservice
+parent_url: https://www.lakeway-tx.gov/1165/Applications-Fees
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. City of Lakeway Tyler EnerGov Civic Self Service portal (Angular SPA). Provides a public activity map (#/map) and Public Information search route (#/search, client-side rendered) with no CAPTCHA on landing; contractor registration and permit applications require an account login. Covers Lakeway building, trade and development permits.
+enabled: false

@@ -1,0 +1,25 @@
+id: fl-brevard-melbourne-building-permits
+name: City of Melbourne EnerGov Public Permit Search (2021–Present)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - gas
+  - fire-protection
+  - construction-trades
+  - contractor
+url: https://energovweb25.mlbfl.org/energov_prod/selfservice/#/search
+parent_url: https://www.melbourneflorida.org/Government/Departments/Code-Compliance-Division/Building-Section
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler EnerGov Citizen Self Service portal for City of
+  Melbourne permits, plans, inspections, code cases, and business licenses
+  (2021–present). Public search requires no login or CAPTCHA and provides Filter
+  Results and Export Options in the UI.
+enabled: false

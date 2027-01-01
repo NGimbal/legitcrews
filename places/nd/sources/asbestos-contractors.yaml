@@ -1,0 +1,13 @@
+id: nd-asbestos-contractors
+name: Asbestos licensed companies list
+records: licenses
+trades:
+  - construction-trades
+url: https://deq.nd.gov/publications/WM/Asbestos/AsbestosContractors.pdf
+parent_url: https://deq.nd.gov/wm/asbestos/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Five-page PDF roster published by the Department of Environmental Quality listing 93 licensed asbestos abatement companies expiring 12/31/2026. Columns: License #, Employer, City, State, Phone, Expires, and discipline flags (Removal, Design, Insp, M-Plan, P-Mon)."
+enabled: false

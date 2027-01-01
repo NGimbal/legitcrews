@@ -1,0 +1,24 @@
+id: fl-brevard-titusville-building-permits
+name: City of Titusville BS&A Online Building Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+  - contractor
+url: https://bsaonline.com/?uid=2751
+parent_url: https://www.titusville.com/187/Building-Department
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. BS&A Online portal (uid=2751) for City of Titusville
+  building permits (2012–present) and business licensing records. Public search
+  available by Address, Name, Parcel Number, or Building Department Record Search
+  without login; displays a Terms of Use dialog and may require browser rendering
+  or stealth proxy.
+enabled: false

@@ -1,0 +1,14 @@
+id: oh-fairfield-utilities-permits-arcgis
+name: Fairfield County Utilities Permits and Site Plans (ArcGIS MapServer)
+records: permits
+trades:
+  - plumbing
+  - construction-trades
+url: https://gis.co.fairfield.oh.us/arcgis/rest/services/FCU/FCU_Permits_SitesPlan/MapServer/0
+parent_url: https://gis.co.fairfield.oh.us/arcgis/rest/services/FCU/FCU_Permits_SitesPlan/MapServer
+format: api
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public ArcGIS REST MapServer Layer 0 (Permits) for Fairfield County Utilities water and sewer service permits (no login or CAPTCHA; supports JSON, GeoJSON, and PBF queries with pagination, MaxRecordCount 1000). Returned 2,854 total features via returnCountOnly query. Fields: OBJECTID, Address, Shape, Srv_ID (Service ID), s_plan (sewer plan), w_plan (water plan). Does not include contractor name or license number."
+enabled: false

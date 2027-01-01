@@ -1,0 +1,12 @@
+id: al-baldwin-fairhope-permits-citizenserve
+name: City of Fairhope Building Permits (CitizenServe)
+records: permits
+trades: [general, home-improvement, electrical, plumbing, hvac, roofing, construction-trades]
+url: https://www4.citizenserve.com/Portal/PortalController?Action=showHomePage&ctzPagePrefix=Portal_&installationID=374&original_iid=0&original_contactID=0
+parent_url: https://www.fairhopeal.gov/175/Building-Permitting
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. CitizenServe portal (installationID=374) for City of Fairhope commercial and residential building, roofing, electrical, plumbing, mechanical, pool, generator, demolition, fence, and land-disturbance permits (Fairhope reported 2,206 permits issued in 2025). Automated fetch returned a 'Verifying your request...' anti-bot check; verify whether unauthenticated public permit search or reports are enabled in a browser."
+enabled: false

@@ -1,0 +1,25 @@
+id: fl-hillsborough-tampa-arcgis-permits
+name: City of Tampa Active Permits (ArcGIS FeatureServer)
+records: permits
+trades:
+  - contractor
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+url: https://arcgis.tampagov.net/arcgis/rest/services/Planning/PermitsAll/FeatureServer/0
+parent_url: https://city-tampa.opendata.arcgis.com/
+format: api
+schedule: weekly
+access: unchecked
+checked: seen
+notes: >-
+  Checked December 30, 2026. City of Tampa ArcGIS REST FeatureServer backing
+  the Active Permits viewer (updated daily per GIS metadata). Direct scrape
+  from proxy IP redirected to
+  tampa.gov/it-looks-youre-trying-connect-outside-united-states; requires a
+  direct US non-VPN IP to query schema, record count, and whether contractor
+  fields are included.
+enabled: false

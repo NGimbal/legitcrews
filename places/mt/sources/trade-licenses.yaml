@@ -1,11 +1,21 @@
 id: mt-trade-licenses
-name: Trade licenses
+name: DLI Licensee Lookup System
+records: licenses
 trades:
+  - contractor
+  - general
+  - roofing
+  - hvac
   - electrical
   - plumbing
-url: https://boards.bsd.dli.mt.gov/
+  - fire-protection
+  - construction-trades
+  - state-occupations
+url: https://ebizws.mt.gov/PUBLICPORTAL/searchform?mylist=licenses
+parent_url: https://boards.bsd.dli.mt.gov/_global-pages/additional-license-information/lookup-individual
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Primary Montana DLI public license lookup covering Construction Contractor Licenses (CCL), Independent Contractor Exemption Certificates (ICEC), Electrical Board, Board of Plumbers, Fire Protection License Program, Elevator Contractors/Mechanics, Boiler/Crane operators, and other DLI boards and programs. Includes public final disciplinary orders (post-July 1, 1996)."
 enabled: false

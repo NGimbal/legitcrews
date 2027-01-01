@@ -1,0 +1,30 @@
+id: fl-collier-building-permits-portal
+name: Collier County GMCD Building Permit Search (CityView)
+records: permits
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - gas
+  - fire-protection
+  - construction-trades
+  - contractor
+url: https://cvportal.collier.gov/CityViewWeb/Permit/Locator
+parent_url: https://cvportal.collier.gov/cityviewweb
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Harris CityView public portal covering
+  unincorporated Collier County and Everglades City permits from 2011 to
+  present. Separate locator links exist on the portal home page for
+  Building/Remodel/Accessory (/Permit/Locator),
+  Mechanical/Electrical/Plumbing/Gas/Fire (/Permit/Locator?category=E), and
+  Right of Way/Sign/Well (/Permit/Locator?category=D). No login required for
+  basic status and fee lookup (login required to view plan review comments),
+  but direct locator access is gated by a CAPTCHA challenge. Weekly maintenance
+  occurs Thursday nights.
+enabled: false

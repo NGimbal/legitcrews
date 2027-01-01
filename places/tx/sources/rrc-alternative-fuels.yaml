@@ -1,0 +1,13 @@
+id: tx-rrc-alternative-fuels
+name: "Railroad Commission LP-Gas company licensees"
+records: licenses
+trades:
+  - gas
+url: "https://www.rrc.texas.gov/media/zonn0z5d/lpg-licensee.xlsx"
+parent_url: "https://www.rrc.texas.gov/alternative-fuels/afs-search/"
+format: document
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened parent page December 29, 2026. Excel workbook listing all LP-Gas (propane) licensed companies by category. The parent page also hosts Excel and PDF lists for RRC-registered Master/Journeyman plumbers and ACR contractors, certified individuals, and CNG/LNG licensees."
+enabled: false

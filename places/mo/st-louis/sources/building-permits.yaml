@@ -1,0 +1,16 @@
+id: mo-st-louis-building-permits
+name: St. Louis County Permitting Portal (Construction Permits)
+records: permits
+trades:
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+url: https://aca-prod.accela.com/slc/Cap/CapHome.aspx?module=PublicWorks&TabName=PublicWorks
+parent_url: https://aca-prod.accela.com/SLC/Default.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Accela Citizen Access portal for St. Louis County construction, electrical, plumbing, drainlaying, and mechanical permits in unincorporated St. Louis County and contracting municipalities. Searching existing permits redirects to Login.aspx ('This feature requires registration and/or login, please login to continue') and prohibits commercial use without prior written permission. St. Louis County's Open Data page (stlouiscountymo.gov/open-data/) does not publish a bulk permits dataset; bulk data requests go to OpenData@stlouiscountymo.gov."
+enabled: false

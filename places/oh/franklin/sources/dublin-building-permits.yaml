@@ -1,0 +1,20 @@
+id: oh-franklin-dublin-building-permits
+name: City of Dublin Building Permits (Accela)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - construction-trades
+url: "https://aca-prod.accela.com/dublinoh/Cap/CapHome.aspx?module=Building"
+parent_url: "https://dublinohiousa.gov/applications-permits/building-permits-applications/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Accela Citizen Access Building module General Search for the City of Dublin, no login or CAPTCHA required. Search fields include Record/Permit Number, Street No., Street Name, Parcel No., and Start/End Date. Covers commercial and residential building permits, over-the-counter trade permits (electric, plumbing, gas, HVAC), demolition, site, and fire permits."
+enabled: false

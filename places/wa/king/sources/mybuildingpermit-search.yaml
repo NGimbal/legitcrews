@@ -1,0 +1,17 @@
+id: wa-king-mybuildingpermit-search
+name: MyBuildingPermit regional permit search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - fire-protection
+url: https://permitsearch.mybuildingpermit.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. eCityGov Alliance regional permit search covering participating King County jurisdictions including Bellevue, Bothell, Burien, Federal Way, Issaquah, Kenmore, Kirkland, Mercer Island, Newcastle, Sammamish, Snoqualmie, and unincorporated King County (Shoreline joining January 2027). No login or CAPTCHA required. Supports partial-match search by Jurisdiction (required), Permit #, Project Name/Description, Permit Type/Status, Address/Parcel, Contractor Company, Contractor License, Applicant Last Name, and Date Range, with Export to Excel.
+enabled: false

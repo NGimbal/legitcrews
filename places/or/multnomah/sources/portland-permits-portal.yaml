@@ -1,0 +1,19 @@
+id: or-multnomah-portland-permits-portal
+name: "PortlandMaps Advanced Permit Search"
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: "https://www.portlandmaps.com/advanced/permit/"
+parent_url: "https://www.portland.gov/ppd/building-and-zoning-permit-application"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public PortlandMaps web search and map portal for City of Portland Permitting & Development permits and cases, backed by the PortlandMaps ArcGIS services. No login or CAPTCHA required; supports percent-sign wildcard search and CSV, JSON, and XML downloads of search results. Individual permit detail pages show IVR number, permit type, work description, setup/issue/final dates, status, and full inspection history with inspector contacts, though contractor names and CCB numbers are not published."
+enabled: false

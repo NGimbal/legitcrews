@@ -1,0 +1,22 @@
+id: ak-professional-license-download
+name: "Professional license bulk CSV download"
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - handyman
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - low-voltage
+  - construction-trades
+  - state-occupations
+url: "https://www.commerce.alaska.gov/cbp/main/dbDownload/ProfessionalLicenseDownload"
+parent_url: "https://www.commerce.alaska.gov/cbp/main/search/professional"
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: "Seen December 29, 2026, linked in the navigation menu of the CBPL search portal. Free CSV extract of all Alaska CBPL professional licenses, including construction contractors and electrical and mechanical administrators (fields include program, profession type, license number, DBA, owner/name, status, issue/effective/expiration dates, and address). Automated fetch hit an anti-bot block; verify download and DCCED terms in a browser before enabling."
+enabled: false

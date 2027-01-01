@@ -1,0 +1,22 @@
+id: tx-collin-frisco-active-permits-arcgis
+name: Frisco Active Building Permits (ArcGIS REST API)
+records: permits
+trades:
+  - general
+  - light-commercial
+  - construction-trades
+url: https://maps.friscotexas.gov/gis/rest/services/Public/External_Planning_and_Zoning/MapServer/1
+parent_url: https://www.friscotexas.gov/395/Building-Inspections
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Live public ArcGIS MapServer Feature Layer (v11.5,
+  supports JSON, GeoJSON, PBF, and pagination; maxRecordCount 2000; no login or
+  CAPTCHA) for City of Frisco active building permits (Single Family Residential,
+  Multi-Family Residential, Commercial, School). Fields: OBJECTID, Permit_No,
+  Permit_Subtype, Type, Address, Description, Status, Issued_Date (MM/DD/YYYY
+  string), Site_APN, Project_No, Project_Name, Hyperlink. Does not include
+  contractor name or license number.
+enabled: false

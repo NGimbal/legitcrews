@@ -1,0 +1,17 @@
+id: co-weld-greeley-building-permits
+name: City of Greeley — Building Permit Search (eTRAKiT)
+records: permits
+trades: [general, construction-trades, electrical, plumbing, hvac, roofing, home-improvement]
+url: https://trakit.greeleygov.com/etrakit/Search/permit.aspx
+parent_url: https://greeleyco.gov/business/construction-and-growth/building-permits-and-inspections/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. CentralSquare eTRAKiT "Search Permit" URL
+  redirects to login.aspx (requires a free public user account login). Today's Scheduled
+  Inspections (https://trakit.greeleygov.com/etrakit/ExistingInspections.aspx) is
+  publicly accessible without login and lists permit numbers, addresses, inspection
+  types, inspectors, and pass/fail results.
+enabled: false

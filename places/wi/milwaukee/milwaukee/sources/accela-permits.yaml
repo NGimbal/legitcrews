@@ -1,0 +1,19 @@
+id: wi-milwaukee-milwaukee-accela-permits
+name: Land Management System (Accela Citizen Access)
+records: permits
+trades:
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - general
+  - home-improvement
+  - construction-trades
+url: https://aca-prod.accela.com/MILWAUKEE/Default.aspx
+parent_url: https://city.milwaukee.gov/DNS/permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "City of Milwaukee Land Management System (Accela Citizen Access). Opened December 29, 2026: public search requires no login and covers Building, Development, Enforcement, Licenses, Public Works, and Home Environmental Health modules, plus property information lookup. Historical records from 2016 and earlier carry an '-H' suffix."
+enabled: false

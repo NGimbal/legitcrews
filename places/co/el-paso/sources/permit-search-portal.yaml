@@ -1,0 +1,19 @@
+id: co-el-paso-permit-search-portal
+name: PPRBD Permit Search Portal
+records: permits
+trades:
+  - contractor
+  - general
+  - hvac
+  - electrical
+  - plumbing
+  - roofing
+  - construction-trades
+url: https://www.pprbd.org/Search/Permit
+parent_url: https://www.pprbd.org/Information/Reports
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Interactive Pikes Peak Regional Building Department permit search checked December 29, 2026. Supports basic and advanced search by permit number, parcel number, address, status (Pending, Open, Final, Admin-Closed, Locked, Voided), discipline (Building, Mechanical, Electrical, Plumbing, Sign, Elevator, Manufactured Home, Wrecking), valuation range and district/utility, plus plan reviews and scanned historical paper permit cards. Free daily, weekly and monthly plain-text and HTML permit reports are published at https://www.pprbd.org/Information/Reports (e.g. report=45 for last week's building permits); full tab-delimited daily/monthly/annual .txt/.zip exports (reports 1-38) require a $19.95/month PPRBD Premium web account."
+enabled: false

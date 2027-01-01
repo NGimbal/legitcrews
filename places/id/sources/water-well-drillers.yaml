@@ -1,0 +1,13 @@
+id: id-water-well-drillers
+name: "IDWR licensed water well drillers list"
+records: licenses
+trades:
+  - construction-trades
+url: "https://research.idwr.idaho.gov/apps/wellconstruction/licwelldrillers/"
+parent_url: "https://idwr.idaho.gov/wells/well-construction-drilling/"
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public directory from the Idaho Department of Water Resources listing active licensed water well drillers, sortable by county, city, company, or region. Columns: Company, Name, Address, and Phone."
+enabled: false

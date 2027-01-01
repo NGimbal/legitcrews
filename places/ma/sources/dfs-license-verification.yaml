@@ -1,0 +1,15 @@
+id: ma-dfs-license-verification
+name: "Department of Fire Services license verification"
+records: licenses
+trades:
+  - hvac
+  - fire-protection
+  - construction-trades
+url: "https://madfs.mylicense.com/verification/"
+parent_url: "https://www.mass.gov/service-details/dfs-licensing"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Verifies individual and company/facility licenses issued by the Department of Fire Services, including Oil Burner/Boiler Technicians, Fire Suppression and Fire Extinguisher servicing, Hood Cleaners, and Blasting. Search by profession, license type, restriction, license status, license number, name, DBA, or location."
+enabled: false

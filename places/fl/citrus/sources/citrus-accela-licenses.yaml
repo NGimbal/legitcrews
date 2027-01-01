@@ -1,0 +1,26 @@
+id: fl-citrus-accela-licenses
+name: Citrus County Accela Registered Contractors
+records: licenses
+trades:
+  - contractor
+  - general
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://aca-prod.accela.com/CITRUS/Cap/CapHome.aspx?module=Licenses&TabName=Licenses
+parent_url: https://www.citruscounty.gov/departments/growth_management/building/contractor_licensing/state_contractor_registration.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access (ACA) public Licenses search
+  for contractors registered with Citrus County (local competency cards expired
+  in 2025 under F.S. 163.211; registrations now track state-licensed contractors
+  and insurance compliance). No login or CAPTCHA on search form. Searchable by
+  Record Number, Record Type, Project Name, Start/End Date, License Type, State
+  License Number, First/Last name, Name of Business, Business License #, Street
+  Address, Parcel No., and City/State/Zip.
+enabled: false

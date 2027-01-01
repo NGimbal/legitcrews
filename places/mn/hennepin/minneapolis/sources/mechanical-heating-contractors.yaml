@@ -1,0 +1,14 @@
+id: mn-hennepin-minneapolis-mechanical-heating-contractors
+name: CPED licensed mechanical and heating contractors
+records: licenses
+trades:
+  - hvac
+  - gas
+url: https://publish.smartsheet.com/f647d87c2ae140299320fa1d8e0a918d
+parent_url: https://www.minneapolismn.gov/business-services/licenses-permits-inspections/business-licenses/contractors/licensed-contractors/mechanical-heating/
+format: web-page
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Published Smartsheet table embedded on the City of Minneapolis Mechanical and Heating Contractors page. 935 active TLIC rows on December 29, 2026 (up to TLIC26819): Gas Fitter (274), Warm Air/Ventilation (234), Refrigeration (233) and Steam/Hot Water (194). Fields are License #, Contractor (trade type), Name, Address, City, State, Zip, Telephone and Email Address. Prefer this live Smartsheet over the older Open Data ArcGIS table Mechanical_Heating/FeatureServer/0 (906 rows, expirationDate frozen at 2023-12-01)."
+enabled: false

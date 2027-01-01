@@ -1,0 +1,13 @@
+id: wy-water-well-contractors
+name: "Water well drilling and pump installation contractor search"
+records: licenses
+trades:
+  - construction-trades
+url: "https://wwcbcontractorsearch.wyo.gov/"
+parent_url: "https://seo.wyo.gov/ground-water/water-well-construction"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Official Wyoming Water Well Contractors Licensing Board search portal for licensed water well drilling contractors and water well pump installation contractors. Supports multi-criteria search (name, business, city, license number and designation). The legacy board homepage (http://wwcb.state.wy.us/) was down for maintenance on December 29, 2026."
+enabled: false

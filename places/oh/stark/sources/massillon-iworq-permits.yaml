@@ -1,0 +1,18 @@
+id: oh-stark-massillon-iworq-permits
+name: City of Massillon iWorQ Building Permits
+records: permits
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://massillonoh.portal.iworq.net/MASSILLONOH/permits/600
+parent_url: https://massillonoh.portal.iworq.net/portalhome/massillonoh
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public iWorQ permit search portal (no login or CAPTCHA required to search) covering building, heating, plumbing, and electrical permits for both the City of Massillon and the City of Canal Fulton. Portal instructions confirm Search by DBA Name is supported in the dropdown, tying permits to contractor names; table columns: Permit #, Permit Type, Parcel Address, Status, Request An Inspection, and View."
+enabled: false

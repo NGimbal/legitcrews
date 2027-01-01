@@ -1,0 +1,27 @@
+id: tx-taylor-abilene-mygov-contractor-report
+name: City of Abilene Registered Contractors Report (MyGov PDF)
+records: licenses
+trades:
+  - general
+  - contractor
+  - electrical
+  - construction-trades
+  - registered-installer
+url: https://public.mygov.us/tx_abilene/downloadReport?moduleName=crm&id=209
+parent_url: https://public.mygov.us/tx_abilene/templates?module=reports
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via firecrawl_scrape. Direct PDF download from City
+  of Abilene MyGov Public Portal Reports module with no login or CAPTCHA (11
+  pages, 66 rows across 8 credential categories: Electrical Contractor,
+  Homeowner, Residential Builder, Concrete Contractor, Owner/Tenant Commercial,
+  Architect, Demolition Contractor, and Mobile Home Installer). Columns:
+  CREDENTIAL NUMBER, NAME, BUSINESS NAME, PHYSICAL ADDRESS, PHONE, FAX, E-MAIL,
+  ISSUE DATE, EXPIRE DATE, STATUS. Last generated 11/18/2024 (appears to be a
+  stale snapshot; older 2019-2021 reports for Contractors by Type, Plumbing
+  Contractors, and Residential Builders also appear on the parent Reports page).
+  Review MyGov Terms of Service before enabling.
+enabled: false

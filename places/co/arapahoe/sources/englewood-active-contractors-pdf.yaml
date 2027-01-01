@@ -1,0 +1,20 @@
+id: co-arapahoe-englewood-active-contractors-pdf
+name: City of Englewood Active Licensed Contractors Roster (PDF)
+records: licenses
+trades:
+  - general
+  - light-commercial
+  - home-improvement
+  - roofing
+  - hvac
+  - electrical
+  - plumbing
+  - construction-trades
+url: https://www.englewoodco.gov/Documents/City%20Departments/Building%20and%20Codes/Active%20Contractors_Q3_2026.pdf
+parent_url: https://www.englewoodco.gov/government/city_departments/building_codes/index.php
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public 131-page quarterly PDF roster published by Englewood Building & Codes with no login and no CAPTCHA (filename rotates quarterly; scrape parent_url to discover the latest quarter link). Columns: Point of Contact (company name), Type of Registration (e.g., D01 - Lath/Plaster/Drywall, D02 - Roofing/Siding, Class A/B/C/D, HVAC, Class R Electrical/Plumbing), Classification, Company Address, Status (Active). Englewood also provides live guest contractor lookup via iMS at https://ims.englewoodco.gov/ims/Account/Anonymous?returnUrl=%2Fims%2F (Find3?cat=Pros)."
+enabled: false

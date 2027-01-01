@@ -1,0 +1,29 @@
+id: va-campbell-smartgov-permit-reports
+name: Campbell County SmartGov Public Permit Reports
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+url: https://co-campbell-va.smartgovcommunity.com/Public/ReportsView
+parent_url: https://co-campbell-va.smartgovcommunity.com/Public/Home
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Granicus SmartGov public reports directory for
+  Campbell County Community Development, publicly accessible without login or
+  CAPTCHA. Lists six reports: Bond Status Report, Complaint History, Complaint
+  Printout, Issued Permits By Department, Mechanic's Lien Agents, and Permit
+  Activity. Potential periodic export path for issued permit activity alongside
+  Advanced Search; verify report parameters, output format (PDF/HTML/CSV),
+  contractor fields, and terms of use before enabling.
+enabled: false

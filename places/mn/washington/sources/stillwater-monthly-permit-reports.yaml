@@ -1,0 +1,25 @@
+id: mn-washington-stillwater-monthly-permit-reports
+name: Stillwater Monthly Building Permit Valuation Reports
+records: permits
+trades:
+  - general
+  - home-improvement
+  - contractor
+  - construction-trades
+  - plumbing
+  - hvac
+  - roofing
+url: https://www.stillwatermn.gov/Archive.aspx
+parent_url: https://www.stillwatermn.gov/175/Building-Inspections
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 (Archive Center index and November 2025 PDF ADID=75). CivicEngage
+  Archive Center publishes monthly "Valuation Report - Detail by Address" PDFs under
+  "Building - Monthly Valuation Reports" (2018 through November 2026) and annual "Building -
+  Year End Reports" (2014-2025) with no login or CAPTCHA. Each monthly PDF table lists
+  Permit#, Date Issued, Site Address, PIN, Applicant (contractor company name when Applicant
+  Type is Contractor), Applicant Type, Permit Type/Kind, Valuation, and Dwell Units.
+enabled: false

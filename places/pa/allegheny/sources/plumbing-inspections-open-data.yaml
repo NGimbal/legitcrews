@@ -1,0 +1,13 @@
+id: pa-allegheny-plumbing-inspections-open-data
+name: WPRDC Allegheny County Plumbing Inspections
+records: permits
+trades:
+  - plumbing
+url: https://data.wprdc.org/datastore/dump/a3fb93b8-01a3-4090-8e8e-6310a4160071
+parent_url: https://data.wprdc.org/dataset/allegheny-county-plumbing-inspections
+format: csv
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. CKAN CSV dump on Western Pennsylvania Regional Data Center (CC0) covering ACHD plumbing permit and plan inspections countywide. Current table has 19,243 rows with fields inspection_id, permit_id, inspection_date, address, city, state, zip_code, municipal, building_type, plumber_name, final_insp_yn and work-type flags (water_heater, water_service, building_sewer, building_drain, storm_drain, storm_sewer, rough_above_ground, water_distribution, indirect_waste); historical 2016-2025 resource (89481a55-2d81-4bb9-9e46-2fd4a3aab0ac) has 175,137 rows. Per a July 29, 2026 notice, updates are suspended (Historical Only) pending a rebuilt Accela data feed."
+enabled: false

@@ -1,0 +1,13 @@
+id: pa-allegheny-plumbing-permits-portal
+name: ACHD Citizen Access Portal (Plumbing Permits)
+records: permits
+trades:
+  - plumbing
+url: https://aca-prod.accela.com/ALLEGHENYCO/Cap/CapHome.aspx?module=EnvHealth&TabName=EnvHealth
+parent_url: https://www.alleghenycounty.us/Services/Health-Department/Plumbing-Program/Project-Plans-and-Permitting
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Accela Citizen Access Environmental Health record search for Allegheny County Health Department plumbing permits and project plans (about 14,000 plans and permits issued annually countywide, including in Pittsburgh). Publicly searchable without login by Site Address, Contractor License Information, Lot and Block Number, Record Information (record number, record type, start/end dates) or Contact Information."
+enabled: false

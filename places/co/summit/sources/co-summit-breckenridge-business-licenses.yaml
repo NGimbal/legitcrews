@@ -1,0 +1,18 @@
+id: co-summit-breckenridge-business-licenses
+name: Town of Breckenridge Licensed Businesses Directory
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: "https://www.townofbreckenridge.com/home/showpublisheddocument/21394/639226626628670000"
+parent_url: "https://www.townofbreckenridge.com/departments/finance/business-and-accommodation-unit-licenses/business-licenses"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. 58-page tabular PDF of active and renewal-pending Town of Breckenridge business licenses (Breckenridge does not issue local general contractor trade licenses, but every contractor listed on a building permit must hold a Town business license). Direct download with no login or CAPTCHA. Columns: DBA, Business Name, LOCATION, Business Type (e.g., In-Town Business, Vendor), Business Activity (includes CONSTRUCTION, ELECTRICAL BUSINESS, etc.), License Status, Mailing Attention, Contact Number, Account Number and Expiration Date. Discover the latest document URL from parent_url if the timestamp suffix rotates."
+enabled: false

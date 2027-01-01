@@ -1,0 +1,14 @@
+id: nm-public-works-contractors
+name: "Public works registered contractors search"
+records: licenses
+trades:
+  - public-work
+  - contractor
+url: "https://pwaa.dws.nm.gov/LRDEmployer/Core/Login.ASPX"
+parent_url: "https://www.dws.nm.gov/public-works"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. New Mexico Department of Workforce Solutions Public Works and Apprenticeship Application (PWAA) portal. The login page provides public links usable without an account, including Registered Contractors (search and view contractors registered to bid on public works projects over $60,000 under NMSA 13-4-13.1) and Wage Decisions (search public works projects)."
+enabled: false

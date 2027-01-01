@@ -1,0 +1,28 @@
+id: fl-bay-permit-reports
+name: Bay County Monthly and Annual Building Permit Reports
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - gas
+  - fire-protection
+  - construction-trades
+url: https://www.baycountyfl.gov/155/Permits
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 (including sample report
+  DocumentCenter/View/21601/NOVEMBER-2026-PERMIT-REPORT, 10-page PDF exported
+  from Excel). No login or CAPTCHA required. Publishes annual permit report PDFs
+  (2024, 2025) and monthly permit report PDFs (January 2025 through November
+  2026) for unincorporated Bay County. Columns: dateEntered (Month), Application
+  Date, Building Use, Permit Type, Permit Number, Property Address, Owner Name,
+  Applicant / Contractor, date Issued, date Finalled, Permit Status, Total
+  Valuation. Includes contractor name but not state license number.
+enabled: false

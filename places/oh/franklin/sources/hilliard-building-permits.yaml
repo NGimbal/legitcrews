@@ -1,0 +1,18 @@
+id: oh-franklin-hilliard-building-permits
+name: City of Hilliard Building Permits (OpenGov)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: "https://hilliardoh.portal.opengov.com/"
+parent_url: "https://hilliardohio.gov/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. OpenGov (ViewpointCloud) portal for the City of Hilliard. Landing page exposes a public Search bar without login (Cloudflare Turnstile and reCAPTCHA keys present in portal config; backed by ViewpointCloud GraphQL endpoints). Covers Building Standards Division commercial and residential building permits, trade permits, planning, and engineering permits."
+enabled: false

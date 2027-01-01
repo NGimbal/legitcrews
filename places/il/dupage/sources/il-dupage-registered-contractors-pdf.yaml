@@ -1,0 +1,27 @@
+id: il-dupage-registered-contractors-pdf
+name: DuPage County Registered Contractors List (PDF)
+records: licenses
+trades:
+  - general
+  - contractor
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - fire-protection
+  - low-voltage
+  - construction-trades
+url: https://aca-prod.accela.com/DUPAGE/Report/ShowReport.aspx?module=Licenses&reportID=31886&reportType=LINK_REPORT_LIST
+parent_url: https://www.dupagecounty.gov/government/departments/building_and_zoning/building_and_permits/contractor_registration.php
+format: pdf
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Live 121-page PDF report generated directly by
+  DuPage County's Accela Citizen Access system with no login or CAPTCHA
+  required. Lists active registered General Contractors and Sub-Contractors for
+  unincorporated DuPage County grouped by trade category. Columns: Business
+  Name, Address, City, State, Zip, State License Number, Registration Number
+  (CR-prefixed), Phone, Expiration Date, Registration Type, and Contact Name.
+enabled: false

@@ -1,0 +1,14 @@
+id: tx-travis-austin-right-of-way-contractor-licenses
+name: Active Right-of-Way Contractor License Holders
+records: licenses
+trades:
+  - public-work
+  - contractor
+url: https://data.austintexas.gov/resource/8d92-wsiw.json
+parent_url: https://data.austintexas.gov/Transportation-and-Mobility/Active-Right-of-Way-Contractor-License-Holders/8d92-wsiw/about_data
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Socrata API (dataset 8d92-wsiw) published by Austin Transportation and Public Works, updated daily. Checked December 29, 2026: 454 active rows and 5 columns (contractor_name, license_number such as '2019-019116LC', issue_date, expiration_date for the $10,000 surety bond, and insurance_expiration). Covers contractors licensed for Driveway/Sidewalk and Right-of-Way Excavation permits. Some contractor_name entries include leading staff-review date prefixes (e.g. '**2026/12/02 LG**') that should be stripped during normalization. Also downloadable as CSV at https://data.austintexas.gov/api/v3/views/8d92-wsiw/export.csv."
+enabled: false

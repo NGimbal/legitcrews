@@ -1,0 +1,22 @@
+id: mo-cole-opengov-contractor-certifications
+name: Cole County OpenGov Contractor Registration Search
+records: licenses
+trades:
+  - contractor
+  - general
+url: https://countyofcolemo.portal.opengov.com/search
+parent_url: https://www.colecounty.org/280/Building-Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (Viewpoint Cloud) public record search
+  portal for Cole County Public Works, which administers the county's annual
+  Contractor's Certification ($175/yr) under the Cole County Building Permits
+  department ("Contractor Registration Application"). Page loads without login
+  and uses Viewpoint Cloud GraphQL APIs (search.viewpointcloud.com/graphql and
+  records.viewpointcloud.com/graphql); client config includes reCAPTCHA and
+  Cloudflare Turnstile keys. Verify with a live search whether Contractor
+  Registration records are exposed publicly before enabling.
+enabled: false

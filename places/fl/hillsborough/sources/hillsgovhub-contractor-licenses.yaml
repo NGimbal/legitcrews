@@ -1,0 +1,25 @@
+id: fl-hillsborough-hillsgovhub-contractor-licenses
+name: Hillsborough County HillsGovHub Contractor License Lookup
+records: licenses
+trades:
+  - contractor
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+url: https://aca-prod.accela.com/HCFL/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y
+parent_url: https://hcfl.gov/businesses/hillsgovhub/contractor-licensing
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access (HillsGovHub) licensee search
+  for Hillsborough County local specialty, state-registered, state-certified,
+  and journeyman electrician/plumber licenses. Redirects to Login.aspx with
+  notice "This feature requires registration and/or login, please login to
+  continue" (free account registration required; no CAPTCHA observed on login
+  redirect).
+enabled: false

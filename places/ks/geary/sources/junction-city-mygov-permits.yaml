@@ -1,0 +1,31 @@
+id: ks-geary-junction-city-mygov-permits
+name: Junction City MyGov Building Permits & Address Lookup
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - roofing
+  - construction-trades
+url: https://public.mygov.us/junction_city_ks/lookup
+parent_url: https://www.junctioncity-ks.gov/government/departments/community_development/building_and_code_enforcement/building_permits/index.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Junction City Building & Code Enforcement uses
+  MyGov (city_id=337, https://public.mygov.us/junction_city_ks) for building
+  permits, code enforcement, and contractor/trade credential applications. The
+  public Address Lookup (/lookup) and Map City GIS module (/module?module=gis)
+  load without login or CAPTCHA; /lookup requires entering at least three
+  characters of an address to view location activity, while permit applications
+  and credential management require Collaborator Login (web.mygov.us). Exact
+  publicly returned permit fields (contractor name, license number, valuation,
+  issue date, status) and date range still need interactive verification on a
+  live address search, and MyGov Terms of Service must be reviewed before
+  enabling automated scraping.
+enabled: false

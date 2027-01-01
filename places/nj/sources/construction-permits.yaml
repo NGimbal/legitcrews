@@ -4,9 +4,10 @@ records: permits
 trades:
   - contractor
 url: https://data.nj.gov/d/w9se-dmra
+parent_url: https://www.nj.gov/dca/codes/reporter/building_permits.shtml
 format: csv
-schedule: weekly
+schedule: monthly
 access: unchecked
-checked: seen
-notes: Covers the whole state. Loads monthly around the 7th. Has no street address or contractor names
+checked: opened
+notes: "Opened December 29, 2026. Public-domain Socrata dataset on data.nj.gov (2.68M rows, 46 columns, last updated December 16, 2026) compiled monthly by DCA from municipal Uniform Construction Code reports under N.J.A.C. 5:23-4.5(d). CSV export at https://data.nj.gov/api/v3/views/w9se-dmra/export.csv. Records purge after 60 months and omit 8 non-reporting municipalities. Includes municipality, county, tax block and lot, permit number, permit/certificate status and dates, and permit type (new, addition, alteration, demolition), but omits street addresses, owner names, and contractor names."
 enabled: false

@@ -1,0 +1,16 @@
+id: al-madison-huntsville-commercial-permits
+name: City of Huntsville Building Permit Stats Commercial Permits Feed
+records: permits
+trades:
+  - general
+  - light-commercial
+  - construction-trades
+url: https://maps.huntsvilleal.gov/PermitStats/permits.js
+parent_url: https://maps.huntsvilleal.gov/permitstats/
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public ES module JSON/JS feature collection backing Huntsville's Building Permit Stats GIS dashboard (no login or CAPTCHA; companion summary JSON at https://maps.huntsvilleal.gov/permitstats/permitStats.json shows lastUpdate 12/19/2026). Contains 522 commercial building permit point features issued 2026-01-05 through 2026-12-17 with fields OBJECTID, PermitID, Permit_Issue_DateTime (epoch ms), OccupancyType, ContractAmount, and Web Mercator (WKID 102100/3857) coordinates. Does not include contractor name, license number, or street address. Underlying ArcGIS REST services (Licenses/BuildingPermits/MapServer/0 and Licenses/BusinessLicenses/MapServer/0) return 499 Token Required.
+enabled: false

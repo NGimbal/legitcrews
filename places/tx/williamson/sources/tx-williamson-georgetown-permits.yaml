@@ -1,0 +1,27 @@
+id: tx-williamson-georgetown-permits
+name: City of Georgetown building permits and reports (MGO Connect)
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - electrical
+  - fire-protection
+  - general
+  - hvac
+  - landscaping
+  - plumbing
+  - roofing
+url: https://www.mgoconnect.org/cp/portal
+parent_url: https://georgetowntexas.gov/development_services/permits/information/statistics_and_reports.php
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 (Georgetown Statistics & Reports page and MGO
+  Connect portal JID=48). Requires creating a free MGO Connect account with
+  automated phone-call activation before searching permits or running
+  exportable "Permits Issue Report" and "Monthly Permit Report" downloads under
+  Advanced Reporting and Bulk Downloads. Cedar Park (JID=47), Taylor (JID=152),
+  and Liberty Hill also use MGO Connect for permitting.
+enabled: false

@@ -1,12 +1,19 @@
 id: wv-contractor-and-plumbing-licenses
-name: Contractor and plumbing licenses
+name: "Contractor Licensing Board license search"
+records: licenses
 trades:
+  - contractor
   - general
   - plumbing
   - hvac
-url: https://labor.wv.gov/
+  - electrical
+  - roofing
+  - gas
+  - construction-trades
+url: "https://wvclboard.wv.gov/verify/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Real-time search of the West Virginia Contractor Licensing Board database covering all state contractor classifications (general building, general engineering, residential, multifamily, electrical, plumbing, HVAC, piping and specialty). Search by license number (prefix WV), classification, company name, DBA, city or county; results show license number, company, DBA, address, county, phone, classification and expiration date. No free bulk CSV download is posted; bulk lists require a FOIA request to LaborFOIA@wv.gov."
 enabled: false

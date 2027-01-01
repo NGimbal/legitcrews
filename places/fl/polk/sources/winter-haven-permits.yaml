@@ -1,0 +1,14 @@
+id: fl-polk-winter-haven-permits
+name: City of Winter Haven eSuite Permit & Inspection Portal
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://myinspections.mywinterhaven.com/eSuite.Permits/WelcomePage.aspx
+parent_url: https://www.mywinterhaven.com/342/Building-Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler Technologies eSuite portal for City of Winter Haven building permits and inspection results. Public Information Search section requires no login or CAPTCHA and is searchable by Permit Type, Permit Number, and Service Address (autocomplete drop-down). Note: Winter Haven's newer Accela Citizen Access portal (aca-prod.accela.com/COWH/Cap/CapHome.aspx?module=Building) redirects to Login.aspx and requires a registered user account."
+enabled: false

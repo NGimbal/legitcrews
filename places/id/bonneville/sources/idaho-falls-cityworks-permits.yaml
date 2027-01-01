@@ -1,0 +1,24 @@
+id: id-bonneville-idaho-falls-cityworks-permits
+name: City of Idaho Falls Cityworks Online Permitting Portal
+records: permits
+trades:
+  - construction-trades
+  - electrical
+  - gas
+  - general
+  - hvac
+  - plumbing
+  - roofing
+url: https://app04.cityworksonline.com/CLIENT_IdahoFallsID-public/login
+parent_url: https://www.idahofallsidaho.gov/1980/Apply-for-a-Permit
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Cityworks PublicAccess v7.10.1 portal (replaced
+  eTRAKiT on April 1, 2024) for all City of Idaho Falls building, electrical,
+  mechanical, plumbing, and right-of-way permits and inspections. Account login
+  is required (self-registration available); no anonymous public permit lookup is
+  exposed on the login page.
+enabled: false

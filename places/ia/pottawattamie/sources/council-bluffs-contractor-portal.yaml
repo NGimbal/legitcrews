@@ -1,0 +1,27 @@
+id: ia-pottawattamie-council-bluffs-contractor-portal
+name: Council Bluffs EnerGov Contractor Licensing & Permitting Portal
+records: licenses
+trades:
+  - general
+  - contractor
+  - roofing
+  - home-improvement
+  - landscaping
+  - construction-trades
+url: https://selfservice.councilbluffs-ia.gov/energov_prod/selfservice#/home
+parent_url: https://www.councilbluffs-ia.gov/2274/Contractor-Licensing
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self Service portal
+  for City of Council Bluffs contractor licenses and registrations (Municipal Code
+  Chapter 13.07 Class A–E general, residential, and roofing licenses, specialty
+  registrations, and Chapter 13.13 utility and lawn irrigation credentials) as well
+  as building permits. Navigating to `#/search` or dashboard routes redirects to
+  Tyler Portico / Okta OAuth sign-in (`identity.tylerportico.com`), so no anonymous
+  public contractor lookup or bulk roster is accessible without authentication.
+  Verify local Council Bluffs licenses by calling the Building Division at
+  (712) 890-5276.
+enabled: false

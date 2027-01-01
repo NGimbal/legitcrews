@@ -1,0 +1,15 @@
+id: co-electrical-plumbing-permits
+name: "State electrical and plumbing permit search"
+records: permits
+trades:
+  - electrical
+  - plumbing
+  - gas
+url: "https://www.dora.state.co.us/pls/real/ep_web_permit_search.show_permit"
+parent_url: "https://dpo.colorado.gov/ElectricalPlumbingPermits"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public search for state-issued electrical and plumbing permits and inspections in jurisdictions without a local inspection program. Searchable by permit number or by property address and city; returns basic property, permit, and inspection information. Cities and counties with their own local inspection programs (including Denver, El Paso, Adams, Arapahoe, Boulder, Jefferson, Larimer, and Weld) are exempt from state permits."
+enabled: false

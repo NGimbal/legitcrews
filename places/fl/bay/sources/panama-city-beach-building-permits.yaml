@@ -1,0 +1,29 @@
+id: fl-bay-panama-city-beach-building-permits
+name: Panama City Beach Permit and Inspection Search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - gas
+  - fire-protection
+  - construction-trades
+url: https://panamacitybeach.portal.iworq.net/PANAMACITYBEACH/permits/602
+parent_url: https://www.pcbfl.gov/219/Permit-Inspection-Search
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Panama City Beach iWorQ permit and
+  inspection search portal. Publicly accessible with no login and no CAPTCHA.
+  Searchable by Permit Number, Permit Date (Start Date / End Date), Parcel ID,
+  Parcel Address, Permit Type, and Contractor Name. Results table columns:
+  Permit #, Date, Permit Type, Parcel Address, Applicant, Status, Contractor
+  Name, and View (detail view includes inspection results, dates, and inspector
+  comments). Covers properties inside Panama City Beach city limits (Tax Area
+  13).
+enabled: false

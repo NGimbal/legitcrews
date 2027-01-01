@@ -1,0 +1,22 @@
+id: ma-professional-licensing-api
+name: "MA Professional Licensing API"
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - low-voltage
+  - plumbing
+  - gas
+  - hvac
+  - fire-protection
+  - roofing
+  - construction-trades
+url: "https://licensing.api.secure.digital.mass.gov/api/"
+parent_url: "https://www.mass.gov/info-details/ma-professional-licensing-api"
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. RESTful JSON API (OpenAPI 3.0) run by Mass Digital Service / EOTSS aggregating license status records across DOL (electricians, plumbers/gas fitters, sheet metal), OCABR (HIC), and OPSI (CSL, pipefitters, refrigeration, sprinkler fitters, hoisting). Lookups take a license number path parameter and return JSON; requires an X-API-Key header issued to authorized municipalities and vendors via the Mass.gov request form."
+enabled: false

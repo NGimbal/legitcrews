@@ -1,0 +1,20 @@
+id: fl-palm-beach-contractor-search
+name: ePZB Contractor Information & Status Search
+records: licenses
+trades:
+  - construction-trades
+  - contractor
+  - electrical
+  - general
+  - hvac
+  - low-voltage
+  - plumbing
+  - roofing
+url: https://pbc.gov/ePZB.Admin.WebSPA/#/Container/Information_Status
+parent_url: https://discover.pbc.gov/pzb/CodeCompliance/Pages/Contractor-Regulations.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened on December 29, 2026. Public SPA (embeds iPZB.Certification.WebSPA/InformationStatus/Index/) requiring no login. Searchable by Prefix, Certification No, First Name, Last Name, Company Name (max 20 chars), and Classification, with a built-in Export To Excel action. Result columns (26 fields): Certification No, Status, Title, LastName, FirstName, MiddleName, NameSuffix, Classification, HoldDesc, Company, DBAName, Business Address, Business City, Business State, Business Zip, Business Country, Work Phone, Fax, Certificate Expiration Dt, Insurance Expiration Dt, Bond Expiration Dt, WorkComp Expiration Dt, WcExemption Expiration Dt, Comments, Cert Number, Certification Prefix. Covers Palm Beach County Certificates of Competency (8 construction trades and 23 specialty trades) plus state-certified contractors enrolled with the county to pull unincorporated permits; portal notes state-certified records are contractor-supplied and not automatically synced with DBPR. Palm Beach County Open Data Hub (opendata2-pbcgov.opendata.arcgis.com) has no bulk contractor dataset."
+enabled: false

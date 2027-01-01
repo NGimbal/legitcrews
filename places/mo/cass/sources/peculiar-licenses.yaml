@@ -1,0 +1,17 @@
+id: mo-cass-peculiar-licenses
+name: City of Peculiar License Search (Tyler EnerGov Civic Access)
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://peculiarmo-energovweb.tylerhost.net/apps/selfservice#/search
+parent_url: https://peculiarmo-energovweb.tylerhost.net/apps/selfservice
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Tyler EnerGov Civic Access (PeculiarMOProd) Search Public Records for the City of Peculiar, MO explicitly lists licenses alongside permits, plans, inspections, code cases, and requests without requiring a login. Verify that contractor and business licenses are populated in the public Licenses search filter before enabling.
+enabled: false

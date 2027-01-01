@@ -1,0 +1,21 @@
+id: fl-pinellas-building-permits
+name: Pinellas County Access Portal (Building Permits)
+records: permits
+trades:
+  - construction-trades
+  - electrical
+  - fire-protection
+  - gas
+  - general
+  - hvac
+  - low-voltage
+  - plumbing
+  - roofing
+url: https://aca-prod.accela.com/PINELLAS/Cap/CapHome.aspx?TabName=Home&module=Building
+parent_url: https://pinellas.gov/applying-for-a-building-permit/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Accela Citizen Access portal (PINELLAS agency, Building module) with public search available without login or CAPTCHA. Covers unincorporated Pinellas County plus Belleair Beach, Belleair Shore, Indian Rocks Beach, Kenneth City, Oldsmar and Safety Harbor. General Search supports Record Number (with '%' wildcards), Record Type, Project Name, Start/End Date (defaults to past 2 years), Licensed Professional (License Type, License Number, First/Last Name, Name of Business), Site Address, and Parcel No. Pinellas County Enterprise GIS (new-pinellas-egis.opendata.arcgis.com) does not publish an active countywide building permits FeatureServer (only an outdated Permits20072019 layer)."
+enabled: false

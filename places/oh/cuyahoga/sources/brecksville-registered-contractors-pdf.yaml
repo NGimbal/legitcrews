@@ -1,0 +1,26 @@
+id: oh-cuyahoga-brecksville-registered-contractors-pdf
+name: Brecksville Registered Contractors Roster (PDF)
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - low-voltage
+  - landscaping
+  - construction-trades
+url: https://brecksville.oh.us/DocumentCenter/View/943/2026-Registered-Contractors-PDF
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Bulk PDF roster of Brecksville registered contractors for calendar
+  year 2026 (01/01/2026–12/31/2026), containing ~1,000 rows across Asphalt, Carpentry,
+  Concrete, Demolition, Electrical, Excavation, Fence, Fire Protection, Foundation, General,
+  HVAC, Irrigation, Landscaper, Low Voltage, Plumbing, and combined trade categories. Columns:
+  Type of Contractor, License#, Company Name, Address, City, State, Zip, Phone. No login or
+  CAPTCHA. URL is year-specific and will need updating for 2027.
+enabled: false

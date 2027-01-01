@@ -1,13 +1,18 @@
 id: md-state-license-search
-name: State license search
+name: "Maryland Department of Labor licensing queries"
+records: licenses
 trades:
   - home-improvement
+  - roofing
   - electrical
   - plumbing
+  - gas
   - hvac
-url: https://www.labor.maryland.gov/pq/
+  - state-occupations
+url: "https://labor.maryland.gov/pq/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Hub page linking to the universal last-name search across all Occupational and Professional Licensing boards and to individual public query portals on dllr.state.md.us for Home Improvement (HIC, searchable by personal name, trade name, city/ZIP, salesperson name or license number), Electricians (ME), Plumbing (PLM) and HVACR (HVAC), each searchable by last name, city/ZIP or license number. Returns active licensees only; disciplinary actions are not shown online and require contacting the board. No free bulk CSV download is posted on labor.maryland.gov or opendata.maryland.gov."
 enabled: false

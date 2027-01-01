@@ -1,0 +1,13 @@
+id: mo-elevator-equipment-permits
+name: "DPS elevator equipment permits and inspections"
+records: permits
+trades:
+  - construction-trades
+url: "https://equipmentinspection.dps.mo.gov/PublicListing/Equipment?IsListViewHidden=True"
+parent_url: "https://dfs.dps.mo.gov/programs/elevator/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Missouri Division of Fire Safety public equipment search for elevator permits and inspections under the Missouri Elevator Safety Act (excludes Kansas City and municipalities contracting with St. Louis County). Portal also hosts a licensed elevator inspectors list and contractor plan submittal."
+enabled: false

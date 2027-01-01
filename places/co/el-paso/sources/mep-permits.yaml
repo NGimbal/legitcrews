@@ -1,0 +1,16 @@
+id: co-el-paso-mep-permits
+name: PPRBD Mechanical, Electrical and Plumbing Permits (ArcGIS REST API)
+records: permits
+trades:
+  - hvac
+  - gas
+  - electrical
+  - plumbing
+url: https://maps.pprbd.org/server/rest/services/Permits_Full_H_WM/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=false&resultRecordCount=1000&f=json
+parent_url: https://maps.pprbd.org/permits/
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Public ArcGIS REST MapServer services on maps.pprbd.org/server/rest/services checked December 29, 2026: Mechanical (Permits_Full_H_WM/MapServer/0), Electrical (Permits_Full_E_WM/MapServer/0) and Plumbing (Permits_Full_P_WM/MapServer/0), each with maxRecordCount 40,000 and historical records back to 1983. Fields match the building permit layer, including PermitNum, PermitDate, ContractorName, Jurisdiction, ProjectDesc, PermitStatus, address fields, parcel, Valuation and LastUpdateDate. Free HTML monthly and month-to-date MEP permit reports grouped by contractor are also published at https://www.pprbd.org/Information/Reports (reports 75-80)."
+enabled: false

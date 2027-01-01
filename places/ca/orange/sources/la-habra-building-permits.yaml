@@ -1,0 +1,12 @@
+id: ca-orange-la-habra-building-permits
+name: City of La Habra — Online Portal (Tyler EnerGov Self-Service)
+records: permits
+trades: [general, electrical, plumbing, hvac, roofing, fire-protection, construction-trades]
+url: "https://cityoflahabraca-energovweb.tylerhost.net/apps/selfservice#/home"
+parent_url: "https://lahabraca.gov/205/Building-Safety"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of La Habra Online portal (Tyler EnerGov Citizen Self Service) for building, electrical, plumbing, and mechanical permits. SPA frontend; verify public search endpoint and terms before enabling automated scraping."
+enabled: false

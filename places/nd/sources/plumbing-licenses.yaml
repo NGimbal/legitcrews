@@ -1,10 +1,13 @@
 id: nd-plumbing-licenses
-name: Plumbing licenses
+name: State Plumbing Board license lookup
+records: licenses
 trades:
   - plumbing
-url: https://www.ndplumbingboard.com/
+url: https://www.ndplumbingboard.gov/licensing-license-lookup
+parent_url: https://www.ndplumbingboard.gov/
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Official State Plumbing Board public search covering active master, journeyman and apprentice plumbers, sewer and water installers, and water conditioning licensees. Displays name, license type, license number, issue date, expiration date and status (Valid) with a paginated View More list."
 enabled: false

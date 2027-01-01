@@ -1,0 +1,24 @@
+id: tx-brazos-bryan-monthly-building-reports
+name: City of Bryan Monthly Building Reports
+records: permits
+trades:
+  - general
+  - contractor
+  - construction-trades
+  - light-commercial
+url: https://www.bryantx.gov/development-services/monthly-building-reports/
+parent_url: https://www.bryantx.gov/government/open-data/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via firecrawl_scrape (index page and November 2026
+  Building Report PDF at /media/mccn3nnz/november-2026-building-report.pdf).
+  Static HTML index with no login or CAPTCHA linking monthly PDF reports for
+  2025 (Jan–Dec) and 2026 (Jan–Nov). Each PDF lists aggregate monthly permit
+  counts and declared valuations by residential, multi-family, commercial, and
+  other permit types (fields: Permit Type, Total Issued, Residential and
+  Multi-Family Units, Value). Does not include individual permit numbers,
+  addresses, contractor names, or license numbers.
+enabled: false

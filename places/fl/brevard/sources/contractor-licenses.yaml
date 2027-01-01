@@ -1,0 +1,28 @@
+id: fl-brevard-contractor-licenses
+name: Brevard County Licensed Contractor Search (LCS)
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - gas
+  - fire-protection
+  - low-voltage
+  - construction-trades
+  - contractor
+url: https://sites.brevardfl.gov/LCS/
+parent_url: https://www.brevardfl.gov/PlanningAndDevelopment/ContractorLicensing/LicensedTrades
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Custom Brevard County web lookup for county-certified
+  Certificate of Competency (COC) holders and county-registered state-certified
+  contractors. No login or CAPTCHA required. Requires entering a single filter
+  field: Contractor License Number, Business Name, Contractor Last Name, or
+  Contractor Trade dropdown. Clicking a license number displays business and
+  contact details plus license and insurance expiration dates.
+enabled: false

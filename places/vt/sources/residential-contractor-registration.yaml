@@ -1,11 +1,16 @@
 id: vt-residential-contractor-registration
-name: Residential contractor registration
+name: "OPR Find a Professional and roster download"
+records: licenses
 trades:
   - home-improvement
   - roofing
-url: https://sos.vermont.gov/opr/
+  - general
+  - construction-trades
+url: "https://secure.professionals.vermont.gov/prweb/PRServletCustom/V9csDxL3sXkkjMC_FR2HrA%5B%5B*/!STANDARD?UserIdentifier=LicenseLookupGuestUser"
+parent_url: "https://sos.vermont.gov/opr/find-a-professional"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Office of Professional Regulation Pega portal supporting both individual/business lookup and free full-profession Excel roster downloads (Profession Roster Download). Covers registered residential contractors (individual and business registrations for residential jobs of $10,000 or more) as well as OPR-licensed well drillers. Returns license number, profession type, status, individual or business name, branch name, first issuance date and expiration date. Separate disciplinary decisions are searchable on OPR's Conduct Decision Search page."
 enabled: false

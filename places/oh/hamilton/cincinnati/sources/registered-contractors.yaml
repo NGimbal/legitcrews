@@ -1,0 +1,20 @@
+id: oh-hamilton-cincinnati-registered-contractors
+name: CAGIS OPAL Cincinnati registered contractors
+records: licenses
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - construction-trades
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+url: https://cagis.hamilton-co.org/opal/registeredContractors.aspx?entcode=cinc
+parent_url: https://www.cincinnati-oh.gov/buildings/building-permit-forms-applications/contractor-registration/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public ASP.NET WebForms lookup hosted by CAGIS OPAL for City of Cincinnati Department of Buildings and Inspections registered contractors (entcode=cinc). Supports searching by partial or prefix Contractor Name and filtering by 23 Contractor Type categories: Carpenter, Concrete, Crane, Demolition, Electrical, Elevator, Excavation, Fire Alarm, General, Glazier, Gypsum/Plaster/Drywall, Home Improvement, Hydronic Piping - State Licensed, Interior Finish/Painter, Masonary/Brick, Mechanical, Plumbing - State Licensed, Refrigeration - State Licensed, Sprinkler Systems, Steel Fabricator/Erection, Suppression - State Licensed, Swimming Pool, and Window/Siding/Door. No login required; no bulk CSV download on the page."
+enabled: false

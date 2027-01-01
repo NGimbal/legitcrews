@@ -1,0 +1,18 @@
+id: il-kane-batavia-building-permits-open-data
+name: Batavia One-Stop Shop (LAMA) Open Data permit reports
+records: permits
+trades:
+  - construction-trades
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://batavia.onlama.com/Dashboard.aspx
+parent_url: https://batavia.onlama.com/
+format: dashboard
+schedule: monthly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. City of Batavia One-Stop Shop (LAMA) Open Data dashboard. Public with no login and no CAPTCHA (unlike AdvancedSearch.aspx on the same site, which requires login). Publishes downloadable permit reports including Weekly Permits, Monthly Permits, Previous Year Permits, Open Permits, Construction List (last 3 months), Demolition Permits, HVAC Permits, Plumbing Permits, Electrical Permits, Permit Activity and Annual Permit Valuation Summary.
+enabled: false

@@ -1,0 +1,27 @@
+id: pa-lackawanna-scranton-opengov-permits
+name: City of Scranton OpenGov Public Permit & License Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - contractor
+url: https://scrantonpa.portal.opengov.com/search
+parent_url: https://scrantonpa.portal.opengov.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov Citizen Services (Viewpoint Cloud;
+  scrantonpa.viewpointcloud.com redirects here) public records search covering
+  City of Scranton Building, Electrical, Plumbing, Mechanical, Demolition, and
+  Sign permits as well as Contractor License applications issued since Scranton
+  migrated from Community+ in 2021. Public search by address or record number
+  does not require login, though the Ember/React storefront uses GraphQL
+  endpoints (search.viewpointcloud.com/graphql, records.viewpointcloud.com/graphql)
+  and configures reCAPTCHA/Turnstile keys. Verify contractor field visibility
+  and rate limits before enabling.
+enabled: false

@@ -1,12 +1,17 @@
 id: ri-contractor-registration
-name: Contractor registration
+name: "CRLB contractor registration and license lookup"
+records: licenses
 trades:
   - general
   - home-improvement
   - roofing
-url: https://crb.ri.gov/
+  - handyman
+  - construction-trades
+url: "https://datadbr.ri.gov/crb-search/contractor-search.php"
+parent_url: "https://crb.ri.gov/search/contractor-search"
 format: portal
 schedule: weekly
 access: unchecked
-checked: seen
+checked: opened
+notes: "Opened December 29, 2026. The CRLB lookup page embeds this PHP search form in an iframe. Search by registration/license number, contractor type, company name, or contractor last/first name. Covers all CRLB registrants and licensees: general contractors (residential and commercial), commercial roofers, home inspectors, underground utility contractors, water filtration contractors, well drillers, and pump installers. No bulk CSV download is posted on the site; bulk exports require a public records request to DBR."
 enabled: false

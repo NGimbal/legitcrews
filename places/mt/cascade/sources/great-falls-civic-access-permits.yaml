@@ -1,0 +1,20 @@
+id: mt-cascade-great-falls-civic-access-permits
+name: City of Great Falls Civic Access Portal — Building Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - roofing
+  - fire-protection
+  - construction-trades
+url: https://greatfallsmt-energovpub.tylerhost.net/apps/civic-access-public/public-records
+parent_url: https://greatfallsmt.gov/1143/Civic-Access-Portal-Guide
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler Enterprise Permitting & Licensing (EnerGov) Civic Access Public portal (version 2026.3.1.44, tenantId greatfallsmtprod; redirectToSignIn: false, no CAPTCHA observed). Covers City of Great Falls commercial and residential building, electrical, plumbing, mechanical, gas, roofing, demolition, and fire alarm/sprinkler permits plus inspections and plans. Includes an Esri-backed Map view (/apps/civic-access-public/map) with EnerGov spatial history layers and an Export button on search results. Interactive browser query or backend API inspection is needed to confirm pagination, date range, and whether contractor names and license numbers appear in exported permit rows."
+enabled: false

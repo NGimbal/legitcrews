@@ -6,7 +6,7 @@ url: https://data.cityofnewyork.us/api/v3/views/t8hj-ruu2/export.csv?accessType=
 parent_url: https://data.cityofnewyork.us/d/t8hj-ruu2
 format: csv
 schedule: weekly
-access: unchecked
+access: allowed
 checked: opened
-notes: Updated December 22, 2026. Five license types hold historical data only
-enabled: false
+notes: Updated December 22, 2026. Five license types hold historical data only. Verified robots.txt and Socrata JSON API on December 30, 2026.
+enabled: true

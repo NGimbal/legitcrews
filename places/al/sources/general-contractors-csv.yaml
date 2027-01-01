@@ -1,0 +1,15 @@
+id: al-general-contractors-csv
+name: "General contractors full roster (CSV)"
+records: licenses
+trades:
+  - general
+  - light-commercial
+  - public-work
+url: "https://licensesearch.alabama.gov/genconbd/FullRosterReport"
+parent_url: "https://licensesearch.alabama.gov/genconbd"
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: "Linked as 'Download License Verification List (CSV)' on the General Contractors Board roster page on December 29, 2026 (11,340 entries covering prime contractors, subcontractors and inactive licensees). Direct automated fetch hit an anti-bot challenge; verify browser download and CSV columns before enabling."
+enabled: false

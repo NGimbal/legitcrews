@@ -1,0 +1,13 @@
+id: ks-manufactured-home-installers
+name: "Manufactured housing licensed installers"
+records: licenses
+trades:
+  - registered-installer
+url: "https://kshousingcorp.org/wp-content/uploads/2026/01/Manufactured-Housing-Installers-List.pdf"
+parent_url: "https://kshousingcorp.org/housing-partners/community-solutions/"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Published by the Kansas Housing Resources Corporation (KHRC). Structured PDF table listing license Number (KSIT prefix), Expires date, Last Name, First Name, Company, Company Address, City, State, Zip, and Company Phone. Note that the URL path includes a year/month upload folder (2026/01) and may change when KHRC posts a newer list."
+enabled: false

@@ -1,0 +1,28 @@
+id: md-talbot-oxford-active-permits
+name: Town of Oxford Active Permits Table
+records: permits
+trades:
+  - general
+  - contractor
+  - construction-trades
+  - electrical
+  - plumbing
+  - gas
+  - hvac
+  - low-voltage
+url: https://www.oxfordmd.gov/219/Permit-Applications-and-Information
+format: web-page
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Official Town of Oxford CivicPlus webpage
+  publishing an HTML Active Permits table (48 active permit rows observed
+  covering 2025–2026 building, electrical, plumbing, HVAC, low-voltage wiring,
+  LP tank, solar, and renovation permits) alongside a Stop Work Orders and
+  Permit Violations table. No login or CAPTCHA required. Active Permits columns
+  are Permit #, Address, and Project Description; contractor name and license
+  number are not listed in the table. Incorporated towns of Easton, St.
+  Michaels, and Trappe accept paper/PDF permit applications and do not publish
+  online permit search portals or active permit tables.
+enabled: false

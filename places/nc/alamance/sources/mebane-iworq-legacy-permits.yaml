@@ -1,0 +1,19 @@
+id: nc-alamance-mebane-iworq-legacy-permits
+name: City of Mebane Legacy Permit Search (iWorQ)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://cityofmebanenc.portal.iworq.net/MEBANE/permits/600
+parent_url: https://cityofmebanenc.gov/building-permits/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Legacy iWorQ permit search portal for City of Mebane historical permits prior to Mebane's migration to GovWell; no login or CAPTCHA required.
+  Searchable by keyword and Start/End Date; results table lists Permit #, Date, Permit Type, Address, City State Zip, Status, Applicant Name, and View link.
+enabled: false

@@ -1,0 +1,27 @@
+id: md-frederick-city-of-frederick-permits-opengov
+name: City of Frederick OpenGov Permit Search (2023-Present)
+records: permits
+trades:
+  - general
+  - contractor
+  - construction-trades
+  - electrical
+  - plumbing
+  - gas
+  - fire-protection
+url: https://frederickmd.portal.opengov.com/search
+parent_url: https://www.cityoffrederickmd.gov/214/Building-Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Frederick OpenGov (Viewpoint Cloud) public
+  record search covering permits submitted after December 11, 2023. The City of
+  Frederick issues building, electrical, plumbing/gas, utility/irrigation, fire
+  protection, demolition, and sign permits independently of Frederick County.
+  Publicly accessible without login via Locations and Records tabs; backed by
+  Viewpoint Cloud GraphQL APIs (search.viewpointcloud.com/graphql,
+  records.viewpointcloud.com/graphql) with reCAPTCHA/Turnstile keys configured
+  on the storefront.
+enabled: false

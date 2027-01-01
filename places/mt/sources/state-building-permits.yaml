@@ -1,0 +1,17 @@
+id: mt-state-building-permits
+name: DLI State Building and Trade Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://ebizws.mt.gov/PUBLICPORTAL/searchform?mylist=permits
+parent_url: https://bsd.dli.mt.gov/building-codes-permits/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public search for state-issued building, electrical, plumbing, mechanical, and elevator permits under the Montana Building Codes Bureau (all areas outside the 41 certified local government building departments). Searchable by permit number, permit type, date range, project name, street address, city/county, owner name, or licensed professional name/license number. Protected by an image verification challenge."
+enabled: false

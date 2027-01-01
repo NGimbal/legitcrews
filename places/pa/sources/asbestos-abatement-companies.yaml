@@ -1,0 +1,13 @@
+id: pa-asbestos-abatement-companies
+name: "Certified asbestos abatement companies"
+records: licenses
+trades:
+  - construction-trades
+url: "https://www.pa.gov/content/dam/copapwp-pagov/en/dli/documents/individuals/labor-management-relations/bois/documents/asbcontr.htm"
+parent_url: "https://www.pa.gov/agencies/dli/programs-services/labor-management-relations/bureau-of-occupational-and-industrial-safety/asbestos-occupations"
+format: web-page
+schedule: monthly
+access: unchecked
+checked: seen
+notes: "Parent page opened December 29, 2026; direct .htm roster link blocked automated fetch. Department of Labor and Industry (BOIS) HTML roster of certified asbestos abatement contracting firms. The parent page also links to individual certified asbestos workers (asbcert.htm)."
+enabled: false

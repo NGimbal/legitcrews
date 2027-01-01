@@ -1,0 +1,17 @@
+id: nd-contractor-data-list
+name: Secretary of State contractor data list
+records: licenses
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - hvac
+  - public-work
+url: https://www.sos.nd.gov/services/data-list-requests
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Paid Microsoft Excel bulk extracts of active Secretary of State contractor records ($40 one-time list; $40/month subscription for new records) delivered via Secure File Transfer. Sample file (sample-contractor.xlsx) is linked on the page. Online payment checkout retired November 17, 2026 pending the Spring 2027 FirstStop upgrade; requests are processed manually by email or phone."
+enabled: false

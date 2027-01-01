@@ -3,10 +3,11 @@ name: Approved building permits
 records: permits
 trades:
   - contractor
-url: https://data.cityofnewyork.us/d/rbx6-tga4
-format: csv
+url: https://data.cityofnewyork.us/resource/rbx6-tga4.json
+parent_url: https://data.cityofnewyork.us/d/rbx6-tga4
+format: api
 schedule: weekly
-access: unchecked
-checked: seen
-notes: Permits since 2016. Older permits are in ipu4-2q9a. Lists contractors
-enabled: false
+access: allowed
+checked: opened
+notes: Permits since 2016 (DOB NOW Build Approved Permits). Older permits are in ipu4-2q9a. Lists contractor business name, applicant license, job description, and estimated_job_costs. Verified robots.txt and Socrata JSON API on December 30, 2026.
+enabled: true

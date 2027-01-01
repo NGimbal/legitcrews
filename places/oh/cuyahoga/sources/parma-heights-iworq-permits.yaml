@@ -1,0 +1,23 @@
+id: oh-cuyahoga-parma-heights-iworq-permits
+name: Parma Heights Building Permits (iWorQ)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://parmaheights.portal.iworq.net/PARMAHEIGHTS/permits/600
+parent_url: https://parmaheightsoh.gov/building-department/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Live public iWorQ building permits search table for the City of
+  Parma Heights; no login or CAPTCHA required. Returns 15 rows per page with current permits
+  through 12/28/2026. Includes contractor name and trade type; columns: Permit #, Date,
+  Permit Type, Business Name, Parcel Number, Applicant Name, Contractor Type, Status,
+  Request An Inspection, and View.
+enabled: false

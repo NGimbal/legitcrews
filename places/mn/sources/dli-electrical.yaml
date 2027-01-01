@@ -1,0 +1,14 @@
+id: mn-dli-electrical
+name: "DLI electrical and technology systems bulk CSV"
+records: licenses
+trades:
+  - electrical
+  - low-voltage
+url: "https://secure.doli.state.mn.us/ccld/data/MNDLILicRegCertExport_Electrical.csv"
+parent_url: "https://www.dli.mn.gov/license-and-registration-lookup"
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free nightly CSV export (~110,789 rows, ~26.2 MB) using DLI's 18-column schema. Covers Class A and Class B electrical contractors, technology systems (low-voltage) contractors, satellite and sign contractors, registered electrical employers, master and journeyworker electricians, and power limited technicians. Active records have Status 'Issued' or 'LICENSED'."
+enabled: false

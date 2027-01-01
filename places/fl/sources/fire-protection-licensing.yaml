@@ -1,0 +1,11 @@
+id: fl-fire-protection-licensing
+name: "State Fire Marshal regulatory licensing"
+trades:
+  - fire-protection
+url: "https://myfloridacfo.com/division/sfm/bfp/regulatory-licensing"
+format: web-page
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Office page for fire protection system contractors and fire equipment dealers. It links to a public portal for license records. The portal address was not captured."
+enabled: false

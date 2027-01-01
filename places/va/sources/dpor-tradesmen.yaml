@@ -1,0 +1,16 @@
+id: va-dpor-tradesmen
+name: "DPOR combined tradesmen bulk list (2710)"
+records: licenses
+trades:
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+url: "https://www.dpor.virginia.gov/sites/default/files/Records%20and%20Documents/Regulant%20List/2710__crnt.txt"
+parent_url: "https://www.dpor.virginia.gov/RegulantLists"
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: "Parent catalog page opened December 29, 2026; schema verified against sibling file 2703__crnt.txt on the same date. Free ASCII tab-delimited text file for active individual tradesmen (journeyman and master electrical, plumbing, HVAC, and liquefied petroleum/natural gas fitters), updated every 5 business days (usually Mondays; last updated December 22, 2026). Phone numbers omitted."
+enabled: false

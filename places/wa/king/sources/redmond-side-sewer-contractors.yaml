@@ -1,0 +1,13 @@
+id: wa-king-redmond-side-sewer-contractors
+name: Redmond registered side sewer contractors
+records: licenses
+trades:
+  - contractor
+  - plumbing
+url: https://www.redmond.gov/DocumentCenter/View/4136/Side-Sewer-Contractor-Roster-PDF
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Redmond 2026 Side Sewer Contractor Roster PDF (54 rows). No login or CAPTCHA. Columns: ID (ID-#########), COMPANY NAME, ADDRESS, CITY, ZIP, PHONE."
+enabled: false

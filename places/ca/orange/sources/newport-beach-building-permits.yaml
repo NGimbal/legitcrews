@@ -1,0 +1,11 @@
+id: ca-orange-newport-beach-building-permits
+name: City of Newport Beach — CiViC (Tyler EnerGov Self-Service)
+records: permits
+trades: [general, electrical, plumbing, hvac, roofing, fire-protection, construction-trades]
+url: "https://css.newportbeachca.gov/EnerGov_Prod/SelfService#/home"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Newport Beach CiViC portal (Tyler EnerGov Citizen Self Service). Provides public Search Public Records (#/search) without login for existing permits, plans, and inspections, plus an interactive Map of Active Building Permits. Account login required for applications and inspection scheduling."
+enabled: false

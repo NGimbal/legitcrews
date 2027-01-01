@@ -1,0 +1,24 @@
+id: va-dpor-class-a-contractors-2701
+name: "DPOR Class A contractors legacy bulk list (2701)"
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - low-voltage
+  - landscaping
+  - registered-installer
+  - construction-trades
+url: "https://www.dpor.virginia.gov/sites/default/files/Records%20and%20Documents/Regulant%20List/2701__crnt.txt"
+parent_url: "https://www.dpor.virginia.gov/RegulantLists"
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: "Parent catalog page opened December 29, 2026; schema verified against sibling file 2703__crnt.txt on the same date. Free ASCII tab-delimited text file for active legacy 2701-prefix Class A contractors, updated every 5 business days (usually Mondays; last updated December 22, 2026). Same 20-column tab-delimited layout including LICENSE RANK, LICENSE SPECIALTY, expiration date, address, and email; phone numbers omitted. Combine with 2705a__crnt.txt for full Class A contractor coverage."
+enabled: false

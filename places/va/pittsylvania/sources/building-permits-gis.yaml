@@ -1,0 +1,27 @@
+id: va-pittsylvania-building-permits-gis
+name: Pittsylvania County Building Permits (ArcGIS FeatureServer)
+records: permits
+trades:
+  - construction-trades
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+url: https://services2.arcgis.com/mTpBDvIjv8OhMDVd/arcgis/rest/services/Zoning/FeatureServer/1
+parent_url: https://open-data-pittsylvania.hub.arcgis.com/datasets/0086bc7ad4894776a919ce7331aab600_1
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public ArcGIS Online FeatureServer (Zoning layer 1,
+  "Building Permits") with no login or CAPTCHA required; also downloadable as
+  CSV/GeoJSON via the ArcGIS Hub item. Contains 9,890 point records spanning
+  years 2000 through 2026 (last modified November 2, 2026; more current than
+  the 9,790-row Building_Permits/FeatureServer/10 mirror last updated May 22,
+  2026). Fields: OBJECTID, PERMIT_NO, YEAR, DATE, GPIN, X, Y, FILENAME, ACTIVE.
+  Does not include contractor name, DPOR license number, valuation, or work
+  description; join PERMIT_NO against the Laserfiche WebLink permit archive for
+  contractor details.
+enabled: false

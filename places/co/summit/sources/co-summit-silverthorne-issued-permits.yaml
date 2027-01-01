@@ -1,0 +1,17 @@
+id: co-summit-silverthorne-issued-permits
+name: Town of Silverthorne Issued Building Permits Reports
+records: permits
+trades:
+  - contractor
+  - general
+  - plumbing
+  - hvac
+  - construction-trades
+url: "https://www.silverthorne.org/town-government/community-development/building/issued-building-permits"
+parent_url: "https://www.silverthorne.org/town-government/community-development/building-copy"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Index page (folder 130) hosting monthly-updated annual issued building permit PDFs for 2025 and 2026 with no login or CAPTCHA. Verified 2026 PDF (/home/showpublisheddocument/2184, 5 pages, permits through December 18, 2026): clean Excel-exported table grouped by permit type with columns Month & Day Issued, Permit Number, Site Address, Project Description, Project Valuation, Contractor Name, Applicant Name and Owner Name."
+enabled: false

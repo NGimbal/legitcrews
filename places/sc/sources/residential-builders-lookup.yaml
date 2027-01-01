@@ -1,0 +1,19 @@
+id: sc-residential-builders-lookup
+name: "Residential builders and specialty contractors lookup"
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: "https://verify.llronline.com/LicLookup/Resbu/Resbu.aspx?div=46"
+parent_url: "https://llr.sc.gov/res/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Official SC Residential Builders Commission lookup covering residential builders, residential electricians, plumbers, HVAC installers/repairers, registered residential specialty contractors, home inspectors, and Certificates of Authorization (COAs). Search by individual name, company name, numeric license number, city, or license type. Updated nightly; shows Active, Approved, Pending, Inactive, Lapsed, Suspended, and Cease and Desist statuses."
+enabled: false

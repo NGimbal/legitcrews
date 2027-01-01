@@ -1,0 +1,20 @@
+id: pa-erie-north-east-borough-permits
+name: Borough of North East iWorQ Permit Search
+records: permits
+trades: [contractor, general, home-improvement]
+url: https://northeastboroughpa.portal.iworq.net/NORTHEASTBOROUGHPA/permits/600
+parent_url: https://northeastboroughpa.portal.iworq.net/portalhome/northeastboroughpa
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. Live iWorQ Citizen Portal for the
+  Borough of North East (Erie County), PA; loads publicly without login with
+  Search by, Start Date, and End Date filters (CSRF-protected form). Results
+  table columns: Permit #, Date, Permit Type, Status, Request An Inspection, and
+  View. Covers local zoning and occupation permits in North East Borough (UCC
+  building permits are handled separately by the North East Area Building Code
+  Officer). Confirm whether detail views expose contractor names and whether
+  reCAPTCHA gates search submission before enabling.
+enabled: false

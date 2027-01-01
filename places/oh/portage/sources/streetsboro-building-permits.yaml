@@ -1,0 +1,16 @@
+id: oh-portage-streetsboro-building-permits
+name: City of Streetsboro Building Permit Search (Citizenserve)
+records: permits
+trades: [general, electrical, hvac, plumbing, construction-trades]
+url: https://www6.citizenserve.com/Portal/PortalController?Action=showPortalReports&ctzPagePrefix=Portal_&installationID=373&original_iid=0&original_contactID=0
+parent_url: https://www.cityofstreetsboro.com/departments/building-department/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public Citizenserve Reports portal
+  (installationID=373, no login or CAPTCHA required) offering "Application Search
+  by Address" and "Zoning Verification Check by Address" for City of Streetsboro
+  building, electrical, HVAC and plumbing permits.
+enabled: false

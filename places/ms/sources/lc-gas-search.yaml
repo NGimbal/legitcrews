@@ -1,0 +1,12 @@
+id: ms-lc-gas-search
+name: Liquefied compressed gas licensing search
+records: licenses
+trades:
+  - gas
+url: https://www.mid.ms.gov/sfmo/lcgas/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. State Fire Marshal and State Liquefied Compressed Gas Board page embedding the Liquefied Compressed Gas Licensing Search for propane and LP gas dealers, installers, and permit holders regulated under Miss. Code Ann. §§ 75-57-1 through 75-57-119. Returns license number, name, DBA, business address, city, state, ZIP, and phone. No bulk download link is offered on the page."
+enabled: false

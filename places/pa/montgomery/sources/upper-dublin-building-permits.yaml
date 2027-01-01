@@ -1,0 +1,25 @@
+id: pa-montgomery-upper-dublin-building-permits
+name: Upper Dublin Township Online Permit Portal (OpenGov)
+records: permits
+trades:
+  - contractor
+  - general
+  - plumbing
+  - electrical
+  - hvac
+  - fire-protection
+url: https://upperdublinpa.portal.opengov.com/search
+parent_url: https://upperdublinpa.portal.opengov.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (ViewpointCloud) public record search
+  ("Search for public records: Look up an address or a record to see activity
+  and information") accessible without login. Backend uses
+  search.viewpointcloud.com/graphql and records.viewpointcloud.com/graphql with
+  reCAPTCHA and Cloudflare Turnstile keys configured. Covers Building Permits
+  (14+ types including demolition and zoning review), Fire & Life Safety Permits
+  and Licenses, Highway Opening Permits, and Contractor Registration.
+enabled: false

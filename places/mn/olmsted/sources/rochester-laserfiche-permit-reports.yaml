@@ -1,0 +1,30 @@
+id: mn-olmsted-rochester-laserfiche-permit-reports
+name: City of Rochester Monthly Building Permit Detail Spreadsheets (Laserfiche)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - light-commercial
+  - hvac
+  - gas
+  - plumbing
+  - electrical
+  - construction-trades
+url: https://lf.rochestermn.gov/WebLink/Browse.aspx?id=3001428&dbid=0&repo=ROCHESTER
+parent_url: https://www.rochestermn.gov/council-administration/plans-reports-studies/building-permit-reports-archive/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public Laserfiche WebLink repository
+  (repo=ROCHESTER, no login or CAPTCHA required) hosting monthly City of
+  Rochester Building Permit Reports from 2002 through 2026 (*Archive folder
+  holds 2002–2026; 2026 folder lists monthly releases through October 2026).
+  Each month includes a downloadable Detail Report Spreadsheet listing
+  individual permits with permit type, date of issue, parcel, address,
+  quadrant, valuation, work description, contractor name, and owner name.
+  Multi-page PDF Detail Reports were discontinued in April 2026, while
+  Detail Report Spreadsheets continue to be published monthly.
+enabled: false

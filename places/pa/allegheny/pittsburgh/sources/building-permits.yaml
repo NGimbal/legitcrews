@@ -1,0 +1,17 @@
+id: pa-allegheny-pittsburgh-building-permits
+name: PLI building and trade permits
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - hvac
+  - fire-protection
+url: https://data.wprdc.org/datastore/dump/f4d1177a-f597-4c32-8cbf-7885f56253f6
+parent_url: https://data.wprdc.org/dataset/pli-permits
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "WPRDC CKAN CSV dump (resource f4d1177a-f597-4c32-8cbf-7885f56253f6), also queryable via the CKAN datastore_search API. 67,910 rows from June 1, 2019 through December 24, 2026 on December 29, 2026; drawn from PLI's Computronix/OneStopPGH system. Main permit_type values are ELECTRICAL (21,269), BUILDING (17,823), Building & Development Application (10,451; replaced BUILDING starting June 2024), MECHANICAL (8,418), Suppression System Permit (2,844), Fire Alarm Permit (2,669), Demolition Permit (1,339), Occupancy Only Permit (957) and Sign Permit (947). Fields include permit_id, permit_type, owner_name, contractor, work_description, work_type, commercial_or_residential, total_project_value, issue_date, parcel_number, street_address, latitude, longitude, council_district, neighborhood, ward, zip_code and status."
+enabled: false

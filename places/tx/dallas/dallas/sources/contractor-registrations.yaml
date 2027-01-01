@@ -1,0 +1,20 @@
+id: tx-dallas-dallas-contractor-registrations
+name: DallasNow registered contractors lookup
+records: licenses
+trades:
+  - construction-trades
+  - general
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - landscaping
+url: https://aca-prod.accela.com/DALLASTX/GeneralProperty/PropertyLookUp.aspx
+parent_url: https://dallascityhall.com/departments/sustainabledevelopment/Pages/DallasNow.aspx
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Checked December 29, 2026. DallasNow (Accela Citizen Access) public 'Search for Licensee' portal; no login required. Searchable by license type, state license number, contractor license number, business name, individual name, address or phone. Covers local registrations migrated to DallasNow in May 2025: general contractors (including residential/commercial GC, roofing, fence, foundation, demolition and pool), master electricians, master sign electricians, master plumbers, mechanical/HVAC contractors, fire alarm and fire sprinkler contractors, backflow testers, landscape irrigators, paving, moving, water/wastewater service and energy code contractors. Registration applications are also searchable without login at https://aca-prod.accela.com/DALLASTX/Cap/CapHome.aspx?module=Licenses. Note: the older Dallas OpenData 'Active Contractors' dataset (jhgk-eg9m, 9,453 rows) has not been updated since March 2017, and the Building Inspection Registered_Contractors.xlsx file only contains a one-month August 2025 snapshot (2,724 rows / 992 unique registrations)."
+enabled: false

@@ -1,0 +1,20 @@
+id: tx-bexar-san-antonio-buildsa-licenses
+name: BuildSA contractor licenses and registrations
+records: licenses
+trades:
+  - construction-trades
+  - contractor
+  - general
+  - home-improvement
+  - electrical
+  - hvac
+  - plumbing
+  - landscaping
+url: https://aca-prod.accela.com/COSA/Cap/CapHome.aspx?module=Licenses&TabName=Licenses
+parent_url: https://www.sa.gov/Directory/Departments/DSD/Contractor
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Accela Citizen Access (BuildSA) public Building Licenses search; no login required. Searchable by Record Number, Record Type, License Type, State License Number, Business Name, Business License #, Contact Name, Address, Parcel No. and date range. Covers DSD-issued local licenses (Residential Building, Home Improvement, Demolition, Tree Maintenance, Sidewalk/Curb/Gutter, House Mover) and city registrations of state-licensed electrical, mechanical, plumbing, irrigation and sign contractors. Open Data SA does not publish a bulk contractor license dataset as of December 29, 2026."
+enabled: false

@@ -1,0 +1,13 @@
+id: ak-fire-systems-permits
+name: "Fire systems technician permit rosters"
+records: licenses
+trades:
+  - fire-protection
+url: "https://st-alaska-ak.smartgovcommunity.com/Public/ReportsView"
+parent_url: "https://st-alaska-ak.smartgovcommunity.com/Public/Home"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. State Fire Marshal SmartGov public reports page listing current Valid Fire Systems Permits and Valid Portable Fire Extinguisher Permits (sorted by expiration date, last name, or permit number). Permits issued before November 15, 2022 are posted under the portal Documents view."
+enabled: false

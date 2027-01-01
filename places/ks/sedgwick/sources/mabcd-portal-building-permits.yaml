@@ -1,0 +1,20 @@
+id: ks-sedgwick-mabcd-portal-building-permits
+name: MABCD Online LookUp building permits
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - construction-trades
+url: https://mabcdportal.sedgwickcounty.org/Views/CDR/GeneralLookup.aspx?tab=0&apID=0
+parent_url: https://mabcdportal.sedgwickcounty.org/Views/CDR/CDRLookUpMain.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Infor DynamicPortal 8 public plan review and building permit lookup, checked December 29, 2026. Searchable without login by permit number (tab=0&apID=0), applicant name (tab=1&apID=0), or address (tab=2&apID=0). Covers building and trade permits issued by MABCD for the City of Wichita, unincorporated Sedgwick County, and MABCD-contracted small cities."
+enabled: false

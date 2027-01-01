@@ -1,0 +1,29 @@
+id: fl-citrus-gis-permits-api
+name: Citrus County GIS Building Permits (Past Year) ArcGIS REST API
+records: permits
+trades:
+  - contractor
+  - general
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - construction-trades
+url: https://maps.citrusbocc.com/server/rest/services/PublicData/BLDG_PERMITS_ONE_YEAR/MapServer/1
+parent_url: https://gis.citrusbocc.com/
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public ArcGIS REST MapServer layer (PERMITS BY TYPE,
+  layer 1; layer 0 is RESIDENTIAL HOTSPOT with 2,578 rows) covering rolling
+  1-year Citrus County building permits. No login or CAPTCHA; supports
+  JSON/GeoJSON/PBF queries with pagination (maxRecordCount 2000). 10,975 rows on
+  December 30, 2026. Fields: ID, apno, apbldgkey, issdttm, apdesc, aptype,
+  final_addrkey, prclkey, apstatus, status_date, ADD_number, st_predir, st_name,
+  st_postyp, st_posdir, SHAPE. Does not include contractor name or license
+  number (join via apno against Accela or the county permit search portal).
+enabled: false

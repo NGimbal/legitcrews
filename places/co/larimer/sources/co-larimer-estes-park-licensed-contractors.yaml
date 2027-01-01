@@ -1,0 +1,17 @@
+id: co-larimer-estes-park-licensed-contractors
+name: Town of Estes Park licensed building contractor list
+records: licenses
+trades:
+  - general
+  - hvac
+  - gas
+  - roofing
+  - construction-trades
+url: https://drive.google.com/file/d/1BWwWg9OiKNqtT_gOqjNMT2qkp6AGlo6_/view?usp=drive_link
+parent_url: https://estespark.colorado.gov/contractorlicensing
+format: document
+schedule: monthly
+access: unchecked
+checked: seen
+notes: Linked directly from Town of Estes Park Contractor Licensing page (parent page opened December 30, 2026; Drive file marked seen, labeled 12/31/26 on the Town page). Covers Estes Park Class B and C general contractors, plumbing-mechanical-gas, and special trades (carpentry, roofing, signs, solar). Because the Google Drive file ID may rotate on periodic updates, check parent_url before fetching.
+enabled: false

@@ -1,0 +1,24 @@
+id: mn-hennepin-plymouth-bsa-permits
+name: Plymouth BS&A Online Building Department Record Search
+records: permits
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - construction-trades
+url: https://bsaonline.com/?uid=2691
+parent_url: https://www.plymouthmn.gov/departments/community-economic-development/permits-inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. BS&A Online municipal portal (uid=2691, no login required for
+  public record searches). Provides Building Department Record Search and Detailed Record
+  Search by Address, Name, or Parcel Number for Plymouth permit and inspection history.
+enabled: false

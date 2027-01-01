@@ -1,13 +1,16 @@
 id: ok-state-license-search
-name: State license search
+name: "CIB Electrical, Mechanical, Plumbing & Inspector License Search"
+records: licenses
 trades:
   - electrical
   - plumbing
   - hvac
-  - roofing
-url: https://cib.ok.gov/
+  - gas
+url: "https://okcibv7prod.glsuite.us/GLSuiteWeb/Clients/OKCIB/Public/LicenseeSearch/LicenseeSearch.aspx"
+parent_url: "https://oklahoma.gov/cib/consumers/are-they-licensed.html"
 format: portal
 schedule: weekly
 access: unchecked
 checked: seen
+notes: "Parent page opened December 29, 2026; direct GLSuite portal URL returned an Azure WAF bot check (HTTP 403). Official Oklahoma Construction Industries Board search for active electrical, mechanical (HVAC), plumbing, building inspector and home inspector licensees."
 enabled: false

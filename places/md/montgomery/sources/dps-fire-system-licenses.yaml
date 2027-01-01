@@ -1,0 +1,20 @@
+id: md-montgomery-dps-fire-system-licenses
+name: Montgomery County DPS Fire System Licenses
+records: licenses
+trades:
+  - fire-protection
+url: https://data.montgomerycountymd.gov/Licenses-Permits/DPS-Fire-System-License/yjd7-guhd
+parent_url: https://www.montgomerycountymd.gov/department-permitting-services/dps-licenses-certificates
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Socrata open-data dataset on DataMontgomery (JSON/CSV
+  export via /resource/yjd7-guhd.json), public domain, no login or CAPTCHA.
+  Maintained by Montgomery County DPS Division of Fire Prevention and Code
+  Compliance, updated daily (last updated December 16, 2026; 275 rows, 12
+  columns). Covers county fire alarm and fire protection system licenses. Fields:
+  license_type, license_number, applicant, license_date, issue_date,
+  expired_date, address1, address2, city, state, zip_code, geo_location.
+enabled: false

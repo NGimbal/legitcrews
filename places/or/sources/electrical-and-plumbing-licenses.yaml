@@ -1,11 +1,18 @@
 id: or-electrical-and-plumbing-licenses
-name: Electrical and plumbing licenses
+name: "BCD license holder search"
+records: licenses
 trades:
   - electrical
+  - low-voltage
   - plumbing
-url: https://www.oregon.gov/bcd/
+  - hvac
+  - registered-installer
+  - construction-trades
+url: "https://www4.cbs.state.or.us/exs/all/mylicsearch/index.cfm?fuseaction=main.show_main&group_id=30"
+parent_url: "https://www.oregon.gov/bcd/licensing/Pages/search.aspx"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Official Building Codes Division lookup for business and individual licenses in electrical, limited energy, plumbing, boiler, elevator, prefab, manufactured dwelling and inspector certifications. Search by individual name, business name, license number, profession or location."
 enabled: false

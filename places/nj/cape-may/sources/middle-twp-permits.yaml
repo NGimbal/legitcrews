@@ -1,0 +1,22 @@
+id: nj-cape-may-middle-twp-permits
+name: Middle Township Permit & Property Search (SDL Portal)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - home-improvement
+url: https://www.sdlportal.com/towns/nj/capemay/middletwp
+parent_url: https://middletownship.com/departments/contruction/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Spatial Data Logic (SDL Portal) for Middle
+  Township; redirects unauthenticated visitors to sdlportal.com/login (free
+  citizen account required to search building permits and property records).
+  Verify contractor fields and review SDL Portal terms of use before enabling.
+enabled: false

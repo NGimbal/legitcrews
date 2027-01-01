@@ -1,0 +1,18 @@
+id: il-will-county-building-permits
+name: Will County SmartGov building permits search
+records: permits
+trades:
+  - construction-trades
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://co-will-il.smartgovcommunity.com/ApplicationPublic/ApplicationSearchAdvanced
+parent_url: https://co-will-il.smartgovcommunity.com/Public/Home
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Will County Land Use Department SmartGov Public Portal (by Granicus) covering unincorporated Will County. Public Advanced Search loads without login or CAPTCHA. Searchable fields: Application Number, Type, Child Licenses, Process Status, Submitted On, Issued On, Finaled On, Site Address, Site City, Site Zip, Parcel Number, Primary Contact and Primary Contractor. Parcel Search (/Parcels/ParcelHome) is also available without login."
+enabled: false

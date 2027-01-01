@@ -1,0 +1,14 @@
+id: pa-pals-license-verification
+name: "Pennsylvania Licensing System (PALS) verification"
+records: licenses
+trades:
+  - construction-trades
+  - state-occupations
+url: "https://www.pals.pa.gov/#!/page/search"
+parent_url: "https://www.pals.pa.gov/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Primary Department of State Bureau of Professional and Occupational Affairs lookup, updated daily. Covers Person, Facility, Disciplinary Action and Provider searches across BPOA boards, including the State Board of Crane Operators, Architects, Engineers/Land Surveyors and Landscape Architects. Returns name, license number, board, license type, status, address and downloadable disciplinary orders. Paid bulk List Sales is available behind login on pals.pa.gov."
+enabled: false

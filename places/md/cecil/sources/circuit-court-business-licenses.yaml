@@ -1,0 +1,12 @@
+id: md-cecil-circuit-court-business-licenses
+name: Maryland Judiciary Business Licenses Online (Cecil County)
+records: licenses
+trades: [general, contractor, construction-trades]
+url: "https://jportal.mdcourts.gov/license/index_disclaimer.jsp"
+parent_url: "https://www.mdcourts.gov/clerks/cecil/business"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Maryland Judiciary public lookup for Clerk of the Circuit Court business licenses, including Cecil County Construction Firm and Out-of-State Contractor licenses (commercial and new-building work only; May 1–April 30 license year). No login or CAPTCHA on the landing page, but requires accepting a disclaimer checkbox governed by Maryland Rules 16-1001 through 16-1011. Cecil County does not publish a public directory of county-licensed Master Plumbers or Limited/Low-Voltage Electricians."
+enabled: false

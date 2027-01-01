@@ -1,0 +1,20 @@
+id: ga-sos-license-rosters
+name: "Secretary of State paid license rosters"
+records: licenses
+trades:
+  - general
+  - light-commercial
+  - electrical
+  - plumbing
+  - hvac
+  - low-voltage
+  - public-work
+  - construction-trades
+url: "https://goals.sos.ga.gov/GASOSOneStop/s/roster-request"
+parent_url: "https://sos.ga.gov/page/licensing-roster-requests"
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Paid bulk data order portal for Georgia GOALS professional licensing boards (no free public CSV download). Rosters are delivered in text format with Excel import instructions and record layouts. Fields include license number, name, city, state, zip, county, issue date, and expiration date; personal phone, email, and personal mailing addresses are excluded under O.C.G.A. §§ 43-1-2(k) and 50-18-72(a)(20)(A) (facility street addresses are included). Pricing shown on the portal is $50 per active license type, $25 per inactive license type, or $3,000 for all active rosters statewide. Partial county or city lists are not available."
+enabled: false

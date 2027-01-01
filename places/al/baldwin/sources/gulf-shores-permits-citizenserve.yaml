@@ -1,0 +1,12 @@
+id: al-baldwin-gulf-shores-permits-citizenserve
+name: City of Gulf Shores Permitting and Licensing (CitizenServe)
+records: permits
+trades: [general, home-improvement, electrical, plumbing, hvac, roofing, construction-trades]
+url: https://www6.citizenserve.com/Portal/PortalController?Action=showHomePage&ctzPagePrefix=Portal_&installationID=156&original_iid=0&original_contactID=0
+parent_url: https://www.gulfshoresal.gov/619/Online-Services
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. CitizenServe portal (installationID=156) for City of Gulf Shores building permits, planning/zoning permits, and business licenses. Automated fetch returned a 'Verifying your request...' anti-bot check; verify whether unauthenticated public permit or license search is enabled in a browser."
+enabled: false

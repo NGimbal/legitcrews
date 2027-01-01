@@ -1,0 +1,25 @@
+id: pa-cumberland-silver-spring-permits
+name: Silver Spring Township Building Department Record Search (BS&A Online)
+records: permits
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=2622
+parent_url: https://sstwp.org/departments/community_development/permit_forms_applications.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public BS&A Online Building Department record
+  search for Silver Spring Township (uid=2622). No login or CAPTCHA required to
+  access search form; searchable by Record Number, Name, Address, or Parcel
+  Number. Redirects to session-scoped AdvancedRecordSearch URL. Subject to BS&A
+  Online Terms of Use; verify whether permit detail views include contractor
+  name and license number before enabling.
+enabled: false

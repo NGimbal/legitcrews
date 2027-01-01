@@ -1,0 +1,15 @@
+id: mn-dli-state-permits
+name: "DLI state permits and plan review"
+records: permits
+trades:
+  - electrical
+  - plumbing
+  - general
+  - construction-trades
+url: "https://www.dli.mn.gov/business/get-licenses-and-permits/permits"
+format: web-page
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. DLI issues statewide electrical permits (outside cities with local electrical inspection programs), public and commercial plumbing plan reviews and permits, high-pressure piping, elevator and boiler permits, and building permits for state-funded, public school and state-licensed facilities. Permit applications and status tracking run through iMS (https://ims.dli.mn.gov/) and require a logged-in account; no public permit search or bulk permit export is posted. Local building permits are issued by cities and counties."
+enabled: false

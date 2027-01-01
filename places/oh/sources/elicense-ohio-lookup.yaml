@@ -1,0 +1,14 @@
+id: oh-elicense-ohio-lookup
+name: "eLicense Ohio license lookup"
+records: licenses
+trades:
+  - registered-installer
+  - construction-trades
+  - state-occupations
+url: "https://elicense.ohio.gov/oh_verifylicense"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Daily-updated license lookup covering 24 Ohio boards, including the Manufactured Homes Program (installers, dealers and brokers), Division of Industrial Compliance Elevator licensing (contractors and mechanics), Architects Board, and Engineers and Surveyors Board. Does not include OCILB or State Fire Marshal."
+enabled: false

@@ -1,12 +1,15 @@
 id: oh-commercial-trade-licenses
-name: Commercial trade licenses
+name: "OCILB commercial trade license lookup"
+records: licenses
 trades:
   - electrical
   - plumbing
   - hvac
-url: https://com.ohio.gov/
+url: "https://elicense4.com.ohio.gov/lookup/licenselookup.aspx"
+parent_url: "https://com.ohio.gov/divisions-and-programs/industrial-compliance/boards/ohio-construction-industry-licensing-board/verifying-licensed-contractors"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Individual license lookup for Ohio Construction Industry Licensing Board commercial contractors: Electrical (EL), HVAC (HV), Hydronics (HY), Plumbing (PL), Refrigeration (RE) and Training Agencies (TA). Searchable by license type, credential number, name, state and county."
 enabled: false

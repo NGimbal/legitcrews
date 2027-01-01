@@ -1,0 +1,21 @@
+id: nc-alamance-county-inspection-permits-arcgis
+name: Alamance County Building Inspection Permits (ArcGIS MapServer)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/MapServer/0
+parent_url: https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/MapServer
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public ArcGIS REST MapServer layer 0 ("Inspection Permits by Permit Status"), no login or CAPTCHA required.
+  Imported nightly from Central Permitting and geocoded by address; covers unincorporated Alamance County plus Village of Alamance, Elon, Gibsonville (Alamance and Guilford County portions), Green Level, Haw River, Ossipee, and Swepsonville (excludes Burlington, Graham, and Mebane).
+  27,503 records spanning Year 2019–2026; MaxRecordCount 1000; supports JSON, GeoJSON, and PBF queries.
+  Fields include FullPermitNumber, Address, FullAddress, Type, Trade, Status_1, ReviewStatus, Description, Owner, Requester, Date_Issued, Year, Construction_Cost, Total_SQ_Feet, GPIN, and ParcelID. Does not include a dedicated contractor license number field.
+enabled: false

@@ -1,14 +1,24 @@
 id: ut-state-license-search
-name: State license search
+name: "DOPL Licensee Lookup & Verification System"
+records: licenses
 trades:
   - general
+  - light-commercial
   - electrical
   - plumbing
   - hvac
   - roofing
-url: https://secure.utah.gov/llv/search/index.html
+  - low-voltage
+  - landscaping
+  - fire-protection
+  - registered-installer
+  - handyman
+  - construction-trades
+  - state-occupations
+url: "https://secure.utah.gov/llv/search/index.html"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Unified Utah DOPL lookup updated regularly (data current as of December 27, 2026 when checked). Searchable by name (prefix or wildcard), license number, and profession. Covers Contractor (35,000+ active licensees across general, residential, electrical, plumbing, HVAC, roofing, landscaping, fire suppression, solar, elevator, and specialty classifications), Electrician (apprentice, journeyman, master, residential), Plumber (apprentice, journeyman, master, residential), Handyman Exemption Registration, Burglar Alarm, Elevator Mechanic, Factory Built Housing Dealer, Building Inspector, Landscape Architect, and Private Home Inspector."
 enabled: false

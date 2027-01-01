@@ -1,0 +1,13 @@
+id: sc-manufactured-housing-lookup
+name: "Manufactured housing installers and contractors lookup"
+records: licenses
+trades:
+  - registered-installer
+url: "https://verify.llronline.com/LicLookup/MH/MH.aspx?div=71"
+parent_url: "https://llr.sc.gov/manu/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Official SC Manufactured Housing Board lookup covering licensed manufactured home contractors, installers, repairers, retail dealers, manufacturers, and salespeople. Search by last name, first name, license number, city, or license type. Updated nightly."
+enabled: false

@@ -1,0 +1,19 @@
+id: co-summit-blue-river-citizenserve-permits
+name: Town of Blue River Citizenserve Permit Portal
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: "https://www.citizenserve.com/Portal/?installationid=176"
+parent_url: "https://townofblueriver.colorado.gov/building-department"
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Town of Blue River uses Citizenserve (redirected from citizenserve.com/blueriver to installationid=176) for Type A/B/C residential building, roofing, electrical, plumbing and mechanical permits. Returned a 'Verifying your request...' anti-bot interstitial during automated fetch; needs manual browser check to confirm whether public permit or contractor search is available without login or CAPTCHA."
+enabled: false

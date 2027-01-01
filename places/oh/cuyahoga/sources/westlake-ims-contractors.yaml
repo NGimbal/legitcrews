@@ -1,0 +1,22 @@
+id: oh-cuyahoga-westlake-ims-contractors
+name: Westlake Registered Contractors (iMS)
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://ims.cityofwestlake.org/ims/Account/Anonymous?returnUrl=%2Fims%2FFind3%3Fcat%3DPros
+parent_url: https://ims.cityofwestlake.org/ims
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Westlake iMS permitting and citizen portal supports
+  anonymous guest access ("Continue as Guest") to Search Contractors (/ims/Find3?cat=Pros).
+  No user account or CAPTCHA required on the landing page; requires cookie/session persistence
+  from /ims/Account/Anonymous to reach /ims/Find3?cat=Pros.
+enabled: false

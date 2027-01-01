@@ -1,0 +1,25 @@
+id: oh-clark-springfield-cityworks
+name: City of Springfield CityWorks permitting and contractor portal
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - gas
+  - fire-protection
+  - roofing
+url: https://app05.cityworksonline.com/CLIENT_SpringfieldOH-Public/login
+parent_url: https://springfieldohio.gov/city_services/building-permits/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Springfield Building Regulations Division
+  uses CityWorks PublicAccess (v7.10.1) for all building permit applications,
+  zoning applications and contractor license/registration filings. Login-gated
+  (requires account sign-in; no anonymous public search is exposed on the
+  landing page). Springfield does not currently publish an online public permit
+  log or updated contractor roster (last static PDF roster was December 2020;
+  current list is available upon request from Building Regulations).
+enabled: false

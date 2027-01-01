@@ -1,0 +1,17 @@
+id: il-cook-chicago-trade-licenses
+name: DOB licensed trade contractors
+records: licenses
+trades:
+  - general
+  - electrical
+  - low-voltage
+  - plumbing
+  - construction-trades
+url: https://webapps1.chicago.gov/licensedcontractors/allcontractors/paginated/all?draw=1&start=0&length=100
+parent_url: https://webapps1.chicago.gov/licensedcontractors/
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "DataTables server-side JSON API backing webapps1.chicago.gov/licensedcontractors/active. Verified December 29, 2026: 10,867 active records, updated daily at 8:00 AM (data current as of December 28, 2026). Fields are licenseNo, licenseType, name, address, phone, licenseExpDate, insBond_ExpDt and lic_Inactive. Covers General Contractor (Classes A–E), Electrical Contractor (General and Low Voltage), Plumbing Contractor, Mason Contractor (Classes A–C) and Elevator Mechanic Contractor. Page with start and length parameters. Separate trade views (/generalAll, /electricalAll, /plumbingAll, /masonAll, /elevatorAll) also expose recently expired or inactive licenses."
+enabled: false

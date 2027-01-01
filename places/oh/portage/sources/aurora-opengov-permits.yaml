@@ -1,0 +1,17 @@
+id: oh-portage-aurora-opengov-permits
+name: City of Aurora Online Permit Portal (OpenGov)
+records: permits
+trades: [general, electrical, hvac, plumbing, roofing, fire-protection]
+url: https://auroraoh.portal.opengov.com/
+parent_url: https://auroraoh.com/departments/planning_zoning___building/building/residential_permit_applications.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (ViewPoint Cloud) permitting and contractor
+  registration storefront launched November 3, 2025 for City of Aurora residential
+  and commercial building, electrical, HVAC, plumbing and right-of-way permits.
+  Storefront provides a public Search bar backed by ViewPoint Cloud GraphQL
+  endpoints; Auth0 login is required to submit or track private applications.
+enabled: false

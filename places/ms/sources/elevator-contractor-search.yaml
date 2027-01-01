@@ -1,0 +1,13 @@
+id: ms-elevator-contractor-search
+name: Elevator and escalator licensing search
+records: licenses
+trades:
+  - construction-trades
+url: https://www.mid.ms.gov/sfmo/mcsa/
+parent_url: https://www.mid.ms.gov/mississippi-insurance-department/licensing-search/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. State Fire Marshal Mississippi Conveyance Safety Act page embedding the search for licensed elevator contractors, mechanics, inspection companies, and inspectors. No bulk license CSV download is offered on the page."
+enabled: false

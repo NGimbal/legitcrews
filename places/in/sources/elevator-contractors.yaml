@@ -1,0 +1,12 @@
+id: in-elevator-contractors
+name: Licensed elevator contractors
+trades:
+  - unknown
+url: https://www.in.gov/dhs/fire-and-building-safety/elevators-and-amusement-rides/elevator-contractors
+parent_url: https://www.in.gov/dhs/fire-and-building-safety/elevators-and-amusement-rides/
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: Elevator contractors, not a trade in our list. The Department of Homeland Security publishes one HTML table with contractor name, address and phone. It has no license numbers or expiry dates. Elevator mechanic licenses and installation permits go through the Public Safety Portal at publicsafety.dhs.in.gov.
+enabled: false

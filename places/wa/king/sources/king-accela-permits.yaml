@@ -1,0 +1,17 @@
+id: wa-king-accela-permits
+name: King County Permitting Portal (unincorporated)
+records: permits
+trades:
+  - contractor
+  - general
+  - hvac
+  - fire-protection
+  - construction-trades
+url: https://aca-prod.accela.com/kingco/Default.aspx
+parent_url: https://kingcounty.gov/en/dept/local-services/certificates-permits-licenses/permits/permits-inspections-codes-buildings-land-use
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Accela Citizen Access portal for King County Department of Local Services (unincorporated King County). No account required to search permit records, view project status, view record details, or view inspection times/results; no CAPTCHA observed on landing page. Covers Building, Engineering, Fire, Licenses, Planning, Site Development and Critical Areas, Enforcement, and Real Estate Services.
+enabled: false

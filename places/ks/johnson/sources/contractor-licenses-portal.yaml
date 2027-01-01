@@ -1,0 +1,19 @@
+id: ks-johnson-contractor-licenses-portal
+name: Johnson County Contractor Licensing Public Search
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - construction-trades
+url: https://cls.jocogov.org/searchcontractor
+parent_url: https://www.jocogov.org/department/contractor-licensing
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Interactive public lookup for the Johnson County Contractor Licensing Program (checked December 29, 2026). Supports Company Search (Company Name or Company Number), Person Search (Last Name, First Name), and Class Search (A, B, C, DC, DE, DF, DFA, DM, DP, DR, DS, DW). For bulk ingestion, use the downloadable semicolon-delimited file at contractorlicensingdownload.txt."
+enabled: false

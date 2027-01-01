@@ -1,0 +1,17 @@
+id: co-weld-building-permits
+name: Weld County — E-Permit Center (Accela Public Portal)
+records: permits
+trades: [general, construction-trades, electrical, plumbing, hvac, roofing, home-improvement]
+url: https://weld-prod.accela.com/portal/core/index
+parent_url: https://www.weld.gov/Live-Work/Property/Permits-Records
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. Unincorporated Weld County migrated its
+  E-Permit Center from the legacy accela-aca.co.weld.co.us host (DNS no longer resolves)
+  to Accela Public Portal at weld-prod.accela.com/portal/core/index. Covers residential,
+  commercial, electrical, mechanical, plumbing, and development permits; prompts users
+  to log in or register to continue.
+enabled: false

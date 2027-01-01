@@ -1,0 +1,26 @@
+id: mo-cape-girardeau-city-permits
+name: City of Cape Girardeau MUNIS Permits & Inspections Portal
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://capegirardeaumo.munisselfservice.com/css/citizens/PermitsInspections/Default.aspx
+parent_url: https://www.cityofcapegirardeau.org/departments/development/inspection-services/citizen-self-service/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies MUNIS Citizen Self-Service
+  ASP.NET portal for searching existing City of Cape Girardeau permits and
+  inspections. Public search requires no login and no CAPTCHA. Search criteria
+  fields: Location, Application reference, and Status checkboxes (Active
+  Applications only, Unperformed Inspections only). Does not expose a bulk
+  export or public contractor license directory (the sibling BusinessLicenses
+  module only searches bills by Account ID and Bill number). Live search query
+  still needed to confirm whether permit detail pages display contractor name
+  and license number.
+enabled: false

@@ -1,0 +1,24 @@
+id: nj-burlington-burlington-city-permits
+name: City of Burlington Permit & Property Search (SDL Portal)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - home-improvement
+url: https://www.sdlportal.com/towns/nj/burlington/burlington/search
+parent_url: https://www.burlingtonnj.us/construction-office
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Spatial Data Logic (SDL Portal) public property and
+  permit search for the City of Burlington — loads without login or CAPTCHA.
+  Supports simple and advanced permit search by permit or control number,
+  street name, block and lot, keywords, permit issued dates, and use groups.
+  Verify whether detail records expose contractor names and review SDL Portal
+  terms of use before enabling.
+enabled: false

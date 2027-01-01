@@ -1,0 +1,18 @@
+id: pa-chester-coatesville-smartgov-permits
+name: City of Coatesville SmartGov Permit Portal
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - contractor
+url: https://ci-coatesville-pa.smartgovcommunity.com/Public/Home
+parent_url: https://www.coatesville.org/permits-and-licensing/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Granicus SmartGov Public Portal for building permits, inspections and business/contractor records in the City of Coatesville. Public home page loads without CAPTCHA, but Business Portal (SgcBusinessHome) redirects to LogIn and ApplicationHome only exposes login-gated applicant views without an anonymous public permit search."
+enabled: false

@@ -1,0 +1,13 @@
+id: fl-electrical-licensees
+name: "Electrical and alarm contractor licensees"
+trades:
+  - electrical
+  - low-voltage
+url: "https://www2.myfloridalicense.com/sto/file_download/extracts/lic08el.csv"
+parent_url: "https://www2.myfloridalicense.com/electrical-contractors/public-records/"
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. About 4 MB, last modified the same day. No header row. Same column layout as the construction file. Occupation codes include EC and ER for electrical and EF and EG for alarm contractors."
+enabled: false

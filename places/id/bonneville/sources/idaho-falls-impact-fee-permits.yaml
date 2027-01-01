@@ -1,0 +1,22 @@
+id: id-bonneville-idaho-falls-impact-fee-permits
+name: City of Idaho Falls Impact Fee Building Permits (ArcGIS REST)
+records: permits
+trades:
+  - general
+  - light-commercial
+url: https://cifgis.idahofalls.gov/arcgis/rest/services/Impact_Fee/MapServer/30
+parent_url: https://www.idahofallsidaho.gov/332/Maps
+format: api
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public, unauthenticated ArcGIS Server 11.1 MapServer
+  layer (capabilities: Query,Map,Data; maxRecordCount: 2000; no login or
+  CAPTCHA) exposing Cityworks new-construction building permits assessed impact
+  fees (4,003 fee rows as of December 30, 2026, including 2025-2026 cases such
+  as RES26-00526; updated quarterly per city GIS page). Fields: OBJECTID,
+  CaseNumber, DateCreated, CaseName, Location, CaseType, CaseTypeDescription,
+  FeeCode, FeeDescription, GlobalID. Multiple fee rows share the same
+  CaseNumber; contractor name and license number are not included.
+enabled: false

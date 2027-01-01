@@ -1,0 +1,19 @@
+id: or-statewide-epermitting
+name: "Oregon ePermitting public permit search"
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: "https://aca-oregon.accela.com/oregon/"
+parent_url: "https://www.oregon.gov/bcd/epermitting/howto/Pages/participating-jurisdictions.aspx"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. State-hosted Accela Citizen Access portal (BuildingPermits.Oregon.gov) covering building, electrical, plumbing, mechanical, planning, onsite/septic and public works permits for roughly 100 voluntary participating Oregon cities and counties, plus state-administered counties without local building departments (Curry, Grant, Morrow and Umatilla). Public permit search works without an account. Major cities such as Portland, Eugene, Salem and Bend use separate local portals."
+enabled: false

@@ -56,6 +56,13 @@ offices:
   - name: Tarrytown
     topic: licenses
     url: "https://ecode360.com/10674489"
+photos:
+  - file: ./photo-1.jpg
+    alt: "Hudson river from bear mountain bridge"
+    author: "Wikimedia Commons contributor"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    source_url: "https://commons.wikimedia.org/wiki/File:Hudson_river_from_bear_mountain_bridge.jpg"
 ---
 
 Westchester County licenses plumbers, electricians, home improvement contractors and landscapers. The county keeps two lookups, so start with the trade you're checking.

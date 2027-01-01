@@ -1,0 +1,23 @@
+id: co-denver-development-permits-portal
+name: CPD development and trade permits search (Accela)
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - roofing
+  - fire-protection
+  - low-voltage
+  - home-improvement
+  - construction-trades
+url: https://aca-prod.accela.com/DENVER/Cap/CapHome.aspx?module=Development&TabName=Development
+parent_url: https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/E-permits
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Accela Citizen Access Development Services permit search portal, opened December 29, 2026. Covers building, residential, commercial, electrical, plumbing, mechanical, roofing, demolition, and sewer use/drainage (SUDP) permits, including pre-June 2015 records not in the ArcGIS open-data layers. Searchable by Record Number (YEAR-TYPE-######), Record Type, Start/End Date, Street No./Name, Parcel No., Contractor Type, Name of Business, and Contractor License # (LIC######## for records since June 8, 2015; numeric only prior to June 7, 2015). Supports % wildcards."
+enabled: false

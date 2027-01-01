@@ -1,0 +1,14 @@
+id: oh-hamilton-cincinnati-dote-street-contractors
+name: CAGIS OPAL DOTE licensed street contractors
+records: licenses
+trades:
+  - public-work
+  - construction-trades
+url: https://cagis.hamilton-co.org/opal/DoteContractors.aspx
+parent_url: https://www.cincinnati-oh.gov/dote/permits-licenses/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public ASP.NET WebForms directory hosted by CAGIS OPAL for City of Cincinnati Department of Transportation and Engineering (DOTE) bonded right-of-way contractors. Supports searching by Contractor Name (Contains or Starts With) and filtering by Contractor Type: Sidewalk/Driveway and Dumpster. Licenses expire annually on March 31 and require a $10,000 surety bond. No login required."
+enabled: false

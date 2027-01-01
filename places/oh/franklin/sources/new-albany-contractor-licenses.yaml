@@ -1,0 +1,19 @@
+id: oh-franklin-new-albany-contractor-licenses
+name: City of New Albany Contractor Licenses (Accela)
+records: licenses
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - construction-trades
+url: "https://aca-prod.accela.com/ALBANYOH/Default.aspx"
+parent_url: "https://newalbanyohio.org/planning-application-submittal-process/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Accela Citizen Access portal for the City of New Albany (launched November 2026), accessible anonymously without login or CAPTCHA. Exposes 'Search for a Licensee' under General Information and 'Licenses -> Search Applications' for local contractor registrations."
+enabled: false

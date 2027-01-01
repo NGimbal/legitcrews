@@ -1,0 +1,14 @@
+id: mn-dli-mechanical-bonds
+name: "DLI mechanical contractor bonds bulk CSV"
+records: licenses
+trades:
+  - hvac
+  - gas
+url: "https://secure.doli.state.mn.us/ccld/data/MNDLILicRegCertExport_Mechanical_Contractor_Bond.csv"
+parent_url: "https://www.dli.mn.gov/license-and-registration-lookup"
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free nightly CSV export (~5,428 rows, ~1.4 MB) using DLI's 18-column schema. Covers $25,000 mechanical contractor bonds filed under Minn. Stat. 326B.197 for gas, heating, ventilation, cooling, air conditioning, fuel-burning and refrigeration contractors. Active bonds have Status 'Issued'."
+enabled: false

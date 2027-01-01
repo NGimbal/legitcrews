@@ -1,0 +1,18 @@
+id: oh-state-commercial-building-permits
+name: "Industrial Compliance building plan approvals and permits"
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - construction-trades
+url: "https://icportal.com.ohio.gov/citizenportal/"
+parent_url: "https://com.ohio.gov/divisions-and-programs/industrial-compliance/building-plan-approval-and-application"
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Division of Industrial Compliance Customer Portal for commercial building plan approvals, permits and inspections in jurisdictions without a certified local building department, plus state boiler, elevator and backflow filings. Includes a Public Search option; automated fetch returned HTTP 404 on the SPA redirect while rendering the portal shell."
+enabled: false

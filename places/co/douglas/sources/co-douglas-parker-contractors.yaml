@@ -1,0 +1,26 @@
+id: co-douglas-parker-contractors
+name: Town of Parker Contractor Search (eTRAKiT)
+records: licenses
+trades:
+  - general
+  - roofing
+  - hvac
+  - electrical
+  - plumbing
+  - gas
+  - low-voltage
+  - construction-trades
+url: https://prkc-trk.aspgov.com/eTRAKiT/Search/aec.aspx
+parent_url: https://prkc-trk.aspgov.com/eTRAKiT/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare eTRAKiT contractor lookup for the Town
+  of Parker. Redirects to login (login.aspx?lt=either&rd=~/Search/aec.aspx);
+  requires a free registered public account (PublicUserAccount.aspx?action=npa)
+  or contractor AEC login before searching. Covers Class A/B/C general,
+  mechanical, roofing, plumbing, electrical, low-voltage, sign, and conveyance
+  contractors.
+enabled: false

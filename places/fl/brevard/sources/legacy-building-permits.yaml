@@ -1,0 +1,25 @@
+id: fl-brevard-legacy-building-permits
+name: Brevard County Legacy Permit Search (1990–2002)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+  - contractor
+url: https://sites.brevardfl.gov/LPS#/LegacyPermitSearch
+parent_url: https://www.brevardfl.gov/PlanningAndDevelopment/BuildingPermits/PermitSearch
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Custom single-page web app covering historical
+  unincorporated Brevard County building permits from 1990 to 2002 and other
+  (including septic) permits from 1990 to 2007. No login or CAPTCHA required.
+  Searchable by Permit Number, Contractor Last Name, Owner Name, Property Street
+  Number/Name/City/Zip Code, and Application Date range. Static historical
+  archive.
+enabled: false

@@ -1,0 +1,26 @@
+id: co-boulder-county-licensed-contractors
+name: Boulder County Licensed Contractors Directory & Accela PDF Reports
+records: licenses
+trades:
+  - general
+  - hvac
+  - roofing
+  - construction-trades
+url: https://bouldercounty.gov/property-and-land/land-use/building/licensed-building-contractors/
+parent_url: https://bouldercounty.gov/property-and-land/land-use/building/contractor-licensing/
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public county directory linking to seven live Accela
+  PDF reports of active unincorporated Boulder County licensed contractors (no
+  login, no CAPTCHA): Class A (reportID=642), Class B (reportID=757), Class C
+  (reportID=756), Commercial Mechanical (reportID=758), Residential Mechanical
+  (reportID=761), Roofing (reportID=759), and Class M specialty (reportID=760)
+  under https://aca-prod.accela.com/BOCO/Report/ShowReport.aspx?module=Building&reportID=<ID>&reportType=LINK_REPORT_LIST.
+  Directly opened Class A PDF (reportID=642): 34 pages listing Business Name,
+  Contact Name, Phone, Email, Mailing Address, Boulder County License
+  (CON-XX-XXXX), Issue Date, Expiration Date, and Permits Issued. Excludes
+  state-licensed electricians and plumbers.
+enabled: false

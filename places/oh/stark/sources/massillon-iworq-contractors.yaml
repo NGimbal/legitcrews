@@ -1,0 +1,20 @@
+id: oh-stark-massillon-iworq-contractors
+name: City of Massillon iWorQ Registered Contractors
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - low-voltage
+  - construction-trades
+url: https://massillonohcontractors.portal.iworq.net/MASSILLONOH/entities/1102
+parent_url: https://massillonohcontractors.portal.iworq.net/portalhome/massillonohcontractors
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public iWorQ entity search portal (no login or CAPTCHA required to search; contractor access code is only required to schedule inspections or manage an account) covering Massillon and Canal Fulton registered contractors, journeymen, and apprentices across general, home improvement, electrical, plumbing, HVAC, fire suppression, low-voltage, sign, and demolition trades. Searchable by dropdown filter and keyword or number; results table columns: Entity Type, DBA Name, Owner Name, Request An Inspection, and View."
+enabled: false

@@ -1,0 +1,12 @@
+id: al-baldwin-robertsdale-permits-cloudpermit
+name: City of Robertsdale Building Permits (Cloudpermit Public Records)
+records: permits
+trades: [general, home-improvement, electrical, plumbing, hvac, construction-trades]
+url: https://us.cloudpermit.com/robertsdale/public-records
+parent_url: https://www.robertsdale.org/building-and-engineering
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Cloudpermit Public Records portal for the City of Robertsdale. No login and no CAPTCHA required. Listed 947 public records (most recent submitted December 22, 2026) including Building Permits across Residential building, Electrical, Plumbing, Pools, Accessory structures, and Driveway/Culvert categories. Visible list fields: Record type, Record number, Address, Category, and Submitted date. Also paired with an interactive permit map at https://us.cloudpermit.com/gov/map/US-AL65208."
+enabled: false

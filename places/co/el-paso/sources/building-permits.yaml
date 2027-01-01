@@ -1,0 +1,17 @@
+id: co-el-paso-building-permits
+name: PPRBD Building Permits (ArcGIS REST API)
+records: permits
+trades:
+  - general
+  - light-commercial
+  - home-improvement
+  - roofing
+  - construction-trades
+url: https://maps.pprbd.org/server/rest/services/Permits_Full_B_WM/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=false&resultRecordCount=1000&f=json
+parent_url: https://maps.pprbd.org/permits/
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Public ArcGIS REST MapServer layer (Permits_Full_B_WM/MapServer/0, maxRecordCount 40,000) checked December 29, 2026. Contains 753,263 building permit rows from May 19, 1983 through December 29, 2026, updated daily. Key fields: OBJECTID, PermitNum, FullAddress1, FullAddress2, parcel, Jurisdiction, PermitDate, ContractorName, PlanType, PlanNum, IsResidential, IsRemodel, ProjectType, ProjectCode, ProjectDesc, PermitDept, PermitStatus, Valuation, NumUnits, TotalArea and LastUpdateDate. Covers unincorporated El Paso County, Colorado Springs, Fountain, Manitou Springs, Monument, Palmer Lake, Green Mountain Falls, Calhan and Woodland Park (filter on Jurisdiction to exclude Woodland Park in Teller County). Companion ArcGIS services on maps.pprbd.org/server/rest/services also publish Sign (Permits_Full_S_WM), Manufactured Home (Permits_Full_T_WM), Elevator (Permits_Full_V_WM) and Wrecking (Permits_Full_W_WM) permits."
+enabled: false

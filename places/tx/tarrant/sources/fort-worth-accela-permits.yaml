@@ -1,0 +1,19 @@
+id: tx-tarrant-fort-worth-accela-permits
+name: Fort Worth Accela Development Permits
+records: permits
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - hvac
+  - plumbing
+url: https://aca-prod.accela.com/CFW/Cap/CapHome.aspx?module=Development&TabName=Development
+parent_url: https://www.fortworthtexas.gov/departments/development-services/permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Fort Worth Accela Citizen Access (CFW, Development module); public search without login or CAPTCHA. Searchable by Permit Number, Permit Type, address, Project Name, Applied Date Start/End, License Type, State License Number, contractor First/Last name, and Name of Business. Includes linked contractor and state license details omitted from the ArcGIS FeatureServer."
+enabled: false

@@ -1,10 +1,13 @@
 id: ks-roofing-registration
-name: Roofing registration
+name: "Roofing registration directory"
+records: licenses
 trades:
   - roofing
-url: https://ag.ks.gov/divisions/public-protection/action-center/check-your-roofer-s-registration
+url: "https://www.ag.ks.gov/divisions/public-protection/resources/roofing-registration-directory"
+parent_url: "https://www.ag.ks.gov/divisions/civil/licensing-inspections/roofing-registration"
 format: portal
 schedule: weekly
 access: unchecked
-checked: seen
+checked: opened
+notes: "Opened December 29, 2026 (old URL /divisions/public-protection/action-center/check-your-roofer-s-registration redirects here). Searchable web directory run by the Kansas Attorney General. Supports filtering by Company Name, Status (In Good Standing, Exempt, Inactive, Not In Good Standing, Revoked, Enjoined, Suspension - Voluntary), Registration Number, Contact Name, City, and State. No bulk CSV download is posted on the page."
 enabled: false

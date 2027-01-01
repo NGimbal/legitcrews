@@ -1,11 +1,15 @@
 id: al-home-builders
-name: Home builders
+name: "Home builders and residential roofers"
+records: licenses
 trades:
   - general
   - home-improvement
-url: https://hblb.alabama.gov/
+  - roofing
+url: "https://alhobv7prod.glsuite.us/GLSuiteWeb/Clients/ALHOB/Public/LicenseeSearch.aspx"
+parent_url: "https://hblb.alabama.gov/https-alhobv7prod-glsuite-us-glsuiteweb-clients-alhob-public-licenseesearch-aspx/"
 format: portal
 schedule: weekly
 access: unchecked
 checked: seen
+notes: "Linked from the Home Builders Licensure Board search page on December 29, 2026. Covers licensed residential home builders, remodelers and residential roofers. Direct automated scrape of the GLSuite portal returned an Azure WAF bot check (HTTP 403); no bulk CSV download is listed."
 enabled: false

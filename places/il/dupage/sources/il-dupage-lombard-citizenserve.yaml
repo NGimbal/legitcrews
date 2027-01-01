@@ -1,0 +1,26 @@
+id: il-dupage-lombard-citizenserve
+name: Lombard Citizenserve Permit & Contractor Portal
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - fire-protection
+  - construction-trades
+url: https://www.citizenserve.com/Portal/?installationid=293
+parent_url: https://www.villageoflombard.org/339/Contractor-Information
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 (redirected from villageoflombard.org/onlinepermits).
+  Village of Lombard Citizenserve portal for online building permits and annual
+  contractor registrations ($100/year). Automated fetch encountered a
+  bot-verification interstitial ("Verifying your request..."); inspect in a
+  browser to check whether public permit or registered contractor lookups are
+  available without login.
+enabled: false

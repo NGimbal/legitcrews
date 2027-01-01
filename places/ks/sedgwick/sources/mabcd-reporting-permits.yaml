@@ -1,0 +1,20 @@
+id: ks-sedgwick-mabcd-reporting-permits
+name: MABCD Reporting building and trade permits
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - construction-trades
+url: https://ssc.sedgwickcounty.org/MabcdReporting/Permit?source=Hansen
+parent_url: https://www.sedgwickcounty.org/mabcd/permits/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Public server-rendered HTML search table with no login required, checked December 29, 2026. Backed by the Hansen permitting database (source=Hansen) with legacy records under source=Tidemark. Accepts GET parameters StartDate, EndDate, Keywords (permit #, project name, or permit holder), streetNumber, preDirection, streetName, sortOrder, and page (10 rows per page, verified on page=2). Returned live permits issued and finaled through December 29, 2026. Columns are Permit # (prefixed by type such as ELE, MEC, PLM, SWR, building permits), Address, Permit Holder (contractor/business name), Project, Issued, Expiration, Finaled, Received, and Description."
+enabled: false

@@ -5,7 +5,7 @@ trades:
 url: https://data.cityofnewyork.us/api/v3/views/w7w3-xahh/export.csv?accessType=DOWNLOAD
 format: csv
 schedule: weekly
-access: unchecked
+access: allowed
 checked: opened
-notes: Updated December 18, 2026. Confirm the license category name, then filter on it
-enabled: false
+notes: Updated December 18, 2026. Filter on business_category = "Home Improvement Contractor". Verified robots.txt and Socrata JSON API on December 30, 2026.
+enabled: true

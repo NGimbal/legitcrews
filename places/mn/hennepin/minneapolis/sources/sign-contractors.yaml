@@ -1,0 +1,13 @@
+id: mn-hennepin-minneapolis-sign-contractors
+name: CPED licensed sign contractors
+records: licenses
+trades:
+  - construction-trades
+url: https://publish.smartsheet.com/c5391d663d2e41329dd7b2b125aca308
+parent_url: https://www.minneapolismn.gov/business-services/licenses-permits-inspections/business-licenses/contractors/licensed-contractors/signs/
+format: web-page
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Published Smartsheet table embedded on the City of Minneapolis Sign Contractors page. 71 active TLIC rows on December 29, 2026, covering licensed sign hangers and installers. Fields include License #, Name, Address, City, State, Zip, Telephone and Email Address."
+enabled: false

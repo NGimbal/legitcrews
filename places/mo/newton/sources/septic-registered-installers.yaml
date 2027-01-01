@@ -1,0 +1,22 @@
+id: mo-newton-septic-registered-installers
+name: Newton County Health Department Registered Septic Installers
+records: licenses
+trades:
+  - registered-installer
+  - plumbing
+  - construction-trades
+url: https://www.newtoncountyhealth.org/_files/ugd/14c3f6_b694406a1d6e444f8b97dfb087136634.pdf
+parent_url: https://www.newtoncountyhealth.org/environmental-health/waste-water-permits
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Wix-hosted 4-page PDF published by Newton County
+  Health Department (redirects to filesusr.com). Direct download with no login
+  or CAPTCHA. Contains 81 rows: 60 registered onsite wastewater (septic)
+  installers (39 Adv/Gen Installer, 21 General Installer), 8 tank cleaners, 6
+  soil scientists, and 7 tank suppliers. Columns: COMPANY NAME, CITY, STATE,
+  ZIP, PHONE, CONTACT PERSON, CLASSIFICATION. Wix PDF hash in URL may change on
+  updates, so discover the current link from parent_url when scraping.
+enabled: false

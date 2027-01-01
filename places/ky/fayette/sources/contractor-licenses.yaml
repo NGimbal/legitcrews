@@ -1,0 +1,28 @@
+id: ky-fayette-contractor-licenses
+name: Lexington-Fayette Accela Citizen Access Licensee Search
+records: licenses
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+url: https://aca-prod.accela.com/LEXKY/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y
+parent_url: https://aca-prod.accela.com/LEXKY/Default.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Live Accela Citizen Access (LEXKY) "Search for
+  Provider/Education/Licensee" portal; public search works without login or
+  CAPTCHA. Covers locally registered contractors (License Types include
+  Electrical Contractor, General Contractor, General Residential Contractor,
+  Master HVAC, Master Plumber and Specialty Contractor; LFUCG reports over
+  1,600 active registered contractors, and current plus historical
+  registrations exceed 6,000). Searchable by License Type, Business Type,
+  License Number, First/Last Name, Business Name, Business License #,
+  Address/City/State/Zip, Phone and Contractor's License # / Business Name. No
+  bulk CSV or GIS roster is published on data.lexingtonky.gov.
+enabled: false

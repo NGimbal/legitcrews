@@ -1,0 +1,11 @@
+id: ca-orange-huntington-beach-building-permits
+name: City of Huntington Beach — Accela Citizen Access
+records: permits
+trades: [general, electrical, plumbing, hvac, roofing, fire-protection, construction-trades]
+url: "https://aca-prod.accela.com/cohb/Default.aspx"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Huntington Beach Accela Citizen Access portal. Exposes public Search Applications links without login for Building, Planning, Engineering, Fire, Urban Runoff, Code Enforcement, and Business Licenses (account registration required to submit applications, pay fees, or schedule inspections)."
+enabled: false

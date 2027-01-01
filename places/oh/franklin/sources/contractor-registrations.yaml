@@ -1,0 +1,15 @@
+id: oh-franklin-contractor-registrations
+name: Franklin County Contractor Registrations (SmartGov)
+records: licenses
+trades:
+  - general
+  - hvac
+  - electrical
+url: "https://co-franklin-oh.smartgovcommunity.com/ApplicationPublic/ApplicationSearch"
+parent_url: "https://www.franklincountyohio.gov/Business-Development/Development-Planning/Building-Permits"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Granicus SmartGov Public Portal for unincorporated Franklin County Economic Development & Planning. Advanced Search loads without login or CAPTCHA and accepts permit or license number, address, or name (minimum 2 characters). Covers Electric, General, and HVAC contractor registrations managed through the Online Permit Center."
+enabled: false

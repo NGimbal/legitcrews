@@ -1,13 +1,17 @@
 id: ma-state-license-search
-name: State license search
+name: "OPSI license verification (CSL, pipefitters, refrigeration, sprinkler fitters)"
+records: licenses
 trades:
   - general
-  - electrical
-  - plumbing
+  - roofing
   - hvac
-url: https://madpl.mylicense.com/Verification/
+  - fire-protection
+  - construction-trades
+url: "https://madpl.mylicense.com/Verification/"
+parent_url: "https://www.mass.gov/how-to/check-a-license-issued-by-the-office-of-public-safety-and-inspections-opsi"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Verifies individual and facility licenses issued by the Office of Public Safety and Inspections from 2001 to present, including Construction Supervisor Licenses (Unrestricted, 1-2 Family, and specialties such as roof covering, masonry, windows/siding, insulation, and demolition), Pipefitters, Refrigeration Technicians, Sprinkler Fitters, Hoisting, and Elevator Examiners. Allows free download of search results as a data file. Scheduled to migrate from MyLicenseOne to the DOL eLIPSE platform January 6-11, 2027."
 enabled: false

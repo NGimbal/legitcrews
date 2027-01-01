@@ -1,0 +1,14 @@
+id: wv-division-of-labor-trade-licenses
+name: "Division of Labor plumber, HVAC and manufactured housing searches"
+records: licenses
+trades:
+  - plumbing
+  - hvac
+  - registered-installer
+url: "https://labor.wv.gov/database-search"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Official WV Division of Labor database hub linking to separate ColdFusion search portals on wvlabor.com for current certified plumbers (plumber_search.cfm), certified HVAC technicians (HVAC_search_new.cfm) and manufactured housing licensees (mfghsg_search.cfm). The wvlabor.com child pages failed to load during automated fetch on December 29, 2026 and need direct browser verification; no bulk CSV download is posted."
+enabled: false

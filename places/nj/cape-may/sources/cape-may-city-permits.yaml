@@ -1,0 +1,24 @@
+id: nj-cape-may-cape-may-city-permits
+name: City of Cape May Permit & Property Search (SDL Portal)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - home-improvement
+url: https://www.sdlportal.com/towns/nj/capemay/capemaycity
+parent_url: https://www.capemaycity.com/onlinepermittingportal
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Spatial Data Logic (SDL Portal) for the City of
+  Cape May; redirects unauthenticated visitors to sdlportal.com/login (free
+  citizen account required to search permit status by address). City notes that
+  some minor permits (such as sidewalks, fences, or roofs) may not appear
+  online. Verify contractor fields and review SDL Portal terms of use before
+  enabling.
+enabled: false

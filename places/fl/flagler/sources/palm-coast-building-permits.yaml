@@ -1,0 +1,31 @@
+id: fl-flagler-palm-coast-building-permits
+name: City of Palm Coast Building Permit Search (Palm Coast Connect)
+records: permits
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - low-voltage
+  - fire-protection
+  - gas
+  - construction-trades
+  - contractor
+url: https://www.palmcoast.gov/building/search#permit
+parent_url: https://www.palmcoast.gov/building
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Palm Coast Connect Building Search (#permit
+  tab; ASP.NET web app). Covers Palm Coast residential and commercial building
+  permits (200,000+ historical records; ~11,000+ per year). No login and no
+  CAPTCHA required on the search or export forms (uses ASP.NET
+  RequestVerificationToken). Supports search by PermitByPermitNumber,
+  PermitByAddress, PermitByContractor, PermitByParcel, PermitByDateRange
+  (DateFrom/DateTo on APPLIED or ISSUED), PermitByPermitType, and PermitByCOED,
+  with Status and PermitTypes filters. Includes an uncapped "Export All to CSV"
+  POST endpoint at https://www.palmcoast.gov/building/exportpermits.
+enabled: false

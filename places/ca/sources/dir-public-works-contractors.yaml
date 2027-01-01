@@ -1,0 +1,14 @@
+id: ca-dir-public-works-contractors
+name: "DIR public works contractor registration search"
+records: licenses
+trades:
+  - public-work
+  - contractor
+url: "https://services.dir.ca.gov/gsp?id=dir_contractors&table=x_cdoi2_csm_portal_customer_account_lookup&view=public&sysparm_fixed_query=type%3D2&filter=type%3D2"
+parent_url: "https://www.dir.ca.gov/Public-Works/Contractors.html"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public ServiceNow search table for contractors and subcontractors registered with DIR for California public works projects under Labor Code 1725.5. Displays PWCR number, legal entity name, DBA, business structure, status, CSLB license number, and registration start/end dates. Supports filtering by status and weekly updates; no direct bulk CSV download is offered."
+enabled: false

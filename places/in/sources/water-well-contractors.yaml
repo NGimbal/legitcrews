@@ -1,0 +1,12 @@
+id: in-water-well-contractors
+name: Licensed water well drilling contractors
+trades:
+  - unknown
+url: https://www.in.gov/dnr/water/files/wa-Indiana_contractors.pdf
+parent_url: https://www.in.gov/dnr/water/ground-water-wells/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: Water well drillers and pump installers, not a trade in our list. The Department of Natural Resources Division of Water licenses them. The PDF is about 2.7 MB and was last modified 2026-08-19. It downloaded but the text was not read here. Search results describe a list by county with license types such as pump installer and water supply. The parent page links to the list and to the licensing page.
+enabled: false

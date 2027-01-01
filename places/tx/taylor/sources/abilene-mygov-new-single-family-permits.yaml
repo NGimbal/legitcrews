@@ -1,0 +1,27 @@
+id: tx-taylor-abilene-mygov-new-single-family-permits
+name: City of Abilene New Single Family Permits (MyGov PDF)
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - registered-installer
+url: https://public.mygov.us/tx_abilene/downloadReport?moduleName=pi&id=383
+parent_url: https://public.mygov.us/tx_abilene/templates?module=reports
+format: pdf
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via firecrawl_scrape. Direct PDF download from City
+  of Abilene MyGov Reports with no login or CAPTCHA (118 pages, ~1,199 rows
+  spanning June 2025-December 2026, last generated 12/28/2026). Covers new
+  single-family residential and mobile home permits. Includes APPLICANT (name,
+  company, phone, email), COLLABORATORS (assigned trade subcontractors
+  including electrical, plumbing, and mechanical companies), TEMPLATE NAME,
+  PERMIT NUMBER, PERMIT TITLE, PERMIT DESCRIPTION, PROJECT ADDRESS, DATE TIME
+  STARTED, DATE COMPLETED, ISSUED TO, and CO ISSUED DATE. Does not include
+  state license numbers. Review MyGov Terms of Service before enabling.
+enabled: false

@@ -1,10 +1,13 @@
 id: al-heating-and-cooling-contractors
-name: Heating and cooling contractors
+name: "Heating and cooling contractors"
+records: licenses
 trades:
   - hvac
-url: https://hacr.alabama.gov/
+url: "https://hacr.igovsolution.net/online/Lookups/Individual_Lookup.aspx"
+parent_url: "https://hacr.alabama.gov/consumers/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Board of Heating, Air Conditioning and Refrigeration Contractors lookup searchable by license type, license number, name, business name, county, city or state (requires at least two search criteria and an image CAPTCHA). No bulk download is listed."
 enabled: false

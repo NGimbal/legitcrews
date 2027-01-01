@@ -1,0 +1,26 @@
+id: mi-otsego-building-permits-bsa
+name: Otsego County Building Department BS&A Online Permit Search
+records: permits
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - hvac
+  - gas
+  - plumbing
+  - construction-trades
+url: https://bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=413
+parent_url: https://bsaonline.com/?uid=413
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. BS&A Online public portal (uid=413,
+  Otsego County Building Department) covering building and trade permits
+  countywide, including the City of Gaylord and Village of Vanderbilt. No login
+  or CAPTCHA observed on the search interface; displays BS&A Online Terms of Use
+  (https://bsaonline.com/TermsOfUse/BsaoTermsOfUse). Redirects to
+  AdvancedRecordSearch with a session GUID (applicationType=BuildingDepartment)
+  and supports searching by Record Number, Name, Address, or Parcel Number.
+enabled: false

@@ -1,0 +1,14 @@
+id: fl-polk-building-permits
+name: Polk County Accela Citizen Access Building Permit Search
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://aca-prod.accela.com/POLKCO/Cap/CapHome.aspx?module=Building
+parent_url: https://www.polkfl.gov/services/building/permitting/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public Accela Citizen Access portal (agency POLKCO) requiring no login or CAPTCHA for record searches. Covers unincorporated Polk County building permits from 2010 to present plus municipalities that permit through Polk County (Davenport, Eagle Lake, Fort Meade, Polk City, Hillcrest Heights, and Highland Park). Searchable by Permit Number, Record Type, Project Name, Start Date, End Date, License Type, State License Number, Contractor First/Last Name, Name of Business, Business License #, Site Address, and Parcel No. Note: POLKCO Accela exposes four modules (Building, Land Dev, Enforcement, Utilities WRE) and has no standalone Licenses module (/POLKCO/License/LicenseLookup.aspx returns an error)."
+enabled: false

@@ -1,0 +1,26 @@
+id: md-frederick-county-trade-licenses
+name: Frederick County CIVICS Trade License Lookup
+records: licenses
+trades:
+  - electrical
+  - low-voltage
+  - plumbing
+  - gas
+  - registered-installer
+  - construction-trades
+url: https://planningandpermitting.frederickcountymd.gov/lookup-record
+parent_url: https://frederickcountymd.gov/8007/Licenses
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Infor Public Sector / Rhythm CIVICS public record
+  lookup (Find Records) with no login or CAPTCHA required to search. Filter by
+  Type for Electrical Trade License, Plumbing Master Trade License, Plumbing
+  Misc Trade License, Appliance Master Trade License, and Onsite Utility Trade
+  License, as well as Project Status (Open/Closed), First Name, Last Name,
+  Business Name, Application Number, City, Parcel ID Number, and Added Date
+  From/To (up to Last 30 Years). Covers Frederick County trade registrations
+  and licenses outside the City of Frederick and Mount Airy.
+enabled: false

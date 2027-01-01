@@ -1,0 +1,21 @@
+id: oh-clark-ccchd-plumbing-opengov-permits
+name: Clark County Combined Health District plumbing permits (OpenGov)
+records: permits
+trades:
+  - plumbing
+url: https://uchdoh.portal.opengov.com/search
+parent_url: https://uchdoh.portal.opengov.com/categories/1099
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (ViewpointCloud) public record search hosted
+  by Union County Department of Health, which administers Clark County Combined
+  Health District commercial and residential plumbing permits (Express,
+  Residential, Commercial, Water Lateral and Sewer Lateral) effective January 1,
+  2025. Public search by Locations (address) and Records works without login;
+  backed by ViewpointCloud GraphQL endpoints (search.viewpointcloud.com/graphql
+  and records.viewpointcloud.com/graphql). Portal is shared with Union County,
+  so queries must filter for Clark County records.
+enabled: false

@@ -1,0 +1,20 @@
+id: nc-wake-raleigh-permit-portal
+name: City of Raleigh Permit and Development Portal (EnerGov)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - roofing
+  - construction-trades
+url: https://permitportal.raleighnc.gov/
+parent_url: https://raleighnc.gov/development-records
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026 (redirects to raleighnc-energovpub.tylerhost.net/apps/selfservice). Tyler Technologies EnerGov Citizen Self-Service portal for City of Raleigh building, trade, and development permits. Public record search available without login; account required for applications and plan submittals.
+enabled: false

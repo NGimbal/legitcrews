@@ -1,0 +1,17 @@
+id: pa-delaware-upper-darby-permit-search
+name: Upper Darby Township Permit Payment Lookup
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - contractor
+url: https://portal.upperdarby.org/Payments/permit_search.cfm
+parent_url: https://portal.upperdarby.org/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. ColdFusion permit payment lookup form on Upper Darby Township's Public Portal requiring both Permit Number and Street Address Number (no login or CAPTCHA on form, but no address-only search or browse list). Full online Permits and Contractor Registration modules on portal.upperdarby.org are marked Coming Soon."
+enabled: false

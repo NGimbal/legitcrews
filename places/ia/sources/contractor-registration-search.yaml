@@ -1,0 +1,17 @@
+id: ia-contractor-registration-search
+name: Construction contractor registration public search
+records: licenses
+trades:
+  - contractor
+  - general
+  - roofing
+  - home-improvement
+  - construction-trades
+url: https://laborportal.iwd.iowa.gov/iwd_portal/publicSearch/public
+parent_url: https://dial.iowa.gov/licenses/building/contractors
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public search for DIAL construction contractor registrations under Iowa Code Chapter 91C. Angular SPA (returns HTTP 404 header on deep routes while rendering the search UI). Searches by business name or registration details and displays business name, registration number, expiration date, and address."
+enabled: false

@@ -1,0 +1,13 @@
+id: oh-fire-marshal-license-lookup
+name: "State Fire Marshal license lookup"
+records: licenses
+trades:
+  - fire-protection
+url: "https://elicense7.com.ohio.gov/Lookup/LicenseLookup.aspx"
+parent_url: "https://com.ohio.gov/divisions-and-programs/state-fire-marshal/licensing-and-certification"
+format: portal
+schedule: weekly
+access: unchecked
+checked: seen
+notes: "Checked December 29, 2026 via the State Fire Marshal licensing page; automated scrape of elicense7.com.ohio.gov was rejected by its web firewall. Covers CAVU e-License records for fire protection companies and individuals, underground storage tank installers and inspectors, and fireworks/explosives licensees."
+enabled: false

@@ -1,0 +1,17 @@
+id: ar-benton-bentonville-etrakit-permits
+name: Bentonville eTRAKiT Permit Search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://bent.csqrcloud.com/community-etrakit/Search/permit.aspx
+parent_url: https://bent.csqrcloud.com/community-etrakit/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Bentonville CentralSquare eTRAKiT online permit search (Search/permit.aspx). Redirects to login.aspx?lt=either&rd=~/Search/permit.aspx and requires a free Public User or Registered User account login; no CAPTCHA observed on the login page. Prefer the city's unauthenticated Building Activity Reports for bulk issued-permit data."
+enabled: false

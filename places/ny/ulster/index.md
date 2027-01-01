@@ -36,6 +36,25 @@ offices:
   - name: Woodstock
     topic: permits
     url: "https://woodstockny.gov/departments/building-department"
+photos:
+  - file: ./photo-1.jpg
+    alt: "View of guest rooms that surround Lake Mohonk seen from one of many hiking trails at Mohonk Mountain House"
+    author: "Fred Hsu on en.wikipedia"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:Mohonk_Mountain_House_2011_View_of_Mohonk_Guest_Rooms_from_One_Hiking_Trail_FRD_3205.jpg"
+  - file: ./photo-2.jpg
+    alt: "I took this photograph of a cow at the Ulster County Fair"
+    author: "Anthony22 at English Wikipedia"
+    license: "Public domain"
+    license_url: "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain"
+    source_url: "https://commons.wikimedia.org/wiki/File:Cow_at_Ulster_County_Fair.JPG"
+  - file: ./photo-3.jpg
+    alt: "Hudson river from bear mountain bridge"
+    author: "Wikimedia Commons contributor"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    source_url: "https://commons.wikimedia.org/wiki/File:Hudson_river_from_bear_mountain_bridge.jpg"
 ---
 
 Anyone who runs an electrical contracting business in Ulster County needs a license from the county's Electrical Licensing Board. The rule covers every town, including Woodstock.

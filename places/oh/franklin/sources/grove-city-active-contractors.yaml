@@ -1,0 +1,20 @@
+id: oh-franklin-grove-city-active-contractors
+name: City of Grove City Active Contractors (GovWell)
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - construction-trades
+url: "https://app.govwell.com/grove-city-oh/public-records/9a832513-f9a4-420a-a3bb-1bb595227e3c"
+parent_url: "https://app.govwell.com/grove-city-oh/public-records"
+format: dashboard
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. GovWell public 'Active Contractors' dashboard for the City of Grove City, accessible without login or CAPTCHA. Renders a live table linking to individual public records with columns Record # (e.g., #C-PLU-26-0070, #C-HVA-26-0066, #C-GCO-26-0098), Applicant Company, Record Type (General Contractor, Home Improvement - General, Residential Roofing, Electric, Plumbing, HVAC, Refrigeration, Fire Alarm & Detection Equipment, Automatic Sprinkler & Standpipe Systems, Sewer, Water Tapper, Concrete, General Sign, Sidewalks/Driveway Approaches), and Status (Active)."
+enabled: false

@@ -1,0 +1,20 @@
+id: wy-natrona-county-opengov-licenses
+name: Natrona County OpenGov Contractor License Search
+records: licenses
+trades:
+  - general
+  - electrical
+  - low-voltage
+  - plumbing
+  - hvac
+  - gas
+  - roofing
+  - construction-trades
+url: "https://natronacountywy.portal.opengov.com/search"
+parent_url: "https://natronacountywy.portal.opengov.com/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. OpenGov (ViewPoint Cloud) portal for unincorporated Natrona County; homepage lists 36 contractor license record types under Personnel (General Class I/IIA/IIB/III/IV, Electrical, Mechanical, Plumbing, Roofing, Utility, Demolition, etc.). Public Search loads Locations and Records tabs without login; backed by OpenGov GraphQL APIs (search.viewpointcloud.com/graphql, records.viewpointcloud.com/graphql), with Cloudflare Turnstile/reCAPTCHA keys present in app config."
+enabled: false

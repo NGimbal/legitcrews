@@ -1,0 +1,18 @@
+id: sc-commercial-contractors-lookup
+name: "Commercial general and mechanical contractors lookup"
+records: licenses
+trades:
+  - general
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: "https://verify.llronline.com/LicLookup/Contractors/Contractor.aspx?div=69"
+parent_url: "https://llr.sc.gov/clb/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Official SC Contractor's Licensing Board lookup for commercial general and mechanical contractors (including swimming pools and roofing). Search by company/last name, first name, numeric license number (omit G/M/CLG/CLM prefix), city, state, or classification (requires city when searching classification alone). Updated nightly; displays license status (Active, Inactive, Lapsed, Suspended)."
+enabled: false

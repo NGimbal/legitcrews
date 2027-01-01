@@ -1,0 +1,14 @@
+id: fl-polk-lakeland-permits-portal
+name: City of Lakeland iMS Permitting Portal
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://ims.lakelandgov.net/ims/Account/Anonymous?returnUrl=%2Fims
+parent_url: https://www.lakelandgov.net/departments/community-economic-development/building-inspection/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Lakeland iMS web portal supporting anonymous guest search without login or CAPTCHA. Scrapers must initialize a guest session via /ims/Account/Anonymous?returnUrl=%2Fims first; navigating directly to /ims/Find3?cat=Permits without a guest session cookie redirects to /ims/Account/Login. Covers permits, planning projects, and code enforcement complaints inside City of Lakeland limits. Prefer the public ArcGIS FeatureServer API (fl-polk-lakeland-permits-api) for bulk permit collection."
+enabled: false

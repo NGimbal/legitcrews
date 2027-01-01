@@ -1,0 +1,14 @@
+id: sc-alarm-fire-sprinkler-lookup
+name: "Burglar alarm, fire alarm, and fire sprinkler contractors lookup"
+records: licenses
+trades:
+  - fire-protection
+  - low-voltage
+url: "https://verify.llronline.com/LicLookup/BurgFire/BurgFire.aspx?div=20"
+parent_url: "https://llr.sc.gov/clb/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Official SC Contractor's Licensing Board lookup for burglar alarm (BAC), fire alarm (FAC), and fire protection sprinkler (FSC) contractors. Search by last/company name, first name, numeric license number (omit BAC/FAC/FSC prefix), city, state, or county. Updated nightly."
+enabled: false

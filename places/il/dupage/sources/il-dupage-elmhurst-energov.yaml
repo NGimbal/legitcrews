@@ -1,0 +1,24 @@
+id: il-dupage-elmhurst-energov
+name: Elmhurst Citizen Self-Service Portal (EnerGov)
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - construction-trades
+url: https://cityofelmhurstil-energovweb.tylerhost.net/apps/selfservice#/search
+parent_url: https://www.elmhurst.org/services/community_development/citizens_self_service_portal_(cssp).php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Elmhurst Tyler EnerGov Citizen Self-Service
+  (Angular SPA) Public Information search with Filter Results and Export
+  Options. Used for building permits, inspections, and business/trade
+  licensing. Requires JS rendering to inspect exact searchable fields and
+  verify whether contractor details appear in public permit search results.
+enabled: false

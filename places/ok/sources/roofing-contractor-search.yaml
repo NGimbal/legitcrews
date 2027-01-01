@@ -1,0 +1,13 @@
+id: ok-roofing-contractor-search
+name: "CIB Registered Roofing Contractor Search"
+records: licenses
+trades:
+  - roofing
+url: "https://verify.cib.hbesystems.com/roofing/search"
+parent_url: "https://oklahoma.gov/cib/consumers/are-they-licensed.html"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Paginated public directory (6,309 records across 631 pages) of Oklahoma Construction Industries Board registered roofing contractors. Shows name, registration number, type, status (In Good Standing, Not In Good Standing, Expired - for non-renewal), commercial endorsement (Valid or None), company, DBA, city, phone and expiration date."
+enabled: false

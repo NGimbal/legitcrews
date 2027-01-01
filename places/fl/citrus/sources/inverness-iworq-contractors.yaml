@@ -1,0 +1,23 @@
+id: fl-citrus-inverness-iworq-contractors
+name: City of Inverness iWorQ Registered Contractors
+records: licenses
+trades:
+  - contractor
+  - general
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://invernessfl.portal.iworq.net/INVERNESSFL/entities/1102
+parent_url: https://invernessfl.portal.iworq.net/portalhome/invernessfl
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. iWorQ Citizen Portal public search for City of
+  Inverness Voluntary Contractor Registrations (entity module 1102). No login or
+  CAPTCHA required to search; results table lists DBA, Status, and View link
+  (access code is only required for entity-owner actions).
+enabled: false

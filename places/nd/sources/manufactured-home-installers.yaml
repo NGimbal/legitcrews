@@ -1,0 +1,13 @@
+id: nd-manufactured-home-installers
+name: Manufactured home installation installers list
+records: licenses
+trades:
+  - registered-installer
+url: https://ndmhip.undeerc.org/Resources/InstallerList.aspx
+parent_url: https://www.commerce.nd.gov/community-services/manufactured-home-installation-program
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Live SQL Server Reporting Services table of state-licensed manufactured home installers hosted for the Department of Commerce, with a built-in export menu. Columns: Name, ID Number, Company, Email, Phone, Cell, Fax, Address, City, State, Zip."
+enabled: false

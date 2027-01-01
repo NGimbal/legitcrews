@@ -1,0 +1,13 @@
+id: ok-odol-elevator-contractors
+name: "ODOL Elevator Contractors Roster"
+records: licenses
+trades:
+  - construction-trades
+url: "https://oklahoma.gov/content/dam/ok/en/labor/documents/compliance-lists/elevator/2026/december/120126-ElevatorContractor.pdf"
+parent_url: "https://oklahoma.gov/labor/safety-and-health/safety-standards/elevator/license---inspection-verification.html"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: seen
+notes: "Parent verification page opened December 29, 2026; PDF list current as of December 1, 2026. Dated monthly PDF filename on oklahoma.gov; parent page also links monthly PDF rosters for elevator mechanics, apprentices and inspectors."
+enabled: false

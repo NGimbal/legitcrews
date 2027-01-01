@@ -1,0 +1,14 @@
+id: ut-fire-marshal-licensees
+name: "State Fire Marshal Licensees"
+records: licenses
+trades:
+  - fire-protection
+  - gas
+  - hvac
+url: "https://firemarshal.utah.gov/licensees/"
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Index page linking 14 free, live HTML tables published by the Utah State Fire Marshal's Office covering Fire Suppression Companies (79 entries) and Technicians, Automatic Fire Sprinkler Systems Technicians, Fire Alarm Technicians, Kitchen Exhaust Systems Companies and Technicians, Fire Extinguisher Companies and Employees, LP Gas Companies (489 entries) and Employees, and LP Gas HVAC Companies and Employees. Tables include company/person name, street address, city, state, ZIP code, phone number, privilege number, and expiration date."
+enabled: false

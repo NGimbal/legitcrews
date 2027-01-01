@@ -1,0 +1,17 @@
+id: de-new-castle-building-permit-search
+name: Building Permit Search
+records: permits
+trades:
+  - contractor
+  - general
+  - plumbing
+  - hvac
+  - gas
+url: https://www3.newcastlede.gov/permit/search/
+parent_url: https://www.newcastlede.gov/QuickLinks.aspx
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "New Castle County ASP.NET Building Permit Search portal linked from county Quick Links, checked December 29, 2026. Gated behind a Cloudflare Turnstile challenge (cf-turnstile) before the search form renders, so it is unsuitable for automated scraping; use the open ArcGIS CustomMaps/Permits FeatureServer or WebPermits instead."
+enabled: false

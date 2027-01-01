@@ -1,0 +1,13 @@
+id: pa-allegheny-pittsburgh-onestoppgh-portal
+name: OneStopPGH public license and permit search
+records: licenses
+trades:
+  - construction-trades
+url: https://onestoppgh.pittsburghpa.gov/pghprod/pub/lmswebui/
+parent_url: https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/OneStopPGH
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "City of Pittsburgh OneStopPGH online portal (Computronix). Opened December 29, 2026; provides live public search for building permits, planning applications, business and contractor licenses, and trade licenses without an account. Prefer the WPRDC weekly CSV/API exports for bulk ingestion."
+enabled: false

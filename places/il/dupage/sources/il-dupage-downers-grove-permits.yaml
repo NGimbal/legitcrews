@@ -1,0 +1,25 @@
+id: il-dupage-downers-grove-permits
+name: Downers Grove CityView Building Permit Search
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - fire-protection
+  - construction-trades
+url: https://cvportal.downers.us/Permit/Locator
+parent_url: https://cvportal.downers.us/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Village of Downers Grove CityView ePortal public
+  Building and Fire Permit Locator accessible without login or CAPTCHA.
+  Supports searching by application number, street address, Parcel
+  Identification Number (PIN), or map polygon/rectangle selection. Downers
+  Grove does not require local contractor business licenses.
+enabled: false

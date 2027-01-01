@@ -1,0 +1,13 @@
+id: de-water-well-contractors
+name: "Water well and pump installer contractors"
+records: licenses
+trades:
+  - construction-trades
+url: "https://data.delaware.gov/resource/2dnk-irgr.json"
+parent_url: "https://data.delaware.gov/Energy-and-Environment/Water-Well-Contractors-Pump-Installer-Contractors/2dnk-irgr"
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened catalog page December 29, 2026 (data last updated December 28, 2026). Socrata open-data dataset published weekly (Fridays at 6 PM) by DNREC Division of Water covering licensed water well contractors and pump installer contractors (1988 to current). Columns include licensenumber, licensesubtype, licstatus, licenseexpires, orgname, workaddress, workphone and emailaddress."
+enabled: false

@@ -1,0 +1,13 @@
+id: nj-registered-new-home-builders
+name: Registered new home builders search
+records: licenses
+trades:
+  - general
+url: https://serviceportal.dca.nj.gov/ultra-bhp-home/bhp-home-builder-search/
+parent_url: https://www.nj.gov/dca/codes/publications/registered_builders.shtml
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Department of Community Affairs PowerApps portal listing 5,000+ new home builders with 7-digit builder registration number, status (registered, suspended, revoked, bankrupt), company name, warranty plan, total warranties, total claims, and total principal defaults."
+enabled: false

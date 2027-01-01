@@ -1,12 +1,17 @@
 id: nh-state-license-search
-name: State license search
+name: "OPLC online license verification"
+records: licenses
 trades:
   - electrical
   - plumbing
   - gas
-url: https://www.oplc.nh.gov/
+  - registered-installer
+  - state-occupations
+url: "https://forms.nh.gov/licenseverification/"
+parent_url: "https://www.oplc.nh.gov/license-lookup"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Official OPLC real-time lookup covering electricians, plumbers, fuel gas fitters, manufactured housing installers, home inspectors, engineers, architects and other OPLC boards. Requests to forms.nh.gov/licenseverification/ redirect to a slider CAPTCHA challenge (forms.nh.gov/captcha/challenge); use the OPLC bulk Excel roster for automated ingestion."
 enabled: false

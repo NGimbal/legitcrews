@@ -1,0 +1,19 @@
+id: il-will-plainfield-contractor-registrations
+name: Plainfield OpenGov contractor registrations search
+records: licenses
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://plainfieldil.portal.opengov.com/search
+parent_url: https://plainfieldil.portal.opengov.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Village of Plainfield Permitting & Licensing Portal (OpenGov / ViewpointCloud). Public record search loads without login and queries ViewpointCloud GraphQL endpoints (search.viewpointcloud.com/graphql, records.viewpointcloud.com/graphql), covering the Licenses and Registrations department (Business License and Contractor Registration) alongside Permits. App config includes reCAPTCHA/Turnstile keys for form submissions.
+enabled: false

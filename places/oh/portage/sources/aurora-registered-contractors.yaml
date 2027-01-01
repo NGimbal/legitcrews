@@ -1,0 +1,20 @@
+id: oh-portage-aurora-registered-contractors
+name: City of Aurora Registered Contractors List
+records: licenses
+trades: [general, electrical, hvac, plumbing, roofing, fire-protection, landscaping, construction-trades]
+url: https://auroraoh.com/10.22.2026%20contractor%20list.pdf?t=202610221434190
+parent_url: https://auroraoh.com/departments/planning_zoning___building/building/registering_as_a_contractor.php
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Direct multi-page PDF (no login or CAPTCHA) dated
+  October 22, 2026 listing over 700 registered 2026 contractors (Record # 26-001
+  through 26-723) across General, Electrical, HVAC, Plumbing, Roofing, Carpentry,
+  Excavation, Paving, Landscape, Fence, Sign, Sewer Tapper and Fire Protection
+  categories. Columns: Record #, Company Name, Business Address, Business Address
+  2, City, State, Zip Code, Registration Type, Email Address, Business Phone and
+  Expiration Date. Filename is dated; scrape parent_url to discover the current
+  PDF URL.
+enabled: false

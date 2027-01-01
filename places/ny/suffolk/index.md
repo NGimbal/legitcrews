@@ -67,6 +67,25 @@ offices:
   - name: Westhampton Beach
     topic: licenses
     url: "https://ecode360.com/6846217"
+photos:
+  - file: ./photo-1.jpg
+    alt: "Montauk 01"
+    author: "Ronald Diel"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:Montauk_01.jpg"
+  - file: ./photo-2.jpg
+    alt: "Fire Island N Seashore"
+    author: "Stevan / Intelligentlove at en.wikipedia"
+    license: "Public domain"
+    license_url: "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain"
+    source_url: "https://commons.wikimedia.org/wiki/File:F_I_W_SEASHORE.jpg"
+  - file: ./photo-3.jpg
+    alt: "Gardiners island 2007"
+    author: "Wikimedia Commons contributor"
+    license: "CC BY-SA 2.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:Gardiners_island_2007.jpg"
 ---
 
 Suffolk County licenses contractors through Consumer Affairs. The county lookup also shows complaints and violations from the last five years when you search by name, business or phone.

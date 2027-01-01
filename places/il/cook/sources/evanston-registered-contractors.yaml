@@ -1,0 +1,25 @@
+id: il-cook-evanston-registered-contractors
+name: City of Evanston Registered Contractor Lookup
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - landscaping
+  - construction-trades
+url: https://aca-prod.accela.com/EVANSTON/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO
+parent_url: https://www.cityofevanston.org/departments/community_development/building_development_services/building_permits/contractor_registration.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access licensee search for contractors
+  registered with the City of Evanston. No login or CAPTCHA required to search.
+  Supports search by Registration Type, Registration Number, Company Name
+  (supports % wildcard), Last Name, and Address. Covers General Contractors and
+  trade contractors (Electrical, Plumbing, Mechanical/HVAC, Carpentry, Concrete,
+  Excavation, Masonry, Landscaping, Fence, Roofing, Sign).
+enabled: false

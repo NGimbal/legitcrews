@@ -1,0 +1,15 @@
+id: pa-chester-cchd-pump-installers
+name: Chester County Health Department Licensed Pump Installers
+records: licenses
+trades:
+  - plumbing
+  - construction-trades
+  - contractor
+url: https://www.chesco.org/DocumentCenter/View/75805
+parent_url: https://www.chesco.org/983/Licensed-Contractors
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. 2-page PDF revised 11-19-26 published by Chester County Health Department Environmental Services listing 51 county-licensed water pump installers under Chapter 500 regulations. Direct download with no login or CAPTCHA. Table columns: CCHD Nr (WPG-*), Business Name, Address, City, State, Zip, Phone, Desc."
+enabled: false

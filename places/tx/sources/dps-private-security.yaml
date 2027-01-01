@@ -1,0 +1,13 @@
+id: tx-dps-private-security
+name: "Texas Online Private Security (TOPS) license search"
+records: licenses
+trades:
+  - low-voltage
+url: "https://tops.portal.texas.gov/psp-self-service/search/index"
+parent_url: "https://tops.portal.texas.gov/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Texas Department of Public Safety public search for private security companies and individuals, including alarm systems companies, electronic access control device companies and locksmiths licensed under Occupations Code Chapter 1702. No public bulk download; complete rosters require a DPS Public Information Act request."
+enabled: false

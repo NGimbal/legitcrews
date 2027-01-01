@@ -1,0 +1,19 @@
+id: co-larimer-county-building-permits
+name: Larimer County building permits public search (EnerGov)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - gas
+  - hvac
+  - roofing
+  - construction-trades
+url: https://onlineportal.larimer.org/EnerGov_Prod/SelfService#/search
+parent_url: https://www.larimer.gov/building/permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Tyler EnerGov Citizen Self Service (LarimerCOProd) Angular SPA for unincorporated Larimer County public records of building permits, plans, inspections, requests, and projects. No login or CAPTCHA required for public search; UI includes Filter Results and Export Options.
+enabled: false

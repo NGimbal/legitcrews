@@ -1,0 +1,13 @@
+id: or-landscape-contractor-search
+name: "LCB landscape contractor search"
+records: licenses
+trades:
+  - landscaping
+url: "https://lcb.us.thentiacloud.net/webs/lcb/register/"
+parent_url: "https://www.oregon.gov/lcb/pages/index.aspx"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Official Oregon Landscape Contractors Board (Thentia Cloud) public register for licensed landscape contracting businesses. Search by name, city, zip, county or license number; displays final enforcement actions from the last 10 years. No free self-service bulk CSV is published."
+enabled: false

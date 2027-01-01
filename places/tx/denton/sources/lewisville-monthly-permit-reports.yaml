@@ -1,0 +1,20 @@
+id: tx-denton-lewisville-monthly-permit-reports
+name: City of Lewisville Issued Building Permits (Monthly CSV)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - landscaping
+url: "https://eservices.cityoflewisville.com/BuildingPermitsIssued/"
+parent_url: "https://www.cityoflewisville.com/for-business/building-services/building-permit-reports"
+format: csv
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Vue.js download page listing rolling six-month CSV downloads (`June 2026` through `November 2026`) with no login or CAPTCHA. Page populates download links via POST to `https://query.cityoflewisville.com/v2/` with `webservice=Building/PermitsIssued_ReportLinks`, returning `{ReportMonth, ReportMonthLink}` items. City docs state each CSV includes issuance dates, permit types and descriptions, and contractor information."
+enabled: false

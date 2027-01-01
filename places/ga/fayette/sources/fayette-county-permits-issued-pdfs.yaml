@@ -1,0 +1,19 @@
+id: ga-fayette-permits-issued-pdfs
+name: Fayette County Building Permits Issued Reports (PDF)
+records: permits
+trades:
+  - general
+  - light-commercial
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://www.fayettecountyga.gov/departments/building_safety/building_permits_issued.php
+parent_url: https://www.fayettecountyga.gov/departments/building_safety/index.php
+format: pdf
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Revize CMS index page listing 12 monthly PDF reports per year from 2020 through December 2026, updated weekly with a final monthly report; no login or CAPTCHA. Opened December 1-26, 2026 PDF (6 pages): tabular layout grouped by permit category (commercial new/renovation/sign/electrical, residential additions, demolition, finished basements, new SFD, pools, accessory structures) with columns Permit #, Location Address, Issue Date, Owner, Phone, Contractor, Phone, Valuation, and Sq. Ft. Covers unincorporated Fayette County and the towns of Brooks and Woolsey. Includes contractor name and phone number, but not state license number.
+enabled: false

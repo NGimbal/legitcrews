@@ -1,0 +1,28 @@
+id: wy-park-cody-contractor-licenses
+name: City of Cody Licensed Contractors (ArcGIS API)
+records: licenses
+trades:
+  - general
+  - light-commercial
+  - hvac
+  - plumbing
+  - gas
+  - electrical
+  - low-voltage
+  - construction-trades
+url: https://services3.arcgis.com/RkVgS6sXBDRsCyQg/arcgis/rest/services/List_of_Licensed_Contractors_2025_master/FeatureServer/0
+parent_url: https://experience.arcgis.com/experience/9b0013b4cacb4573a32057360125113d
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public ArcGIS REST FeatureServer table backing the City of
+  Cody List of Licensed Contractors Experience Builder app (linked from
+  https://www.codywy.gov/131/Obtaining-a-Contractors-License). No login or CAPTCHA.
+  Verified 400 rows (returnCountOnly=true; maxRecordCount=2000; dataLastEditDate
+  2026-10-23). Supports JSON, GeoJSON, PBF, and CSV/Excel export. Fields: Business_Name,
+  Name, Contractor_Type, Specialty_Trade__If_Applicable_, License_Number, Phone, State,
+  FID. Covers General, General-IRC, Mechanical/HVAC, Plumbing, Specialty, Master
+  Electrical, and Low Voltage Electrical licensees.
+enabled: false

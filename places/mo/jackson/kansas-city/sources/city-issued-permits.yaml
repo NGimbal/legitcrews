@@ -1,0 +1,18 @@
+id: mo-jackson-kansas-city-city-issued-permits
+name: Open Data KC city issued permits
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://data.kcmo.org/resource/w8jz-wjgn.json
+parent_url: https://data.kcmo.org/d/w8jz-wjgn
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Socrata SODA API on Open Data KC (view w8jz-wjgn), updated weekly (last refreshed December 29, 2026). 1,543,194 rows spanning historical permits through December 29, 2026 (filter out rare future typo dates). Covers permits issued by City Planning and Development (CPPU - Building, Plumbing, Mechanical, Electrical, Demolition), Neighborhoods, Public Works, Parks, and Water. Fields: permit_number, application_date, issue_date, expiration_date, finaled_date, last_inspection_date, square_feet, valuation, ivr_number, district, project, permit_type, work_class, permit_status, main_parcel_number, main_address_line1, main_address_line2, and main_zone. Does not include contractor name columns."
+enabled: false

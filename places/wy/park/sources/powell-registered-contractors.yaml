@@ -1,0 +1,27 @@
+id: wy-park-powell-registered-contractors
+name: City of Powell Registered Contractors List (PDF)
+records: licenses
+trades:
+  - general
+  - contractor
+  - plumbing
+  - hvac
+  - electrical
+  - handyman
+  - roofing
+  - landscaping
+  - construction-trades
+url: https://cityofpowell.com/download/registered-contractors-list/?wpdmdl=6392
+parent_url: https://cityofpowell.com/download/registered-contractors-list/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Direct PDF download served via WordPress Download Manager
+  from the City of Powell Permits and Applications page (last updated October 16, 2026;
+  230 KB). No login or CAPTCHA. Verified 171 registered contractors across 4 categories:
+  General (79), Limited (50), Plumbing (24), and Electric (18). Table columns: Type,
+  Company, First Name, Last Name, Address, City, State, Zip, Phone, Insurance
+  Expiration.
+enabled: false

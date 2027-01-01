@@ -1,0 +1,13 @@
+id: ar-fire-protection-sprinkler-roster
+name: Fire Protection Licensing Board sprinkler companies roster
+records: licenses
+trades:
+  - fire-protection
+url: "https://labor.arkansas.gov/wp-content/uploads/Sprinkler-Roster-26-27.pdf"
+parent_url: "https://labor.arkansas.gov/licensing/fire-protection-licensing-board/roster-search/"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Official 2026-2027 PDF roster (updated July 10, 2026) of Arkansas-licensed fire sprinkler companies. Lists company name, FSS license number, phone, address, email, owner, responsible managing employee (RME) name and number, and branch offices. Note URL includes license year (26-27)."
+enabled: false

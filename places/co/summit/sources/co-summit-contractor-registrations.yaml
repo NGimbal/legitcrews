@@ -1,0 +1,18 @@
+id: co-summit-contractor-registrations
+name: Summit County eTRAKiT Contractor Search
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: "https://commdev.summitcountyco.gov/eTRAKiT3/Search/aec.aspx"
+parent_url: "https://www.summitcountyco.gov/services/community_development/building_inspection/contractor_registrations/index.php"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. CentralSquare eTRAKiT3 public Search Contractors portal for Summit County registered contractors (general, electrical, plumbing, mechanical, fireplace and alternative energy contractors registered to pull county permits for unincorporated Summit County, Dillon, Keystone, Montezuma, and electrical permits in Frisco and Silverthorne). Loads without login or CAPTCHA; ASP.NET WebForms search with Search By, Search Operator and Search Value fields."
+enabled: false

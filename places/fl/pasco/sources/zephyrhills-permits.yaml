@@ -1,0 +1,14 @@
+id: fl-pasco-zephyrhills-permits
+name: Zephyrhills EnerGov Building Permits Search
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://zephyrhillsfl-energovweb.tylerhost.net/apps/SelfService#/search
+parent_url: https://zephyrhills.gov/670/Building-Permit-Application
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Zephyrhills Tyler EnerGov Civic Access (Citizen Self Service) public record search portal; no login or CAPTCHA required (banner confirms public records can be searched online without logging in). Covers residential and commercial building permits, plans and municipal records within Zephyrhills city limits (Angular SPA backed by Tyler EnerGov search API)."
+enabled: false

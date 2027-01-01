@@ -1,0 +1,13 @@
+id: nh-septic-installers
+name: "Septic system designers and installers search"
+records: licenses
+trades:
+  - construction-trades
+url: "https://onestop.des.nh.gov/ords/r/apex_whs/ssbonestop/designer-installer"
+parent_url: "https://www.des.nh.gov/land/septic-systems/septic-designer-and-installer"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. NHDES Subsurface Systems Bureau Oracle APEX lookup (SSBOneStop) for permitted septic system designers and installers under RSA 485-A:35-36. Direct requests redirect to /ssbonestop/home to initialize an APEX session."
+enabled: false

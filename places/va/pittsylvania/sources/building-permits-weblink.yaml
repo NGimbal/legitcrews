@@ -1,0 +1,26 @@
+id: va-pittsylvania-building-permits-weblink
+name: Pittsylvania County Issued Building Permits Archive (Laserfiche WebLink)
+records: permits
+trades:
+  - construction-trades
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+url: https://weblink.pittgov.net/WebLink/Browse.aspx?id=280497&dbid=0&repo=PittGovDocs
+parent_url: https://www.pittsylvaniacountyva.gov/242/Building-Permits
+format: document
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public Laserfiche WebLink repository ("Building
+  Permits - Web Documents") linked from the county Building Permits page, with
+  no login or CAPTCHA required. Contains annual folders from 2017 through 2026;
+  the 2026 folder (id=548304) holds 11 monthly multi-page scanned permit
+  packets (January through November 2026, 118-198 pages each, last updated
+  December 1, 2026). Individual documents open in DocView.aspx as scanned page
+  images and require download plus OCR to extract permit numbers, addresses,
+  work scope, and contractor names or Virginia DPOR license numbers.
+enabled: false

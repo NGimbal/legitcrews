@@ -1,0 +1,17 @@
+id: al-madison-county-cityview-permits
+name: Madison County CityView Permit and Property Portal
+records: permits
+trades:
+  - general
+  - home-improvement
+  - light-commercial
+  - construction-trades
+url: https://cityview.madisoncountyal.gov/Portal/Property
+parent_url: https://cityview.madisoncountyal.gov/Portal/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Madison County CityView web portal for unincorporated county building, ROW access, and floodplain permits (replaces legacy Tyler eSuite portal at esuite-madisonco-al.tylertech.com/eSuite.permits, which returns 404). /Portal/Property redirects to /Portal/Property/Locate for public property lookup without login or CAPTCHA; permit applications require an account. Page sets noindex/nofollow/noarchive meta tags; verify terms of use and whether property detail pages expose permit history and contractor names before enabling.
+enabled: false

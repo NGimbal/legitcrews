@@ -1,0 +1,25 @@
+id: tx-dallam-dalhart-registered-contractors
+name: City of Dalhart Registered Contractors
+records: licenses
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+url: https://www.dalharttx.gov/219/Registered-Contractors
+parent_url: https://www.dalharttx.gov/199/Code-Department
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. CivicPlus public HTML page with no
+  login or CAPTCHA required. Lists 44 registered contractors across six
+  two-column HTML tables (company name and phone number only; no license number,
+  trade column, address, or expiration date). Covers general construction,
+  roofing, plumbing, electrical, HVAC, concrete, and sign contractors registered
+  to work within Dalhart city limits (spans Dallam and Hartley counties).
+enabled: false

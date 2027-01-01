@@ -1,0 +1,28 @@
+id: mn-olmsted-county-accela-permits
+name: Olmsted County Accela Building, Well, & Septic Permits Search
+records: permits
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - light-commercial
+  - hvac
+  - gas
+  - plumbing
+  - construction-trades
+url: https://aca-prod.accela.com/OLMSTED/Cap/CapHome.aspx?module=Building&TabName=HOME
+parent_url: https://www.olmstedcounty.gov/business/building-and-planning/building-well-septic
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access portal (OLMSTED tenant,
+  Building module). Guest-accessible General Search with no login or CAPTCHA
+  required (account required only to apply, pay fees, or schedule
+  inspections). Covers building, trade, well, and septic permits issued by
+  Olmsted County Planning Department for the cities of Byron, Chatfield,
+  Eyota, and Stewartville and the townships of Eyota, Marion, and Quincy
+  (separate from City of Rochester). Searchable by Permit Number, Permit
+  Type, Start/End Date, Site Address, Parcel Number, and Contact Information.
+enabled: false

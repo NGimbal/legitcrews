@@ -1,0 +1,18 @@
+id: oh-franklin-gahanna-building-permits
+name: City of Gahanna Building Permits (OpenGov)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - hvac
+  - construction-trades
+url: "https://gahannaoh.portal.opengov.com/"
+parent_url: "https://www.gahanna.gov/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. OpenGov (ViewpointCloud) portal for the City of Gahanna. Landing page exposes a public Search bar without login (Cloudflare Turnstile and reCAPTCHA keys present in portal config; backed by ViewpointCloud GraphQL endpoints). Covers commercial and residential building permits, zoning, and engineering/ROW permits (plumbing permits are issued by Franklin County Public Health)."
+enabled: false

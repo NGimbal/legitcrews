@@ -1,0 +1,14 @@
+id: tx-travis-rollingwood-active-permits
+name: Rollingwood active building permits
+records: permits
+trades:
+  - general
+  - contractor
+url: https://www.rollingwoodtx.gov/DocumentCenter/View/1453
+parent_url: https://www.rollingwoodtx.gov/226/Planning-Development
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Periodic PDF report (Active-permits-as-of-1272026) published by City of Rollingwood Planning & Development; no login or CAPTCHA required. Contains 112 active permit rows with MPN#, Filing Date, Permit Issue Date, Status, Address, Purpose, Owner/Agent, Projected Constr Cost $, Sq Ft, Zoning, Tenant - Proposed Work and General Contractor (including contractor phone number).
+enabled: false

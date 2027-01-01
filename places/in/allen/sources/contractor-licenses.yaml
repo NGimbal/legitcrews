@@ -1,0 +1,21 @@
+id: in-allen-contractor-licenses
+name: Allen County and Fort Wayne contractor license search
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - fire-protection
+  - gas
+  - construction-trades
+url: https://aca-prod.accela.com/ACFW/APO/APOLookup.aspx?TabName=HOME
+parent_url: https://www.allencounty.in.gov/237/Contractor-Licensing
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Joint Allen County and City of Fort Wayne Accela Citizen Access (ACA) portal (migrated from citizenaccess.acfw.net to aca-prod.accela.com/ACFW). Effective November 12, 2026, ACA requires signing in with a free registered Accela CommunityView account to perform any searches, submissions, or requests; unauthenticated requests to APO/APOLookup.aspx redirect to Login.aspx. Covers all Allen County Building Department contractor licenses and business registrations (general, building, residential, home improvement, electrical, HVAC, local sanitary plumbing registration, non-sanitary piping including gas and fire sprinklers, roofing, and other sub-contractors) across Allen County, Fort Wayne, and New Haven. No public bulk CSV, PDF roster, or ArcGIS FeatureServer of licensed contractors was found.
+enabled: false

@@ -1,0 +1,13 @@
+id: wi-milwaukee-milwaukee-hvac-contractors
+name: DNS registered HVAC contractors
+records: licenses
+trades:
+  - hvac
+url: https://city.milwaukee.gov/ImageLibrary/Groups/dnsAuthors/permits/Documents/HVAC.pdf
+parent_url: https://city.milwaukee.gov/DNS/permits/LicensedContractors
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "PDF roster published by Milwaukee DNS. Opened December 29, 2026: 3 pages, 118 registered HVAC contractors. Columns: Business Name, License Type (HVAC Contractor), Address Line 1, City, Last Name, First Name, E-mail. State HVAC contractor registration is maintained by Wisconsin DSPS."
+enabled: false

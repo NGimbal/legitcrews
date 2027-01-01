@@ -1,14 +1,23 @@
 id: mn-state-license-lookup
-name: State license lookup
+name: "DLI iMS license and registration lookup"
+records: licenses
 trades:
   - general
   - home-improvement
   - roofing
   - electrical
+  - low-voltage
   - plumbing
-url: https://www.dli.mn.gov/
+  - hvac
+  - gas
+  - contractor
+  - registered-installer
+  - construction-trades
+url: "https://ims.dli.mn.gov/"
+parent_url: "https://www.dli.mn.gov/license-and-registration-lookup"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Interactive Management System (iMS) portal for the Minnesota Department of Labor and Industry Construction Codes and Licensing Division. Select 'Continue as Guest' to search business and personal licenses, contractor registrations, mechanical and plumbing bonds, certificates of exemption and enforcement actions without logging in. Permitting, plan review and complaints require a registered account."
 enabled: false

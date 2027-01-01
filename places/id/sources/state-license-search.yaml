@@ -1,13 +1,24 @@
 id: id-state-license-search
-name: State license search
+name: "DOPL public individual license search"
+records: licenses
 trades:
+  - contractor
   - general
+  - home-improvement
+  - roofing
   - electrical
+  - low-voltage
   - plumbing
   - hvac
-url: https://dopl.idaho.gov/
+  - gas
+  - public-work
+  - registered-installer
+  - state-occupations
+url: "https://edopl.idaho.gov/OnlineServices/?link=PubSearch"
+parent_url: "https://dopl.idaho.gov/license-search/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Real-time individual lookup across all Idaho DOPL boards, including the Contractors Board, Public Works Contractors License Board, Electrical Board, Plumbing Board, HVAC Board, Board of Liquefied Petroleum Gas Safety, and Factory Built Structures/Manufactured Housing. Search by license number or name (individual, business, or DBA) with optional filters for board, license type, status, specialty, privilege, discipline, and original issue date. Displays license history and discipline details."
 enabled: false

@@ -1,0 +1,31 @@
+id: il-cook-contractor-registrations
+name: Cook County Building and Zoning Registered Contractors Search
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - low-voltage
+  - gas
+  - landscaping
+  - construction-trades
+url: https://secure.cookcountyil.gov/BZ/contractors_info
+parent_url: https://www.cookcountyil.gov/service/contractor-registration
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Custom Cook County Department of Building and Zoning
+  web search portal for contractors registered to work in unincorporated Cook
+  County under Cook County Building Code Section 5.4-3. No login or CAPTCHA
+  observed. Supports search by Contractor Speciality dropdown (45+ trade types
+  including General - With/No Trades, Electrical and sub-specialties, Plumbing,
+  HVAC, Roofing, Demolition, Fire Sprinkler, Crane Operator, Concrete,
+  Carpentry, Masonry, Landscaper, Gas Installer, Septic, Well) or by Contractor
+  Name (Any part, Exact, Start of Name). Review Cook County Terms of Use
+  (https://www.cookcountyil.gov/terms-use) before enabling.
+enabled: false

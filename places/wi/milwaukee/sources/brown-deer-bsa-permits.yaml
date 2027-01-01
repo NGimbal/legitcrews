@@ -1,0 +1,17 @@
+id: wi-milwaukee-brown-deer-bsa-permits
+name: Brown Deer BS&A Online building permit search
+records: permits
+trades: [general, home-improvement, electrical, plumbing, hvac]
+url: https://bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=3004
+parent_url: https://bsaonline.com/Home/MunicipalityHome?uid=3004
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. BS&A Online Building Department
+  record search for the Village of Brown Deer (uid=3004). Public search by
+  Record Number, Name, or Address loads without login. Subject to BS&A Online
+  Terms of Use; verify whether permit detail views include contractor name and
+  DSPS credential numbers before enabling.
+enabled: false

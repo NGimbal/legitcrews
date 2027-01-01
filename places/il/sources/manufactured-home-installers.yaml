@@ -1,0 +1,12 @@
+id: il-manufactured-home-installers
+name: IDPH licensed manufactured home installers
+records: licenses
+trades:
+  - registered-installer
+url: https://dph.illinois.gov/topics-services/environmental-health-protection/manufactured-modular-homes-mobile-structures/home-installers-directory.html
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Searchable HTML data table on the IDPH website listing 69 active licensed manufactured home installers. Columns: FIRST NAME, LAST NAME, ADDRESS, CITY, STATE, ZIP and COUNTY."
+enabled: false

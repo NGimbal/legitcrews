@@ -1,0 +1,20 @@
+id: nc-wake-permit-portal
+name: Wake County Permit Portal (EnerGov)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - roofing
+  - construction-trades
+url: https://wakecountync-energovpub.tylerhost.net/apps/SelfService#/home
+parent_url: https://www.wake.gov/departments-government/permits-and-inspections/search-permit-records
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self-Service portal covering post-July 1, 2018 permits for unincorporated Wake County and contract towns (Knightdale, Rolesville, Wendell, Zebulon). Public search (#/search) works without login or CAPTCHA; Tyler Identity Community (TID-C) login is only required to apply or manage permits.
+enabled: false

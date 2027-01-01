@@ -1,0 +1,20 @@
+id: nc-wake-cary-building-permits-api
+name: Town of Cary Building Permit Applications (Opendatasoft API)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - roofing
+  - construction-trades
+url: https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records
+parent_url: https://data.carync.gov/explore/dataset/permit-applications/table/
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026 via Opendatasoft Explore API v2.1 (CC0 1.0 Universal license; BLDS open data spec; bulk CSV also available at .../exports/csv). No login or CAPTCHA. 89,580 records since January 2019; updated daily (data_processed 2026-12-30, latest issuedate 2026-12-29). Key fields: permitnum, description, applieddate, issuedate, completeddate, coissueddate, statuscurrent, statuscurrentmapped, permittype, permittypemapped, permittypedesc, permitclass, workclass, projectcost, totalsqft, originaladdress1, originalcity, originalzip, pin, contractorcompanyname, contractortrade, contractortrademapped, contractorphone, contractoraddress1, contractorzip, ownername, latitude, longitude. Contractor company name, trade, phone, and address are populated on current 2026 permits; state license number is not published in this dataset."
+enabled: false

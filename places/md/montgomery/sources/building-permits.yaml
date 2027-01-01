@@ -3,10 +3,20 @@ name: Residential building permits
 records: permits
 trades:
   - contractor
-url: https://data.montgomerycountymd.gov/d/m88u-pqki
-format: csv
+  - general
+  - home-improvement
+url: https://data.montgomerycountymd.gov/Licenses-Permits/Residential-Permit/m88u-pqki
+parent_url: https://www.montgomerycountymd.gov/department-permitting-services
+format: api
 schedule: weekly
 access: unchecked
-checked: seen
-notes: Commercial permits are in a separate dataset
+checked: opened
+notes: >-
+  Opened December 30, 2026. Socrata open-data dataset on DataMontgomery (JSON/CSV
+  export via /resource/m88u-pqki.json), public domain, no login or CAPTCHA.
+  Maintained by Montgomery County DPS, updated daily (last updated December 30,
+  2026; 55.3K rows since 2000). Public columns do not include contractor name or
+  contractor license number. Fields: permitno, status, stno, stname, suffix,
+  postdir, city, state, zip, addeddate, issueddate, finaleddate, buildingarea,
+  declaredvaluation, description. Commercial permits are in dataset i26v-w6bd.
 enabled: false

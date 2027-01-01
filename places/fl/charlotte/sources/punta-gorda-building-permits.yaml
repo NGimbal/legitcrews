@@ -1,0 +1,18 @@
+id: fl-charlotte-punta-gorda-building-permits
+name: City of Punta Gorda Building Permit Search (Click2GovBP)
+records: permits
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+url: https://punt-egov.aspgov.com/Click2GovBP/selectpermit.html
+parent_url: https://www.ci.punta-gorda.fl.us/government/building
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. CentralSquare Click2GovBP public Select Permit search page for the City of Punta Gorda Building Division. Opens without login or CAPTCHA; session navigation passes an OWASP_CSRFTOKEN query parameter. View-only lookup of building permits and inspection results inside Punta Gorda city limits."
+enabled: false

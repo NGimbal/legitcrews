@@ -1,0 +1,14 @@
+id: fl-pasco-building-permits
+name: PascoGateway Building Permits Search
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://aca-prod.accela.com/PASCO/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://aca-prod.accela.com/PASCO/Default.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public Accela Citizen Access (PascoGateway) Building module search operated by Pasco County Building Construction Services for unincorporated Pasco County (residential and current building permits); no login or CAPTCHA required. Searchable by Record Number, Record Type, Description of Work, Start Date, End Date, License Type, State License Number, Contractor First/Last Name, Name of Business, Business License #, Site Address and Parcel No. Permit records include linked contractor license details. No bulk building permit CSV or ArcGIS FeatureServer is published on Pasco County's open data portals."
+enabled: false

@@ -1,0 +1,17 @@
+id: sc-beaufort-bluffton-monthly-permit-reports
+name: Town of Bluffton Monthly Building Reports (Permits Issued by Contractor)
+records: permits
+trades: [contractor, general, electrical, plumbing, hvac, roofing, construction-trades]
+url: https://www.townofbluffton.sc.gov/Archive.aspx?AMID=40
+parent_url: https://www.townofbluffton.sc.gov/214/Building-Safety
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via CivicPlus Archive Center (required stealth proxy due to basic
+  proxy tunnel error). Lists monthly "Building Report (PDF)" files under "Growth Management -
+  Permits Issued by Contractor", actively updated through November 2026 as of December 30, 2026.
+  No login or CAPTCHA required; provides a recurring monthly bulk snapshot of permits grouped by
+  contractor.
+enabled: false

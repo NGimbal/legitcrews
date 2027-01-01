@@ -1,0 +1,12 @@
+id: al-baldwin-county-permits-legacy
+name: Baldwin County Historical Building Permits (Delta Computer Systems, Pre-Nov 2020)
+records: permits
+trades: [general, home-improvement, electrical, plumbing, gas, hvac, roofing]
+url: https://www.deltacomputersystems.com/AL/AL05/bplinkqueryA.html
+parent_url: https://baldwincountyal.gov/services/building-dept-home/search-permits---reports
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Legacy Delta Computer Systems HTML query form for Baldwin County building permits issued prior to November 1, 2020. No login and no CAPTCHA required. Searchable by Wild Card Name Search, Name (first last), Property Address, Building Permit, Contractor Name, Parcel Number, PPIN, or Permit Number. Static historical archive; suitable for one-time backfill once access terms are confirmed."
+enabled: false

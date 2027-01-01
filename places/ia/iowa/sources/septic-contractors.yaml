@@ -1,0 +1,22 @@
+id: ia-iowa-septic-contractors
+name: Iowa County Certified Septic Contractors
+records: licenses
+trades:
+  - registered-installer
+  - contractor
+url: https://iowacounty.iowa.gov/environmental_health/certified_contractors/
+parent_url: https://iowacounty.iowa.gov/environmental_health/septic_systems/
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public static HTML directory maintained by Iowa County
+  Environmental Health listing contractors certified and bonded ($20,000 county bond,
+  Iowa contractor registration, and CIOWTS certification) under Ordinance No. 37 to
+  work on private septic systems in Iowa County. No login or CAPTCHA. Contains 29
+  entries across four sections (23 Septic Contractors, 3 Septic Pumpers/Transfer
+  Inspectors, 1 Septic System Pumper, 2 Septic System Time of Transfer Inspectors;
+  a Radon filter option is present with 0 entries). Fields: category, business name,
+  street address or PO box (when provided), city, contact name, and phone number.
+enabled: false

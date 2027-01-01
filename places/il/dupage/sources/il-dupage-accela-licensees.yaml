@@ -1,0 +1,27 @@
+id: il-dupage-accela-licensees
+name: DuPage County Accela Licensee & Registered Contractor Search
+records: licenses
+trades:
+  - general
+  - contractor
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - fire-protection
+  - low-voltage
+  - construction-trades
+url: https://aca-prod.accela.com/DUPAGE/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y
+parent_url: https://aca-prod.accela.com/DUPAGE/Welcome.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. DuPage County Accela Citizen Access public licensee
+  lookup accessible without login or CAPTCHA. Searchable by Type, Licensing
+  Board, Number, First/Last Name, Business Name, Address, City, State, Zip,
+  Contractor Trade, Business License #, and Contractor's License #. Covers
+  registered contractors in unincorporated DuPage County; prefer the 121-page
+  bulk PDF report for full extraction.
+enabled: false

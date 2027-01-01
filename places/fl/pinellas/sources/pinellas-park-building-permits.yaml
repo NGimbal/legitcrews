@@ -1,0 +1,20 @@
+id: fl-pinellas-pinellas-park-building-permits
+name: Pinellas Park EnerGov Permit Search
+records: permits
+trades:
+  - construction-trades
+  - electrical
+  - fire-protection
+  - gas
+  - general
+  - hvac
+  - plumbing
+  - roofing
+url: https://egcss.pinellas-park.com/energov_prod/civic-access-public/public-records
+parent_url: https://www.pinellaspark.gov/2350/Business-Development
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler Technologies EnerGov Civic Access public records portal for the City of Pinellas Park (redirected from /EnerGov_Prod/SelfService#/search). Returned an inline 'An error has occurred.' state on initial headless load; verify in an interactive browser or inspect underlying EnerGov API endpoints before enabling."
+enabled: false

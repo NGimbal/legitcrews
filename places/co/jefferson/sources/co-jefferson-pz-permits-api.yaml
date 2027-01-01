@@ -1,0 +1,21 @@
+id: co-jefferson-pz-permits-api
+name: Jefferson County Planning & Zoning / Building Permits MapServer API
+records: permits
+trades:
+  - general
+  - construction-trades
+url: https://gisportal.jeffco.us/server/rest/services/PZ_Amanda7_Permits/MapServer/0
+parent_url: https://gisportal.jeffco.us/portal/apps/dashboards/e3bbf21b31364dc29fd490222d1a2e42
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public ArcGIS MapServer REST endpoint (no login, no
+  CAPTCHA; supports JSON/GeoJSON/PBF queries; maxRecordCount 2000). Derived from
+  Jefferson County AMANDA 7 with 1,177 records covering a rolling 1-to-3-year
+  window of new-start building permits (BP, 1 yr) and planning/zoning permits.
+  Fields include CASENUMBER, FOLDERTYPE, FOLDTYPELONG, PROPERTYNAME, WORKDESC,
+  FOLDERDESC, STATUSDESC, INDATE, ISSUEDATE, FINALDATE, EXPIRYDATE, PROPX, and
+  PROPY. Does not include contractor name or contractor license number.
+enabled: false

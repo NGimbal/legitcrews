@@ -1,0 +1,17 @@
+id: sd-minnehaha-sioux-falls-building-permits-gis
+name: DataWorks building permits GIS layer
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://gis.siouxfalls.gov/arcgis/rest/services/Data/Community/MapServer/3
+parent_url: https://dataworks.siouxfalls.gov/datasets/73b11d64ccc44fdd84d4ac7446676813_3
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. ArcGIS REST MapServer layer 3 (also downloadable as CSV at https://dataworks.siouxfalls.gov/api/download/v1/items/73b11d64ccc44fdd84d4ac7446676813/csv?layers=3). 184,454 permit rows with ISSUEDATE up to December 23, 2026. Supports pagination (maxRecordCount 1,000). Fields: OBJECTID, MAINADDRESS, PERMITNUMBER, PERMITTYPE, PERMITSTATUS, WORKCLASS (including Building, Electrical, Mechanical, Plumbing), APPLYDATE, ISSUEDATE, FINALIZEDATE, VALUATION, DwellingUnits and contractor_name. Note: contractor_name is present in the schema but returned 0 non-null rows on December 29, 2026; use epldata.siouxfalls.gov/Permits.aspx or CSS for contractor names."
+enabled: false

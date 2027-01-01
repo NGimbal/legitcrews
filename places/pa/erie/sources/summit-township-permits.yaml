@@ -1,0 +1,21 @@
+id: pa-erie-summit-township-permits
+name: Summit Township iWorQ Permit Search
+records: permits
+trades: [contractor, general, home-improvement]
+url: https://summittownshippa.portal.iworq.net/SUMMITTOWNSHIPPA/permits/600
+parent_url: https://summittownshippa.portal.iworq.net/portalhome/summittownshippa
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. Live iWorQ Citizen Portal for Summit
+  Township (Erie County), PA; loads publicly without login (uses a CSRF-protected
+  search form; contractor access code is only needed to request inspections or
+  manage applications). Results table columns: Permit #, Date, Permit Type,
+  Improvement Type, Applicant Address, Status, Request An Inspection, and View.
+  Covers local zoning, demolition, floodplain development, sign, driveway/road
+  occupancy, burn, and general permits; UCC structural building permits are
+  handled separately. Confirm whether detail views expose contractor names and
+  whether reCAPTCHA gates search submission before enabling.
+enabled: false

@@ -1,0 +1,23 @@
+id: tx-taylor-abilene-mygov-roofing-permits
+name: City of Abilene Roofing Permits Summary (MyGov PDF)
+records: permits
+trades:
+  - roofing
+  - contractor
+url: https://public.mygov.us/tx_abilene/downloadReport?moduleName=pi&id=328
+parent_url: https://public.mygov.us/tx_abilene/templates?module=reports
+format: pdf
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via firecrawl_scrape. Direct PDF download ("Roofing
+  - Summary") from City of Abilene MyGov Reports with no login or CAPTCHA (198
+  pages, ~1,316 commercial and residential roofing permit rows in 2026, last
+  generated 12/27/2026). Includes CREDENTIAL CONTACTS (roofing contractor
+  individual and company name with role), TEMPLATE NAME, DATE CREATED, PERMIT
+  NUMBER, PERMIT DESCRIPTION, PROJECT ADDRESS, DATE COMPLETED, and PERMIT
+  ISSUED DATE TIME. Does not include state license numbers (Texas does not
+  license roofers at the state level). Review MyGov Terms of Service before
+  enabling.
+enabled: false

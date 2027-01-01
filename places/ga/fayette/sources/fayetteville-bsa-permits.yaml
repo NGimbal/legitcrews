@@ -1,0 +1,19 @@
+id: ga-fayette-fayetteville-permits
+name: City of Fayetteville Building Department Record Search (BS&A Online)
+records: permits
+trades:
+  - general
+  - light-commercial
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=2450
+parent_url: https://www.fayetteville-ga.gov/162/Building-Inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. BS&A Online (uid=2450, City of Fayetteville, GA) Building Department Record Search; no login or CAPTCHA required to open search form (redirects to AdvancedRecordSearch with applicationType=BuildingDepartment). Searchable by Record Number, Name, Address, or Parcel Number. Displays BS&A Online Terms of Use banner; review terms and verify whether detail records expose contractor name and Georgia state license number before enabling.
+enabled: false

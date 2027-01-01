@@ -1,0 +1,14 @@
+id: fl-pasco-dade-city-permits
+name: Dade City iWorQ Building Permits Search
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://dadepermit.portal.iworq.net/DADE/requests/702
+parent_url: https://dadepermit.portal.iworq.net/portalhome/dadepermit
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Dade City iWorQ public Permit Request Search portal; no login or CAPTCHA required to search. Covers building permits issued by the Dade City Building Department for Dade City as well as the cities of San Antonio and Saint Leo under an interlocal agreement. Search results display Request #, Date, Permit Type, Status and View links."
+enabled: false

@@ -1,0 +1,26 @@
+id: nj-middlesex-piscataway-building-permits
+name: Piscataway Township Building Permit Search (SDL Portal)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - roofing
+url: https://www.sdlportal.com/towns/nj/middlesex/piscatawaytwp/search?st=permit
+parent_url: https://www.sdlportal.com/towns/nj/middlesex/piscatawaytwp
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Spatial Data Logic (SDL Portal) public permit search
+  for Piscataway Township. Accessible without login and with no CAPTCHA.
+  Supports Simple Search (full or partial permit/control number using pn:/cn:
+  prefixes or street address) and Advanced Search (Block/Lot, Street Name, up to
+  three comma-separated keywords, permit issued dates, and user groups). Verify
+  whether permit detail views expose contractor name and license number before
+  enabling.
+enabled: false

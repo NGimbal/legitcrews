@@ -1,0 +1,24 @@
+id: va-dpor-class-a-contractors
+name: "DPOR Class A contractors bulk list (2705 A)"
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - low-voltage
+  - landscaping
+  - registered-installer
+  - construction-trades
+url: "https://www.dpor.virginia.gov/sites/default/files/Records%20and%20Documents/Regulant%20List/2705a__crnt.txt"
+parent_url: "https://www.dpor.virginia.gov/RegulantLists"
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: "Parent catalog page opened December 29, 2026; schema verified against sibling file 2703__crnt.txt on the same date. Free ASCII tab-delimited text file updated every 5 business days (usually Mondays; last updated December 22, 2026). Header columns: BOARD, OCCUPATION, CERTIFICATE #, INDIVIDUAL NAME, BUSINESS NAME, FIRST LINE ADDRESS, SECOND LINE ADDRESS, P O BOX #, CITY, STATE, FIVE DIGIT ZIP CODE, ZIP CODE EXTENSION, PROVINCE, COUNTRY, POSTAL CODE, EXPIRATION DATE, CERTIFICATION DATE, LICENSE RANK, LICENSE SPECIALTY, EMAILADDRESS. Phone numbers are omitted. Combine with 2701__crnt.txt for full Class A contractor coverage."
+enabled: false

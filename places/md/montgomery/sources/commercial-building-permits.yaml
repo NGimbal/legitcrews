@@ -1,0 +1,22 @@
+id: md-montgomery-commercial-building-permits
+name: Commercial building permits
+records: permits
+trades:
+  - general
+  - contractor
+  - light-commercial
+url: https://data.montgomerycountymd.gov/Licenses-Permits/Commercial-Permits/i26v-w6bd
+parent_url: https://www.montgomerycountymd.gov/department-permitting-services
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Socrata open-data dataset on DataMontgomery (JSON/CSV
+  export via /resource/i26v-w6bd.json), public domain, no login or CAPTCHA.
+  Maintained by Montgomery County DPS, updated daily (last updated December 30,
+  2026; 15.9K rows since 2000, 20 columns). Public columns do not include
+  contractor name or license number. Fields: permitno, status, stno, predir,
+  stname, suffix, postdir, city, state, zip, addeddate, issueddate, finaleddate,
+  buildingarea, declaredvaluation.
+enabled: false

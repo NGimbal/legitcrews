@@ -1,0 +1,27 @@
+id: oh-clark-county-permits-issued
+name: Clark County Community Development weekly permits issued reports
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - gas
+  - fire-protection
+  - roofing
+url: https://www.clarkcountyohio.gov/283/Permits-Issued
+parent_url: https://www.clarkcountyohio.gov/280/Building
+format: pdf
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Index page on Clark County CivicPlus site hosting
+  weekly PDF Permit List Reports from January 2020 through December 18, 2026
+  (no login or CAPTCHA). Verified sample PDF (Permits-Issued-12-18-2026, 7
+  pages, 30 permits) includes Date Issued, Permit #, Permit Type (commercial and
+  residential building, re-roof, electrical, mechanical, gas line, fire alarm,
+  zoning), Owner Name, Contractor name, Site Address, Township/Village/City
+  (covers unincorporated townships, villages and New Carlisle; excludes City of
+  Springfield), Construction Value, Square Footage, Fee Total and Work
+  Description. Contractor license numbers are not included in the PDFs.
+enabled: false

@@ -1,0 +1,15 @@
+id: tx-denton-county-civic-access-permits
+name: Denton County Civic Access Permit Search (EnerGov)
+records: permits
+trades:
+  - general
+  - contractor
+  - construction-trades
+url: "https://dentoncountytx-energovweb.tylerhost.net/apps/SelfService#/search"
+parent_url: "https://www.dentoncounty.gov/679/Applying-for-Development-Permits"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler Technologies EnerGov Civic Access SPA for unincorporated Denton County development permit records from June 2023 onward (records through June 2023 are on a separate VertiGIS map). Public search requires JavaScript rendering; no CAPTCHA observed on landing page."
+enabled: false

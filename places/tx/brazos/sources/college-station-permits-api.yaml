@@ -1,0 +1,32 @@
+id: tx-brazos-college-station-permits-api
+name: City of College Station Permits Master Dataset (Socrata API)
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - landscaping
+  - construction-trades
+url: https://data.cstx.gov/resource/hrbn-znt6.json
+parent_url: https://data.cstx.gov/Development/Permits-Master-Dataset/hrbn-znt6
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via firecrawl_scrape (dataset landing page and live
+  Socrata JSON API endpoint). Public Socrata Open Data API with no login or
+  CAPTCHA; supports JSON/CSV export and SoQL queries. Contains ~204,000 rows
+  covering all permits issued by the City of College Station since 1989, updated
+  daily (last updated December 30, 2026). 23-column schema includes
+  permit_number, permit_type, permit_subtype, permit_description, applied_date,
+  issued_date, issued_month_number, issued_month, issued_year, current_status,
+  address_1, address_2, city, state, zip, site_subdivision, total_sq_ft,
+  heated_sq_ft, valuation, site_apn, location (lat/lon), and id. Does not
+  include contractor name or license number; pair with the weekly Building
+  Permits Issued XLSX reports for contractor names.
+enabled: false

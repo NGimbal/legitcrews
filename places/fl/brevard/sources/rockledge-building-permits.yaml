@@ -1,0 +1,24 @@
+id: fl-brevard-rockledge-building-permits
+name: City of Rockledge SmartGov Permitting Portal
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+  - contractor
+url: https://ci-rockledge-fl.smartgovcommunity.com/Public/Home
+parent_url: https://www.cityofrockledge.org/142/Building-Division
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Granicus SmartGov Public Portal for City of Rockledge
+  building permits, parcel search (/Parcels/ParcelHome), public reports
+  (/Public/ReportsView), and documents (/Public/DocumentsView). Parcel search and
+  public reports do not require login; My Portal application access requires an
+  account.
+enabled: false

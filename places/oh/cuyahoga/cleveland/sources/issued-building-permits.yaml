@@ -1,0 +1,18 @@
+id: oh-cuyahoga-cleveland-issued-building-permits
+name: Issued Building Permits (Cleveland Open Data)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://services3.arcgis.com/dty2kHktVXHrqO8i/ArcGIS/rest/services/Building_Permits/FeatureServer/0
+parent_url: https://data.clevelandohio.gov/datasets/c08ddeaf2d1e41679a03103ff4e9fe17_0/about
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "ArcGIS FeatureServer layer Building_Permits (layer 0), opened December 29, 2026. 204,548 rows covering permits issued from 2015 through December 24, 2026 (last edited December 28, 2026); updated weekly on Sundays from Accela. Key fields: PERMIT_ID, PRIMARY_ADDRESS, PERMIT_TYPE, PERMIT_SUBTYPE, PERMIT_CATEGORY, JOB_DESCRIPTION, USE_GROUP_1, PLAN_TYPE, WORK_DESCRIPTION, CONTRACTOR_NAME, CONTRATOR_BUSINESS_NAME (city spelling), CONTRATOR_LICENSE_ID (city spelling), JOB_VALUE, TOTAL_FEES_PAID, FILE_DATE, ISSUE_DATE, CURRENT_TASK, CURRENT_TASK_STATUS, PARCEL_NUMBER, WARD, DW_Neighborhood, ACCELA_CITIZEN_ACCESS_URL, LON, LAT. maxRecordCount is 1000; supports pagination (resultOffset/resultRecordCount) and CSV/GeoJSON export via Cleveland Open Data (ODbL 1.0). A separate Demolition_Permits FeatureServer (11,164 rows) is also hosted on the same ArcGIS org."
+enabled: false

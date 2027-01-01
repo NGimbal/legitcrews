@@ -1,10 +1,13 @@
 id: ma-home-improvement-registration
-name: Home improvement registration
+name: "Home Improvement Contractor (HIC) search"
+records: licenses
 trades:
   - home-improvement
-url: https://services.oca.state.ma.us/hic/licenseelist.aspx
+url: "https://contractorhub.mass.gov/s/hic-contractor-search"
+parent_url: "https://www.mass.gov/home-improvement-contractor-program"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Replaced the retired services.oca.state.ma.us lookup (now HTTP 503). Search Home Improvement Contractor registrations and history by business name, contractor name, HIC registration number, DBA, city, or ZIP code. OCABR does not publish a bulk CSV download; HIC records are also available through the MA Professional Licensing API (key required)."
 enabled: false

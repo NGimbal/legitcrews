@@ -1,0 +1,31 @@
+id: pa-northampton-easton-contractor-licenses
+name: City of Easton Contractor Licenses (OpenGov)
+records: licenses
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - roofing
+  - fire-protection
+  - construction-trades
+url: https://eastonpa.portal.opengov.com/search
+parent_url: https://eastonpa.portal.opengov.com/categories/1084
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (ViewPoint Cloud) public search portal for
+  the City of Easton, PA. Public search by Location or Record is accessible
+  without login; portal configuration includes Google reCAPTCHA and Cloudflare
+  Turnstile site keys and queries GraphQL backends
+  (search.viewpointcloud.com/graphql, records.viewpointcloud.com/graphql).
+  Covers Easton Chapter 422 contractor licenses applied under category 1084:
+  Residential, Building, Plumbing, Electrical, Fire Alarm, Fire Suppression,
+  Framing/Wall Covering, General (All Trades), Insulation, Masonry,
+  Mechanical/Fuel Gas, Roofing, and Tree Surgeon. Verify during scraper build
+  which contractor fields are exposed on public record pages.
+enabled: false

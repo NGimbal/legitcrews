@@ -1,0 +1,29 @@
+id: tx-brazos-college-station-etrakit-portal
+name: City of College Station eTRAKiT Permitting Portal
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - landscaping
+  - construction-trades
+url: https://cd.cstx.gov/eTRAKiT/
+parent_url: https://www.cstx.gov/living-here/building-and-renovating/building-permits/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via firecrawl_scrape (portal home page plus
+  /Search/permit.aspx and /Search/aec.aspx). CentralSquare eTRAKiT portal used
+  by City of College Station Planning & Development Services for permit
+  applications, inspections, and contractor accounts. Both permit search
+  (/Search/permit.aspx) and contractor/AEC search (/Search/aec.aspx) redirect to
+  login.aspx, requiring a Public User or city-provisioned Registered User
+  account; no anonymous public permit or contractor lookup is exposed. Use the
+  Socrata Permits Master Dataset API and weekly XLSX reports for public scraping.
+enabled: false

@@ -1,0 +1,24 @@
+id: nj-cape-may-north-wildwood-permits
+name: North Wildwood Permit & Property Search (SDL Portal)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - home-improvement
+url: https://www.sdlportal.com/towns/nj/capemay/northwildwood/search?st=permit
+parent_url: https://northwildwood.com/departments/construction-office
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Spatial Data Logic (SDL Portal) public permit and
+  property search for the City of North Wildwood — loads without login or
+  CAPTCHA. Supports simple and advanced permit search by permit or control
+  number, street name, block and lot, keywords, permit issued dates, and user
+  groups. Verify whether permit detail views expose contractor names and review
+  SDL Portal terms of use before enabling.
+enabled: false

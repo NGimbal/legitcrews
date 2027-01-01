@@ -1,0 +1,23 @@
+id: co-boulder-longmont-building-permits
+name: City of Longmont Accela Building Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://aca-prod.accela.com/longmont/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://longmontcolorado.gov/building-inspection/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access (LONGMONT) Building module; no
+  login and no CAPTCHA required for public search (free account required only to
+  view certain attached documents). Searchable by Record Number, Record Type,
+  Project Name, Start/End Date, License Type, City-assigned License Number,
+  Contractor First/Last Name, Name of Business, Site Address, and Parcel No.
+enabled: false

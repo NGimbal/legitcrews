@@ -1,0 +1,18 @@
+id: mo-cass-peculiar-permits
+name: City of Peculiar Building Permit Search (Tyler EnerGov Civic Access)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - contractor
+url: https://peculiarmo-energovweb.tylerhost.net/apps/selfservice#/search
+parent_url: https://peculiarmo-energovweb.tylerhost.net/apps/selfservice
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Tyler EnerGov Civic Access (PeculiarMOProd) Angular SPA for the City of Peculiar, MO. Public Search Public Records requires no login and covers permits, plans, inspections, code cases, requests, and licenses, with built-in Export Options and an interactive map view (#/map). Permit numbers follow BLDR-######-YYYY format.
+enabled: false

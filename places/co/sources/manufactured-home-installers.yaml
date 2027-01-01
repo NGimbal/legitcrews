@@ -1,0 +1,13 @@
+id: co-manufactured-home-installers
+name: "Manufactured home installers and modular contractors"
+records: licenses
+trades:
+  - registered-installer
+url: "https://socgov17.my.site.com/DOLA/s/office-of-regulatory-oversight-search"
+parent_url: "https://doh.colorado.gov/installations-modulars"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Division of Housing Office of Regulatory Oversight public Salesforce search listing registered and certified manufactured home installers, modular building contractors, manufacturers, sellers, and inspectors. Displays status, ID, name, type, jurisdiction, mailing address, and phone numbers."
+enabled: false

@@ -1,0 +1,29 @@
+id: mn-washington-oakdale-opengov-permits
+name: Oakdale OpenGov Building Permit Search
+records: permits
+trades:
+  - general
+  - home-improvement
+  - contractor
+  - construction-trades
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+url: https://oakdalemn.portal.opengov.com/search
+parent_url: https://oakdalemn.gov/151/Building-Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (ViewPoint Cloud) public record search for City of
+  Oakdale building, electrical, plumbing, mechanical, fire, demolition, and zoning permits
+  completed after February 2023. Publicly searchable without login by Location (street
+  address) or Record (permit or license number), backed by OpenGov GraphQL APIs
+  (search.viewpointcloud.com/graphql and records.viewpointcloud.com/graphql). No CAPTCHA on
+  the public search page. Note: Oakdale's internal ArcGIS Building Permits FeatureServer
+  (gis.ci.oakdale.mn.us) requires an authentication token (HTTP 499), and pre-February 2023
+  records require a city data request.
+enabled: false

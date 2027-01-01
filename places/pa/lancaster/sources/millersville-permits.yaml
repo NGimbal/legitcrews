@@ -1,0 +1,24 @@
+id: pa-lancaster-millersville-permits
+name: Millersville Borough Building Permits (iWorQ)
+records: permits
+trades:
+  - general
+  - contractor
+  - plumbing
+  - hvac
+  - fire-protection
+url: https://millersville.portal.iworq.net/MILLERSVILLE/permits/600
+parent_url: https://millersville.portal.iworq.net/portalhome/millersville
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public iWorQ citizen portal for Millersville Borough covering
+  residential, commercial, plumbing, mechanical, demolition, moving, fire protection,
+  deck/accessory, swimming pool, and sign permits. No login and no CAPTCHA required. Supports
+  searching by keyword/permit/address and Start Date / End Date; results table lists Permit #,
+  Parcel Address, Request An Inspection, and View (detail page with notes, uploaded files,
+  plan reviews, inspections, fees, and payments). No bulk CSV export; verify contractor fields
+  on View detail pages and check iWorQ terms before enabling.
+enabled: false

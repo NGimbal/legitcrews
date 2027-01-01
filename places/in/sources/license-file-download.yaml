@@ -1,0 +1,13 @@
+id: in-license-file-download
+name: Paid license file download
+trades:
+  - plumbing
+  - registered-installer
+url: https://secure.in.gov/apps/pla/license/bulk/pla_bulk_ia
+parent_url: https://www.in.gov/pla/license/download-license-files
+format: csv
+schedule: manual
+access: unchecked
+checked: opened
+notes: The Professional Licensing Agency sells a custom CSV of licensees for any board, the Plumbing Commission included. Fields are name, license number, address, issue date, expiry date and status. The fee is $150 for the first record plus $10 for each further 1,000 records, paid by card or an IN.gov subscription. The record count and price show after you run a search. Read the user conditions on the order page before buying. No free bulk file was found on the state data hub (hub.mph.in.gov) on 2026-12-29.
+enabled: false

@@ -1,0 +1,19 @@
+id: oh-portage-registered-contractors
+name: Portage County Building Department Registered Contractor Lists
+records: licenses
+trades: [general, roofing, electrical, hvac, fire-protection, low-voltage]
+url: https://www.portagecounty-oh.gov/building-department-and-flood-plain-administration/pages/registered-contractors
+parent_url: https://www.portagecounty-oh.gov/building-department-and-floodplain-administration
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public Drupal index page (no login or CAPTCHA) linking
+  to 9 trade-specific PDF exports from OpenGov (General/Roofing, Electrical, HVAC,
+  Fire Alarm, Hydronics, Refrigeration, Sprinkler, Fireplace Insert and Low Voltage)
+  covering Portage County townships and villages. Inspected General Contractors (9
+  pages) and Electrical Contractors (5 pages) PDFs: columns are Record #, Date
+  Issued, Company Name and Registration Type; note that rows appear duplicated in
+  the PDF export and both inspected PDFs were generated on 2025-04-07.
+enabled: false

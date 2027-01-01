@@ -1,0 +1,19 @@
+id: ga-fayette-sagesgov-permits
+name: Fayette County SagesGov Permit Search
+records: permits
+trades:
+  - general
+  - light-commercial
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://www.sagesgov.com/fayettecounty-ga/portal/search.aspx
+parent_url: https://www.sagesgov.com/fayettecounty-ga
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. SagesGov public "Search Open/Expired Permits" portal for unincorporated Fayette County and the towns of Brooks and Woolsey; no login or CAPTCHA required to load search form. Search filters include Record Type, Case #, Case Name, Current Status Date, Last Activity Date, Submission Date, Intake Accepted On, Cycle Approved On, Street Address fields, City, Zip Code, Parcel Number, and Location Details. Note that the Fayette County ArcGIS REST server (gis.fayettecountyga.gov) gates SagesServices and LandManagement behind ArcGIS Enterprise login, so SagesGov and the weekly PDF reports are the public county permit sources.
+enabled: false

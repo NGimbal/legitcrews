@@ -1,0 +1,17 @@
+id: ks-labette-parsons-licensed-contractors
+name: City of Parsons Licensed Contractors
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://www.parsonsks.com/licensed-contractors-with-the-city-of-parsons-ks
+parent_url: https://www.parsonsks.com/building-inspection
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public City of Parsons web page with no login or CAPTCHA. Embeds four JPEG roster images hosted on Google Cloud Storage (1326.jpg, 2326.jpg, 3326.jpg, and 4326.jpg, uploaded March 2026) listing contractors licensed with the City of Parsons across electrical, plumbing, mechanical/HVAC, and related construction trades. Requires OCR or vision extraction to parse contractor names, license categories, and contact fields from the embedded images."
+enabled: false

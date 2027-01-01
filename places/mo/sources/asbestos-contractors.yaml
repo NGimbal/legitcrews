@@ -1,0 +1,12 @@
+id: mo-asbestos-contractors
+name: "Registered asbestos contractors"
+records: licenses
+trades:
+  - construction-trades
+url: "https://dnrservices.mo.gov/env/apcp/asbestos/contractors"
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Missouri DNR Air Pollution Control Program table of 134 active registered asbestos contractors. Columns: Contractor, Reg #, Expiration Date, Address, City, State, Zip, Phone, CEO, Status. The page also links a direct CSV download (https://webservices.mo.gov/dnr/asbestos/contractors/all/csv) and dynamic API (https://webservices.mo.gov/dnr/asbestos); automated fetch of the CSV hit anti-bot protection."
+enabled: false

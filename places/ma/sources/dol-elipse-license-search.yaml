@@ -1,0 +1,18 @@
+id: ma-dol-elipse-license-search
+name: "DOL occupational board license search (eLIPSE)"
+records: licenses
+trades:
+  - electrical
+  - low-voltage
+  - plumbing
+  - gas
+  - hvac
+  - construction-trades
+url: "https://occupationallicensingandpermitting.mass.gov/madol/s/license-search-page"
+parent_url: "https://www.mass.gov/info-details/division-of-occupational-licensure-check-a-license"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Official Division of Occupational Licensure eLIPSE portal for Occupational Boards, including Electricians (and low-voltage Systems Contractors/Technicians), Plumbers and Gas Fitters, Sheet Metal Workers, Architects, and Home Inspectors. Search by individual or business name, location, board, license type, restrictions, or license number. OPSI boards (CSL, pipefitters, refrigeration, sprinkler fitters) are scheduled to join eLIPSE on January 11, 2027. Note: portal banner warns that prior discipline history is still being migrated; check DOL disciplinary actions separately."
+enabled: false

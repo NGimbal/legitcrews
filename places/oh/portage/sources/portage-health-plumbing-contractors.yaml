@@ -1,0 +1,19 @@
+id: oh-portage-health-plumbing-contractors
+name: Portage County Health District Registered Plumbing Contractors
+records: licenses
+trades: [plumbing]
+url: https://portagehealth.net/wp-content/uploads/2026/12/2026-2027-REGISTERED-PLUMBERS-FOR-CUSTOMERS-12.18.26.pdf
+parent_url: https://portagehealth.net/our-programs/environmental-public-health/plumbing/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Direct 11-page PDF (no login or CAPTCHA) updated
+  December 18, 2026 listing 118 plumbing contractors registered with the Portage
+  County Combined General Health District through June 30, 2027 (covers townships
+  and villages outside Aurora, Kent, Ravenna and Streetsboro). Columns:
+  Registration #, Business Name / Address, Plumbing Contractor / State License #
+  (OCILB license number) and Phone/Website. Because the PDF URL includes the
+  update date, crawl parent_url first to follow the latest file link.
+enabled: false

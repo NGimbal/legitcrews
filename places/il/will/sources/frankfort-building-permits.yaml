@@ -1,0 +1,18 @@
+id: il-will-frankfort-building-permits
+name: Frankfort BS&A Online building permits search
+records: permits
+trades:
+  - construction-trades
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=2965
+parent_url: https://bsaonline.com/Home/MunicipalityHome?uid=2965
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Village of Frankfort BS&A Online Building Department Record Search (uid=2965). Public search loads without login or CAPTCHA by Record Number, Name or Address; redirects to AdvancedRecordSearch with a session GUID and displays BS&A Online Terms of Use banner. Municipality portal also exposes Business Licensing search.
+enabled: false

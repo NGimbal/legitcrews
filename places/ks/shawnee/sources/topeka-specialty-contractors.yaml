@@ -1,0 +1,15 @@
+id: ks-shawnee-topeka-specialty-contractors
+name: City of Topeka Licensed Specialty Contractors Roster (PDF)
+records: licenses
+trades:
+  - fire-protection
+  - roofing
+  - construction-trades
+url: https://files.topeka.gov/business/general/contractor_information/licensed_specialtycontractors.pdf
+parent_url: https://topeka.gov/business/contractor_information/index.php
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. 4-page PDF roster ('City of Topeka Licensed Contractors as of 8/6/2024') linked under Related Links on Topeka's Contractor Information page; no login or CAPTCHA. Covers Fire Alarm Contractors, Fire Sprinkler Contractors, Roofing Contractors, Swimming Pool Contractors, and Demolition Contractors with columns: company name, PHONE_WORK, and license category. Snapshot dated August 6, 2024."
+enabled: false

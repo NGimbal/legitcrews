@@ -1,0 +1,21 @@
+id: tx-midland-backflow-testers
+name: City of Midland Registered Backflow Tester Companies
+records: licenses
+trades:
+  - plumbing
+  - landscaping
+  - fire-protection
+url: "https://www.midlandtexas.gov/DocumentCenter/View/9572/List-of-Backflow-Testers-Companies-PDF"
+parent_url: "https://www.midlandtexas.gov/1274/Applications-Schedules"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public PDF roster linked from City of Midland
+  Applications & Schedules; no login or CAPTCHA required. Four-column table
+  listing tester name, company name, mailing address and phone number for
+  backflow prevention assembly testers (plumbing, irrigation/sprinkler and fire
+  protection companies) registered to work in Midland. Note: City of Midland
+  does not publish a general bonded/registered contractor roster online.
+enabled: false

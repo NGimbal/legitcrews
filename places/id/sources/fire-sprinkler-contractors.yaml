@@ -1,0 +1,13 @@
+id: id-fire-sprinkler-contractors
+name: "State Fire Marshal licensed sprinkler contractor list"
+records: licenses
+trades:
+  - fire-protection
+url: "https://doi.idaho.gov/state-fire-marshal/licensing-certification/state-fire-marshal-lists-sprinkler/"
+parent_url: "https://doi.idaho.gov/state-fire-marshal/licensing-certification/fire-protection-sprinkler-contractor-license/"
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Paginated HTML table published by the Idaho Department of Insurance State Fire Marshal listing 117 fire protection sprinkler contractors. Columns: License Number (FPSC-*), Organization (with DBA, street address, and phone), License Exp., Bond Exp., Insurance Exp., and Status (Valid or Invalid)."
+enabled: false

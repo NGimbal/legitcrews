@@ -1,0 +1,22 @@
+id: ks-douglas-smartgov-permits
+name: Douglas County Zoning & Codes SmartGov Permit Search
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://co-douglas-ks.smartgovcommunity.com/ApplicationPublic/ApplicationSearchAdvanced
+parent_url: https://co-douglas-ks.smartgovcommunity.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Granicus SmartGov Public Portal for unincorporated Douglas County Zoning & Codes.
+  Public advanced search requires no login and no CAPTCHA (login is only required to apply for permits).
+  Searchable fields include Application Number, Type, Process Status, Submitted On, Issued On, Finaled On, Site Address, Site City, Site Zip,
+  Parcel Number, Primary Contact, and Primary Contractor. Also links to Parcel Search (/Parcels/ParcelHome) and Public Reports (/Public/ReportsView).
+enabled: false

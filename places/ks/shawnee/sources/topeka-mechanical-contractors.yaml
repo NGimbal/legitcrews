@@ -1,0 +1,14 @@
+id: ks-shawnee-topeka-mechanical-contractors
+name: City of Topeka Licensed Mechanical Contractors Roster (PDF)
+records: licenses
+trades:
+  - hvac
+  - gas
+url: https://files.topeka.gov/business/general/contractor_information/licensed_mechanicalcontractors.pdf
+parent_url: https://topeka.gov/business/contractor_information/index.php
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. 3-page PDF roster ('City of Topeka Licensed Contractors as of 8/6/2024') linked under Related Links on Topeka's Contractor Information page; no login or CAPTCHA. Lists 132 Mechanical Contractors and 5 Fireplace Contractors with columns: company name, PHONE_WORK, and license category. Snapshot dated August 6, 2024."
+enabled: false

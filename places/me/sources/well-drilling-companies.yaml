@@ -1,0 +1,14 @@
+id: me-well-drilling-companies
+name: "Licensed well drilling companies"
+records: licenses
+trades:
+  - plumbing
+  - construction-trades
+url: "https://www.maine.gov/dhhs/mecdc/sites/maine.gov.dhhs.mecdc/files/WD-Companies.pdf"
+parent_url: "https://www.maine.gov/dhhs/mecdc/about-us/commissions-review-panels/well-drillers-commission"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Four-page PDF roster published by the Maine Water Well Commission (Maine CDC Drinking Water Program), dated July 8, 2026. Columns: expiration date, license number, company name, address, city, state, zip, phone."
+enabled: false

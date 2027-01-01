@@ -1,0 +1,19 @@
+id: or-multnomah-gresham-permits
+name: "City of Gresham EnerGov Permit Search"
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: "https://greshamor-energovweb.tylerhost.net/apps/SelfService#/search"
+parent_url: "https://www.greshamoregon.gov/access-permit-records"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self Service portal for City of Gresham building permits and land use applications issued since January 1, 2021 (also covering east unincorporated Multnomah County areas served by Gresham). Public search works without an account or CAPTCHA by permit/case number, address, parcel number, permit or plan type, status, and applied/completion/expiration dates, with export options. Earlier Gresham permits are hosted separately on GreshamMap GIS (2005–2020) and legacy PITS (July 1992–August 2005)."
+enabled: false

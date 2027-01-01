@@ -1,0 +1,12 @@
+id: al-baldwin-orange-beach-permits-citizenserve
+name: City of Orange Beach Building Permits (CitizenServe)
+records: permits
+trades: [general, home-improvement, electrical, plumbing, hvac, roofing, construction-trades]
+url: https://www.citizenserve.com/OrangeBeachAL
+parent_url: https://www.orangebeachal.gov/204/About-the-Building-Department
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Redirects to https://www.citizenserve.com/Portal/?installationid=287 for City of Orange Beach building permit applications, status tracking, and inspections (business licenses moved to OpenGov at https://orangebeachal.portal.opengov.com/ in December 2025). Automated fetch returned a 'Verifying your request...' anti-bot check; verify public search availability in a browser."
+enabled: false

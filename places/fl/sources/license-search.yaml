@@ -1,15 +1,18 @@
 id: fl-license-search
-name: License search
+name: "License search"
 trades:
   - general
   - electrical
   - plumbing
   - hvac
   - roofing
-url: https://www.myfloridalicense.com/wl11.asp
+  - low-voltage
+  - mold
+  - construction-trades
+url: "https://www.myfloridalicense.com/wl11.asp?mode=0&SID="
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
-notes: Search by name, license number, city or county
+checked: opened
+notes: "Opened December 29, 2026. The old wl11.asp address redirects to https://www.myfloridalicense.com/portalsearches/VerifyLicensee. Search by name, license number, city or county, or license type. The plain wl11.asp address without a query string timed out. The page is a script-driven app, so use the bulk files first."
 enabled: false

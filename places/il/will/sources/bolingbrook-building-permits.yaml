@@ -1,0 +1,18 @@
+id: il-will-bolingbrook-building-permits
+name: Bolingbrook OpenGov building permits search
+records: permits
+trades:
+  - construction-trades
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://bolingbrookil.portal.opengov.com/search
+parent_url: https://bolingbrookil.portal.opengov.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Village of Bolingbrook Online Services (OpenGov / ViewpointCloud). Public record search loads without login and queries ViewpointCloud GraphQL endpoints (search.viewpointcloud.com/graphql, records.viewpointcloud.com/graphql) for Building Division permits (Express Permit, Contractor's Permit, Certificate of Occupancy and 10+ permit types) by address or record number.
+enabled: false

@@ -1,0 +1,13 @@
+id: pa-allegheny-plumbing-licenses-open-data
+name: WPRDC Allegheny County Plumbers
+records: licenses
+trades:
+  - plumbing
+url: https://data.wprdc.org/datastore/dump/60637ef7-96c9-47ee-95c3-ccc2a2140367
+parent_url: https://data.wprdc.org/dataset/allegheny-county-plumbers
+format: csv
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. CKAN CSV dump on Western Pennsylvania Regional Data Center (CC0). Current Plumbers table has 608 rows with fields registration_number, first_name, last_name, city and zip_code; historical Plumbers (2015-2025) resource (e8e2e1a7-8a06-4d69-8a0d-12f9e4e99b86) has 1,300 rows and adds state. Derived from inspection records rather than the complete license register. Per a July 29, 2026 notice, publishing is currently suspended (Historical Only) while ACHD resolves post-October 2025 Accela migration undercounting."
+enabled: false

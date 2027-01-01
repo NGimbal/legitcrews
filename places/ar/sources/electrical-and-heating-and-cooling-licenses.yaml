@@ -1,11 +1,14 @@
 id: ar-electrical-and-heating-and-cooling-licenses
-name: Electrical and heating and cooling licenses
+name: ADLL universal licensing roster directory
+records: licenses
 trades:
   - electrical
   - hvac
-url: https://labor.arkansas.gov/
+  - state-occupations
+url: "https://labor.arkansas.gov/resources/rosters/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Arkansas Department of Labor and Licensing universal licensing roster hub linking to individual search portals for Electricians, HVAC/R, Home Inspectors, Architects, Professional Engineers and Surveyors, and other ADLL boards."
 enabled: false

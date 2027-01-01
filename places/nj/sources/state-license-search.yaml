@@ -1,13 +1,20 @@
 id: nj-state-license-search
-name: State license search
+name: Division of Consumer Affairs license verification
+records: licenses
 trades:
   - home-improvement
+  - roofing
+  - handyman
   - electrical
+  - low-voltage
   - plumbing
   - hvac
+  - gas
+  - construction-trades
 url: https://newjersey.mylicense.com/verification/
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Real-time verification portal for all NJ Division of Consumer Affairs boards and regulated businesses. Split into Business Search (home improvement contractors, home elevation contractors, electrical contractor businesses, etc.) and Person Search (master plumbers, master HVACR, electrical contractors, alarm/locksmith, master hearth specialists, pool and spa, elevator mechanics). Links directly to the per-profession bulk roster download portal."
 enabled: false

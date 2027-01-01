@@ -1,0 +1,30 @@
+id: tx-midland-permitmidland-portal
+name: City of Midland PermitMidland (EnerGov Public Search)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - landscaping
+  - roofing
+  - construction-trades
+url: "https://comapps.midlandtexas.gov/energov/selfservice#/search"
+parent_url: "https://www.midlandtexas.gov/1424/PermitMidland"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self Service
+  (PermitMidland) public search portal; no login or CAPTCHA required to search
+  or export (results capped at 10,000; built-in Export supports first 200
+  results or current view). Public search categories cover Permit, Plan,
+  Inspection, Code Case, Request and Project (no public contractor/license
+  search tab). Individual permit detail pages (#/permit/<guid>) publicly show
+  Permit Number, Type, Status, IVR Number, Applied/Issue/Expire/Finalized
+  Dates, District, Square Feet, Valuation, Description, Address and Parcel
+  Number, but restrict Contacts and Fees ("You must be a contact on this record
+  to see this information"), so contractor name and license number are not
+  publicly exposed.
+enabled: false

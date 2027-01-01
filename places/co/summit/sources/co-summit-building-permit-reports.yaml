@@ -1,0 +1,18 @@
+id: co-summit-building-permit-reports
+name: Summit County Monthly Building Permit Reports
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: "https://www.summitcountyco.gov/services/community_development/building_inspection/building_permit_reports.php"
+parent_url: "https://www.summitcountyco.gov/services/community_development/building_inspection/index.php"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Official archive index of annual (1972-2011) and monthly (2012-October 2026) issued building permit PDFs with no login or CAPTCHA (note: 2026 monthly PDFs are hosted under the /2025/ path). Verified September 2026 PDF (70 pages, Permits Issued with Fees Values and Addresses): structured tables with PERMIT NUMBER, APPLIED DATE, ISSUED DATE, PERMIT TYPE, PERMIT SUBTYPE, STATUS, ADDRESS, PARCEL NUMBER, SUBDIVISION, VALUATION, TOTAL FEES and TOTAL PAID, plus a Contacts block per permit listing CONTRACTOR name, mailing address and phone number."
+enabled: false

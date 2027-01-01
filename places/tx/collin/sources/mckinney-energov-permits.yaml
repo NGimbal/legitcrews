@@ -1,0 +1,22 @@
+id: tx-collin-mckinney-energov-permits
+name: McKinney Citizen Self-Service Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - construction-trades
+url: https://egov.mckinneytexas.org/EnerGov_Prod/SelfService#/search
+parent_url: https://www.mckinneytexas.org/243/Building-Inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self-Service (CSS)
+  portal for City of McKinney building permits and inspections. Public Information
+  #/search page loads without login or CAPTCHA and exposes filter and export
+  controls via the EnerGov REST API. Weekly maintenance window Fridays 5-7 p.m. CT.
+enabled: false

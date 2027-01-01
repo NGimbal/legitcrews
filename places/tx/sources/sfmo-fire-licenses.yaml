@@ -1,0 +1,13 @@
+id: tx-sfmo-fire-licenses
+name: "State Fire Marshal company and licensee search"
+records: licenses
+trades:
+  - fire-protection
+  - low-voltage
+url: "https://appscenter.tdi.texas.gov/reports/p/sfmo"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public search for active companies and individuals registered or licensed by the Texas Department of Insurance State Fire Marshal's Office for fire sprinklers (SCR/RME), fire alarms (ACR/FAL/APS), fire extinguishers and fireworks. Companies with expired or missing liability insurance do not appear in results. No bulk dataset is published on data.texas.gov; bulk rosters require a TDI Public Information Act request."
+enabled: false

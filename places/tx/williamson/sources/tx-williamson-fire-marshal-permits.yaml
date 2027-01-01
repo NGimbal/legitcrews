@@ -1,0 +1,24 @@
+id: tx-williamson-fire-marshal-permits
+name: Williamson County Fire Marshal construction permits
+records: permits
+trades:
+  - contractor
+  - fire-protection
+  - general
+  - light-commercial
+url: https://www.wilcopermits.com/public/permits/list
+parent_url: https://www.wilcotx.gov/392/Construction-Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public WilcoPermits.com portal for unincorporated
+  Williamson County commercial, multi-family (4+ units), site, and
+  fire-protection permits with activity in the past 36 months (772 permits
+  listed). No login and no CAPTCHA required. List table includes Type, Property
+  or Project, Address, Permit #, Permit Type, Status, and Status Date; public
+  detail pages (/public/permits/details/<id>) add Scope Of Work, Applicant
+  (company/contractor name), Fire Code (2018 IFC), Submitted/Approved/Expires
+  dates, County Precinct, ESD Jurisdiction, and inspection statuses.
+enabled: false

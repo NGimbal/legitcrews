@@ -1,0 +1,12 @@
+id: ca-orange-garden-grove-building-permits
+name: City of Garden Grove — Annual Building Permits Table
+records: permits
+trades: [general, electrical, plumbing, hvac, roofing, fire-protection, landscaping, construction-trades]
+url: "https://ggcity.org/buildingpermit/annual_permits/list_viva?year=2026"
+parent_url: "https://ggcity.org/index.php/building-and-safety"
+format: web-page
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public DataTables HTML report of annual Garden Grove building permits (?year=YYYY, verified live for 2025 and 2026); no login or CAPTCHA required. Updated daily (report timestamp December 30, 2026 06:06; 5,522 entries in 2026). Columns: PROJECT, PERMIT, ADDRESS, APN, WORK TYPE, STATUS, APPLICANT, CONTRACTOR, DESCRIPTION, CREATED, ISSUED, FINALED, VALUATION, BILLED, PAID (includes contractor business name, no CSLB license number)."
+enabled: false

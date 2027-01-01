@@ -1,0 +1,12 @@
+id: nc-irrigation-contractors-individual
+name: "Irrigation contractors (individual)"
+trades:
+  - landscaping
+url: "https://myaccount.nciclb.org/licensees/licensees-individual"
+parent_url: "https://www.nciclb.org/licensee-search/"
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public HTML directory of individual irrigation contractor licensees from the NC Irrigation Contractors' Licensing Board. Lists licensee name, company, license number, address, phone, email, expiration date and disciplinary action flag."
+enabled: false

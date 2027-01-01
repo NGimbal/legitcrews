@@ -1,0 +1,18 @@
+id: oh-stark-north-canton-registered-contractors
+name: City of North Canton Registered Contractors Dashboard
+records: licenses
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://northcantonohio.gov/516/Registered-Contractors-List
+parent_url: https://northcantonohio.gov/467/Building-and-Permits
+format: dashboard
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public redirect to an embedded Microsoft Power BI report (no login or CAPTCHA) listing active City of North Canton registered general and trade contractors. Power BI loads table rows dynamically via client-side querydata requests; scraper should capture the Power BI querydata API or render via headless browser to extract contractor name, trade type, and contact details."
+enabled: false

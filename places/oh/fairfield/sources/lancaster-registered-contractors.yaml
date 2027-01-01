@@ -1,0 +1,21 @@
+id: oh-fairfield-lancaster-registered-contractors
+name: City of Lancaster Registered Contractors (CSV)
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - gas
+  - construction-trades
+url: https://www.lancasterohio.gov/DocumentCenter/View/7824/Registered-Contractor-1024
+parent_url: https://www.lancasterohio.gov/155/Building
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Direct CSV download via CivicPlus DocumentCenter (redirects to Registered-Contractor-26; no login or CAPTCHA). Contains 2,107 rows total (571 with ActiveLicenses > 0) across general, home improvement/specialty, electrical, plumbing, HVAC, refrigeration, steam/gas, roofing, fire protection, excavation/sewer tapping, masonry, demolition, and sign trades. Columns: Id, ActiveLicenses, CompanyName, PrimaryContactName, PrimaryContactEmail, OwnerName, CompanyEmail, CompanyPhone, DoingBusinessAs, NumberOfEmployees, Notes, PhysicalAddress1/2/City/State/ZipCode, MailingAddress1/2/City/State/ZipCode, Trades."
+enabled: false

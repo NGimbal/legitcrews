@@ -1,0 +1,14 @@
+id: wa-king-oss-master-installers
+name: King County OSS master installers
+records: licenses
+trades:
+  - registered-installer
+  - plumbing
+url: https://cdn.kingcounty.gov/-/media/king-county/depts/dph/documents/health-safety/environmental-health/oss/lists-of-professionals/master-installers.pdf?rev=dca3417dcbe8407091937cacf5e2f3aa&hash=D55ECE65490AB10697F864626BED9669
+parent_url: https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/on-site-sewage-systems/maintaining-your-system/professionals-who-can-help
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public Health - Seattle & King County PDF directory of certified On-Site Sewage System (OSS) Master Installers (valid through 2026-12-31, 74 rows). No login or CAPTCHA. Columns: Certification # (MI ###), Company Name, Name, Address, City, State, Zip Code, Phone Number. URL includes Sitecore rev/hash parameters; resolve current link from parent_url if rotated."
+enabled: false

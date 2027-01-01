@@ -1,0 +1,32 @@
+id: md-calvert-building-permits
+name: Calvert County Encompass Public Permit Search
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - gas
+  - construction-trades
+url: https://encompass.calvertcountymd.gov/lookup-record
+parent_url: https://www.calvertcountymd.gov/3999/Permit-Status-Lookup
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Rhythm CIVICS (Liferay-based) Encompass public
+  record lookup ("Lookup Applications"). No login or CAPTCHA required to search.
+  Supports filtering by Project Status (Open Records, Closed Records), First
+  Name, Last Name, Business Name, Application Number, Street Number, Street
+  Name, Suffix, City, Parcel ID Number, Added Date From/To, and 18 Type filters
+  including Residential Building Permit, Commercial Building Permit, Building
+  Construction Permit - Residential and Commercial, Electrical Permit, Plumbing
+  and Gas Permit, Grading Permit, Grading Permit - Residential and Commercial,
+  Utility Permit, Water Sewer Permit, and Commercial Use Permit. Calvert
+  County's ArcGIS Open Data Hub (calvert-county-open-data-calvertgis.hub.arcgis.com)
+  and public GIS REST services only publish base layers (parcels, zoning,
+  addresses, boundaries) with no permit or contractor datasets; the Hosted GIS
+  folder requires employee login. Inspect live search result fields for
+  contractor name/license number and review portal terms of use before enabling.
+enabled: false

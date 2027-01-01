@@ -1,0 +1,19 @@
+id: fl-miami-dade-building-permits
+name: RER building permits issued
+records: permits
+trades:
+  - contractor
+  - general
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+url: https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/miamidade_permit_data/FeatureServer/0
+parent_url: https://gis-mdc.opendata.arcgis.com/datasets/6db5f56e886446df88313ca279e59120_0
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "ArcGIS REST FeatureServer table miamidade_permit_data, checked December 29, 2026. 498,497 rows covering January 1, 2020 through December 27, 2026 (titled '2 Previous Years to Present' on the hub). Covers permits issued by Miami-Dade County (unincorporated areas and County-reviewed municipal permits; cities with their own building departments publish separately). Fields include PermitNumber, ProcessNumber, MasterPermitNumber, PermitType (BLDG, ELEC, PLUM, MECH, FIRE, MBLD), PermitIssuedDate, ApplicationDate, ResidentialCommercial, EstimatedValue, ApplicationTypeDescription, ProposedUseDescription, DetailDescriptionComments, FolioNumber, OwnerName, PropertyAddress, City, State, ContractorNumber, ContractorName, ContractorAddress, ContractorCity, ContractorState, ContractorZip, ContractorPhone, Category1..10 / CategoryDescription1..10, LastInspectionDate, LastApprovedInspDate, CoCcDate and PermitTotalFee. Drop ContractorName='OWNER' for contractor records. Page with resultOffset (maxRecordCount 1,000) or filter on PermitIssuedDate."
+enabled: false

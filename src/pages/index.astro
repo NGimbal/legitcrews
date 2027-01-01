@@ -3,18 +3,18 @@ import GuideList from '../components/GuideList.astro'
 import Site from '../layouts/Site.astro'
 ---
 
-<Site title="LegitCrews: your crew's official record" description="A free, verified record of the contractors who build things, open to the people and AI assistants who hire them.">
+<Site title="LegitCrews: your business's verified track record, built for AI visibility" description="We check your trade business against public records for free and show where every fact came from, so AI assistants and the people who hire you can read it.">
 <section class="hero">
-<video class="hero-film" autoplay muted loop playsinline preload="metadata" poster="/film/storm.webp" width="1440" height="1440" aria-label="Animated film. A Legit Crews sticker falls through storm clouds, glides down a wet Westchester street and lands on the back door of a painter's van.">
+<video class="hero-film" autoplay muted loop playsinline preload="metadata" poster="/film/storm.webp" width="1440" height="1440" aria-label="A short animated film plays. A Legit Crews sticker falls through storm clouds, glides down a wet Westchester street and lands on the back door of a painter's van.">
 <source media="(max-width: 720px)" src="/film/tangent.mp4" type="video/mp4">
 <source src="/film/tangent-1440.mp4" type='video/mp4; codecs="av01.0.08M.08"'>
 <source src="/film/tangent-1080.mp4" type="video/mp4">
 </video>
 <img class="hero-still" src="/film/van-wide.webp" alt="A painter's van turns onto a wet street as a sticker drifts past its wheels." width="1440" height="1440">
 <div class="wrap hero-text">
-<h1>Your crew's official record</h1>
-<p class="lede">Free, verified, and found by the people hiring. We're building the first records now, from Westchester County up to Woodstock, New York.</p>
-<p class="hero-actions"><a class="button" href="mailto:hello@legitcrews.com?subject=Early%20access">Email us for early access</a><a href="#record">See an example record</a></p>
+<h1>Your business's verified track record, built for AI visibility</h1>
+<p class="lede">People ask AI who to hire. We check your work history against public records and write it up so AI assistants can read it. It's free, and we're building the first records now, from Westchester County up to Woodstock, New York.</p>
+<p class="hero-actions"><a class="button" href="mailto:hello@legitcrews.com?subject=Early%20access">Email us for early access</a><a href="#record">See an example track record</a></p>
 </div>
 </section>
 
@@ -22,32 +22,33 @@ import Site from '../layouts/Site.astro'
 <div class="wrap">
 <div class="proof-head">
 <h2>Every fact shows its source</h2>
-<p>This is the record for the van in the film. We made Excelsior Painters up to show how a record will look.</p>
+<p>We don't ask anyone to take your word for it, or ours. This is the track record for the van in the film. We made Excelsior Painters up to show how yours will look.</p>
 </div>
-<article class="sample" aria-label="Example record">
+<article class="sample" aria-label="Example track record">
 <div class="sample-side">
 <img src="/film/van.webp" alt="The Excelsior Painters van, lettered Westchester, New York." width="900" height="900" loading="lazy">
 <div class="sample-id">
-<p class="sample-kind">Example record</p>
+<p class="sample-kind">Example</p>
 <h3>Excelsior Painters</h3>
-<p>Painting contractor in Yonkers, New York</p>
-<p class="sample-status"><span>License active</span> Last checked January 4, 2027</p>
+<p>They paint houses out of Yonkers, New York</p>
+<p class="sample-status"><span class="sticker">Licensed</span> <span>Checked January 4, 2027</span></p>
 </div>
 </div>
 <div class="sample-facts">
-<h4>Checked against public records</h4>
+<h4 class="verified"><svg class="pennant" viewBox="6 5 20 23" aria-hidden="true"><path fill="#ff6fa3" d="M7 6h18v21l-9-6-9 6z"/><path fill="none" stroke="#10312b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m12.6 13.2 2.6 2.6 4.4-4.9"/></svg><span>Checked against public records</span></h4>
 <dl>
-<div><dt>License</dt><dd>Westchester home improvement license <span class="nowrap">WC-00000-H00</span>, active until March 31, 2028 <span class="src">Westchester County Department of Consumer Protection</span></dd></div>
-<div><dt>Business name</dt><dd>Excelsior Painters <span class="src">Matches the license record and the company website</span></dd></div>
-<div><dt>Phone</dt><dd>(914) 555-0142 <span class="src">Matches the license record and the company website</span></dd></div>
-<div><dt>Trade</dt><dd>Painting, licensed as a home improvement contractor <span class="src">County license record</span></dd></div>
-<div><dt>Based in</dt><dd>Yonkers, New York <span class="src">County license record</span></dd></div>
+<div><dt>License</dt><dd>Westchester home improvement license <span class="nowrap">WC-00000-H00</span>, good until March 31, 2028 <span class="src">Westchester County Department of Consumer Protection</span></dd></div>
+<div><dt>History</dt><dd>The county first licensed them in April 2010, and they've renewed ever since <span class="src">County license record</span></dd></div>
+<div><dt>Name</dt><dd>Excelsior Painters <span class="src">Matches the license record and their website</span></dd></div>
+<div><dt>Phone</dt><dd>(914) 555-0142 <span class="src">Matches the license record and their website</span></dd></div>
+<div><dt>Trade</dt><dd>They paint, licensed as a home improvement contractor <span class="src">County license record</span></dd></div>
+<div><dt>Base</dt><dd>Yonkers, New York <span class="src">County license record</span></dd></div>
 </dl>
 <h4>Added by the crew</h4>
 <dl>
-<div><dt>Work</dt><dd>Interior and exterior painting, cabinet refinishing and deck staining</dd></div>
+<div><dt>Work</dt><dd>They paint inside and out, refinish cabinets and stain decks</dd></div>
 <div><dt>Towns</dt><dd>Yonkers, Tarrytown, White Plains, Scarsdale and New Rochelle</dd></div>
-<div><dt>Crew</dt><dd>Six painters, in business since 2009</dd></div>
+<div><dt>Crew</dt><dd>Six painters who've been at it since 2009</dd></div>
 </dl>
 </div>
 </article>
@@ -55,11 +56,11 @@ import Site from '../layouts/Site.astro'
 </section>
 
 <section class="wrap ways">
-<h2>One record, three ways to use it</h2>
+<h2>Your track record works for you</h2>
 <div class="ways-grid">
-<div class="way"><img src="/film/crew.webp" alt="" width="900" height="900" loading="lazy"><h3>You run a crew</h3><p>Your listing costs nothing, and we'll never charge you to keep it. You check the facts, fix the mistakes and add the work you want to be known for.</p></div>
-<div class="way"><img src="/film/town.webp" alt="" width="900" height="900" loading="lazy"><h3>You hire crews</h3><p>You search by trade and town. Each result shows the license, its status and the day we last checked.</p></div>
-<div class="way"><img src="/film/doors.webp" alt="" width="900" height="900" loading="lazy"><h3>You build software</h3><p>Your AI agent asks LegitCrews for a contractor or a license check. Every answer carries its source and date, so your agent can show its work.</p></div>
+<div class="way"><img src="/film/crew.webp" alt="" width="900" height="900" loading="lazy"><h3>You earned it, so show it</h3><p>We pull your licenses and permits together in one place. You check the facts, fix the mistakes and add the work you want to be known for. It costs nothing, and we'll never charge you to keep it.</p></div>
+<div class="way"><img src="/film/town.webp" alt="" width="900" height="900" loading="lazy"><h3>People can check you out</h3><p>They search by trade and town. They see your license, its status and the day we last checked, before they ever call you.</p></div>
+<div class="way"><img src="/film/doors.webp" alt="" width="900" height="900" loading="lazy"><h3>AI can read it</h3><p>We write your facts in plain words, each with its source and date, so an assistant can see what's true and say how it knows. Nobody can promise that AI will name you. We make sure it has something solid to go on.</p></div>
 </div>
 </section>
 
@@ -67,9 +68,9 @@ import Site from '../layouts/Site.astro'
 <div class="wrap start-grid">
 <img src="/film/mark.webp" alt="The Legit Crews sticker, two hands making a heart, pressed onto a van door." width="900" height="900" loading="lazy">
 <div class="stack">
-<h2>Get in early</h2>
-<p class="lede">Tell us your trade and town, or what you're building. We'll write back when your area opens.</p>
-<a class="button" href="mailto:hello@legitcrews.com?subject=Early%20access">Email us for early access</a>
+<h2 class="shout">Get in early</h2>
+<p class="lede">Tell us your business name, your trade and your town. We'll write back when your area opens and your track record is ready to check.</p>
+<a class="button button-pop" href="mailto:hello@legitcrews.com?subject=Early%20access">Email us for early access</a>
 </div>
 </div>
 </section>

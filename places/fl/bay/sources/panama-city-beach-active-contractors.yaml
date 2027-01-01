@@ -1,0 +1,28 @@
+id: fl-bay-panama-city-beach-active-contractors
+name: Panama City Beach Active Contractors Roster
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - gas
+  - low-voltage
+  - fire-protection
+  - construction-trades
+url: https://www.pcbfl.gov/DocumentCenter/View/175
+parent_url: https://www.pcbfl.gov/225/Contractor-Registration-Trust-Accounts
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Direct PDF download (redirects to
+  Active-Contractors-PDF), no login or CAPTCHA required. 38-page roster dated
+  7-1-26 (~1,900+ rows) of active Florida state-certified and state-registered
+  contractors (plus Blower Door Technicians) registered to pull permits in the
+  City of Panama City Beach. Columns: Primary Business Type, License Type,
+  Contractor Name, Phone, State License Number.
+enabled: false

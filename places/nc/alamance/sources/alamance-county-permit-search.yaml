@@ -1,0 +1,20 @@
+id: nc-alamance-county-permit-search
+name: Alamance County Online Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://apps.alamance-nc.com/inspections/public/permitsearch.aspx
+parent_url: https://www.alamancecountync.gov/property_records/inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Custom ASP.NET public permit search portal for Alamance County Inspections (unincorporated county plus Elon, Gibsonville, Green Level, Haw River, Ossipee, Swepsonville, and Village of Alamance).
+  No login or CAPTCHA required on the search form.
+  Supports searching by Street Address, Owner Name, Permit Number, or Contractor (with an "Include Subcontractors" checkbox).
+enabled: false

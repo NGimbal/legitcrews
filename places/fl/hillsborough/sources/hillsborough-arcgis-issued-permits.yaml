@@ -1,0 +1,28 @@
+id: fl-hillsborough-arcgis-issued-permits
+name: Hillsborough County Issued Building Permits (ArcGIS FeatureServer)
+records: permits
+trades:
+  - contractor
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+url: https://maps.hillsboroughcounty.org/arcgis1a/rest/services/SDEMapServices/RegulatoryZoning/FeatureServer/3
+parent_url: https://hcfl.gov/businesses/permits-and-records/permitting-tools/data-maps-and-reports
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public ArcGIS REST FeatureServer
+  (ResidentialCommercialIssuedPermits, sourced from Permits Plus and Accela)
+  with 175,619 records and maxRecordCount 2000; supports JSON, GeoJSON, and PBF
+  queries without login or CAPTCHA. Fields: OBJECTID, PERMIT__, COMP_TYPE,
+  STATUS_1, Issued, PARCEL_NO, ADDRESS, CITY_1, HOUSE_CNT, VAL_TOTAL, OCC,
+  CLASS, JOB_TITLE, PERMIT_TYPE, BLD_CNT, SF_LIVING, SF_COVER, SF_TOTAL, REDEV,
+  OCC_CLASS_DESC, OCC_TYPE_DESC. Does not include contractor name or license
+  number (cross-reference HillsGovHub Accela by PERMIT__ for contractor
+  details).
+enabled: false

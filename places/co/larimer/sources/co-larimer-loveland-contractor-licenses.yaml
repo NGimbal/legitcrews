@@ -1,0 +1,18 @@
+id: co-larimer-loveland-contractor-licenses
+name: City of Loveland contractor licenses search (Accela)
+records: licenses
+trades:
+  - general
+  - hvac
+  - roofing
+  - construction-trades
+  - electrical
+  - plumbing
+url: https://aca-prod.accela.com/LOVELAND/Cap/CapHome.aspx?TabName=Home&module=Licenses
+parent_url: https://www.lovgov.org/services/development-services/building-division/contractor-licensing
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Accela Citizen Access Licenses module (LOVELAND) with no login or CAPTCHA required. General Search supports Record Number, Record Type, Project Name, Start/End Date, License Type, State License Number, First/Last Name, Name of Business, Business License #, Site Address, and Parcel No. Covers Loveland Class A/B/C general contractors, Mechanical, Roofing, Framing, Solar, and registered Electrical/Plumbing contractors.
+enabled: false

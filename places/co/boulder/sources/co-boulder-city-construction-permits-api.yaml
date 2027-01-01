@@ -1,0 +1,28 @@
+id: co-boulder-city-construction-permits-api
+name: City of Boulder Construction Permits ArcGIS API
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - construction-trades
+url: https://services.arcgis.com/ePKBjXrBZ2vEEgWd/ArcGIS/rest/services/Construction_Permits/FeatureServer/0
+parent_url: https://open-data.bouldercolorado.gov/datasets/construction-permits/about
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Keyless public ArcGIS FeatureServer REST API
+  published under CC0 on City of Boulder Open Data (no login, no CAPTCHA;
+  supports JSON/GeoJSON/PBF queries; maxRecordCount 1000). Verified 10,110 rows
+  on December 30, 2026 with permits issued through December 28, 2026. Includes
+  ContractorCompanyName and ContractorTrade (no contractor license number) plus
+  PermitID, PermitNum, MasterPermitNum, Description, AppliedDate, IssuedDate,
+  CompletedDate, StatusCurrent, OriginalAddress, OriginalCity, OriginalState,
+  OriginalZip, COBPIN, BOCOPIN, BOCOTAX, ProjectName, PermitType,
+  PermitWorkType, EstProjectCost, and housing/solar/square-footage fields.
+enabled: false

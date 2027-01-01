@@ -1,0 +1,28 @@
+id: ne-washington-blair-laserfiche-building-permits
+name: City of Blair building permit records and activity reports (Laserfiche)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://portal.laserfiche.com/Portal/Browse.aspx?id=4099117&repo=r-3b971f8e
+parent_url: https://portal.laserfiche.com/Portal/browse.aspx?id=241&repo=r-3b971f8e
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public Laserfiche WebLink repository (no login, no
+  CAPTCHA) linked as Building Permit Lookup from blairne.gov. Building
+  Permits-BS&A contains 15 permit-type subfolders (New Construction
+  Residential/Commercial, Addition/Remodel, Electrical, Mechanical, Plumbing,
+  Roofing, Siding, Decks/Ramps, Demolition/Move, Fence, Sign/Awning,
+  Miscellaneous and Accessory) updated through December 22, 2026 and organized
+  by street address. Sibling folder Building Activity Reports (id=41186) holds
+  monthly permit activity reports from 1981 through November 2026 (2026 City
+  subfolder id=4104381 has 11 monthly PDFs 01-2026 through 11-2026).
+enabled: false

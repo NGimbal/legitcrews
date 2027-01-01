@@ -1,0 +1,21 @@
+id: nj-burlington-pemberton-permits
+name: Pemberton Township Permit Portal (SDL Portal)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - home-improvement
+url: https://www.sdlportal.com/towns/nj/burlington/pembertontwp/search
+parent_url: https://www.pemberton-twp.com/departments/community_development/construction_inspections/index.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Spatial Data Logic (SDL Portal) citizen portal for
+  Pemberton Township. Redirects to /login, requiring a registered SDL Portal
+  account to search construction permits or schedule inspections.
+enabled: false

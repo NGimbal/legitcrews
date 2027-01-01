@@ -1,0 +1,23 @@
+id: co-denver-contractor-licenses-portal
+name: CPD licensed contractor lookup (Accela)
+records: licenses
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - roofing
+  - fire-protection
+  - low-voltage
+  - home-improvement
+  - construction-trades
+url: https://aca-prod.accela.com/DENVER/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y
+parent_url: https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Contractor-Licensing
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Accela Citizen Access licensed contractor lookup for City and County of Denver, opened December 29, 2026. Searchable by License Type, Contractor License # (format LIC########, with % wildcard support), First/Last Name, Business Name, Business Address/City/State/Zip, and Phone. Covers all Denver CPD contractor licenses (Class A/B/B2/C general and building, Specialty Class D including roofing and residential remodel, mechanical/HVAC, gas service, refrigeration, demolition, fire protection, electrical signal, access control) and local electrical and plumbing registrations. Denver does not currently publish a bulk open-data CSV of contractor licenses."
+enabled: false

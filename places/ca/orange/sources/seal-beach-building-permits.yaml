@@ -1,0 +1,12 @@
+id: ca-orange-seal-beach-building-permits
+name: City of Seal Beach — Civic Access (Tyler EnerGov Self-Service)
+records: permits
+trades: [general, electrical, plumbing, hvac, roofing, fire-protection, construction-trades]
+url: "https://sealbeachca-energovpub.tylerhost.net/apps/selfservice#/home"
+parent_url: "https://sealbeachca.gov/departments/community-development/building-safety/permit-contractors-license/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Seal Beach Civic Access Portal (Tyler EnerGov Citizen Self Service). Provides public Search Public Records (#/search) without login for existing building permits, plans, inspections, code cases, and business licenses."
+enabled: false

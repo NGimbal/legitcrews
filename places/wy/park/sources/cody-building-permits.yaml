@@ -1,0 +1,28 @@
+id: wy-park-cody-building-permits
+name: City of Cody Building Permits (ArcGIS API)
+records: permits
+trades:
+  - general
+  - light-commercial
+  - hvac
+  - plumbing
+  - electrical
+  - construction-trades
+url: https://services3.arcgis.com/RkVgS6sXBDRsCyQg/ArcGIS/rest/services/Annual_Building_Permit_Report_2026/FeatureServer/0
+parent_url: https://www.codywy.gov/480/Community-Development-Open-Data
+format: api
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public ArcGIS REST FeatureServer point layer backing City
+  of Cody annual building permit reports and Community Development Open Data dashboard.
+  No login or CAPTCHA. Verified 5,001 permit records spanning 2021-2026 (751 in 2021,
+  780 in 2022, 882 in 2023, 856 in 2024, 848 in 2025, 884 in 2026; dataLastEditDate
+  2026-12-01; maxRecordCount=1000, paginates with resultOffset). Fields: CaseNumber
+  (permit number), Applicant_Name (contractor or applicant name), Location, CaseName
+  (permit description), ProjectCode, ProjectDesc (construction category),
+  Estimated_Value, Amount (fee), Month, Year, ObjectId, plus point geometry. Does not
+  include contractor license number. Cody Cityworks portal at
+  https://app06.cityworksonline.com/CLIENT_CodyWY-public/login is login-gated.
+enabled: false

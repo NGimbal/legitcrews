@@ -1,10 +1,21 @@
 id: wa-contractor-license-data
-name: Contractor license data
+name: L&I Contractor License Data - General
+records: licenses
 trades:
   - general
-url: https://data.wa.gov/d/m8qx-ubtq
+  - contractor
+  - roofing
+  - hvac
+  - landscaping
+  - electrical
+  - low-voltage
+  - plumbing
+  - construction-trades
+url: https://data.wa.gov/api/v3/views/m8qx-ubtq/export.csv
+parent_url: https://data.wa.gov/d/m8qx-ubtq
 format: csv
 schedule: weekly
 access: unchecked
-checked: seen
+checked: opened
+notes: "Opened December 29, 2026. Free Socrata dataset on data.wa.gov (ID m8qx-ubtq, Open Data Commons PDDL), reloaded three times daily at 7:30 a.m., 12:15 p.m., and 5:15 p.m. About 162,000 rows and 23 columns including BusinessName, ContractorLicenseNumber (unique key), ContractorLicenseTypeCode/Desc, address, PhoneNumber, LicenseEffectiveDate, LicenseExpirationDate, BusinessTypeCode/Desc, SpecialtyCode1/2 and descriptions, UBI, PrimaryPrincipalName, StatusCode, ContractorLicenseStatus, and ContractorLicenseSuspendDate. Covers Construction Contractors (CC, ~149.5K), Electrical Contractors (EC, ~9.3K), Plumbing Contractors (PC, ~3.2K), and Elevator Contractors (LC, ~125). Also accessible via Socrata JSON API at https://data.wa.gov/resource/m8qx-ubtq.json; companion tables on data.wa.gov provide principals (4xk5-x9j6) and authorized signers (s7ge-wicw)."
 enabled: false

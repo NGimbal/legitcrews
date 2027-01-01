@@ -1,0 +1,27 @@
+id: co-boulder-city-licensed-contractors-api
+name: City of Boulder Licensed Contractors ArcGIS API
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - landscaping
+  - construction-trades
+url: https://services.arcgis.com/ePKBjXrBZ2vEEgWd/ArcGIS/rest/services/Licensed_Contractors/FeatureServer/0
+parent_url: https://open-data.bouldercolorado.gov/
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Keyless public ArcGIS FeatureServer REST API (no
+  login, no CAPTCHA; supports JSON/GeoJSON/PBF queries; maxRecordCount 1000).
+  Verified 3,147 rows on December 30, 2026 covering City of Boulder licensed
+  contractors across general, electrical, plumbing, mechanical, roofing, fire,
+  arborist/landscaping, and specialty trades. Fields: LicenseStatus,
+  LicenseType, LicenseClassification, LicenseNumber, CompanyName, BusinessPhone,
+  Address, ExpirationDate, and ObjectId.
+enabled: false

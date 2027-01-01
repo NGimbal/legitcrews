@@ -1,0 +1,27 @@
+id: fl-collier-naples-building-permits
+name: City of Naples Building Permit Search (CityView)
+records: permits
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - gas
+  - construction-trades
+  - contractor
+url: https://cityview2.iharriscomputer.com/CityofNaplesFlorida/Permit/Locator
+parent_url: https://cityview2.iharriscomputer.com/CityofNaplesFlorida/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Harris CityView public portal for the City of
+  Naples Building Department (also offers Property Search at /Property).
+  Searches by permit number, address, or parcel number; permit summaries show
+  application type, status, description of work, and contractor information
+  (Naples pulls contractor registrations from Collier County Contractor
+  Licensing). No login required for search, but direct access to
+  /Permit/Locator is gated by a CAPTCHA challenge.
+enabled: false

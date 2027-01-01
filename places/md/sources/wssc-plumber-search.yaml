@@ -1,0 +1,13 @@
+id: md-wssc-plumber-search
+name: "WSSC Water ePermitting permit and licensee search"
+records: licenses
+trades:
+  - plumbing
+  - gas
+url: "https://my.wsscwater.com/PermitsOnWeb/home.faces"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Washington Suburban Sanitary Commission (WSSC) ePermitting portal covering licensed plumbers, gasfitters and plumbing/gas permits in Montgomery and Prince George's counties, which are exempt from State Board of Plumbing licensing under Business Occupations and Professions section 12-103. The JSF application loads its search widgets dynamically in a browser."
+enabled: false

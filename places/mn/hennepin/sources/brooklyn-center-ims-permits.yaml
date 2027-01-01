@@ -1,0 +1,24 @@
+id: mn-hennepin-brooklyn-center-ims-permits
+name: Brooklyn Center iMS Building Permits Search and Reports
+records: permits
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://brooklyncenter.ims16.com/ims/Account/Anonymous
+parent_url: https://www.brooklyncentermn.gov/government/departments/community-development/building-construction-regulations-permits/contractor-license-requirements
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Intuitive Municipal Solutions (iMS) guest-accessible portal
+  (no login or CAPTCHA after loading the anonymous entry URL). Exposes Search Active
+  Permits (/ims/Find3?cat=Permits) by permit number, address, or contractor name, plus
+  Permit Reports (/ims/Reports?cat=Permits) and Inspections Reports.
+enabled: false

@@ -1,0 +1,21 @@
+id: ks-douglas-monthly-permit-reports
+name: Douglas County Monthly Issued Building Permit Reports
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://www.dgcoks.gov/zoning-and-codes/building-code
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 (including November 2026 report at dgcoks.gov/documents/building-permit-report-november-2026).
+  Drupal page listing 32+ monthly issued building permit reports for unincorporated Douglas County dating back to July 2023.
+  No login or CAPTCHA. Reports from September 2026 onward (Sept, Oct, Nov 2026) are published as clean HTML tables on /documents/building-permit-report-<month>-<year>;
+  earlier months (July 2023 through November 2025) are downloadable PDFs. Table columns: Permit No., Permit Type, Primary Contractor, Address, City, Zip Code, Valuation, and PIN.
+enabled: false

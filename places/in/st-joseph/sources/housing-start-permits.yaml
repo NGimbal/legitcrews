@@ -1,0 +1,15 @@
+id: in-st-joseph-housing-start-permits
+name: St. Joseph County and South Bend Monthly Housing Start Permit Report
+records: permits
+trades:
+  - general
+  - home-improvement
+  - contractor
+url: "https://southbendin.gov/wp-content/uploads/2026/12/NOVEMBER-2026-CITY-COUNTY-HOUSING-START.pdf"
+parent_url: "https://southbendin.gov/department/community-investment/building/"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Monthly PDF published by the joint St. Joseph County / City of South Bend Building Department under 'Housing, Commercial and Valuation Reports' on the parent page (URL changes each month; scrape parent_url first to discover the current PDF link). No login or CAPTCHA. November 2026 report (dated 12/3/2026) has 2 pages and 46 residential new-home and duplex permit rows across South Bend and unincorporated St. Joseph County. Fields: Owner/Contractor, Location (street address and subdivision), Township, Valuation, Septic # / dwelling type (Single-Family Residential, Unit of Duplex), and Permit # (BD26...). Does not include contractor license numbers."
+enabled: false

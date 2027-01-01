@@ -1,0 +1,25 @@
+id: nj-middlesex-sayreville-building-permits
+name: Sayreville Borough Construction Permit Search (FastTrackGov)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - roofing
+url: https://sayrevillenj.portal.fasttrackgov.com/Permits/Search.aspx?microapp=c
+parent_url: https://sayrevillenj.portal.fasttrackgov.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. FastTrackGov (ASP.NET WebForms) public UCC
+  construction permit search for Sayreville Borough. No login and no CAPTCHA
+  required. Search fields include Permit Type, Open/Closed/All status,
+  Application Date within, Application ID or Permit Number, Violation ID,
+  Contractor/Agent, Street Number, Street Name, City, Block, Postal Code, Lot,
+  and Qualifier. Records include contractor/agent names and permit status.
+enabled: false

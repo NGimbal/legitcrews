@@ -1,0 +1,14 @@
+id: ms-electronic-protection-search
+name: Electronic protection systems licensing search
+records: licenses
+trades:
+  - low-voltage
+  - fire-protection
+url: https://www.mid.ms.gov/sfmo/meps/
+parent_url: https://www.mid.ms.gov/mississippi-insurance-department/licensing-search/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. State Fire Marshal (Mississippi Insurance Department) page embedding the Mississippi Electronic Protection Systems Licensing Search for alarm, CCTV, and low-voltage companies, technicians, installers, apprentices, helpers, and salespersons licensed under Miss. Code Ann. § 73-69-1 et seq. No bulk download link is offered on the page."
+enabled: false

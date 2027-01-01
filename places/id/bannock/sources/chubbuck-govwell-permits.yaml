@@ -1,0 +1,28 @@
+id: id-bannock-chubbuck-govwell-permits
+name: City of Chubbuck GovWell Public Records
+records: permits
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - light-commercial
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://app.govwell.com/chubbuck-id/public-records
+parent_url: https://cityofchubbuck.gov/departments/planning-development/building-division/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. GovWell public dashboard for the City of Chubbuck;
+  loads without login or CAPTCHA and provides address and parcel lookup ("Search
+  for Addresses, City Parcels, or Parcels"). Chubbuck issues building,
+  mechanical, electrical, plumbing, and sign permits through GovWell
+  (app.govwell.com/chubbuck-id, succeeding its legacy SmartGov portal at
+  ci-chubbuck-id.smartgovcommunity.com). Inspect in a browser to verify whether
+  parcel results expose permit history, contractor names, and license numbers.
+enabled: false

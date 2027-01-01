@@ -1,0 +1,13 @@
+id: ms-water-well-contractors
+name: Licensed water well contractors list
+records: licenses
+trades:
+  - construction-trades
+url: https://www.mdeq.ms.gov/wp-content/uploads/2025/09/Drillers-List-for-Website_11-25-25.pdf
+parent_url: https://www.mdeq.ms.gov/permits/water-well-drillers/water-well-drillers-list/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Seven-page PDF roster dated November 25, 2025 published by the Mississippi Department of Environmental Quality Office of Land and Water Resources listing licensed water well contractors, drillers, and pump installers. Columns: state, city, last name, first name, license number, previous-year activity report, business name, and phone. Direct PDF URL includes a date stamp and changes when MDEQ uploads a new roster on the parent page."
+enabled: false

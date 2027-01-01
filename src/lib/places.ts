@@ -55,6 +55,7 @@ for (const place of places) {
   if (place.reviewed && sourcesFor(place).some(source => source.checked === 'unverified')) throw new Error(`Verify every source for ${place.path} before you mark it reviewed`)
 }
 for (const [code, state] of Object.entries(states)) {
+  if (code === 'dc') continue
   for (const county of countiesIn(code) as { name: string, label: string }[]) {
     if (getPlace(`${code}/${slug(county.name)}`).county !== county.name) throw new Error(`${county.label}, ${state.name} needs its own page`)
   }

@@ -1,0 +1,18 @@
+id: il-kane-county-building-permits
+name: Kane County CityView building permit locator
+records: permits
+trades:
+  - construction-trades
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://cvportal.kanecountyil.gov/PortalServer/Permit/Locator
+parent_url: https://cvportal.kanecountyil.gov/portalserver
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Kane County Development & Community Services CityView Web Portal ("Status and Fees" permit locator covering unincorporated Kane County and the villages of Virgil, Kaneville and Big Rock). Redirects to /PortalServer/Account/Logon; requires a registered portal account to view permit status and fees. No CAPTCHA observed on login page.
+enabled: false

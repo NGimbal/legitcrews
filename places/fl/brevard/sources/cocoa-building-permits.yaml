@@ -1,0 +1,24 @@
+id: fl-brevard-cocoa-building-permits
+name: City of Cocoa Citizenserve Building Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+  - contractor
+url: https://www6.citizenserve.com/Portal/PortalController?Action=showLogin&ctzPagePrefix=Portal_&installationID=331&original_iid=0&original_contactID=0
+parent_url: https://www.cocoafl.gov/139/Building-Permitting
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Citizenserve portal (installationID=331) for City of
+  Cocoa building permits issued after March 1, 2021. City instructions describe a
+  public Search link at the top of the portal for Building Permits without login,
+  but automated scraping encountered a "Verifying your request..." bot/WAF
+  interstitial.
+enabled: false

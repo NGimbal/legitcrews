@@ -1,0 +1,24 @@
+id: il-rock-island-east-moline-building-permits
+name: East Moline & Carbon Cliff Building Permit Search (iWorQ)
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - construction-trades
+url: https://eastmolinepermit.portal.iworq.net/EASTMOLINE/permits/600
+parent_url: https://eastmolinepermit.portal.iworq.net/portalhome/eastmolinepermit
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. iWorQ Permits public search portal covering both the
+  City of East Moline and the Village of Carbon Cliff (building, electrical,
+  mechanical, plumbing, roofing, demolition, curb cut, and sign permits). No
+  login or CAPTCHA on the search table; sortable columns are Permit #, Permit
+  Type, Status, Request An Inspection, and View. Verify whether permit detail
+  views include contractor name/license and date fields before enabling.
+enabled: false

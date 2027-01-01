@@ -1,0 +1,21 @@
+id: nj-dca-bulk-license-files
+name: Division of Consumer Affairs bulk licensee files
+records: licenses
+trades:
+  - home-improvement
+  - roofing
+  - handyman
+  - electrical
+  - low-voltage
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://app.box.com/v/DCAStandardFiles
+parent_url: https://dca.njoag.gov/requestlist/
+format: csv
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free full-database text extracts hosted on Box by the Division of Consumer Affairs (files dated Dec 1, 2026): active facilities (11.8 MB), all facilities with discipline (22.3 MB), active individuals (67.1 MB), and all individuals with discipline (397.9 MB). Per the parent page, fields include licensee name, license number, issue and expiration dates, street address, city, state, zip, county, and status across all DCA boards and regulated businesses."
+enabled: false

@@ -1,0 +1,14 @@
+id: mn-hennepin-minneapolis-residential-specialty-contractors
+name: CPED licensed residential specialty contractors
+records: licenses
+trades:
+  - home-improvement
+  - construction-trades
+url: https://publish.smartsheet.com/8686fd9003d444e6b752bd79183d20a1
+parent_url: https://www.minneapolismn.gov/business-services/licenses-permits-inspections/business-licenses/contractors/licensed-contractors/residential-speciality/
+format: web-page
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Published Smartsheet table embedded on the City of Minneapolis Residential Specialty Contractors page. 113 active TLIC rows on December 29, 2026 (up to TLIC26524), covering single-skill residential contractors (concrete, masonry, drywall, painting, stucco, garage doors, etc.). Fields are License #, Name, Address, City, State, Zip, Telephone and Email Address. Prefer this live Smartsheet over the older Open Data ArcGIS table Residential_Specialty/FeatureServer/0 (116 rows, expirationDate frozen at 2023-11-30)."
+enabled: false

@@ -1,0 +1,20 @@
+id: wy-laramie-cheyenne-building-permits
+name: Cheyenne OpenGov building permit search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - construction-trades
+url: https://cheyennewy.portal.opengov.com/search#location
+parent_url: https://www.cheyennecity.org/Your-Government/Departments/Compliance-Department/Building-Permitting-Licensing
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. OpenGov (Viewpoint Cloud) public records search for City of Cheyenne commercial and residential building, electrical, plumbing, mechanical, roofing and grading permits. The Building Permitting & Licensing Division notes that all residential permits applied for after 2009 are searchable by street address or Parcel ID under the Locations tab (#location) or by record number under the Records tab (#record). Backed by Viewpoint Cloud GraphQL endpoints (locations.viewpointcloud.com/graphql and records.viewpointcloud.com/graphql); no bulk CSV or ArcGIS open-data permit dataset is published."
+enabled: false

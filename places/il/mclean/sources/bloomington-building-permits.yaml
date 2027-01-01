@@ -1,0 +1,21 @@
+id: il-mclean-bloomington-building-permits
+name: City of Bloomington Monthly Building Permits Issued Reports
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - construction-trades
+url: https://www.bloomingtonil.gov/departments/development-services/building-safety/plan-reviews-and-building-permits
+parent_url: https://www.bloomingtonil.gov/departments/development-services/building-safety/plan-reviews-and-building-permits/archived-building-permits-plan-reviews
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 (no login or CAPTCHA; Bloomington does not host a live OpenGov permit portal—bloomington.portal.opengov.com returns not found).
+  Publishes monthly "Permits Issued" PDF reports (PI_Building_Permit_View_Report) for the current and prior year, with archived yearly folders from 2020 through 2026 on the archive page.
+  Verified October 2026 PDF (bloomingtonil.gov/home/showpublisheddocument/5953/639238728490800000): includes Permit Number, Issue Date, Project Type, Address, Permit Type, Dodge Code, Owner, Valuation, Contractor (name and city, no license number), and Description.
+enabled: false

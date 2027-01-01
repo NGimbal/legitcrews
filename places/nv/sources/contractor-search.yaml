@@ -1,14 +1,21 @@
 id: nv-contractor-search
-name: Contractor search
+name: "Contractor license search"
+records: licenses
 trades:
   - general
   - electrical
   - plumbing
   - hvac
   - roofing
-url: https://www.nvcontractorsboard.com/
+  - low-voltage
+  - landscaping
+  - fire-protection
+  - construction-trades
+url: "https://app.nvcontractorsboard.com/Clients/NVSCB/Public/ContractorLicenseSearch/ContractorLicenseSearch.aspx"
+parent_url: "https://www.nvcontractorsboard.com/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: seen
+notes: "Checked December 29, 2026. Official Nevada State Contractors Board (NSCB) license lookup covering Class A (general engineering), Class B (general building), Class AB, and all 42 Class C specialty classifications. Searchable by license number, business name, or principal/qualified individual name; returns status, classifications, monetary limit, expiration date, principals, and disciplinary links. Direct automated fetch returned an HTTP 403 Azure WAF bot challenge; verify in a browser."
 enabled: false

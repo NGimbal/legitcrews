@@ -1,0 +1,14 @@
+id: il-cook-chicago-home-repair-licenses
+name: BACP business licenses (home repair and developers)
+records: licenses
+trades:
+  - home-improvement
+  - contractor
+url: https://data.cityofchicago.org/resource/r5kz-chrr.json?$where=license_status=%27AAI%27%20AND%20(upper(business_activity)%20like%20%27%25HOME%20REPAIR%25%27%20OR%20upper(business_activity)%20like%20%27%25RESIDENTIAL%20REAL%20ESTATE%20DEVELOPER%25%27)&$limit=1000
+parent_url: https://data.cityofchicago.org/Community-Economic-Development/Business-Licenses/r5kz-chrr
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Chicago Data Portal Socrata API (dataset r5kz-chrr, Business Licenses), updated daily (verified December 29, 2026). Current BACP Home Repair and Residential Real Estate Developer licenses are recorded under license_description='Regulated Business License' with business_activity containing 'Home Repair Services', 'Residential Construction / Minor Home Repair Services' or 'Residential Real Estate Developer' (older historical rows used license_description='Home Repair' or 'Residential Real Estate Developer'). Filter on license_status='AAI' and expiration_date >= current date for active terms. Key fields: license_id, account_number, license_number, legal_name, doing_business_as_name, address, city, state, zip_code, license_description, business_activity, license_start_date, expiration_date, license_status."
+enabled: false

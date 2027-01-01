@@ -1,0 +1,19 @@
+id: tx-travis-austin-abc-public-search
+name: Austin Build + Connect (AB+C) Public Search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - landscaping
+  - public-work
+url: https://abc.austintexas.gov/citizenportal/app/public-search
+parent_url: https://www.austintexas.gov/development-services/austin-build-connect-abc
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Checked December 29, 2026. No-login public search portal for City of Austin permits, plan review cases and inspection histories. Supports search by permit number (e.g. '2026-074874 MP'), FolderRSN/RowID, case number, or property address, project name, permit type and date range. Austin Development Services does not publish a separate public lookup directory for BTCS-registered general or MEP trade contractors; use permit records here or in dataset 3syk-w9eu to confirm the assigned contractor, and verify state trade licenses with TDLR, TSBPE, TCEQ or TDI."
+enabled: false

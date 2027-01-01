@@ -1,0 +1,28 @@
+id: mn-olmsted-rochester-accela-licenses
+name: City of Rochester Accela City Licensing Search
+records: licenses
+trades:
+  - hvac
+  - gas
+  - plumbing
+  - construction-trades
+  - public-work
+  - landscaping
+  - contractor
+url: https://aca-prod.accela.com/ROCHESTER/Cap/CapHome.aspx?module=City_Licensing&TabName=City_Licensing
+parent_url: https://www.rochestermn.gov/business-development/business-contractor-licenses-permits/trade-contractor-licenses/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access portal (ROCHESTER tenant,
+  City_Licensing module). Guest-accessible General Search with no login or
+  CAPTCHA required. Covers City of Rochester annual trade and contractor
+  licenses including HVAC Contractor, HVAC Master Installer, Sewer & Drain,
+  Sidewalk & Driveway (asphalt/cement), Sign Erector, and Tree Care.
+  Searchable by Record Number, Record Type, Start/End Date, License Type,
+  Name of Business, First/Last Name, and Street Address/City/State/Zip. A
+  parallel Licenses module search is also exposed at
+  https://aca-prod.accela.com/ROCHESTER/Cap/CapHome.aspx?module=Licenses&TabName=HOME.
+enabled: false

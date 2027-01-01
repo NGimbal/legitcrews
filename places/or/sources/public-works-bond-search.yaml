@@ -1,0 +1,13 @@
+id: or-public-works-bond-search
+name: "CCB public works bonded contractors"
+records: licenses
+trades:
+  - public-work
+url: "https://search.ccb.state.or.us/search/pwbond_search.aspx"
+parent_url: "https://search.ccb.state.or.us/search/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Official CCB lookup for contractors not licensed with the CCB who hold a public works bond. Search by business name, contractor name, phone number or CCB ID."
+enabled: false

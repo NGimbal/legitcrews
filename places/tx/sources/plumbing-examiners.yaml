@@ -1,11 +1,13 @@
 id: tx-plumbing-examiners
-name: Plumber licenses
+name: "TSBPE Public License Search"
+records: licenses
 trades:
   - plumbing
-url: https://tsbpe.texas.gov/license-lookup/
+  - gas
+url: "https://vo.licensing.hpc.texas.gov/datamart/selSearchType.do"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
-notes: Check whether the board offers a bulk file
+checked: opened
+notes: "Opened December 29, 2026. Texas Health Professions Council Versa Online portal used by the Texas State Board of Plumbing Examiners for real-time lookup by name, license type, license number, city or county. Replaces the old tsbpe.texas.gov/license-lookup/ URL which returned 404. Prefer TSBPE's free daily CSV downloads on tsbpe.texas.gov/free-licensee-list/ for bulk ingestion."
 enabled: false

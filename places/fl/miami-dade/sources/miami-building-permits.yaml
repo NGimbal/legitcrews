@@ -7,6 +7,6 @@ url: https://datahub-miamigis.opendata.arcgis.com/datasets/MiamiGIS::building-pe
 format: csv
 schedule: weekly
 access: unchecked
-checked: seen
-notes: Permits since 2014. Reloads daily. Lists contractors
+checked: opened
+notes: "City of Miami Open Data GIS dataset 'Building Permits Since 2014' (CC BY 4.0), checked December 29, 2026. 240,548 rows covering permits issued by the City of Miami Building Department (records from 2012/2014 through December 2026). Reloads daily. Lists permit number, application number, status, trade/scope, valuation, address, folio and contractor name, address, city and zip."
 enabled: false

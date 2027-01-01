@@ -1,0 +1,30 @@
+id: pa-cumberland-closed-permits-live-api
+name: Cumberland County Closed Building Permits Current Year (ArcGIS REST API)
+records: permits
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://gis.ccpa.net/arcgiswebadaptor/rest/services/Property_Assessment/Building_Permit_Closed_Current_Year_Live_Table/FeatureServer/8
+parent_url: https://open-data-ccpa.hub.arcgis.com/
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public ArcGIS Server 11.3 REST live table
+  (Building Permit Closed Current Year Live Table) maintained by Cumberland
+  County Property Assessment across all municipalities. No login or CAPTCHA
+  required; supports JSON, GeoJSON, and CSV queries with pagination
+  (maxRecordCount: 2000). Verified 4,657 rows for the current year. Fields:
+  ObjectID, PID, PIN, PERMIT_CLASS, STATUS_TYPE, ISSUE_DATE, REVIST_DATE,
+  VISIT_DATE, COMPLETE_DATE, COMMENT (work description, e.g. ROOF MOUNTED
+  SOLAR, NEW FURNACE), COMPANY (sampled values such as OFFICE, ROOF OVER PATIO,
+  FURNACE indicate short project category labels rather than contractor names),
+  MUNICIPALITY_NAME, AssesorAssignment, AgEasement_Status. Does not include
+  contractor names or license numbers.
+enabled: false

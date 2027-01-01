@@ -1,0 +1,13 @@
+id: ia-electrical-licenses
+name: Electrical Examining Board license search
+records: licenses
+trades:
+  - electrical
+url: https://dps-eeb.my.site.com/LicenseSearchPage
+parent_url: https://dial.iowa.gov/i-need/records
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Electrical Examining Board public license lookup (Salesforce portal linked from iowaelectrical.gov and DIAL). Search by first/last name, business name, city, state, Iowa county, license status, license type, or six-digit license number. Covers Electrical Contractor, Residential Electrical Contractor, Class A/B Master, Residential Master, Class A/B Journeyman, Residential Electrician, Apprentice, Special Electrician, and Unclassified Person."
+enabled: false

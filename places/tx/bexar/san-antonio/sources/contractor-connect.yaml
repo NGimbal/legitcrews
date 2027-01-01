@@ -1,0 +1,18 @@
+id: tx-bexar-san-antonio-contractor-connect
+name: DSD Contractor Connect directory
+records: licenses
+trades:
+  - construction-trades
+  - general
+  - home-improvement
+  - electrical
+  - hvac
+  - plumbing
+url: https://www.sanantonio.gov/DSD/Online/ContractorConnect
+parent_url: https://www.sa.gov/Directory/Departments/DSD/Contractor/Find-a-Contractor
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. City of San Antonio DSD public Contractor Connect lookup allowing searches by trade and tier (Registered, Registered Plus, Premier) for building, electrical, mechanical and plumbing contractors. Includes expired city registrations for reference alongside active registrants."
+enabled: false

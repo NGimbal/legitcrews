@@ -1,0 +1,17 @@
+id: sd-minnehaha-sioux-falls-css-public-search
+name: Customer Self Service (EnerGov) public search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://css.siouxfalls.gov/energov_prod/selfservice/#/search
+parent_url: https://css.siouxfalls.gov/energov_prod/selfservice/#/home
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Tyler EnerGov Customer Self Service (CSS) Angular SPA public records search. Allows unauthenticated search of permits, plans, inspections, code cases, requests and licenses, with filter and export options. Use the Excel contractor roster and DataWorks/EPL permit sources for bulk collection."
+enabled: false

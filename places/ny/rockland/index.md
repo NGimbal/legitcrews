@@ -25,6 +25,25 @@ offices:
   - name: Suffern
     topic: permits
     url: "https://suffernny.gov/departments/building-department/"
+photos:
+  - file: ./photo-1.jpg
+    alt: "View from Hook Mountain in Hook Mountain State Park, overlooking the Hudson River, in November 2015."
+    author: "Mark Wyman"
+    license: "CC BY 2.0"
+    license_url: "https://creativecommons.org/licenses/by/2.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:Hook_Mountain_Nov2015.jpg"
+  - file: ./photo-2.jpg
+    alt: "Cherry Lane Elementary School, a National Blue Ribbon School, in Airmont, NY."
+    author: "Zjacomow"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:Cherry_Lane_School.JPG"
+  - file: ./photo-3.jpg
+    alt: "Views over Town of Clarkstown, Rockland County, NY."
+    author: "Alexisrael"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:Clarkstown_NY_Landscape.JPG"
 ---
 
 Rockland County's Consumer Protection office licenses contractors across the county. Its online dashboard updates every night.

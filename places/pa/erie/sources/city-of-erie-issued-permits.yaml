@@ -1,0 +1,21 @@
+id: pa-erie-city-of-erie-issued-permits
+name: City of Erie Monthly Issued Permits (eCode360)
+records: permits
+trades: [contractor, general, electrical, plumbing, hvac, roofing, gas, fire-protection, home-improvement]
+url: https://ecode360.com/documents/pub/ER3969/Misc._Documents?subCategory=Permits+Issued
+parent_url: https://www.erie.pa.us/departments/economic_development/bureau_of_building_standards_and_safety/commercial_permits.php
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl (both the eCode360 index page and the
+  November 2026 PDF at ecode360.com/ER3969/document/753310701.pdf). No login or
+  CAPTCHA required. Hosts 107 monthly PDF reports covering 2018-01 through
+  2026-11, posted monthly around the first week of the following month. The
+  15-page November 2026 PDF contains 413 permit rows with columns: Permit,
+  Owner, Property (street address), Contractor (company name or OWNER; no
+  license number), Alteration (e.g., FURNACE, PLUMBING, ELECTRICAL, ADN/ALT-R,
+  FENCE, DEMO-ACCES, PARK LOT), Total Cost, Fee, Index # (parcel), Issued date,
+  and R/C (RES/COMM).
+enabled: false

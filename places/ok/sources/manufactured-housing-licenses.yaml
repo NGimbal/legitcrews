@@ -1,0 +1,13 @@
+id: ok-manufactured-housing-licenses
+name: "Manufactured Housing & Dealer License Lookup"
+records: licenses
+trades:
+  - registered-installer
+url: "https://okus-oumvdmhc.ongovcore.com/public/verify-professional-license"
+parent_url: "https://oklahoma.gov/oumvdmhc.html"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public license verification portal for the Oklahoma Used Motor Vehicle, Dismantler, and Manufactured Housing Commission. Supports searching business and individual licensees (including manufactured home dealers and installers) by name, license number or location, plus full all-licensee listing links."
+enabled: false

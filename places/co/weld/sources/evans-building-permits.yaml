@@ -1,0 +1,16 @@
+id: co-weld-evans-building-permits
+name: City of Evans — Building Permits Portal (Citizenserve)
+records: permits
+trades: [general, construction-trades, electrical, plumbing, hvac, roofing, home-improvement]
+url: https://www.citizenserve.com/cityofevans
+parent_url: https://www.evanscolorado.gov/building-business-development/building-and-renovating/building-permit-applications/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. Redirects to Citizenserve installationid=143
+  (https://www.citizenserve.com/Portal/?installationid=143) behind an automated request
+  verification check ("Verifying your request..."). Evans transitioned all contractor
+  building permit submissions to Citizenserve on May 19, 2025.
+enabled: false

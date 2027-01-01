@@ -1,0 +1,20 @@
+id: fl-indian-river-revoked-suspended-licenses-pdf
+name: Indian River County / Vero Beach Revoked and Suspended Contractor Licenses
+records: licenses
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+  - contractor
+url: https://indianriver.gov/Document%20Center/Services/Building%20and%20Facilities%20Services/Building%20Division/Revoked_Suspended_License-04-22-26.pdf
+parent_url: https://indianriver.gov/services/building_and_facilities_services/building_division/contractor_license/index.php
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public 4-page PDF (no login, no CAPTCHA) updated April 22, 2026 by the Construction Board of Adjustment and Appeals. Lists 19 disciplinary entries from 2005 through October 2025 across five sections: License Revocation, License Temporarily Suspended, Permit Privileges Temporarily Suspended, Permit Privileges Permanently Revoked, and Future Registrations Permanently Revoked. Fields include action date, company name, qualifier name, address (on 2025 entries), IRC competency card number, and Florida DBPR state license number. Filename includes a date stamp, so check the Building Division Document Center for newer revisions.
+enabled: false

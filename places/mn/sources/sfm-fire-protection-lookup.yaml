@@ -1,0 +1,13 @@
+id: mn-sfm-fire-protection-lookup
+name: "State Fire Marshal fire protection license lookup"
+records: licenses
+trades:
+  - fire-protection
+url: "https://mnfiremarshal.imagetrendlicense.com/lms/public/portal#/lookup"
+parent_url: "https://dps.mn.gov/divisions/sfm/services/licensing-and-permits/fire-sprinklers"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. ImageTrend LMS public lookup for Minnesota State Fire Marshal licensed fire protection (sprinkler) contractors, managing employees and journeyman sprinkler fitters under Minn. Stat. ch. 299M. Inactive contractors do not appear; enter numeric digits only when searching by license number (for example, '155' for 'L155'). No bulk download is posted."
+enabled: false

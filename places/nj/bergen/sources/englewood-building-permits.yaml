@@ -1,0 +1,13 @@
+id: nj-bergen-englewood-building-permits
+name: City of Englewood building permit search
+records: permits
+trades:
+  - contractor
+url: https://www.sdlportal.com/towns/nj/bergen/englewood/search?st=permit
+parent_url: https://cityofenglewood.org/163/Building-Regulations
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public Spatial Data Logic (SDL Portal) permit search for the City of Englewood; accessible without login or CAPTCHA (free account optional for applications and inspection requests). Supports simple search by permit number (pn:), control number (cn:), or street name, and Advanced Search by keywords, permit issued dates, user groups, Block/Lot, and street location. Verify on a live search result whether contractor names appear on individual permit detail records."
+enabled: false

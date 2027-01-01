@@ -1,0 +1,15 @@
+id: ia-plumbing-mechanical-licenses
+name: Plumbing & Mechanical Systems Board license search
+records: licenses
+trades:
+  - plumbing
+  - hvac
+  - gas
+url: https://amanda-portal.idph.state.ia.us/adpereh/portal/#/public/public-search
+parent_url: https://dial.iowa.gov/i-need/records
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Iowa Regulatory Licensing (AMANDA) public search for the Plumbing & Mechanical Systems Board (PMSB). Search by license number, facility/business name, individual name, program, program detail, classification, status, or city. Covers plumbing, HVAC/R, hydronics, sheet metal, and mechanical contractors and technicians, medical gas piping certifications, and backflow prevention assembly testers."
+enabled: false

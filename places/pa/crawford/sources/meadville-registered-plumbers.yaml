@@ -1,0 +1,13 @@
+id: pa-crawford-meadville-registered-plumbers
+name: City of Meadville Registered Plumbers List
+records: licenses
+trades:
+  - plumbing
+url: "https://www.cityofmeadville.org/Document_Center/P&Z%20Dept/Forms,%20Permits,%20&%20Apps/Plumber%20License/Registered%20Plumbers%202025%20-%20Website.pdf?t=202501101142240"
+parent_url: "https://www.cityofmeadville.org/forms_permits___applications/index.php"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. 1-page PDF hosted on Meadville's Revize Document Center (redirects to cms2.revize.com); no login or CAPTCHA required. Contains a clean 3-column table with 23 licensed plumbers (20 Master, 2 Journeyman, 1 Master / Journeyman) and fields: PLUMBERS NAME, PLUMBER TYPE, CITY LICENSE # (e.g., M-2501 through M-2520, J-2501, MJ-2501). Plumber registrations renew annually before December 31 under Article 1707, so a scraper should inspect the parent Document Center page under 'Planning, Zoning, & Building Permits > Plumber License' to pick up newer annual PDF filenames."
+enabled: false

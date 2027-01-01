@@ -1,0 +1,13 @@
+id: md-licensed-tree-experts
+name: "Maryland DNR Licensed Tree Experts search"
+records: licenses
+trades:
+  - landscaping
+url: "https://dnr.maryland.gov/forests/Pages/licensed-tree-experts.aspx"
+parent_url: "https://dnr.maryland.gov/forests/Pages/programapps/newtreeexpert.aspx"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public search portal run by the Maryland Department of Natural Resources Forest Service for Licensed Tree Experts. Searchable by company name, county or last name; returns names and addresses of active licensed tree experts in a popup results window."
+enabled: false

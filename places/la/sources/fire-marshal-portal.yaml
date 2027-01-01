@@ -1,0 +1,15 @@
+id: la-fire-marshal-portal
+name: "State Fire Marshal licensing and plan review portal"
+records: licenses
+trades:
+  - fire-protection
+  - low-voltage
+  - registered-installer
+url: "https://lsfm.epr.community/login"
+parent_url: "https://www.lasfm.org/licensing/"
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Unified OSFM portal for Life Safety and Property Protection licenses (fire sprinklers, fire alarms, suppression systems, security alarms, locking, conveyance devices), commercial plan reviews, and permits. The legacy public search URL (lasfm.louisiana.gov/FrontOffice/SearchSpecialServicesPublic.aspx) redirects here, and sign-in is required. Manufactured housing licensing transfers to LSLBC on January 1, 2027 under Act 765 of 2026."
+enabled: false

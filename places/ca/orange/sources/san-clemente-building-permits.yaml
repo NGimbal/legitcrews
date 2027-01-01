@@ -1,0 +1,12 @@
+id: ca-orange-san-clemente-building-permits
+name: City of San Clemente — eTRAKiT Permit Search
+records: permits
+trades: [general, electrical, plumbing, hvac, roofing, fire-protection, construction-trades]
+url: "https://cdweb.san-clemente.org/etrakit/Search/Permit.aspx"
+parent_url: "https://www.sanclemente.gov/248/Building-Services"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of San Clemente CentralSquare eTRAKiT public permit search portal. Supports unauthenticated search by Permit No, Address, or Status (with % wildcard) and includes Permits, Projects, Contractor, Properties, and Inspections tabs."
+enabled: false

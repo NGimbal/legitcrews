@@ -1,0 +1,12 @@
+id: ca-orange-anaheim-building-permits-api
+name: City of Anaheim — Accela Building Permits ArcGIS API
+records: permits
+trades: [general, electrical, plumbing, hvac, roofing, fire-protection, construction-trades]
+url: "https://services3.arcgis.com/hPs600I3X0RTaaaq/arcgis/rest/services/Accela_Building_Permits/FeatureServer/0"
+parent_url: "https://main-anaheim.opendata.arcgis.com/datasets/bc02b0c8c493471484c2fb93a0e71950_0"
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Live ArcGIS FeatureServer REST API (Accela Building Permits, layer 0) for City of Anaheim; no login or CAPTCHA required. Supports JSON, GeoJSON, and PBF queries (maxRecordCount: 2000). Verified 193,533 records (returnCountOnly=true) with Data Last Edit Date 12/30/2026 3:00:47 AM (daily updates). Fields include casenumber, casestatus, address, description, applicationreceived, permitissued, permitfinalized, parcel, comres, jobvaluation, ownerbuilder, plancheck, typeofwork, contractorsname, and contractorsphone (no CSLB license number column)."
+enabled: false

@@ -1,0 +1,27 @@
+id: mo-cape-girardeau-jackson-issued-permits
+name: City of Jackson Monthly Issued Building Permits Archive (PDF)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://www.cityofjacksonmo.gov/Archive.aspx?AMID=36
+parent_url: https://www.cityofjacksonmo.gov/193/Issued-Permits
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via CivicEngage Archive Center (AMID=36). No login
+  and no CAPTCHA required. Lists 145 monthly issued building permit PDFs from
+  2014 / January 2015 through November 2026 (Archive.aspx?ADID=265). Opened
+  November 2026 PDF (3 pages, 36 permits, $2,007,131.36 total valuation):
+  recent 2024-2026 CivicGov-generated PDFs contain Permit Date, Permit Number,
+  Location, Owner Name, Owner Address, Permit Type (Residential/Commercial),
+  Permit Use (New Single Family Residential, Remodel/Addition, Electrical /
+  Plumbing / Mechanical, Fence, Deck, Pool/Spa, etc.), and Project Value, but
+  omit contractor name and license number (older 2016-2023 reports included
+  Primary Contractor and Status).
+enabled: false

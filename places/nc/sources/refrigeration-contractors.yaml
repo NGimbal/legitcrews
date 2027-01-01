@@ -1,0 +1,11 @@
+id: nc-refrigeration-contractors
+name: "Refrigeration contractors"
+trades:
+  - hvac
+url: "https://ncrefrigerationboard.arlsys.com/Public/Search"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. ARLS public license search for the NC State Board of Refrigeration Contractors covering commercial, industrial, service and transport refrigeration licenses. No bulk download link is posted on the portal."
+enabled: false

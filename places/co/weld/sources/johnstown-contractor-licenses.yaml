@@ -1,0 +1,17 @@
+id: co-weld-johnstown-contractor-licenses
+name: Town of Johnstown — Contractor Search (Legacy eTRAKiT)
+records: licenses
+trades: [general, construction-trades, roofing, hvac, electrical, plumbing]
+url: https://jcol.csqrcloud.com/community-etrakit/Search/aec.aspx
+parent_url: https://johnstownco.gov/212/Building-Permits
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. Legacy CentralSquare eTRAKiT "Search
+  Contractors" page opens without login and with no CAPTCHA (Search By, Search Operator,
+  Search Value). Note: Johnstown moved new contractor credentials and building permits
+  to GovWell (https://app.govwell.com/johnstown-co) on December 7, 2026, so eTRAKiT
+  primarily reflects legacy contractor records.
+enabled: false

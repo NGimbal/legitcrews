@@ -1,0 +1,25 @@
+id: pa-bucks-bristol-township-building-permits
+name: Bristol Township Building Permits (Tyler EnerGov)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://bristoltownshippa-energovweb.tylerhost.net/apps/selfservice/bristoltownshippaprod#/search
+parent_url: https://www.bristoltwppa.gov/385/Permits-Licenses
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler EnerGov Citizen Self Service
+  (bristoltownshippaprod) public information search for Bristol Township. No
+  login or CAPTCHA observed on the public search page. Supports filtering by
+  Permit, Plan, and Inspection with Exact Phrase, Advanced filters, and built-in
+  Export ("Export first 1000 Results (default)" and "Export Current View").
+  Covers residential and commercial UCC building, electrical, plumbing,
+  mechanical, and zoning permits; verify during scraper build whether contractor
+  names and license numbers are included in exported permit rows.
+enabled: false

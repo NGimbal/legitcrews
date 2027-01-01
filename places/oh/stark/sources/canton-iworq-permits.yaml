@@ -1,0 +1,19 @@
+id: oh-stark-canton-iworq-permits
+name: City of Canton iWorQ Building Permits
+records: permits
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - construction-trades
+url: https://cantonoh.portal.iworq.net/CANTONOH/permits/600
+parent_url: https://cantonoh.portal.iworq.net/portalhome/cantonoh
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public iWorQ permit search portal (no login or CAPTCHA required to search; uses CSRF token on form submissions). Covers building, electrical, mechanical, plumbing, demolition, and plan review permits created October 1, 2025 onward (earlier permits are not online). Searchable by dropdown filter plus Start Date and End Date; table columns: Permit #, Permit Type, Parcel Address, Status, Request An Inspection, and View. Check detail view during scraper build to confirm whether contractor name and license number appear on permit detail pages."
+enabled: false

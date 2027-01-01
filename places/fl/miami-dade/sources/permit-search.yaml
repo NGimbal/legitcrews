@@ -1,0 +1,13 @@
+id: fl-miami-dade-permit-search
+name: RER Building Permit Selection Menu
+records: permits
+trades:
+  - contractor
+url: https://www.miamidade.gov/Apps/RER/ePermittingMenu/Home/Permits
+parent_url: https://www.miamidade.gov/global/economy/building/online-services.page
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Public e-Permitting lookup portal for unincorporated Miami-Dade County, checked December 29, 2026. Supports Permit History Inquiry, Permit Inspection History, Permit Project Status, Permit Inspection Holds, Open Master Permits by address, Open Permits by Folio and Contractor Permit Inquiry (enter C or T followed by the contractor or qualifier number)."
+enabled: false

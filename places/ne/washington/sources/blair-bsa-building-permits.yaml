@@ -1,0 +1,26 @@
+id: ne-washington-blair-bsa-building-permits
+name: City of Blair BS&A Online building permit search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=3260
+parent_url: https://bsaonline.com/?uid=3260
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public BS&A Online Building Department Record Search
+  for City of Blair (uid=3260; no login or CAPTCHA on search page; displays BS&A
+  Online Terms of Use notice). Supports lookup by Record Number, Address or
+  Parcel Number for residential and commercial building, electrical, mechanical,
+  plumbing, roofing and miscellaneous permits. Confirm in a browser whether
+  record details expose contractor name, license number, valuation and
+  inspection history.
+enabled: false

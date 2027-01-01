@@ -1,0 +1,20 @@
+id: co-larimer-fort-collins-building-permits-portal
+name: City of Fort Collins building permits search (Accela)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - gas
+  - hvac
+  - roofing
+  - fire-protection
+  - construction-trades
+url: https://accela-aca.fcgov.com/CitizenAccess/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://www.fortcollins.gov/Business/Permits-and-Licensing/Building-Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Accela Citizen Access Building module with no login or CAPTCHA required. Covers building permits from 1983 to present (default Start Date filter 2015–present); searchable by Start/End Date, Permit/Record Number, Permit/Record Type, Record Status, Project Name (Subdivision), Address, Parcel #, Contractor Business Name, First/Last Name, and City License #. Permit records link to public LicenseeDetail.aspx pages showing License Type, License Number, Name, Business Name, Business License Number/Expiration, Issue/Expiration Dates, Insurance Company, and license notices.
+enabled: false

@@ -1,12 +1,16 @@
 id: ar-contractors
-name: Contractors
+name: Arkansas Contractors Licensing Board search
+records: licenses
 trades:
   - general
   - home-improvement
   - roofing
-url: https://aclb.arkansas.gov/
+  - contractor
+url: "https://aclb.labor.arkansas.gov/clbsearch.php"
+parent_url: "https://labor.arkansas.gov/licensing/arkansas-contractors-licensing-board/find-a-licensed-contractor/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Official Arkansas Contractors Licensing Board search portal covering commercial contractors ($50,000+), commercial subcontractor registrations, residential builders, residential remodelers, home improvement contractors (over $2,000), and residential roofing registrations (over $2,000). Page links directly to the nightly bulk CSV roster (latestroster.csv)."
 enabled: false

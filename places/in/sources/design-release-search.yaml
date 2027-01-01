@@ -1,0 +1,13 @@
+id: in-design-release-search
+name: State building plan project activity
+records: permits
+trades:
+  - contractor
+url: https://www.in.gov/dhs/building-plan-review/project-activity-includes-real-time-plan-submissions-and-releases
+parent_url: https://www.in.gov/dhs/building-plan-review/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: Department of Homeland Security plan review. It covers projects that need a state construction design release, which are mostly commercial and public buildings, not one and two family homes. The report links to each design release and variance for a project. On 2026-12-29 the page said search by date range was unavailable, so only a project number search worked. Local building permits are not in it. Indiana has no statewide permit dataset.
+enabled: false

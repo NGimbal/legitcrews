@@ -1,0 +1,15 @@
+id: oh-ocilb-company-lookup
+name: "OCILB company licensee lookup"
+records: licenses
+trades:
+  - electrical
+  - plumbing
+  - hvac
+url: "https://companylicenseelookup.com.ohio.gov/"
+parent_url: "https://elicense4.com.ohio.gov/lookup/licenselookup.aspx"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Looks up OCILB-licensed commercial trade contractors by contracting company name (partial or exact match) rather than individual license holder name."
+enabled: false

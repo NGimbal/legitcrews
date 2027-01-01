@@ -1,0 +1,17 @@
+id: ar-benton-centerton-bsa-permits
+name: Centerton BS&A Online Building Permit Search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=2563
+parent_url: https://bsaonline.com/?uid=2563
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Centerton BS&A Online Building Department Record Search (uid=2563). Publicly accessible without login or CAPTCHA; searchable by Record Number, Name, Address, or Parcel Number. Subject to BS&A Online Terms of Use."
+enabled: false

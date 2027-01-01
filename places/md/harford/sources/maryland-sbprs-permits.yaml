@@ -1,0 +1,21 @@
+id: md-harford-maryland-sbprs-permits
+name: Maryland Statewide Building Permit Data (HB1193) — Harford County
+records: permits
+trades: [general, contractor, home-improvement]
+url: https://opendata.maryland.gov/resource/bjy7-trsw.json
+parent_url: https://opendata.maryland.gov/d/bjy7-trsw
+format: api
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Socrata REST API (also downloadable as CSV/XLSX)
+  published by the Maryland Department of Planning under HB1193, licensed
+  Public Domain, updated monthly, covering 2025 to present. No login or CAPTCHA
+  required. Filter by county='HARF' — 6,182 Harford County rows as of December
+  30, 2026 (4,455 unincorporated Harford County, 892 Aberdeen, 564 Havre de
+  Grace, 271 Bel Air). 30 columns including permit_no, muni, acctid,
+  permit_issue_date, use_occupancy_date, permit_status, permit_type,
+  permit_class, building_use, job_cost_amt, desc_work, total_sqft, and
+  site_address; does not include contractor name or license number.
+enabled: false

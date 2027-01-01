@@ -1,0 +1,21 @@
+id: pa-lancaster-city-plumbing-licenses
+name: City of Lancaster Plumbing & Specialty Licenses (CityView)
+records: licenses
+trades:
+  - plumbing
+  - fire-protection
+  - contractor
+url: https://cityview.cityoflancasterpa.gov/
+parent_url: https://www.cityoflancasterpa.gov/services/permits-licensing/cityview/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Harris CityView web portal launched March 30, 2026 for City of
+  Lancaster Plumbing & Other Specialty Licenses (Master, Journeyman, and Apprentice Plumber
+  licenses under Chapter 215; fire alarm/fire licenses; business registrations). Portal home
+  references "Contractor Search" under Plumbing License and "License Search" under License,
+  but /License/Locator redirects to /Account/Logon (requires account registration/login; no
+  anonymous public roster or bulk download). /Property/Locate loads without login.
+enabled: false

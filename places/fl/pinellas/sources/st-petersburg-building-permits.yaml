@@ -1,0 +1,20 @@
+id: fl-pinellas-st-petersburg-building-permits
+name: St. Petersburg Click2Gov Building Permits
+records: permits
+trades:
+  - construction-trades
+  - electrical
+  - fire-protection
+  - gas
+  - general
+  - hvac
+  - plumbing
+  - roofing
+url: https://stpe-egov.aspgov.com/Click2GovBP/index.html
+parent_url: https://www.stpete.org/business/building_permitting/building_permits.php
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of St. Petersburg Construction Services and Permitting Division uses Click2Gov (stpe-egov.aspgov.com/Click2GovBP/) for online building permit lookups and status checks. Page is gated by an image/audio CAPTCHA challenge before search loads, blocking unattended automated scraping. St. Petersburg GeoHub (geohub-csp.opendata.arcgis.com) does not publish a public building permits FeatureServer."
+enabled: false

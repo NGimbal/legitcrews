@@ -1,0 +1,22 @@
+id: nj-burlington-evesham-permits
+name: Evesham Township Permit Portal (SDL Portal)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - home-improvement
+url: https://www.sdlportal.com/towns/nj/burlington/eveshamtwp
+parent_url: https://evesham-nj.org/departments/construction
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Spatial Data Logic (SDL Portal) citizen portal for
+  Evesham Township (Marlton), Burlington County's largest municipality. Both the
+  town landing page and /search redirect to /login, requiring a free registered
+  SDL Portal account to search construction permits or schedule inspections.
+enabled: false

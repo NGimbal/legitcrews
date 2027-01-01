@@ -1,0 +1,21 @@
+id: fl-broward-contractor-licenses
+name: BCS Contractor License Search
+records: licenses
+trades:
+  - construction-trades
+  - contractor
+  - electrical
+  - gas
+  - general
+  - hvac
+  - low-voltage
+  - plumbing
+  - roofing
+url: https://dpepp.broward.org/BCS/Default.aspx?PossePresentation=SearchForContractorLicense
+parent_url: https://www.broward.org/Building
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened on December 29, 2026. Public POSSE portal (no login required) operated by the Broward County Building Code Division. Supports three search methods: Contractor First and Last Name, CC Number (Certificate of Competency number), or Contracting Firm / Company Name (supports '%' wildcard partial searches, e.g., '%Broward%'). Covers county-certified contractors and journeymen issued Certificates of Competency under Chapter 9 of the Broward County Code of Ordinances (Central Examining Board Divisions I and II). Broward County GeoHub (geohub-bcgis.opendata.arcgis.com) does not publish a bulk contractor license dataset (the BrowardBusinessRegistry FeatureServer contains local business tax receipts, not contractor competency licenses), and the BCS ArcGIS REST folder on bcgishub.broward.org returns error 499 (Token Required)."
+enabled: false

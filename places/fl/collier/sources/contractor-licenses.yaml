@@ -1,0 +1,29 @@
+id: fl-collier-contractor-licenses
+name: Collier County GMCD Contractor License Lookup (CityView)
+records: licenses
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - low-voltage
+  - gas
+  - construction-trades
+  - contractor
+url: https://cvportal.collier.gov/CityViewWeb/License/Locator?licenseType=B
+parent_url: https://cvportal.collier.gov/cityviewweb
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Harris CityView public portal (GMCD Public Portal;
+  moved from cvportal.colliercountyfl.gov to cvportal.collier.gov/cityviewweb).
+  Covers Collier County local certificates of competency, journeyman cards, and
+  registered state-certified contractors (also used by the City of Naples). No
+  login required for public status, fees, and insurance lookup, but direct
+  access to the License Locator endpoint is gated by a CAPTCHA challenge (page
+  title returns "Captcha"). Weekly scheduled maintenance occurs Thursday
+  nights. No bulk CSV or API contractor roster is published.
+enabled: false

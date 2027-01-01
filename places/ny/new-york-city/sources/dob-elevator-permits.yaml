@@ -1,0 +1,13 @@
+id: ny-nyc-dob-elevator-permits
+name: NYC DOB NOW Elevator Permit Applications (2026)
+records: permits
+trades:
+  - construction-trades
+url: https://data.cityofnewyork.us/resource/kfp4-dz4h.json
+parent_url: https://data.cityofnewyork.us/Housing-Development/DOB-NOW-Build-Elevator-Permit-Applications/kfp4-dz4h
+format: api
+schedule: weekly
+access: allowed
+checked: opened
+notes: Live NYC Open Data Socrata feed of DOB NOW elevator permits with applicant business name, license number, official job number, linked electrical permit number, BIN, BBL, and estimated cost.
+enabled: true

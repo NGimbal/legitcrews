@@ -1,0 +1,23 @@
+id: co-adams-commerce-city-contractor-licenses
+name: Commerce City eTRAKiT Contractor License Search
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://comc.csqrcloud.com/community-etrakit/Search/aec.aspx
+parent_url: https://www.c3gov.com/Business-Development/Building-Permits-Inspections/Step-2-Permit-Application-Contractor-Licensing-Reviews
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare eTRAKiT public contractor (AEC) search
+  portal for Commerce City; no login or CAPTCHA on initial form. Supports Search By,
+  Search Operator, and Search Value queries. Covers Class A, B, C, Plumbing,
+  Electrical, Mechanical, Roofing, and Specialty contractor licenses. Note that
+  Commerce City's permit search (/Search/permit.aspx) redirects to login.
+enabled: false

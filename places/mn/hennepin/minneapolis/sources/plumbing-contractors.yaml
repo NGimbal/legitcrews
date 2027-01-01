@@ -1,0 +1,14 @@
+id: mn-hennepin-minneapolis-plumbing-contractors
+name: CPED licensed plumbing contractors
+records: licenses
+trades:
+  - plumbing
+  - gas
+url: https://publish.smartsheet.com/a4a56e36f3b745d0a3edf79ec2436b56
+parent_url: https://www.minneapolismn.gov/business-services/licenses-permits-inspections/business-licenses/contractors/licensed-contractors/plumbing/
+format: web-page
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Published Smartsheet table embedded on the City of Minneapolis Plumbing Contractors page. 406 active TLIC rows on December 29, 2026 (up to TLIC26333). Fields are License #, Name, Address, City, State, Zip, Telehone (city typo) and Email Address. Prefer this live Smartsheet over the older Open Data ArcGIS table Plumber_Gas_Specific/FeatureServer/0 (415 rows, last edited May 21, 2026)."
+enabled: false

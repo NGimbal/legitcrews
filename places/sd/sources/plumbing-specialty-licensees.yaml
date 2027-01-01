@@ -1,0 +1,14 @@
+id: sd-plumbing-specialty-licensees
+name: "Plumbing specialty licensees roster"
+trades:
+  - plumbing
+  - registered-installer
+  - landscaping
+url: "https://dlr.sd.gov/plumbing/documents/list_of_specialty_licensees.pdf"
+parent_url: "https://dlr.sd.gov/plumbing/consumer_info.aspx"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. 60-page PDF revised October 23, 2026 on the Plumbing Commission consumer information page. Covers specialty contractors and installers for appliances, sewer and water, water conditioning, manufactured and mobile homes, and underground irrigation. Columns: City, License Type, Name and Expiration Date."
+enabled: false

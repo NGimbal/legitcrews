@@ -1,0 +1,21 @@
+id: md-dorchester-cambridge-contractor-registrations
+name: City of Cambridge OpenGov Trade Contractor Registrations
+records: licenses
+trades:
+  - electrical
+  - plumbing
+  - hvac
+url: https://cicambridgemd.portal.opengov.com/categories/1071
+parent_url: https://www.choosecambridge.com/153/Building-Safety-Services
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Cambridge Building Safety Services OpenGov
+  (ViewpointCloud) category includes Electrical Registration, Plumbing
+  Registration, and HVAC/Mechanical Registration records. Public search is
+  available at /search by location or record number without login
+  (reCAPTCHA/Turnstile configured), though no standalone public licensee roster
+  or CSV export is published.
+enabled: false

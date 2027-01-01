@@ -1,0 +1,13 @@
+id: wi-milwaukee-milwaukee-plumbing-contractors
+name: DNS approved plumbing contractors
+records: licenses
+trades:
+  - plumbing
+url: https://city.milwaukee.gov/ImageLibrary/Groups/dnsAuthors/PlumbingSection/Licensed-Plumbers-in-Milwaukee1.pdf
+parent_url: https://city.milwaukee.gov/DNS/permits/LicensedContractors
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "PDF roster published by the DNS Plumbing Inspection Section. Opened December 29, 2026 (titled 'Approved Plumbers (As of October 2025)'): 9 pages, ~300 approved plumbing contractors. Columns: Business Name, License Type (Plumbing), Address Line 1, City, Last Name, First Name, E-mail. State plumbing licensing is maintained by Wisconsin DSPS."
+enabled: false

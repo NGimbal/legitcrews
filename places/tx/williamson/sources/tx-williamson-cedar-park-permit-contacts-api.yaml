@@ -1,0 +1,26 @@
+id: tx-williamson-cedar-park-permit-contacts-api
+name: City of Cedar Park permit contractor contacts (ArcGIS FeatureServer)
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - electrical
+  - general
+  - hvac
+  - landscaping
+  - plumbing
+  - roofing
+url: https://gis.cedarparktexas.gov/hosted/rest/services/Hosted/DEVSERV_MPN/FeatureServer/1
+parent_url: https://www.cedarparktexas.gov/163/Building-Permits-Inspections
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via ArcGIS REST query API (f=json). Companion table
+  ("MPN Contacts") to Cedar Park's DEVSERV_MPN permit FeatureServer with no
+  login and no CAPTCHA. 90,951 contact rows, maxRecordCount 2000. Fields:
+  objectid, projectnumber, businessname, contactname, type (e.g., Contractor,
+  Plumber, Applicant), officephone, mobilephone, homephone. Joins to
+  DEVSERV_MPN/FeatureServer/0 on projectnumber.
+enabled: false

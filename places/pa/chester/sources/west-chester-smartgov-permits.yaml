@@ -1,0 +1,18 @@
+id: pa-chester-west-chester-smartgov-permits
+name: Borough of West Chester SmartGov Permit Portal
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - contractor
+url: https://bor-westchester-pa.smartgovcommunity.com/Public/Home
+parent_url: https://west-chester.com/131/Building-Housing-Code-Enforcement
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Granicus SmartGov Public Portal for residential and commercial building and trade permits in the Borough of West Chester. Public home page loads without CAPTCHA, but ApplicationHome only exposes applicant-scoped views (My Applications, My Inspections, Apply Online, Pay Online) requiring login and ReportsView currently lists no public permit reports."
+enabled: false

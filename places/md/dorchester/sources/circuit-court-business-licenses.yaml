@@ -1,0 +1,21 @@
+id: md-dorchester-circuit-court-business-licenses
+name: Maryland Judiciary Business Licenses Online (Dorchester County)
+records: licenses
+trades:
+  - general
+  - contractor
+  - construction-trades
+url: https://jportal.mdcourts.gov/license/index_disclaimer.jsp
+parent_url: https://www.mdcourts.gov/clerks/dorchester/business
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Maryland Judiciary public portal for Clerk of the
+  Circuit Court business licenses, including annual Dorchester County
+  Construction Licenses (May 1 to April 30 license year) for commercial and
+  new-building contractors. Requires accepting the Maryland Access Rule (Rules
+  16-1001 through 16-1011) disclaimer before querying; no bulk export is
+  available.
+enabled: false

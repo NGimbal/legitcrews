@@ -1,0 +1,24 @@
+id: fl-citrus-crystal-river-bsa-permits
+name: City of Crystal River BS&A Online Building Permits
+records: permits
+trades:
+  - contractor
+  - general
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=2285
+parent_url: https://bsaonline.com/Home/MunicipalityHome?uid=2285
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. BS&A Online public Building Department Record Search
+  for City of Crystal River (uid=2285). No login or CAPTCHA required for search;
+  displays BS&A Online Terms of Use notice. Searchable by Record Number, Name,
+  Address, and Parcel Number.
+enabled: false

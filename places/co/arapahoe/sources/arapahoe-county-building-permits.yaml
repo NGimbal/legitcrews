@@ -1,0 +1,20 @@
+id: co-arapahoe-county-building-permits
+name: Arapahoe County Accela Customer Access — Building Permits
+records: permits
+trades:
+  - general
+  - light-commercial
+  - home-improvement
+  - roofing
+  - hvac
+  - electrical
+  - plumbing
+  - construction-trades
+url: https://aca-prod.accela.com/ARAPAHOE/Default.aspx
+parent_url: https://www.arapahoeco.gov/Your-County/County-Departments/Public-Works-and-Development/Licenses-Permits-and-Approvals
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Accela Citizen Access (ACA) portal for unincorporated Arapahoe County building permits and inspections. Direct access to CapHome.aspx?module=Building redirects to Login.aspx requiring a free registered account. Arapahoe County's Open Data Hub (arapahoe-open-data-arapahoegov.hub.arcgis.com) does not currently publish a public building permits FeatureServer."
+enabled: false

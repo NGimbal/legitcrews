@@ -1,15 +1,16 @@
 id: fl-public-records
-name: License data downloads
+name: "License data downloads"
 trades:
   - general
   - electrical
   - plumbing
   - hvac
   - roofing
-url: https://www2.myfloridalicense.com/instant-public-records/
-format: csv
+  - construction-trades
+url: "https://www2.myfloridalicense.com/instant-public-records/"
+format: web-page
 schedule: weekly
 access: unchecked
-checked: unverified
-notes: Bulk files by profession. Try this source before the search
+checked: opened
+notes: "Opened December 29, 2026. Index page that links to a public records page per profession, including Construction Industry, Electrical Contractors and Mold-Related Services. Each page links daily CSV extracts. Read the ReadMe and disclaimer linked on those pages before loading."
 enabled: false

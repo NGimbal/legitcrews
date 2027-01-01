@@ -1,0 +1,18 @@
+id: wi-milwaukee-franklin-bsa-permits
+name: Franklin BS&A Online building permit search
+records: permits
+trades: [general, home-improvement, electrical, plumbing, hvac]
+url: https://bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=2362
+parent_url: https://www.franklinwi.gov/Departments/Inspection-Services/Permits-Issued-by-Inspection-Services.htm
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. BS&A Online Building Department
+  record search for the City of Franklin (uid=2362). Public search by Record
+  Number or Address loads without login; online permit applications require a
+  registered contractor account and Franklin PIN. Subject to BS&A Online Terms
+  of Use; verify whether permit detail views include contractor name and DSPS
+  credential numbers before enabling.
+enabled: false

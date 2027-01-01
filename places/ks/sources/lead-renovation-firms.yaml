@@ -1,0 +1,14 @@
+id: ks-lead-renovation-firms
+name: "Licensed lead renovation firms (RRP)"
+records: licenses
+trades:
+  - home-improvement
+  - construction-trades
+url: "https://www.kdhe.ks.gov/DocumentCenter/View/2474/Licensed-Renovation-Firms-XLSX"
+parent_url: "https://www.kdhe.ks.gov/567/Contact-Lead-Professionals"
+format: document
+schedule: monthly
+access: unchecked
+checked: seen
+notes: "Linked from KDHE Contact Lead Professionals page on December 29, 2026 (alongside Certified Renovators XLSX at DocumentCenter/View/2475/Certified-Renovators-XLSX). Covers Renovation, Repair and Painting (RRP) Rule licensed renovation firms. Parent page follows a statutory anti-solicitation disclaimer (K.S.A. 21-3914) at https://www.kdhe.ks.gov/453/Find-a-Licensed-Lead-Contractor."
+enabled: false

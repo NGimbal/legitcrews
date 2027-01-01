@@ -1,0 +1,22 @@
+id: mn-hennepin-logis-epermits-edina
+name: Edina LOGIS ePermits Search
+records: permits
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://epermits.logis.org/search.aspx?city=ed
+parent_url: https://www.edinamn.gov/204/Building-Inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. LOGIS ePermits ASP.NET public search portal (no login or
+  CAPTCHA). Searchable by Permit #, House Number, Street Name, Unit, Contractor, Permit
+  Type, Sub Type, Work Type, Issued Date From/To, and Applied Date From/To.
+enabled: false

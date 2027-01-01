@@ -1,0 +1,24 @@
+id: co-boulder-longmont-contractor-licenses
+name: City of Longmont Accela Contractor License Search
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://aca-prod.accela.com/longmont/Cap/CapHome.aspx?TabName=Licenses&module=Licenses
+parent_url: https://longmontcolorado.gov/building-inspection/contractors-information-and-resources/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access (LONGMONT) Licenses module; no
+  login and no CAPTCHA required for public search. Searchable by Record Number,
+  Record Type, Project Name, Start/End Date, License Type, License Number,
+  First/Last Name, Name of Business, Site Address, and Parcel No. Covers Class
+  A/B/C general, mechanical, electrical, plumbing, and specialty contractors
+  licensed in Longmont.
+enabled: false

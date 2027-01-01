@@ -1,0 +1,18 @@
+id: ky-jefferson-louisville-active-construction-permits
+name: Louisville Metro active construction permits
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - general
+  - electrical
+  - hvac
+  - fire-protection
+url: https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/active_construction_permits/FeatureServer/0/query?where=1%3D1&outFields=*&f=json
+parent_url: https://data.louisvilleky.gov/datasets/LOJIC::louisville-metro-ky-active-construction-permits/about
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "ArcGIS FeatureServer published via Louisville Open Data / LOJIC. Checked December 29, 2026: 22,117 active permits, updated daily (dataLastEditDate December 29, 2026; maxRecordCount 1,000, page with resultOffset). Fields are PERMIT_NUMBER, PERMIT_TYPE, PERMIT_STATUS, CONTRACTOR, CATEGORY_NAME, WORK_TYPE, ZONING, SQFT, PERMIT_FEE, PROJECT_COSTS, ADDRESS, CITY, STATE, ZIPCODE, LATITUDE, LONGITUDE, DISTRICT, NEIGHBORHOOD and ISSUE_DATE. Covers 29 permit types including Residential/Commercial New, Addition, Alteration, Foundation, Electrical Residential/Commercial, HVAC Residential/Commercial, Wrecking Permit, Fire Suppression System, Fire Detection, Fireplace, Range Hood, Mechanical Refrigeration, PoolSpa, Fence, Retaining Wall, Building Moving and Gas Restoration. CONTRACTOR is populated on building and wrecking permits and often blank on electrical permits."
+enabled: false

@@ -1,0 +1,25 @@
+id: mo-cole-jefferson-city-smartgov-permit-report
+name: Jefferson City SmartGov Issued Permits Report
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+url: https://ci-jefferson-mo.smartgovcommunity.com/Public/Report/Index/0e2a5fe8-fe8a-497e-adcc-a8d90130a633?_conv=1
+parent_url: https://www.jeffersoncitymo.gov/government/building_regulations/building_permit_reports.php
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Granicus SmartGov Public Portal report titled
+  "Issued Permits with Valuation Report By Type", linked as "Individual
+  Building Permit Search" from Jefferson City's Building Permit Reports page.
+  Loads without login; parameter inputs render client-side. Because Jefferson
+  City migrated new permitting and contractor licensing to GovWell
+  (app.govwell.com/jefferson-city-mo) in 2026, this SmartGov report primarily
+  serves historical and residual SmartGov permits while new permits are
+  published in the monthly Laserfiche GovWell reports.
+enabled: false

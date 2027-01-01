@@ -1,0 +1,12 @@
+id: sd-small-wastewater-installers
+name: "Small onsite wastewater installers roster"
+trades:
+  - plumbing
+url: "https://dlr.sd.gov/plumbing/documents/list_of_small_wastewater.pdf"
+parent_url: "https://dlr.sd.gov/plumbing/consumer_info.aspx"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. 17-page PDF dated December 2, 2026 on the Plumbing Commission consumer information page. Lists licensed small onsite wastewater (septic) installers. Columns: City, License Type, Name and Expiration Date."
+enabled: false

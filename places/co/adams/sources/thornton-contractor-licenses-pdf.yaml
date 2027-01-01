@@ -1,0 +1,28 @@
+id: co-adams-thornton-contractor-licenses-pdf
+name: City of Thornton All Licensed Contractors Roster (PDF)
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - landscaping
+  - construction-trades
+url: https://www.thorntonco.gov/media/file/all-licensed-contractors
+parent_url: https://www.thorntonco.gov/business-development/city-development/building-permits-inspections/contractor-information
+format: pdf
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Direct public 133-page tabular PDF roster of all active
+  City of Thornton licensed contractors (~2,400+ rows), no login or CAPTCHA. Columns:
+  Name, Street Address, CSZ, Phone, Licensee No. (LCC...), and License Type (with
+  expiration date). Covers Class A General, Class B Building, Class C Residential,
+  and Class D specialty trades (Electrical, Plumbing, Mechanical, Roofing,
+  Excavation/Grading, Fence/Retaining Wall, Landscape/Irrigation, Sign, Deck/Patio
+  Cover). A 3-page Thornton-based subset is also posted at
+  /media/file/local-licensed-contractors. Note: Thornton's CityView License Locator
+  (/License/Locator?licenseType=C) redirects to /Account/Logon and requires login.
+enabled: false

@@ -1,0 +1,18 @@
+id: oh-franklin-worthington-building-permits
+name: City of Worthington Building Permits (EnerGov CSS)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: "https://worthingtonoh-energovpub.tylerhost.net/Apps/SelfService#/home"
+parent_url: "https://worthington.org/145/Process"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler Technologies EnerGov Customer Self Service (CSS) portal for the City of Worthington (linked via worthington.org/css). Loads as a single-page application without login on the portal home screen; covers building and trade permits and inspections."
+enabled: false

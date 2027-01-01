@@ -1,0 +1,23 @@
+id: nj-middlesex-woodbridge-building-permits
+name: Woodbridge Township Citizen Portal (SDL Portal)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - roofing
+url: https://www.sdlportal.com/towns/nj/middlesex/woodbridgetwp
+parent_url: https://twp.woodbridge.nj.us/1341/Building-Department
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Spatial Data Logic (SDL Portal) for Woodbridge
+  Township. Redirects to Citizen Portal Login (/login?redirect=...) and requires
+  a free SDL account to view property permit records or schedule building
+  inspections.
+enabled: false

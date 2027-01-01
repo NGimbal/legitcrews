@@ -1,0 +1,13 @@
+id: ar-benton-siloam-springs-business-licenses
+name: Siloam Springs BS&A Online Business Licensing Search
+records: licenses
+trades:
+  - contractor
+url: https://bsaonline.com/SiteSearch/BusinessLicensingRecordSearch?uid=3182
+parent_url: https://bsaonline.com/?uid=3182
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. BS&A Online Business Licensing Record Search for the City of Siloam Springs (uid=3182). Publicly accessible without login or CAPTCHA; searchable by License Number, Name, Address, or Parcel Number. Covers municipal business licenses rather than separate trade competency licenses. Subject to BS&A Online Terms of Use."
+enabled: false

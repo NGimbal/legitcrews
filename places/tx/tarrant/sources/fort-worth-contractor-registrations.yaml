@@ -1,0 +1,21 @@
+id: tx-tarrant-fort-worth-contractor-registrations
+name: Fort Worth Accela Contractor Registrations
+records: licenses
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - hvac
+  - plumbing
+  - gas
+  - landscaping
+url: https://aca-prod.accela.com/CFW/Cap/CapHome.aspx?module=Licenses&TabName=Licenses
+parent_url: https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Fort Worth Accela Citizen Access (CFW, Licenses module); public search without login or CAPTCHA. Searchable by License Number, Record Type, Start/End Date, License Type, State License Number, First/Last name, Name of Business, Business License #, and address. Covers building, electrical, mechanical, plumbing, irrigation, sign, parkway/utility, moving, and demolition contractor registrations."
+enabled: false

@@ -1,0 +1,13 @@
+id: il-elevator-contractors
+name: OSFM licensed elevator contractors
+records: licenses
+trades:
+  - construction-trades
+url: https://sfm.illinois.gov/content/dam/soi/en/web/sfm/sfmdocuments/documents/reports/elevator-safety/elevatorlicensedcontractors.pdf
+parent_url: https://sfm.illinois.gov/about/divisions/elevators/elevator-contractors-inspectors-and-inspection-companies.html
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free 3-page PDF published by the Office of the State Fire Marshal listing active elevator contractors and limited elevator contractors outside Chicago. Columns: License Type, Contractor, Contractor Address, Contractor Phone # and Contractor License # (IL prefix). Report header was dated 7/10/2025; OSFM migrated elevator licensing to GL Solutions in September 2025."
+enabled: false

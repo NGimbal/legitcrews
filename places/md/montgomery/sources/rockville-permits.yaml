@@ -1,0 +1,23 @@
+id: md-montgomery-rockville-permits
+name: City of Rockville Permit Search & MGO Connect
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - hvac
+  - fire-protection
+url: https://www.rockvillemd.gov/services/search-permits-and-property-history/
+parent_url: https://www.rockvillemd.gov/services/apply-for-a-building-or-trade-permit/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Rockville permits applied on or after
+  October 25, 2021 use MyGovernmentOnline / MGO Connect
+  (https://www.mgoconnect.org/cp/portal), which requires a free user account for
+  advanced search and bulk downloads. An embedded public Permit Map updated
+  nightly on weekdays supports basic address lookup without login. Legacy
+  pre-October 25, 2021 PermitPlan lookup was under maintenance.
+enabled: false

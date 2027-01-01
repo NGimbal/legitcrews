@@ -1,0 +1,17 @@
+id: fl-construction-licensees
+name: "Construction contractor licensees"
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: "https://www2.myfloridalicense.com/sto/file_download/extracts/CONSTRUCTIONLICENSE_1.csv"
+parent_url: "https://www2.myfloridalicense.com/construction-industry/public-records/"
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. About 48 MB, last modified the same day. No header row. Columns per the parent page: board number, occupation code, licensee name, DBA name, class code, three address lines, city, state, zip, county code, license number, primary status, secondary status, original licensure date, effective date, expiration date, blank, renewal period, alternate license number. Covers active, inactive and voluntarily inactive licensees, both certified (codes starting C) and registered (codes starting R). Null and void, delinquent and involuntarily inactive records are left out. The parent page links the file with a doubled slash in the path."
+enabled: false

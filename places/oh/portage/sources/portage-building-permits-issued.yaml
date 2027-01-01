@@ -1,0 +1,21 @@
+id: oh-portage-building-permits-issued
+name: Portage County Building Permits Issued (Monthly Reports)
+records: permits
+trades: [general, electrical, hvac, roofing, fire-protection, construction-trades]
+url: https://www.portagecounty-oh.gov/building-department-and-floodplain-administration/pages/building-permits-issued
+parent_url: https://www.portagecounty-oh.gov/building-department-and-floodplain-administration
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public Drupal page (no login or CAPTCHA) publishing
+  monthly OpenGov PDF reports for 2026 (January through November 2026 posted)
+  across 13 permit types (Residential Building, Residential Accessory, Roofing,
+  Residential Electrical, Residential HVAC, Commercial Building, Commercial
+  Electrical, Commercial HVAC, Fire Protection, Agricultural, Demo, Sign and
+  Change of Occupancy), plus a 2014-2025 archive. Verified November 2026
+  Residential and Commercial Building PDFs contain columns: Record #, Date Issued,
+  Street #, Street Name, Township/Village, Construction Type, Business Name
+  (contractor name or Owner), Est. Cost and S/F.
+enabled: false

@@ -1,0 +1,24 @@
+id: tx-tom-green-san-angelo-approved-utility-contractors
+name: City of San Angelo Approved Utility Contractors List
+records: licenses
+trades:
+  - public-work
+  - plumbing
+  - contractor
+url: https://www.sanangelo.gov/787/Approved-Contractors
+parent_url: https://www.sanangelo.gov/254/Engineering-Services
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via firecrawl_scrape. Static CivicPlus HTML page under
+  City of San Angelo Engineering Services with no login or CAPTCHA. Contains an
+  HTML table ('Approved Utility Contractors List') with 11 rows and 4 fields:
+  Company, Contact, Phone number, and TCEQ licensed (Yes/No). Covers contractors
+  approved for right-of-way cut/bore work (City Ordinance 4.08) and city water
+  infrastructure (which requires at least a TCEQ Water Operator Class D license).
+  Does not include general building, roofing, electrical, plumbing or HVAC
+  contractors registered under Ch. 4, Art. 4.03; San Angelo Building Permits &
+  Inspections does not publish an online roster of general registered contractors.
+enabled: false

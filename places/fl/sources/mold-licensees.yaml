@@ -1,0 +1,12 @@
+id: fl-mold-licensees
+name: "Mold assessor and remediator licensees"
+trades:
+  - mold
+url: "https://www2.myfloridalicense.com/sto/file_download/extracts/lic07mold.csv"
+parent_url: "https://www2.myfloridalicense.com/mold-related-services/public-records/"
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: "Linked from the mold public records page. File contents not read."
+enabled: false

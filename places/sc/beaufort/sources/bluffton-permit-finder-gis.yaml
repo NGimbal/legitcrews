@@ -1,0 +1,17 @@
+id: sc-beaufort-bluffton-permit-finder-gis
+name: Town of Bluffton Permit Application Finder (ArcGIS Web App)
+records: permits
+trades: [contractor, general, electrical, plumbing, hvac, roofing, construction-trades]
+url: https://www.townofbluffton.us/permit/
+parent_url: https://www.townofbluffton.sc.gov/397/Online-Services
+format: dashboard
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. ArcGIS Web AppBuilder map backed by townofbluffton.maps.arcgis.com
+  displaying submitted, pending, approved, and under-construction building permits and site
+  development permits within the Town of Bluffton. No login or CAPTCHA required; supports
+  filtering by ApplicationDate, Issue Date, Type, Status, Value, and SquareFeet and exporting
+  filtered attribute tables directly to CSV.
+enabled: false

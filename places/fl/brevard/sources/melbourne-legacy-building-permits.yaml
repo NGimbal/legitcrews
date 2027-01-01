@@ -1,0 +1,26 @@
+id: fl-brevard-melbourne-legacy-building-permits
+name: City of Melbourne Legacy Permit Search (1989–2020)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - gas
+  - fire-protection
+  - construction-trades
+  - contractor
+url: https://legacypermits.mlbfl.org/
+parent_url: https://www.melbourneflorida.org/Government/Departments/Code-Compliance-Division/Building-Section
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public DevExpress ASP.NET data grid listing 177,751
+  City of Melbourne permits from 1989 through 2020 across 7,111 pages with an
+  Excel export button and filter builder. No login or CAPTCHA. Columns: Permit#,
+  Permit Type, Property, Applicant (contractor/builder name), Total Sq(Ft),
+  Applied, Issued, Completed. Static historical archive.
+enabled: false

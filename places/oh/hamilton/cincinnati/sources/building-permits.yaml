@@ -1,0 +1,18 @@
+id: oh-hamilton-cincinnati-building-permits
+name: Open Data Cincinnati building permits
+records: permits
+trades:
+  - contractor
+  - general
+  - hvac
+  - plumbing
+  - fire-protection
+  - construction-trades
+url: https://data.cincinnati-oh.gov/resource/uhjb-xac9.json
+parent_url: https://data.cincinnati-oh.gov/Thriving-Neighborhoods/Cincinnati-Building-Permits/uhjb-xac9
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Socrata SODA API on Open Data Cincinnati (Public Domain, updated daily; data last updated December 29, 2026). About 183,120 rows covering permits applied for from January 1, 2010 to present across 31 columns including permitnum, description, applieddate, issueddate, completeddate, expiresdate, originaladdress1, originalcity, originalstate, originalzip, jurisdiction, permitclass (OBC/RCO), statuscurrent, statuscurrentmapped, workclass, workclassmapped, permittype, permittypemapped, companyname, totalsqft, estprojectcostdec, units, pin, proposeduse, fee, link, and neighborhood. Main permittypemapped categories are HVAC (49,671), Building (45,532), Plumbing Permits (45,337), Fire Protection Systems (11,356), Excavation/Fill (9,299), Misc. Structures (6,805), Wrecking (5,785), Signs (4,768), and Elevator Permit (2,749). Note that electrical permits are outsourced to Inspection Bureau, Inc. (IBI). Supports SoQL $limit/$offset paging and CSV export via /api/views/uhjb-xac9/rows.csv?accessType=DOWNLOAD."
+enabled: false

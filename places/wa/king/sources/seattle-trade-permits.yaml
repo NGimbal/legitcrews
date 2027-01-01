@@ -1,0 +1,17 @@
+id: wa-king-seattle-trade-permits
+name: Seattle trade permits
+records: permits
+trades:
+  - hvac
+  - gas
+  - plumbing
+  - fire-protection
+  - contractor
+url: https://data.seattle.gov/d/c87v-5hwh
+parent_url: https://data.seattle.gov/Built-Environment/Trade-Permits/c87v-5hwh/about_data
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Socrata open-data dataset (c87v-5hwh, Public Domain, refreshed daily, ~293,000 rows, 21 columns) covering Seattle side sewer, boiler, pressure vessel, mechanical, furnace, refrigeration, fire sprinkler, conveyance/elevator, and sign permits; no login or CAPTCHA. Fields include contractorcompanyname, permitnum, permitclass, permittype, permittypemapped, description, applieddate, issueddate, expiresdate, completeddate, statuscurrent, address, link, and lat/lon; SODA JSON API at /resource/c87v-5hwh.json.
+enabled: false

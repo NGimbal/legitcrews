@@ -1,0 +1,21 @@
+id: nj-burlington-burlington-twp-permits
+name: Burlington Township Permit Portal (SDL Portal)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - home-improvement
+url: https://www.sdlportal.com/towns/nj/burlington/burlingtontwp/search
+parent_url: https://twp.burlington.nj.us/licenses-and-inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Spatial Data Logic (SDL Portal) citizen portal for
+  Burlington Township. Redirects to /login, requiring a registered SDL Portal
+  account to search construction permits or schedule inspections.
+enabled: false

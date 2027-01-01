@@ -5,7 +5,7 @@ trades:
 url: https://data.buffalony.gov/resource/avrc-zchj.json
 format: api
 schedule: weekly
-access: unchecked
-checked: seen
-notes: Updated December 29, 2026
-enabled: false
+access: allowed
+checked: opened
+notes: Updated December 29, 2026. Fields match contractors (description, category, status, expdate, businessname, applicant, dayphn). Verified robots.txt and Socrata JSON API on December 30, 2026.
+enabled: true

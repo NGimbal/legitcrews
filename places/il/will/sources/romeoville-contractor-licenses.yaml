@@ -1,0 +1,19 @@
+id: il-will-romeoville-contractor-licenses
+name: Romeoville OpenGov contractor licenses search
+records: licenses
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://romeovilleil.portal.opengov.com/search
+parent_url: https://romeovilleil.portal.opengov.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Village of Romeoville Public Portal (OpenGov / ViewpointCloud). Public record search loads without login and queries ViewpointCloud GraphQL endpoints (search.viewpointcloud.com/graphql, records.viewpointcloud.com/graphql), covering Licenses (Contractor Licenses and Business Licenses) as well as Permits. Complete lists of registered contractors can also be requested via buildinginspections@romeoville.org.
+enabled: false

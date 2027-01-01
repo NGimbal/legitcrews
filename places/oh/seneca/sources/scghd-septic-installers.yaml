@@ -1,0 +1,20 @@
+id: oh-seneca-scghd-septic-installers
+name: Seneca County General Health District Approved Septic System Installers
+records: licenses
+trades:
+  - registered-installer
+  - plumbing
+url: https://senecahealthdept.org/wp-content/uploads/2026/04/Septic-Installers-2026.pdf
+parent_url: https://senecahealthdept.org/environmental-health/home-sewage-treatment-systems/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. Direct PDF download (no login, no CAPTCHA)
+  published by Seneca County General Health District listing 22 registered Household
+  Sewage Treatment System (HSTS) installers across 2 pages (dated April 16, 2026).
+  Tabular columns: ID #, Business / Name / Types of Installations, Address / Email,
+  and Phone / Cell Phone / Fax. Because the upload path includes the year and month,
+  scrapers should check parent_url to discover the current annual PDF link.
+enabled: false

@@ -1,0 +1,15 @@
+id: nc-plumbing-heating-fire-sprinkler-roster
+name: "Plumbing, heating and fire sprinkler licensee roster"
+trades:
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+url: "https://public.nclicensing.org/PUBLIC/RequestRoster"
+parent_url: "https://nclicensing.org/online-services/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Paid online order form for a roster of active plumbing, heating, fuel piping and fire sprinkler licensees, filterable by license classification and county."
+enabled: false

@@ -1,0 +1,18 @@
+id: il-kane-elgin-building-permits
+name: Elgin public building permits search
+records: permits
+trades:
+  - construction-trades
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://lf-forms.cityofelgin.net/Forms/LoXnX
+parent_url: https://elginil.gov/2614/Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. City of Elgin Building Permits Search (Laserfiche Forms, linked as "Check For Open Permits"). Public with no login and no CAPTCHA. Searches established street addresses (PIN search not supported) and returns Application Year, Application Number, Application Date, Application Status Date, Application Type, Application Status, Owner, Contractor, Contractor Mailing Address, Zip Code, Area Code, Phone and Contractor Email.
+enabled: false

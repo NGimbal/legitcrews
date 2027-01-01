@@ -1,0 +1,30 @@
+id: pa-cumberland-building-permits-api
+name: Cumberland County Building Permit Applications (ArcGIS REST API)
+records: permits
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://gis.ccpa.net/arcgiswebadaptor/rest/services/Property_Assessment/Building_Permit_Growth_Trends/FeatureServer/21
+parent_url: https://open-data-ccpa.hub.arcgis.com/
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public ArcGIS Server 11.3 REST table
+  (Building Permit Applications) maintained by Cumberland County Property
+  Assessment aggregating municipal building permits across all 33 Cumberland
+  County municipalities. No login or CAPTCHA required; supports JSON, GeoJSON,
+  and CSV queries with pagination (maxRecordCount: 2000). Verified 132,555 rows
+  spanning YEAR_ISSUED 1971–2026. Fields: ObjectID, PID, PIN, PERMIT_CLASS,
+  STATUS_TYPE, AMOUNT, ISSUE_DATE, YEAR_ISSUED, REVIST_DATE, VISIT_DATE,
+  TAXABLE_STATUS, Property_Class, MUNICIPALITY_NAME, MUNI_CODE, COMMENT
+  (750-char project description), COMPANY (short work-type category label, not
+  contractor business name), PROPERTY_CLASS_CONDENSE. Does not include
+  contractor names or license numbers.
+enabled: false

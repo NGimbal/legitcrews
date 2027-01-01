@@ -1,0 +1,25 @@
+id: il-rock-island-moline-contractor-licenses
+name: City of Moline Contractor Search (eTRAKiT)
+records: licenses
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - construction-trades
+url: https://moli.csqrcloud.com/community-etrakit/Search/aec.aspx
+parent_url: https://www.moline.il.us/428/Contractor-Registration
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare Community eTRAKiT ASP.NET WebForms
+  public contractor (AEC) search for the City of Moline. Accessible without
+  login via Search By, Search Operator, and Search Value controls; covers
+  registered General, Electrical, Mechanical, Plumbing, Moving, and Wrecking
+  contractors. HTML includes a cplMain_UpdatePanelreCAPTCHA container (empty on
+  initial load); test whether reCAPTCHA triggers on submit and verify result
+  columns before enabling.
+enabled: false

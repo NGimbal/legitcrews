@@ -1,0 +1,20 @@
+id: mo-jackson-kansas-city-business-licenses
+name: Open Data KC business license holders
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - home-improvement
+  - construction-trades
+url: https://data.kcmo.org/resource/pnm4-68wg.json
+parent_url: https://data.kcmo.org/dataset/Business-License-Holders/pnm4-68wg
+format: api
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Socrata SODA API on Open Data KC (dataset pnm4-68wg). 28,245 rows checked December 29, 2026 (last refreshed January 15, 2026). Covers Finance Department business/occupational licenses required for all contractors working in Kansas City, including commercial builders, roofers, and remodelers who do not hold a CPD trade license. Filter on business_type (e.g., Electrical Contractors and Other Wiring Installation Contractors, Plumbing Heating and Air-Conditioning Contractors, Roofing Contractors, All Other Specialty Trade Contractors). Fields: id, business_type, business_name, dba_name, address, city, state, zipcode, valid_license_for, and location."
+enabled: false

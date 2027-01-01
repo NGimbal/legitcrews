@@ -1,0 +1,15 @@
+id: ak-fire-marshal-plan-review
+name: "State Fire Marshal plan review and permits portal"
+records: permits
+trades:
+  - general
+  - fire-protection
+  - construction-trades
+url: "https://st-alaska-ak.smartgovcommunity.com/Public/Home"
+parent_url: "https://dps.alaska.gov/fire/plan-review/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. SmartGov Community Portal for Alaska State Fire Marshal building, fire system, and fuel system plan reviews and permits, required statewide for commercial buildings and 4+ unit residential structures outside 13 deferred local jurisdictions. Account login is required to submit applications or run Advanced Search for associated certificates."
+enabled: false

@@ -1,0 +1,26 @@
+id: wy-teton-county-smartgov-permits
+name: Teton County SmartGov Permit Search
+records: permits
+trades:
+  - general
+  - plumbing
+  - hvac
+  - electrical
+  - low-voltage
+  - fire-protection
+  - construction-trades
+url: https://co-teton-wy.smartgovcommunity.com/ApplicationPublic/ApplicationSearchAdvanced
+parent_url: https://www.tetoncountywy.gov/1199/Planning-Building-Records
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Granicus SmartGov public portal for unincorporated Teton
+  County Planning, Building, Engineering, and countywide Jackson Hole Fire/EMS
+  Electrical, Fire, and WUI permits. No login or CAPTCHA required to run Advanced
+  Search. Search fields: Application Number, Type, Process Status, Submitted On,
+  Issued On, Finaled On, Site Address, Site City, Site Zip, Parcel Number. Companion
+  public ReportsView (co-teton-wy.smartgovcommunity.com/Public/ReportsView) exposes
+  permit statistics reports.
+enabled: false

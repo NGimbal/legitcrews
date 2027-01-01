@@ -1,0 +1,17 @@
+id: mo-cass-harrisonville-permits
+name: City of Harrisonville Building Permit Search (SmartGov)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - contractor
+url: https://ci-harrisonville-mo.smartgovcommunity.com/ApplicationPublic/ApplicationSearchAdvanced
+parent_url: https://ci-harrisonville-mo.smartgovcommunity.com/Public/Home
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Granicus SmartGov Public Portal Advanced Search for the City of Harrisonville, MO. No login or CAPTCHA required to search. Searchable fields include Application Number, Type, Child Licenses, Process Status, Submitted On, Issued On, Finaled On, Site Address, Site City, Site Zip, Parcel Number, Primary Contact, and Primary Contractor. Residential roof replacements without structural or MEP work do not require a permit in Harrisonville.
+enabled: false

@@ -1,0 +1,26 @@
+id: fl-hillsborough-hillsgovhub-building-permits
+name: Hillsborough County HillsGovHub Building Permit Search
+records: permits
+trades:
+  - contractor
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+url: https://aca-prod.accela.com/HCFL/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://hcfl.gov/businesses/permits-and-records
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access (HillsGovHub) Building module
+  public search for unincorporated Hillsborough County permits (records from
+  Jan 1, 2021 to present). No login or CAPTCHA required on initial search form.
+  Searchable by Record Number, Record Type, Project Name, Start/End Date,
+  License Type, State License Number, First/Last Name, Name of Business,
+  Business License #, Street Address, and Parcel No.; includes contractor
+  license information on permit records.
+enabled: false

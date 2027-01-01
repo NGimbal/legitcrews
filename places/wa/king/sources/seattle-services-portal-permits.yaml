@@ -1,0 +1,19 @@
+id: wa-king-seattle-services-portal-permits
+name: Seattle Services Portal permit search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - hvac
+  - gas
+  - plumbing
+  - fire-protection
+url: https://services.seattle.gov/portal/Cap/CapHome.aspx?TabName=DPDPermits&module=DPDPermits
+parent_url: https://seattle.gov/construction-and-inspections/resources/research-a-project
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Accela Citizen Access portal for Seattle SDCI Trade, Construction & Land Use Permit Records (2005 to present; pre-2005 records in SDCI Permit & Property Records EDMS). No login or CAPTCHA observed on search form. Search by Create Date range, Record Number, Record Type, Record Status, or Address Range; record pages include full contacts, licensed professionals, and inspection history beyond the Socrata extracts.
+enabled: false

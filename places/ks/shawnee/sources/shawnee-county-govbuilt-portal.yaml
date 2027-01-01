@@ -1,0 +1,15 @@
+id: ks-shawnee-county-govbuilt-portal
+name: Shawnee County GovBuilt Permitting Portal
+records: permits
+trades:
+  - general
+  - light-commercial
+  - construction-trades
+url: https://snco.govbuilt.com/
+parent_url: https://www.snco.gov/ludev/permitting_permits_building.php
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. GovBuilt online permitting portal for unincorporated Shawnee County (Building and Development, Planning and Zoning, Environmental Health, Public Works). Provides online application forms (/AdvancedForms) and downloadable forms (/downloadableforms) for residential, commercial, demolition, fence, sign, swimming pool, and floodplain permits; no public unauthenticated permit search directory is exposed on the landing page."
+enabled: false

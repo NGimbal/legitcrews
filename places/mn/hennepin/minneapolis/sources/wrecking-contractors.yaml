@@ -1,0 +1,13 @@
+id: mn-hennepin-minneapolis-wrecking-contractors
+name: CPED licensed building wrecker contractors
+records: licenses
+trades:
+  - contractor
+url: https://publish.smartsheet.com/a5a7263b21a5434280c29bc27deaf7d2
+parent_url: https://www.minneapolismn.gov/business-services/licenses-permits-inspections/business-licenses/contractors/licensed-contractors/wrecking/
+format: web-page
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Published Smartsheet table embedded on the City of Minneapolis Wrecking Contractors page. 51 active TLIC rows on December 29, 2026 (up to TLIC26355), covering Building Wrecker Class A and Building Wrecker Class B demolition contractors. Fields are Trade License #, License Type, Name, Address, City, State, Zip, Telephone and Email Address."
+enabled: false

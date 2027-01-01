@@ -1,0 +1,17 @@
+id: il-mclean-septic-installers
+name: McLean County Health Department Licensed Septic System Installers (PDF)
+records: licenses
+trades:
+  - registered-installer
+  - construction-trades
+url: https://www.mcleancountyil.gov/DocumentCenter/View/23369
+parent_url: https://www.mcleancountyil.gov/1733/Septic-Systems-Contractor-Information
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 (direct PDF download, no login or CAPTCHA; redirects to 0601-Current-Licensed-Installers-2026).
+  Revised May 21, 2026; 3 pages listing 16 septic system installers licensed by the McLean County Health Department under County Code § 310-18.
+  Fields per entry: installer name, company name, street address, city/state/ZIP, business/mobile/fax phone numbers, and email.
+enabled: false

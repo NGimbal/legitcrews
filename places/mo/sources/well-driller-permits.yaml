@@ -1,0 +1,13 @@
+id: mo-well-driller-permits
+name: "WIMS well and pump contractor permit search"
+records: licenses
+trades:
+  - construction-trades
+url: "https://apps5.mo.gov/wims2/menu/contractorPermitSearch.action"
+parent_url: "https://dnr.mo.gov/water/business-industry-other-entities/reporting/well-information-management-system-wims"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Missouri DNR Well Information Management System (WIMS 2.0) public search for permitted well and pump installation contractors. Filter by business name, contractor last name, permit number, county, permit type (water well, pump installer, monitoring well, heat pump, test hole), restriction, and contractor status. Parent page also links Business Search and Well Search."
+enabled: false

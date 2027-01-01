@@ -1,0 +1,11 @@
+id: nc-landscape-contractors
+name: "Landscape contractors"
+trades:
+  - landscaping
+url: "https://public-nclclb.arlsys.com/Public/Search"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. ARLS public license search for the NC Landscape Contractors' Licensing Board. Search by license type, license number, company name, individual name, phone or address. No bulk download link is posted on the portal."
+enabled: false

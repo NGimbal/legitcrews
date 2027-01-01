@@ -1,12 +1,18 @@
 id: ky-state-trade-licenses
-name: State trade licenses
+name: "DHBC trade licensee search"
+records: licenses
 trades:
   - electrical
   - plumbing
   - hvac
-url: https://dhbc.ky.gov/
+  - fire-protection
+  - registered-installer
+  - construction-trades
+url: "https://dhbc.ky.gov/Search/HBC_List_Licensees.aspx"
+parent_url: "https://dhbc.ky.gov/newstatic_Info.aspx?static_ID=573"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Public search for Department of Housing, Buildings and Construction licensees covering electrical, electrical inspection, plumbing, HVAC, fire protection, manufactured housing and building inspectors. Searchable by professional trade name, license type, licensee name, license number and status; returns license number, issue date and expiration date for active licenses. No bulk CSV download is posted on the site; bulk rosters require a Kentucky Open Records request. The parent page also links to JO Portal (https://www.joportal.com/ky/Spa/Home) for other DHBC licensee types, which requires login."
 enabled: false

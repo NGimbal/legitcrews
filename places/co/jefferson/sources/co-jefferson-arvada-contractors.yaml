@@ -1,0 +1,25 @@
+id: co-jefferson-arvada-contractors
+name: City of Arvada Contractor License Search (eTRAKiT)
+records: licenses
+trades:
+  - general
+  - hvac
+  - roofing
+  - electrical
+  - plumbing
+  - construction-trades
+url: https://www.arvadapermits.org/eTRAKiT3/Search/aec.aspx
+parent_url: https://www.arvadaco.gov/265/Building-Contractor
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare eTRAKiT contractor search (AEC lookup)
+  accessible publicly with no login or CAPTCHA required. Supports Search By,
+  Search Operator, and Search Value fields. Covers Arvada Class A/B/C general
+  contractors, Class D subcontractors/building movers, Class M mechanical,
+  Class R roofing, Class H homeowner-builders, and registered state-licensed
+  electrical (Class E), plumbing (Class P), and radon mitigation (Class RM)
+  contractors.
+enabled: false

@@ -1,0 +1,25 @@
+id: pa-montgomery-abington-building-permits
+name: Abington Township Online Permit Portal (OpenGov)
+records: permits
+trades:
+  - contractor
+  - general
+  - plumbing
+  - electrical
+  - hvac
+  - fire-protection
+url: https://abingtonpa.portal.opengov.com/search
+parent_url: https://abingtonpa.portal.opengov.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (ViewpointCloud) public record search
+  ("Search for public records: Look up an address or a record to see activity
+  and information") accessible without login. Backend uses
+  search.viewpointcloud.com/graphql and records.viewpointcloud.com/graphql with
+  reCAPTCHA and Cloudflare Turnstile keys configured. Covers Community
+  Development (Code Enforcement) permits (23+ types), Fire Department permits,
+  Zoning permits, and Contractor/Plumber Registrations.
+enabled: false

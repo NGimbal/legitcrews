@@ -1,0 +1,18 @@
+id: or-bcd-daily-license-download
+name: "BCD daily all-licenses download"
+records: licenses
+trades:
+  - electrical
+  - low-voltage
+  - plumbing
+  - hvac
+  - registered-installer
+  - construction-trades
+url: "https://www4.cbs.state.or.us/exs/all/mylicsearch/index.cfm?fuseaction=search.show_download&group_id=30"
+parent_url: "https://www.oregon.gov/bcd/licensing/Pages/search.aspx"
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Tab-delimited ASCII bulk file updated daily at 4:30 a.m. containing one record per active BCD licensee across electrical, plumbing, boiler, elevator, combo, RV and manufactured dwellings, prefab and certifications. Fields: license number, profession, license description, name, DBA, city, state, zip, Oregon county, status and expiration date. Fresher than the monthly data.oregon.gov extract."
+enabled: false

@@ -1,0 +1,18 @@
+id: tx-denton-the-colony-etrakit-contractors
+name: City of The Colony Contractor Search (eTRAKiT)
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: "https://tcol-trk.aspgov.com/eTrakit/Search/aec.aspx"
+parent_url: "https://tcol-trk.aspgov.com/eTrakit/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. CentralSquare eTRAKiT public contractor lookup (`Search for a Contractor`) accessible without login or CAPTCHA. Supports Search By, Search Operator, and Search Value queries for contractors registered with the City of The Colony."
+enabled: false

@@ -1,0 +1,17 @@
+id: oh-portage-kent-contractor-licenses
+name: City of Kent Contractor Licensing Search (EnerGov)
+records: licenses
+trades: [general, electrical, hvac, plumbing, roofing, construction-trades]
+url: https://cityofkentoh-energovweb.tylerhost.net/apps/selfservice#/search
+parent_url: https://www.kentohio.gov/business-building-development/permits-inspections-contractor-registrations/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler EnerGov Citizen Self-Service "Public
+  Information" search page (no login or CAPTCHA observed on load; exposes Filter
+  Results and Export Options). Handles City of Kent contractor registrations and
+  licensing alongside building permits; verify exact license search filters and
+  CSV/Excel export behavior in a browser before enabling.
+enabled: false

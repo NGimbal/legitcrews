@@ -1,0 +1,18 @@
+id: fl-charlotte-building-permits-portal
+name: Charlotte County Building Permit Search (Accela Citizen Access)
+records: permits
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+url: https://aca-prod.accela.com/BOCC/Cap/CapHome.aspx?module=Building
+parent_url: https://www.charlottecountyfl.gov/departments/community-development/building-construction/online-services.stml
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Accela Citizen Access portal for unincorporated Charlotte County building permits; public search loads without login or CAPTCHA. Search fields include Permit Number, Permit Type, Start Date, End Date, License Type, License Number, First, Last, Name of Business, Street No./Name/City/Zip, and Business License #. Search result lists support Excel spreadsheet export and link to contractor license details."
+enabled: false

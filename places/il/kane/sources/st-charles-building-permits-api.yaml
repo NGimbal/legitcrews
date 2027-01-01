@@ -1,0 +1,18 @@
+id: il-kane-st-charles-building-permits-api
+name: St. Charles building permit data (ArcGIS FeatureServer)
+records: permits
+trades:
+  - construction-trades
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://maphub.stcharlesil.gov/server/rest/services/Public/Open_Data_Portal_Tables/FeatureServer/3
+parent_url: https://www.stcharlesil.gov/Services/Forms-Permits-Applications/Building-Permits
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of St. Charles ArcGIS REST FeatureServer table (St Charles Permit Data, layer 3). Public, no login and no CAPTCHA; supports JSON, GeoJSON, PBF, SQL queries, OrderBy and pagination (MaxRecordCount 2000). Count query returned 132,419 rows. Fields: ApplicationCode, ApplicationType, Location, Description, PermitNumber, DateIssued, TotalValuation, ContactDescription (includes owner and contractor names, addresses and phone numbers). Sample query ordered by DateIssued DESC showed latest DateIssued of November 28, 2023; verify whether updates resume before scheduling weekly scrapes."
+enabled: false

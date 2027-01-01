@@ -1,0 +1,14 @@
+id: ma-suffolk-revere-licensed-drain-layers
+name: Revere Licensed Drain Layers
+records: licenses
+trades:
+  - plumbing
+  - construction-trades
+  - public-work
+url: "https://www.revere.org/licensed-drain-layers"
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public HTML table (no login or CAPTCHA) published by the City of Revere listing bonded drain layers licensed and approved by the City Council and Mayor to pull DPW street opening permits for sewer and water service work. Contains 36 rows (confirmations updated through November 2026) with columns: Name, Street Address, City, Phone, Confirmed, Bond Expires."
+enabled: false

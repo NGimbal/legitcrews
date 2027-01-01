@@ -1,0 +1,15 @@
+id: ks-shawnee-county-permit-reports
+name: Shawnee County Monthly Building Permit Reports
+records: permits
+trades:
+  - general
+  - light-commercial
+  - construction-trades
+url: https://www.snco.gov/ludev/permitting_reports.php
+parent_url: https://www.snco.gov/ludev/permitting_permits_building.php
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Shawnee County Land Use & Development Monthly Building Permit Reports page summarizing unincorporated county permit activity by permit type. Displays a Kansas Open Records Act (K.S.A. 45-220(c)(2)) non-solicitation certification notice; no direct report download links rendered in static HTML on December 30, 2026."
+enabled: false

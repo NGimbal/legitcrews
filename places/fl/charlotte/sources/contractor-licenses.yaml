@@ -1,0 +1,19 @@
+id: fl-charlotte-contractor-licenses
+name: Charlotte County Contractor License Search (Accela Citizen Access)
+records: licenses
+trades:
+  - contractor
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+url: https://aca-prod.accela.com/BOCC/Cap/CapHome.aspx?module=Licenses
+parent_url: https://www.charlottecountyfl.gov/departments/community-development/licensing/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Accela Citizen Access portal for Charlotte County Community Development; public search loads without login or CAPTCHA. Covers locally issued Certificates of Competency (R and AAA prefixes) and state-certified/registered contractors registered with the county. Search modes include General Search, Business Address, Licensed Professional Information, and License Information; fields include License Number, License Type, Start Date, End Date, First, Last, Name of Business, Street address, City, State, Zip, and Business License #."
+enabled: false

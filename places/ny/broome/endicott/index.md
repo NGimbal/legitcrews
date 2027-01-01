@@ -13,6 +13,13 @@ rules:
     url: https://ecode360.com/7698070
 todo:
   - Ask the office for a current license list
+photos:
+  - file: ./photo-1.jpg
+    alt: "Endicott Post Office — in Endicott, Broome County, New York."
+    author: "Tkeator"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:Endicott_Post_Office.JPG"
 ---
 
 The Village of Endicott licenses electricians. We haven't found a public list, so call the building department to check a license.

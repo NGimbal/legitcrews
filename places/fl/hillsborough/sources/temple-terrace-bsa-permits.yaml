@@ -1,0 +1,23 @@
+id: fl-hillsborough-temple-terrace-bsa-permits
+name: City of Temple Terrace BS&A Online Building Permit Search
+records: permits
+trades:
+  - contractor
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+url: https://bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=3374
+parent_url: https://www.templeterrace.gov/123/Building-and-Permitting
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. BS&A Online (uid=3374) Building Department public
+  record search for City of Temple Terrace. No login or CAPTCHA required on
+  initial load; displays BS&A Terms of Use banner. Searchable by Record Number,
+  Name, Address, and Parcel Number.
+enabled: false

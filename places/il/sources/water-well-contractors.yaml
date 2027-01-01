@@ -1,0 +1,13 @@
+id: il-water-well-contractors
+name: IDPH water well contractor search
+records: licenses
+trades:
+  - construction-trades
+url: https://ildohenvprod.glsuite.us/GLSuiteWeb/Clients/ILDOHENV/PUBLIC/WaterWellContractor_Verifications.aspx
+parent_url: https://dph.illinois.gov/topics-services/environmental-health-protection/private-water.html
+format: portal
+schedule: monthly
+access: unchecked
+checked: seen
+notes: "Verified link on the IDPH Private Water page opened December 29, 2026. Hosted on GL Suite for verifying licensed water well and pump installation contractors and registered closed-loop well contractors."
+enabled: false

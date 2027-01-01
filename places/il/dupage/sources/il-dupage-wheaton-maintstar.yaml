@@ -1,0 +1,25 @@
+id: il-dupage-wheaton-maintstar
+name: Wheaton Maintstar Permit & Contractor Portal
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - fire-protection
+  - construction-trades
+url: https://h2.maintstar.co/wheaton/portal/#/
+parent_url: https://www.wheaton.il.us/150/Building
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Wheaton Maintstar online portal for
+  building and engineering permits and annual contractor registrations
+  ($75/year). Portal homepage loads without login; verify in a browser whether
+  public permit or contractor search is available anonymously or gated behind
+  account login.
+enabled: false

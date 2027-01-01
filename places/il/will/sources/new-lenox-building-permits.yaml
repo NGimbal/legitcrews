@@ -1,0 +1,18 @@
+id: il-will-new-lenox-building-permits
+name: New Lenox BS&A Online building permits search
+records: permits
+trades:
+  - construction-trades
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=2710
+parent_url: https://bsaonline.com/Home/MunicipalityHome?uid=2710
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Village of New Lenox BS&A Online Building Department Record Search (uid=2710). Public search loads without login or CAPTCHA by Record Number, Name, Address or Parcel Number; redirects to AdvancedRecordSearch with a session GUID and displays BS&A Online Terms of Use banner. Municipality portal also exposes Business Licensing search.
+enabled: false

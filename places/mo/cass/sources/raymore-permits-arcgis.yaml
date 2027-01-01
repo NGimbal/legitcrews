@@ -1,0 +1,18 @@
+id: mo-cass-raymore-permits-arcgis
+name: City of Raymore Building Projects and Permits (ArcGIS FeatureServer)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - contractor
+url: https://services5.arcgis.com/Xl0cAd6WMhA7fHTz/arcgis/rest/services/bldg2386/FeatureServer/0
+parent_url: https://gis-raymore.hub.arcgis.com/
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026 via ArcGIS REST metadata and query endpoints. Public keyless ArcGIS FeatureServer (BldgInsp.DBO.Bldg_Projects, layer 0) with 23,266 records as of December 30, 2026 (data last edited December 23, 2026), maxRecordCount 1000, supportsPagination true, and JSON/GeoJSON/PBF/CSV export. Key fields include Project_ID, Description, Project_Type, Dwelling_Type, Square_Footage, Property, Status_1, Applied_Date, Issued_Date, Expires_Date, Contractor_Code, Contractor_Name, Contractor_Company, Contractor_Address_1, Contractor_City, Contractor_State, Contractor_Zip, Contractor_Phone, and LANDUSE. Layers 1 and 2 in the same service publish utility permits.
+enabled: false

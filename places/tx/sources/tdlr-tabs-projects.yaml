@@ -1,0 +1,15 @@
+id: tx-tdlr-tabs-projects
+name: "TDLR Architectural Barriers (TABS) project search"
+records: permits
+trades:
+  - general
+  - light-commercial
+  - public-work
+  - construction-trades
+url: "https://www.tdlr.texas.gov/TABS/Search"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public search of 349,318 statewide commercial and public construction, alteration and renovation projects registered with TDLR under the Elimination of Architectural Barriers Act (required for projects estimated at $50,000 or more, including in unincorporated counties without local building permits). Lists project number, project name, registration date, status, facility name, city, county, work type and estimated cost."
+enabled: false

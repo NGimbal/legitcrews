@@ -1,0 +1,18 @@
+id: nh-state-building-permits
+name: "State Fire Marshal building permit lookup"
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - gas
+  - hvac
+  - fire-protection
+url: "https://public.mygov.us/divisionoffiresafety_nh/lookup"
+parent_url: "https://www.firemarshal.dos.nh.gov/prevention-safety/building-safety-construction/state-building-permit-program"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. MyGov public address lookup for NH Division of Fire Safety permits, licenses and cases. Covers state-owned property, Community College System property and municipal projects or towns without local code enforcement that requested state assistance; does not include regular local municipal building permits."
+enabled: false

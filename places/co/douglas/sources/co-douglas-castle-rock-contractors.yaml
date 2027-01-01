@@ -1,0 +1,25 @@
+id: co-douglas-castle-rock-contractors
+name: Town of Castle Rock Contractor Search (eTRAKiT)
+records: licenses
+trades:
+  - general
+  - roofing
+  - hvac
+  - electrical
+  - plumbing
+  - gas
+  - construction-trades
+url: https://etrakitt9.crgov.com/Search/aec.aspx
+parent_url: https://etrakitt9.crgov.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare eTRAKiT public contractor lookup for
+  the Town of Castle Rock. No login and no CAPTCHA required. Searchable by
+  Company, Contractor Type, Registration Issued, Registration Expiration, or
+  LICENSE NUMBER (with Begins With, Contains, Equals, At Least, and At Most
+  operators). Detail tabs include AEC Info, Licenses, Lic Types, Trust Accts,
+  Ins Info, Contacts, Fees, and Chronology.
+enabled: false

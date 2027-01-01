@@ -1,0 +1,23 @@
+id: sc-llr-licensee-roster-request
+name: "LLR active licensee roster request"
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - low-voltage
+  - gas
+  - registered-installer
+  - construction-trades
+url: "https://llr.sc.gov/AboutUs/MediaCenter/pidocs/Statement_Compliance.pdf"
+parent_url: "https://llr.sc.gov/aboutus/mediacenter/"
+format: document
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. LLR does not publish free bulk contractor downloads, but produces an active licensee roster by board upon mail-in request using this Request for License Roster / Statement of Compliance form with a $10 check per board (delivered by email or mail). Subject to the S.C. Family Privacy Protection Act (S.C. Code § 30-2-50), which prohibits using public records for commercial solicitation."
+enabled: false

@@ -1,0 +1,26 @@
+id: tx-williamson-hutto-building-permits
+name: City of Hutto issued building permits (GovWell)
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - electrical
+  - general
+  - hvac
+  - landscaping
+  - plumbing
+  - roofing
+url: https://app.govwell.com/hutto/public-records/3d414da2-66f0-4f92-a655-e2d39f25ee24
+parent_url: https://app.govwell.com/hutto/public-records
+format: dashboard
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public GovWell "Issued Building Permits" dashboard
+  for the City of Hutto with no login and no CAPTCHA, updated daily (records
+  timestamped December 30, 2026). Columns: Record Type, Record #, Applicant
+  User, Applicant Company, Address, Submittal Date, Issued Date, Status,
+  Building Plan Number, Valuation, Contractor, Subdivision, and Total Square
+  Feet, with direct links to public detail pages (/hutto/public-record/<uuid>).
+enabled: false

@@ -1,0 +1,18 @@
+id: sc-beaufort-bluffton-business-licenses
+name: Town of Bluffton Business License Search (Evolve Public)
+records: licenses
+trades: [contractor, general, electrical, plumbing, hvac, roofing, construction-trades]
+url: https://evolve-public.infovisionsoftware.com/bluffton/
+parent_url: https://www.townofbluffton.sc.gov/803/Business-License-Search
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Town of Bluffton Business License Search page. Runs on InfoVision
+  Evolve Public and covers Town of Bluffton business licenses (including contractors). The Town's
+  guide states the left-menu "license search" supports searching by business name, licenses issued
+  in a date range, new businesses opened, or businesses closed, with Excel export; however, the
+  home page displays a login/account notice, so confirm whether public license search works
+  unauthenticated before automating.
+enabled: false

@@ -1,0 +1,20 @@
+id: la-contractor-roster
+name: "LSLBC contractor roster request"
+records: licenses
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - mold
+  - construction-trades
+url: "https://arlspublic.lslbc.louisiana.gov/Public/RequestRoster"
+parent_url: "https://lslbc.gov/contractor-search/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Paid bulk roster order form on the LSLBC ARLS portal for active Commercial, Residential, Home Improvement, and Mold Remediation licensees. Filterable by license category, license type, status, and parish (or all parishes)."
+enabled: false

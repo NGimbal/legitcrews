@@ -1,0 +1,13 @@
+id: oh-fairfield-health-commercial-plumbing-contractors
+name: Fairfield County Health Department Commercial Plumbing Contractors
+records: licenses
+trades:
+  - plumbing
+url: https://www.fairfieldhealth.org/pdf/Commercial_Plumbing_Contractors.html
+parent_url: https://www.fairfieldhealth.org/Environmental-Division/FDH-Plumbing-Program-Permits.html
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Static HTML table with client-side filter (no login or CAPTCHA). Lists 95 commercial plumbing contractors licensed and bonded with the Fairfield County Health Department (2026 roster, revised August 4, 2026). Columns: Name, City, Phone."
+enabled: false

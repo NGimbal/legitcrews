@@ -1,0 +1,18 @@
+id: oh-franklin-hilliard-contractor-registrations
+name: City of Hilliard Contractor Registrations (OpenGov)
+records: licenses
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: "https://hilliardoh.portal.opengov.com/"
+parent_url: "https://hilliardohio.gov/questions-answers/"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. OpenGov (ViewpointCloud) portal for the City of Hilliard. Landing page exposes a public Search bar without login (Cloudflare Turnstile and reCAPTCHA keys present in portal config; backed by ViewpointCloud GraphQL endpoints). Covers mandatory annual Contractor Registration; the city also provides a trade-sorted registered contractor list on request via Building@hilliardohio.gov."
+enabled: false

@@ -1,0 +1,21 @@
+id: co-arapahoe-englewood-building-permits
+name: City of Englewood iMS Permit Search & Reports
+records: permits
+trades:
+  - general
+  - light-commercial
+  - home-improvement
+  - roofing
+  - hvac
+  - electrical
+  - plumbing
+  - public-work
+  - construction-trades
+url: https://ims.englewoodco.gov/ims/Account/Anonymous?returnUrl=%2Fims%2F
+parent_url: https://www.englewoodco.gov/government/city_departments/building_codes/index.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Englewood iMS (Infrastructure Management System) portal supporting 'Continue as Guest' anonymous access without login or CAPTCHA. Guest home page exposes Search Permits (Find3?cat=Permits), Permit Reports (Reports?cat=Permits), Inspection Reports, Search Locations and Search Contractors (Find3?cat=Pros)."
+enabled: false

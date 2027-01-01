@@ -1,0 +1,30 @@
+id: mo-newton-neosho-licensed-contractors
+name: City of Neosho Licensed Contractors List
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - low-voltage
+  - landscaping
+  - construction-trades
+url: https://neoshomo.gov/DocumentCenter/View/210/2022-Contractor-Specialty-PDF
+parent_url: https://neoshomo.gov/369/City-Licenses
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CivicPlus DocumentCenter PDF linked from Neosho City
+  Licenses page (redirects to Contractor-Speciality-12-7-26-PDF, titled
+  "12.07.26 Contractor License-George.xlsx", 5 pages). Direct download with no
+  login or CAPTCHA. Contains 306 active Neosho-licensed contractor rows across
+  general, electrical, plumbing, HVAC, roofing, fire protection, excavation,
+  fencing, signage, solar, and landscaping trades. Columns: Specialty, Company
+  Name, Phone, City/State (no license number or expiration date; Neosho
+  contractor licenses expire September 30 annually).
+enabled: false

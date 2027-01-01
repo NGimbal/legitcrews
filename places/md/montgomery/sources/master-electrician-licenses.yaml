@@ -1,0 +1,22 @@
+id: md-montgomery-master-electrician-licenses
+name: Montgomery County Master Electrician Licenses
+records: licenses
+trades:
+  - electrical
+url: https://data.montgomerycountymd.gov/Licenses-Permits/Master-Electrician-License/v8mn-6i2r
+parent_url: https://www.montgomerycountymd.gov/department-permitting-services/dps-licenses-certificates
+format: api
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Socrata open-data dataset on DataMontgomery (JSON/CSV
+  export via /resource/v8mn-6i2r.json), public domain, no login or CAPTCHA.
+  Maintained by Montgomery County DPS (last updated November 20, 2026; 4,250
+  rows, 17 columns; companion Limited Master Electrician dataset f637-ajic has
+  618 rows). Note: since July 1, 2021, electrician licenses are issued statewide
+  by Maryland; this dataset holds county-recorded master electrician records.
+  Fields: licenseno, licensetype, applicant, licensedate, issueddate, expiredate,
+  graceexpire, next_renewal_date, addr1, addr2, city, state, zip, jurisdiction,
+  reciprocal_with_state.
+enabled: false

@@ -1,0 +1,19 @@
+id: wi-milwaukee-west-allis-opengov-permits
+name: West Allis OpenGov public permit search
+records: permits
+trades: [general, home-improvement, electrical, plumbing, hvac]
+url: https://westalliswi.portal.opengov.com/search
+parent_url: https://www.westalliswi.gov/page/building-permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. OpenGov (ViewpointCloud) portal for
+  the City of West Allis backed by search.viewpointcloud.com/graphql and
+  records.viewpointcloud.com/graphql. Public search by address (#location) or
+  record (#record) loads without login and covers residential and commercial
+  building, electrical, plumbing, HVAC, and occupancy permits. Site config
+  includes reCAPTCHA and Cloudflare Turnstile keys for form submissions; confirm
+  whether GraphQL search results expose contractor names and license numbers.
+enabled: false

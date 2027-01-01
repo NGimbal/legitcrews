@@ -1,0 +1,25 @@
+id: oh-cuyahoga-parma-citizenserve-contractors
+name: Parma Registered Contractors (Citizenserve)
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - low-voltage
+  - fire-protection
+  - landscaping
+url: https://www.citizenserve.com/Portal/PortalController?Action=showPortalReports&installationID=289
+parent_url: https://cityofparma-oh.gov/184/Building-Permits-Zoning-Planning-Licensi
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Official City of Parma Citizenserve Portal Reports page
+  (installationID=289; redirects to www6.citizenserve.com) linked directly from Parma's
+  Building Permits & Licensing page for registered contractor listings. Automated scrape
+  encountered Citizenserve's "Verifying your request..." browser verification interstitial;
+  verify public report fields and automated access rules in a browser before enabling.
+enabled: false

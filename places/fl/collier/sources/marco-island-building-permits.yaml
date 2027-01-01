@@ -1,0 +1,25 @@
+id: fl-collier-marco-island-building-permits
+name: City of Marco Island Civic Access Permit Search (EnerGov)
+records: permits
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - gas
+  - construction-trades
+  - contractor
+url: https://marcoislandfl-energovpub.tylerhost.net/apps/civic-access-public/public-records
+parent_url: https://marcoislandfl-energovpub.tylerhost.net/apps/civic-access-public/home
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies EnerGov Civic Access SPA for the
+  City of Marco Island Building Services. Public Records search covers live
+  permits, plan cases, and inspections with keyword search, Advanced filter,
+  and an Export button. No login or CAPTCHA observed on the public search page;
+  JavaScript rendering required (Chrome/Edge recommended).
+enabled: false

@@ -1,0 +1,13 @@
+id: ky-well-drillers-directory
+name: "Certified water and monitoring well drillers directory"
+records: licenses
+trades:
+  - construction-trades
+url: "https://eec.ky.gov/Environmental-Protection/Water/GW/Documents/DrillerDirectory.pdf"
+parent_url: "https://eec.ky.gov/Environmental-Protection/Water/GW/Pages/GWOwnerAssist.aspx"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. 28-page PDF directory published by the Kentucky Energy and Environment Cabinet, Division of Water (dated November 7, 2025). Lists certified in-state and out-of-state drilling companies (address, county, phone, certified drillers and water/monitoring/both code) and individual certified drillers (AI ID, name, certification number, company name and certification type)."
+enabled: false

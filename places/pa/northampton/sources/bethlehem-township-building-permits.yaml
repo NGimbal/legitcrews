@@ -1,0 +1,24 @@
+id: pa-northampton-bethlehem-township-building-permits
+name: Bethlehem Township Building Permits (SmartGov)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://twp-bethlehem-pa.smartgovcommunity.com/Public/Home
+parent_url: https://bethlehemtownship.org/perm_about
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Granicus SmartGov Public Portal for Bethlehem
+  Township, Northampton County, PA. Viewing applications
+  (/Application/ApplicationList) and requesting inspections requires Sign Up or
+  Log In, and /Public/ReportsView currently lists no public permit reports.
+  Covers residential and commercial UCC building, electrical, plumbing,
+  mechanical, and zoning permits; no unauthenticated public search endpoint was
+  exposed.
+enabled: false

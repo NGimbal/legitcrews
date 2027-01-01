@@ -1,0 +1,16 @@
+id: tx-harris-houston-sold-permits
+name: Online Sold Permits Search
+records: permits
+trades:
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+url: https://cohtora.houstontx.gov/approot/soldpermits/online_permit.htm
+parent_url: https://www.houstonpermittingcenter.org/sold-permits-search
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "City of Houston WebFOCUS search portal covering a rolling 3-year window of sold building and trade permits. Opened December 29, 2026; no login required. Searchable by Date From/To, Valuation MIN/MAX, Project Number, Job Address, Applicant Name, Permit Type, Buyer's Name, Buyer's Address, Owner Occupant, Building Use, Zip Code, and Commercial/Residential/Multi Family categories. A companion Council District search is linked from the parent page."
+enabled: false

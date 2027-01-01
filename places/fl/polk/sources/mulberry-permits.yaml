@@ -1,0 +1,14 @@
+id: fl-polk-mulberry-permits
+name: City of Mulberry Accela Citizen Access Building Permit Search
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://aca-prod.accela.com/MULBERRY/Cap/CapHome.aspx?module=Building
+parent_url: https://www.polkflpa.gov/permitagencies.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public Accela Citizen Access portal (agency MULBERRY) for City of Mulberry building permits requiring no login or CAPTCHA. Searchable by Start Date, End Date, Record Number, Record Type, License Type, State License Number, Contractor First/Last Name, Name of Business, and Street Address."
+enabled: false

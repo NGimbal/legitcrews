@@ -1,0 +1,12 @@
+id: ca-orange-santa-ana-building-permits
+name: City of Santa Ana — Accela Citizen Access
+records: permits
+trades: [general, electrical, plumbing, hvac, roofing, fire-protection, construction-trades]
+url: "https://santaana-prod.accela.com/portal/core/index"
+parent_url: "https://santa-ana.gov/accela-launch-going-paperless/"
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Santa Ana Accela Citizen Access portal (launched July 1, 2026) covering Building, Planning, Enforcement, and Public Works permits. All search modules (Building Search, Planning Search, Public Works Search) display Login Required pointing to /portal/auth/login (free account registration required to search records)."
+enabled: false

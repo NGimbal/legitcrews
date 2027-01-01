@@ -1,0 +1,16 @@
+id: oh-portage-streetsboro-active-contractors
+name: City of Streetsboro Active Contractors Lookup (Citizenserve)
+records: licenses
+trades: [general, electrical, hvac, plumbing, construction-trades]
+url: https://www6.citizenserve.com/Portal/PortalController?Action=showPortalReports&ctzPagePrefix=Portal_&installationID=373&original_iid=0&original_contactID=0
+parent_url: https://www.cityofstreetsboro.com/building-department-registered-contractors/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public Citizenserve Reports portal
+  (installationID=373, no login or CAPTCHA required) providing the "Check for
+  Active Contractors" report searchable by contractor type for all contractors and
+  subcontractors registered with the City of Streetsboro.
+enabled: false

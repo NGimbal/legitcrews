@@ -1,0 +1,26 @@
+id: tx-brazos-bryan-authorized-infrastructure-contractors
+name: City of Bryan Authorized Public Infrastructure Contractors
+records: licenses
+trades:
+  - public-work
+  - contractor
+  - general
+  - plumbing
+  - electrical
+url: https://www.bryantx.gov/engineering-services/contractor-registration-program/
+parent_url: https://www.bryantx.gov/engineering-services/
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via firecrawl_scrape. Static HTML page under City of
+  Bryan Engineering Services with no login or CAPTCHA. Publishes an expandable
+  HTML table of Authorized Contractors for public infrastructure and right-of-way
+  work (marked "updated 03/2025") with 36 rows across three classes: Class I
+  (Capital Improvement, 23 rows), Class II (Development, 5 rows), and Class III
+  (Vicinity & Repair, 8 rows); no Class IV (Residential driveway/sidewalk) rows
+  are listed. Fields: Company Name and Registration Class (I, II, or III). Does
+  not include general building, roofing, or trade contractors registered
+  separately in Citizenserve.
+enabled: false

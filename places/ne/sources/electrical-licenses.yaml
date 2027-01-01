@@ -1,10 +1,15 @@
 id: ne-electrical-licenses
-name: Electrical licenses
+name: "Electrical licenses and permits portal"
+records: licenses
 trades:
   - electrical
-url: https://electrical.nebraska.gov/
+  - fire-protection
+  - low-voltage
+url: "https://nesedprod.state-reg-central.tylerapp.com/portal/public"
+parent_url: "https://electrical.nebraska.gov/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: seen
+checked: opened
+notes: "Opened December 29, 2026. Nebraska State Electrical Division Tyler portal launched April 13, 2026, replacing the legacy nebraska.gov/sed/search/index.cgi lookup (which now redirects here). Covers electrical contractors, master and journeyman electricians, special electricians, fire alarm installers, apprentices and state electrical permits. No bulk license download is posted; verify in a browser whether the Tyler portal exposes a public license search without login."
 enabled: false

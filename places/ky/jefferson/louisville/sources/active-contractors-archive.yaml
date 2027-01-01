@@ -1,0 +1,18 @@
+id: ky-jefferson-louisville-active-contractors-archive
+name: Louisville Metro active contractors (ArcGIS API)
+records: licenses
+trades:
+  - construction-trades
+  - general
+  - contractor
+  - plumbing
+  - hvac
+  - fire-protection
+url: https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Louisville_Metro_KY_Active_Contractors/FeatureServer/0/query?where=1%3D1&outFields=*&f=json
+parent_url: https://data.louisvilleky.gov/datasets/LOJIC::louisville-metro-ky-active-contractors/about
+format: api
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "ArcGIS FeatureServer published via Louisville Open Data / LOJIC. Checked December 29, 2026: 3,231 rows (maxRecordCount 1,000), but dataLastEditDate is June 19, 2022, making it a stale pre-Accela snapshot. Fields are ID, LICENSENO, CATEGORY, EXPIRATIONDATE, FULLNAME, DESCRIPTION, ADDRESS1, ADDRESS2, CITY, STATE, ZIPCODE, DAYTIMEPHONE and EMAIL. Covers 15 categories: BLDG A-C, BLDG A-R, BLDG A-RC, BLDG B, FIREDETECT, FIREPLACE, FIRESUPP, HVAC, MOVING, MREFRIG, PLUMBING, RANGEHOOD, SIGN, WRECKING A and WRECKING B. Use Accela for current license status unless LOJIC resumes updating this layer."
+enabled: false

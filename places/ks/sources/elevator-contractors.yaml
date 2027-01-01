@@ -1,0 +1,13 @@
+id: ks-elevator-contractors
+name: "Licensed elevator contractors"
+records: licenses
+trades:
+  - construction-trades
+url: "https://firemarshal.ks.gov/DocumentCenter/View/2371/Contractors-Phone-List"
+parent_url: "https://firemarshal.ks.gov/342/Elevator-Safety-Program"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Two-page PDF published by the Office of the State Fire Marshal (KSFM) Elevator Safety Program. Columns: Company Name, Name (contact), and Phone. Covers state-licensed elevator contractors under the Kansas Elevator Safety Act."
+enabled: false

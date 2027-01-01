@@ -1,0 +1,18 @@
+id: il-will-plainfield-building-permits
+name: Plainfield OpenGov building permits search
+records: permits
+trades:
+  - construction-trades
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://plainfieldil.portal.opengov.com/search
+parent_url: https://plainfieldil.portal.opengov.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Village of Plainfield Permitting & Licensing Portal (OpenGov / ViewpointCloud). Public record search loads without login and searches Permits (Improvement Permit, Commercial Building Permit and 10+ other permit types) by address or record number via ViewpointCloud GraphQL endpoints.
+enabled: false

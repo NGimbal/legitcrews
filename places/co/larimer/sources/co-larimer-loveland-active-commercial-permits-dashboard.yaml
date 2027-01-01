@@ -1,0 +1,15 @@
+id: co-larimer-loveland-active-commercial-permits-dashboard
+name: City of Loveland active commercial and industrial building permits dashboard
+records: permits
+trades:
+  - general
+  - light-commercial
+  - construction-trades
+url: https://www.arcgis.com/apps/dashboards/afe8c820e798402eb24fa2213b6bba84
+parent_url: https://www.lovgov.org/services/development-services/building-division/policies-reports
+format: dashboard
+schedule: monthly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Public ArcGIS Operations Dashboard linked from Loveland Building Division Data & Reports, showing active high-value commercial and industrial building permits with project name, address, permit valuation, and new square footage. No login or CAPTCHA required; does not list contractor names or license numbers.
+enabled: false

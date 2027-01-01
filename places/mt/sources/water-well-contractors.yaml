@@ -1,0 +1,13 @@
+id: mt-water-well-contractors
+name: DNRC Licensed Water Well Contractors and Drillers
+records: licenses
+trades:
+  - construction-trades
+url: https://dnrc.mt.gov/Water-Resources/Well-Contractors-Drillers/Licensees-by-Location-20261.xlsx
+parent_url: https://dnrc.mt.gov/Water-Resources/Well-Contractors-Drillers/Well-Contractors-and-Drillers
+format: document
+schedule: monthly
+access: unchecked
+checked: seen
+notes: "Parent page opened December 29, 2026; direct Excel roster link verified on page but workbook not downloaded. Maintained by the Montana Board of Water Well Contractors (DNRC) listing licensed water well contractors and drillers by location."
+enabled: false

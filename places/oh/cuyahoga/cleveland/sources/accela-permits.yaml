@@ -1,0 +1,18 @@
+id: oh-cuyahoga-cleveland-accela-permits
+name: Accela Citizen Access building and housing permit search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://aca-prod.accela.com/COC/Cap/CapHome.aspx?module=BuildingHousing&TabName=BuildingHousing
+parent_url: https://coc-prod-publicportal.accela.com/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "City of Cleveland Accela Citizen Access public Building & Housing record search, opened December 29, 2026. Accessible without signing in. Supports live search by Site Address, Contractor License Information (License Type, State License Number, Business Name, Business License #), Parcel Number, Record Number, Record Type, Project Name and Date Range."
+enabled: false

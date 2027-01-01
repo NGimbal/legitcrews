@@ -1,0 +1,14 @@
+id: nd-electrical-contractors
+name: Licensed electrical contractor search
+records: licenses
+trades:
+  - electrical
+  - low-voltage
+url: https://www.ndseb.com/search-1/find-a-licensed-contractor/
+parent_url: https://www.ndseb.com/search-1/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. North Dakota State Electrical Board contractor directory searchable by last name, business name or city; protected by reCAPTCHA. NDSEB is migrating to a new iMS online system launching February 3, 2027."
+enabled: false

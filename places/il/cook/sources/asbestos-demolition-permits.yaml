@@ -1,0 +1,23 @@
+id: il-cook-asbestos-demolition-permits
+name: Cook County Asbestos and Demolition Permits (Open Data API)
+records: permits
+trades:
+  - construction-trades
+url: https://datacatalog.cookcountyil.gov/resource/gpmj-6p9q.json
+parent_url: https://datacatalog.cookcountyil.gov/Environment/Asbestos-Demolition-Permits/gpmj-6p9q
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Unauthenticated Socrata JSON API (Public Domain
+  license; CSV/XLSX export also available) published by the Cook County
+  Department of Environment and Sustainability covering suburban and
+  unincorporated Cook County (excluding City of Chicago) from 2015 to present.
+  40,276 rows and 18 columns; configured for daily updates (last updated
+  November 15, 2026). Includes contractor name in the contractor field, along
+  with permit_number, legacy_permit_number, project_type (Asbestos/Demolition),
+  address, city, zip_code, facility_type, permit_status, permit_approved_date,
+  permit_expired_date, project_start_date, project_end_date, building_floors,
+  and building_size.
+enabled: false

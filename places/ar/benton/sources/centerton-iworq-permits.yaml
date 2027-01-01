@@ -1,0 +1,17 @@
+id: ar-benton-centerton-iworq-permits
+name: Centerton iWorQ Building Permits Search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://centerton.portal.iworq.net/CENTERTON/permits/600
+parent_url: https://centertonar.us/departments/building_safety/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Centerton legacy/secondary iWorQ permit search portal with no login and no CAPTCHA. Columns include Permit #, Date, Site Address, Project Name, Contractor Name, and View links. Verify overlap and cutover status against Centerton's BS&A Online portal (uid=2563) before enabling."
+enabled: false

@@ -1,0 +1,18 @@
+id: ny-onondaga-syracuse-building-permits
+name: Syracuse Permit Requests (Open Data Syracuse)
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - fire-protection
+  - low-voltage
+  - construction-trades
+url: https://services6.arcgis.com/bdPqSfflsdgFRVVM/arcgis/rest/services/Permit_Requests/FeatureServer/0
+parent_url: https://data.syr.gov/datasets/syracuse::permit-requests
+format: api
+schedule: weekly
+access: allowed
+checked: opened
+notes: Live Open Data Syracuse ArcGIS FeatureServer covering ~35,000 construction and trade permits (Electric, HVAC/Mechanical, Residential Remodel, Commercial Renovation, Sprinkler, Fire Alarm, Demolition, Elevator) with addresses, work descriptions, and coordinates.
+enabled: true

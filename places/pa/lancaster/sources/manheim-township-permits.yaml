@@ -1,0 +1,25 @@
+id: pa-lancaster-manheim-township-permits
+name: Manheim Township Building Permits (CityView)
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - roofing
+url: https://cityview.manheimtownship.org/CityViewPortal/Permit/Locator
+parent_url: https://cityview.manheimtownship.org/CityViewPortal
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Harris CityView Web Portal for Manheim Township (second-largest
+  municipality in Lancaster County) covering Building Department permits, Zoning permits, and
+  Rental Housing licenses. The Status and Fees lookup (/Permit/Locator) does not require a
+  login, but is gated by a BotDetect ASP.NET image CAPTCHA (BotDetectCaptcha.ashx). Also
+  provides /Property search. Verify whether permit detail views expose contractor names and
+  license numbers before enabling.
+enabled: false

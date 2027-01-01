@@ -1,0 +1,18 @@
+id: oh-portage-opengov-permits
+name: Portage County Building Department Online Portal (OpenGov)
+records: permits
+trades: [general, electrical, hvac, roofing, fire-protection, low-voltage]
+url: https://portagecountyoh.portal.opengov.com/
+parent_url: https://www.portagecounty-oh.gov/building-department-and-floodplain-administration
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (ViewPoint Cloud) permitting and contractor
+  registration storefront launched January 22, 2024 for all Portage County
+  townships and villages. Storefront renders a public Search bar backed by
+  ViewPoint Cloud GraphQL endpoints (records.viewpointcloud.com/graphql and
+  search.viewpointcloud.com/graphql); Auth0 login is required to apply or view
+  private account records.
+enabled: false

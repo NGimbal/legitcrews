@@ -1,0 +1,24 @@
+id: pa-lackawanna-scranton-historical-permits
+name: City of Scranton Historical Permit Data (2006–2016)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - contractor
+url: https://www.arcgis.com/sharing/rest/content/items/e14484e3f5314c658137c48fdcdb11e5/data?f=json
+parent_url: https://scranton-open-data-scrantonplanning.hub.arcgis.com/apps/city-of-scranton-historical-permit-data/explore
+format: api
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public ArcGIS Online Web Map JSON (PDDL 1.0 license,
+  no login or CAPTCHA) embedding 11 yearly FeatureCollection layers
+  (Permits_Geocoded_2006 through Permits_Geocoded_2016) totaling 33,899
+  historical permits from Scranton's legacy Community+ system. Fields:
+  PERMIT_NO, Year, STATUS, PERMIT_TYPE (B, E, M, P, BOL, S, etc.), OWNER,
+  PURPOSE, Address, lat, long. Does not include contractor name or contractor
+  license number; static historical archive (last updated January 16, 2023).
+enabled: false

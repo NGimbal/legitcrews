@@ -1,0 +1,28 @@
+id: md-dorchester-county-building-permits
+name: Dorchester County OpenGov Public Permit Search
+records: permits
+trades:
+  - general
+  - contractor
+  - roofing
+  - electrical
+  - plumbing
+  - gas
+  - hvac
+  - construction-trades
+url: https://countyofdorchestermd.portal.opengov.com/search
+parent_url: https://countyofdorchestermd.portal.opengov.com/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Dorchester County Planning & Zoning OpenGov
+  Permitting & Licensing (ViewpointCloud) portal. Public search at /search
+  supports unauthenticated lookup by Location (street address) or Record number
+  via GraphQL backends (search.viewpointcloud.com/graphql and
+  records.viewpointcloud.com/graphql). Covers unincorporated county Building
+  Permits, standalone Roofing Permits, and trade permits; storefront config
+  includes reCAPTCHA and Cloudflare Turnstile keys, and no bulk CSV or open-data
+  API export is published.
+enabled: false

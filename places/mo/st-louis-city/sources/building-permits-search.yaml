@@ -1,0 +1,14 @@
+id: mo-st-louis-city-building-permits-search
+name: Building Permits Search by Address
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://www.stlouis-mo.gov/government/departments/public-safety/building/permits/search-building-permits-by-address.cfm
+parent_url: https://www.stlouis-mo.gov/government/departments/public-safety/building/permits/building-permits/building-permit.cfm
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public address-based lookup tool on stlouis-mo.gov for past building permits issued for a City of St. Louis property."
+enabled: false

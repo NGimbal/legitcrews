@@ -1,0 +1,13 @@
+id: ny-nyc-dob-electrical-permits
+name: NYC DOB NOW Electrical Permit Applications (2026)
+records: permits
+trades:
+  - electrical
+url: https://data.cityofnewyork.us/resource/dm9a-ab7w.json
+parent_url: https://data.cityofnewyork.us/Housing-Development/DOB-NOW-Electrical-Permit-Applications/dm9a-ab7w
+format: api
+schedule: weekly
+access: allowed
+checked: opened
+notes: Live NYC Open Data Socrata feed of DOB NOW electrical permits with licensed firm name, license number, BIN, BBL, official DOB job number, and building use type.
+enabled: true

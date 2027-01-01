@@ -1,0 +1,25 @@
+id: fl-citrus-inverness-iworq-permits
+name: City of Inverness iWorQ Building Permits
+records: permits
+trades:
+  - contractor
+  - general
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://invernessfl.portal.iworq.net/INVERNESSFL/permits/600
+parent_url: https://invernessfl.portal.iworq.net/portalhome/invernessfl
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. iWorQ Citizen Portal public permit search for City
+  of Inverness (permits from July 2021 onward; legacy permits prior to July 2021
+  are at /INVERNESSFL/permits/601). No login or CAPTCHA required. Searchable by
+  keyword/field and Start Date / End Date; result columns include Permit #,
+  Date, Parcel Address, Request An Inspection, and View.
+enabled: false

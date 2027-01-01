@@ -1,13 +1,21 @@
 id: la-contractor-search
-name: Contractor search
+name: "LSLBC contractor search"
+records: licenses
 trades:
   - general
   - home-improvement
   - electrical
   - hvac
-url: https://lslbc.louisiana.gov/
+  - plumbing
+  - roofing
+  - mold
+  - registered-installer
+  - construction-trades
+url: "https://arlspublic.lslbc.louisiana.gov/Public/Search"
+parent_url: "https://lslbc.gov/contractor-search/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: seen
+checked: opened
+notes: "Opened December 29, 2026. Real-time public search on the LSLBC ARLS portal covering currently active Commercial, Residential, Home Improvement, and Mold Remediation licensees (including Residential Roofing). Supports search by contractor name, license number, city/town, parish, classification type, qualifying party, or advanced filters. Also serves as the LSLBC portal absorbing plumbing licenses (Act 908 of 2026) and manufactured housing licenses (Act 765 of 2026) effective January 1, 2027. LSLBC also indexes archived disciplinary meeting minutes via the search box on lslbc.gov."
 enabled: false

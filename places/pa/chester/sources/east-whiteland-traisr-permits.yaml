@@ -1,0 +1,17 @@
+id: pa-chester-east-whiteland-traisr-permits
+name: East Whiteland Township TRAISR Permit Portal
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - contractor
+url: https://portal.traisr.com/landing.aspx?OrganizationId=491
+parent_url: https://www.eastwhiteland.org/government/departments/codes/index.php
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. TRAISR Citizens Portal for East Whiteland Township building, electrical, mechanical and plumbing permits. Landing page presents Apply For A New Permit and Search For An Existing Permit Application alongside a Sign in to continue prompt; confirm in a browser whether anonymous search is allowed or account login is required."
+enabled: false

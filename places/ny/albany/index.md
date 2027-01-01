@@ -23,6 +23,25 @@ offices:
   - name: Menands
     topic: permits
     url: "https://menandsny.gov/departments/building-department/"
+photos:
+  - file: ./photo-1.jpg
+    alt: "New York State Capitol , located in Albany , New York , United States"
+    author: "UpstateNYer"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:AlbanyCapitolFromEast2.JPG"
+  - file: ./photo-2.jpg
+    alt: "Albany , New York , United States at nighttime"
+    author: "UpstateNYer"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:Albany_Night_1.JPG"
+  - file: ./photo-3.jpg
+    alt: "Robert Burns Statue in Albany, New York"
+    author: "Tyler A. McNeil"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:Robert_Burns_Statue_in_Albany,_New_York.jpg"
 ---
 
 We found no countywide contractor license in Albany County. Local governments set their own rules, and Albany licenses trades.

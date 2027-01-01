@@ -1,12 +1,18 @@
 id: or-trade-license-data
-name: Trade license data
+name: "BCD active licenses dataset"
+records: licenses
 trades:
   - electrical
+  - low-voltage
   - plumbing
-url: https://data.oregon.gov/d/vhbr-cuaq
+  - hvac
+  - registered-installer
+  - construction-trades
+url: "https://data.oregon.gov/api/v3/views/vhbr-cuaq/export.csv"
+parent_url: "https://data.oregon.gov/d/vhbr-cuaq"
 format: csv
-schedule: weekly
+schedule: monthly
 access: unchecked
-checked: seen
-notes: Active licenses from the Building Codes Division
+checked: opened
+notes: "Opened December 29, 2026 on data.oregon.gov. Public domain Socrata dataset published monthly (last updated December 1, 2026) with about 46,900 active BCD business and individual license rows across 15 columns: license number, profession, license type, full name, DBA, address lines, city, state, zip, county, status and expiration date. Covers electrical, plumbing, boiler, elevator, prefab, manufactured dwelling, combo licenses and certifications. Also available as XLSX."
 enabled: false

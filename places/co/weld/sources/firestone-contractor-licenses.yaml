@@ -1,0 +1,17 @@
+id: co-weld-firestone-contractor-licenses
+name: Town of Firestone — Contractor Licensing & Permits Portal (Citizenserve)
+records: licenses
+trades: [general, construction-trades, roofing, hvac, electrical, plumbing]
+url: https://www.citizenserve.com/firestoneco
+parent_url: https://www.firestoneco.gov/98/Contractor-Licenses
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. Redirects to Citizenserve installationID=412
+  (https://www4.citizenserve.com/Portal/default.html?installationID=412) behind an
+  automated request verification check ("Verifying your request..."). Firestone issues
+  annual Class A, Class B, Class C, and verified state Electrician/Plumber contractor
+  licenses through this portal.
+enabled: false

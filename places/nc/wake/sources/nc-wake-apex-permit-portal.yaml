@@ -1,0 +1,18 @@
+id: nc-wake-apex-permit-portal
+name: Town of Apex MyServices Portal (CIVICS)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://myservices.apexnc.org/
+parent_url: https://www.apexnc.org/183/Building-Inspections-Permits
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Town of Apex CIVICS (MyServices) portal replacing legacy ePermits for building and development permits. Home page presents a Login gate with no unauthenticated public permit search visible as of Dec 30, 2026; verify whether guest lookup is enabled post-transition.
+enabled: false

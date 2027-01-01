@@ -1,0 +1,18 @@
+id: nc-wake-wake-forest-permit-portal
+name: Town of Wake Forest eSuite Permits Portal
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - construction-trades
+url: https://eutil.wakeforestnc.gov/eSuite.permits/
+parent_url: https://www.wakeforestnc.gov/inspections
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. eSuite Permits portal for Town of Wake Forest building and trade permits. Public Information Search is available without login or CAPTCHA by Permit Type, Permit Number, and Service Address (service address required for search). New permit applications are submitted via wakeforest.idtplans.com/secure/.
+enabled: false

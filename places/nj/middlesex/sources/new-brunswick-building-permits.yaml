@@ -1,0 +1,22 @@
+id: nj-middlesex-new-brunswick-building-permits
+name: City of New Brunswick Citizen Portal (SDL Portal)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - roofing
+url: https://www.sdlportal.com/towns/nj/middlesex/newbrunswick
+parent_url: https://www.cityofnewbrunswick.org/residents/services/permits___licensing.php
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Spatial Data Logic (SDL Portal) for the City of New
+  Brunswick. Redirects to Citizen Portal Login (/login?redirect=...) and
+  requires a free SDL account to access municipal portal records.
+enabled: false

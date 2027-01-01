@@ -1,0 +1,18 @@
+id: wy-natrona-county-contractor-rosters
+name: Natrona County Licensed Contractor Lists (PDFs)
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: "https://www.natronacounty-wy.gov/436/Contractor-Information"
+parent_url: "https://www.natronacounty-wy.gov/170/Building-Inspection"
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Natrona County Building & Inspection Contractor Information page links to 10 trade-specific PDF rosters (Class I/II/III General, Demolition, Electrical, Mechanical, Mobile Home, Plumbing, Roof, and Utility; currently dated 2025-03). Opened Class I General Contractor List PDF (2 pages, 55 rows); columns are License #, Contractor, and Contact. No login or CAPTCHA; check page periodically for updated annual PDFs."
+enabled: false

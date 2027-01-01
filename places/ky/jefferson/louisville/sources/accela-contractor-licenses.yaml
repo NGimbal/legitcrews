@@ -1,0 +1,18 @@
+id: ky-jefferson-louisville-accela-contractor-licenses
+name: Metro Business Portal contractor license search
+records: licenses
+trades:
+  - construction-trades
+  - general
+  - contractor
+  - plumbing
+  - hvac
+  - fire-protection
+url: https://aca-prod.accela.com/LJCMG/Cap/CapHome.aspx?module=Licenses&TabName=Licenses
+parent_url: https://louisvilleky.gov/government/construction-review/contractor-licenses
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Live Accela Citizen Access (LJCMG) public lookup for Louisville Metro business and contractor licenses, checked December 29, 2026. No login required for search; supports searching by License Number, License Type, Contractor License Information, Site Address, Contact Information and issue date range. Primary live source for local contractor registrations (Building Type A/B, HVAC, Plumbing, Fire Detection, Fire Suppression, Fireplace, Range Hood, Mechanical Refrigeration, Moving, Sign and Wrecking)."
+enabled: false

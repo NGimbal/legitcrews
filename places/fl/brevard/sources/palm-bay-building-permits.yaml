@@ -1,0 +1,26 @@
+id: fl-brevard-palm-bay-building-permits
+name: City of Palm Bay iMS Building Permit Portal
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - gas
+  - construction-trades
+  - contractor
+url: https://ims.palmbayfl.gov/ims/
+parent_url: https://www.palmbayfl.gov/government/city-departments-a-to-e/building-permits-inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Intuitive Municipal Solutions (iMS) permitting portal
+  for City of Palm Bay (launched March 2022). Redirects to login
+  (/ims/Account/Login?ReturnUrl=%2Fims%2F); free public account registration is
+  required to access permit records and inspections. Palm Bay's ArcGIS REST
+  Building/IMS MapServer exposes parcel, flood, and zoning layers rather than
+  permit rows.
+enabled: false

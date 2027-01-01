@@ -13,6 +13,13 @@ offices:
   - name: Cayuga County
     topic: permits
     url: "https://www.cayugacounty.gov/1560/Code-Enforcement-Office"
+photos:
+  - file: ./photo-1.jpg
+    alt: "Cayuga County Court House Auburn"
+    author: "Beyond My Ken"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:Cayuga_County_Court_House_Auburn.jpg"
 ---
 
 We found no countywide contractor license in Cayuga County. Local governments set their own rules, and Auburn licenses trades.

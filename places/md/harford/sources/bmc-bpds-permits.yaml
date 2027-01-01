@@ -1,0 +1,23 @@
+id: md-harford-bmc-bpds-permits
+name: Baltimore Metropolitan Council Building Permit Data System (BPDS) — Harford County
+records: permits
+trades: [general, contractor, home-improvement]
+url: https://services5.arcgis.com/viVzbt0JWVlYD2i9/arcgis/rest/services/BPDS_2025/FeatureServer/0
+parent_url: https://www.arcgis.com/home/item.html?id=21da3d8d5ab14db8b35d96ec3bdc86ae
+format: api
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. ArcGIS REST FeatureServer (layer 0, maxRecordCount
+  2,000, no login or CAPTCHA) published by the Baltimore Metropolitan Council
+  and updated quarterly (last updated December 18, 2026). Filter by
+  jurisdiction='Harford County' — 24,119 rows spanning 1999 through 2026
+  (permits >= $50,000 plus all new residential and mixed-use permits,
+  incorporating Harford County, Aberdeen, Bel Air, and Havre de Grace). Fields
+  include permit_no, jurisdiction, muni_source, issue_dt, pmt_type, pmt_use,
+  pmt_cat, amount, unit_count, descrip, site_addr, parcel_number, cntr_id,
+  cntr_name, cntr_addr, cntr_town, cntr_state, and cntr_zip. BMC license terms
+  restrict selling data directly or indirectly to third parties; review terms
+  before enabling.
+enabled: false

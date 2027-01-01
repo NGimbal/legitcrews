@@ -1,0 +1,25 @@
+id: tx-williamson-leander-permits
+name: City of Leander Development Hub permit search (EnerGov)
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - electrical
+  - general
+  - hvac
+  - landscaping
+  - plumbing
+  - roofing
+url: https://leandertx-energovpub.tylerhost.net/apps/selfservice#/search
+parent_url: https://www.leandertx.gov/325/Permits-Building-Inspection
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler EnerGov Citizen Self Service portal
+  ("Development Hub") for City of Leander building permit status and search.
+  JavaScript SPA; public search is available without login (inspect underlying
+  EnerGov REST search endpoints and confirm whether contractor registration
+  records are also exposed before building a scraper).
+enabled: false

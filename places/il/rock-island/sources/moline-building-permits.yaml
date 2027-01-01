@@ -1,0 +1,24 @@
+id: il-rock-island-moline-building-permits
+name: City of Moline Building Permit Search (eTRAKiT)
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - construction-trades
+url: https://moli.csqrcloud.com/community-etrakit/Search/permit.aspx
+parent_url: https://www.moline.il.us/1949/Online-Permitting-System
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare Community eTRAKiT ASP.NET WebForms
+  public permit search for the City of Moline. Accessible without login via
+  Search By, Search Operator, and Search Value controls; covers building,
+  electrical, mechanical, and related municipal permits. Verify search field
+  options, whether contractor name/license appears in permit detail records, and
+  whether reCAPTCHA triggers on submit before enabling.
+enabled: false

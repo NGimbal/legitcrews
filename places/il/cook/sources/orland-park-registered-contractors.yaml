@@ -1,0 +1,27 @@
+id: il-cook-orland-park-registered-contractors
+name: Village of Orland Park Registered Contractors List
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - low-voltage
+  - construction-trades
+url: https://www.orlandpark.org/home/showpublisheddocument/8689/639208263222830000
+parent_url: https://www.orlandpark.org/departments/development-services/permits-licenses-inspections
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Direct PDF roster (92 pages, titled "Contractor
+  license list 7-28-20261") published on the Village of Orland Park contractor
+  registration page; no login or CAPTCHA. Structured tabular layout with
+  columns: Business License Classification, Business License Number (LCN-*),
+  DBA, Address, City, and Contact Business Phone. Note that the document URL
+  includes a version timestamp and should be rediscovered from parent_url when
+  updated.
+enabled: false

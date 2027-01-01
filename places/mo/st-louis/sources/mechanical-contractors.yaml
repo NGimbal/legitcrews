@@ -1,0 +1,13 @@
+id: mo-st-louis-mechanical-contractors
+name: Licensed Mechanical Contractors
+records: licenses
+trades:
+  - hvac
+url: https://stlouiscountymo.gov/st-louis-county-departments/transportation-and-public-works/mechanical-licensing/list-of-mechanical-certified-contractors/certified-mechanical-contractor-list/
+parent_url: https://stlouiscountymo.gov/st-louis-county-departments/transportation-and-public-works/mechanical-licensing/list-of-mechanical-certified-contractors/
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Direct PDF (application/pdf) published by St. Louis County Department of Transportation and Public Works listing mechanical/HVAC contractors licensed to work in St. Louis County. Marked accurate as of December 17, 2025, with about 1,258 rows. Fields are Company / Contractor Named, Address, City, State, Zip, and phone number. Updated periodically; no license numbers or expiration dates are included."
+enabled: false

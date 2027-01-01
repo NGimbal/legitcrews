@@ -1,0 +1,12 @@
+id: pa-philadelphia-philadelphia-license-search
+name: eCLIPSE license and permit search
+trades:
+  - construction-trades
+url: https://eclipse.phila.gov/phillylmsprod/pub/lms/Default.aspx
+parent_url: https://www.phila.gov/departments/department-of-licenses-and-inspections/licenses/trade-licenses/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: The city's online licensing and permit system. The public search needs a browser. Use the open data for bulk work.
+enabled: false

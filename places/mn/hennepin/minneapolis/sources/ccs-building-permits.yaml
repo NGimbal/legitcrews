@@ -1,0 +1,15 @@
+id: mn-hennepin-minneapolis-ccs-building-permits
+name: Open Data Minneapolis CCS building and trade permits
+records: permits
+trades:
+  - contractor
+  - hvac
+  - plumbing
+url: https://services.arcgis.com/afSMGVsC7QlRK1kZ/arcgis/rest/services/CCS_Permits/FeatureServer/0/query?where=1%3D1&outFields=*&returnGeometry=false&f=json
+parent_url: https://opendata.minneapolismn.gov/datasets/ccs-permits/about
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "ArcGIS FeatureServer API (layer 0, CCS_Permits) published by Open Data Minneapolis. 405,276 rows on December 29, 2026 (lastEditDate December 29, 2026), covering permits issued from December 1, 2016 through December 27, 2026; refreshed daily. Max 2,000 rows per request (paginate with resultOffset and resultRecordCount, or filter on issueDate). Fields include permitNumber, permitType (Building, Mechanical, Plumbing, Wrecking), workType, occupancyType, status, milestone, applicantName (contractor or owner), applicantAddress1, applicantCity, fullName (property owner), Display (address), APN, Neighborhoods_Desc, Wards, permit_Value, totalFees, comments, issueDate and completeDate."
+enabled: false

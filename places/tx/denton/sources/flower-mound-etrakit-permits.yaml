@@ -1,0 +1,18 @@
+id: tx-denton-flower-mound-etrakit-permits
+name: Town of Flower Mound Building Permit Search (eTRAKiT)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+url: "https://flmd.csqrcloud.com/community-etrakit/Search/permit.aspx"
+parent_url: "https://flmd.csqrcloud.com/community-etrakit/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. CentralSquare Community eTRAKiT public permit search accessible without login or CAPTCHA. Supports Search By, Search Operator, and Search Value queries across Town of Flower Mound residential, commercial, and trade building permits."
+enabled: false

@@ -1,0 +1,20 @@
+id: co-arapahoe-centennial-building-permits-api
+name: City of Centennial Building Permits (ArcGIS REST API)
+records: permits
+trades:
+  - general
+  - light-commercial
+  - home-improvement
+  - roofing
+  - hvac
+  - electrical
+  - plumbing
+  - construction-trades
+url: https://maps.centennialco.gov/arcgis/rest/services/EPL_Permit/MapServer/0
+parent_url: https://www.centennialco.gov/Online-Services/Apply-for-a-Building-Permit
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened and queried December 30, 2026. Public unauthenticated ArcGIS MapServer Table (no login, no CAPTCHA, maxRecordCount 2000, supports pagination and orderByFields). Contains 167,906 EnerGov permit records. Fields: PMPERMITID, PERMIT_NUMBER, APPLICATION_DATE, ISSUE_DATE, EXPIRATION_DATE, FINALED_DATE, LAST_INSPECTION_DATE, SQUARE_FEET, VALUATION, DESCRIPTION, IVR_NUMBER, DISTRICT, PROJECT, PERMIT_TYPE, WORK_CLASS, PERMIT_STATUS, MAIN_PARCEL_NUMBER, MAIN_ADDRESS_LINE1, MAIN_ADDRESS_LINE2, MAIN_ZONE, ASSIGNED_TO, TOTAL_FEE_AMOUNT, TOTAL_AMOUNT_PAID, TOTAL_DUE, ESRI_OID. Does not include contractor name or license number in this table; Centennial also exposes an Active_Development_Permits FeatureServer (3,402 rows) with Permit_Link and an interactive EnerGov Self-Service search portal."
+enabled: false

@@ -1,12 +1,19 @@
 id: ri-trade-licenses
-name: Trade licenses
+name: "DLT trade license lookup"
+records: licenses
 trades:
   - electrical
   - plumbing
   - hvac
-url: https://dlt.ri.gov/
+  - gas
+  - fire-protection
+  - low-voltage
+  - construction-trades
+url: "https://dltweb.dlt.ri.gov/profregsonline/LicenseSearch"
+parent_url: "https://dltweb.dlt.ri.gov/profregsonline/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Search by trade (required), status, license number, company name, last/first name, city, state, or phone. Covers DLT Division of Professional Regulation trades: electricians, plumbers, irrigators, pipefitters, refrigeration/HVAC, sheet metal, fire protection sprinklerfitters, telecommunications/burglar alarm, and hoisting engineers. The parent portal also provides a separate Violations Search."
 enabled: false

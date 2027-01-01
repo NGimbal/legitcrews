@@ -2,9 +2,12 @@ id: in-state-license-search
 name: State license search
 trades:
   - plumbing
-url: https://mylicense.in.gov/everification/
+  - registered-installer
+url: https://mylicense.in.gov/EVerification/Search.aspx
+parent_url: https://www.in.gov/pla/license/download-license-files
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: Professional Licensing Agency web lookup. Pick the profession "Plumbing Commission" for plumbing contractors, journeymen and apprentices, or "Manufactured Home Installers". Search by name, license number, license type, city, state or county. A trailing * is a wildcard. Results show license number, type, status, issue and expiry dates. The same lookup holds asbestos, lead, radon and home inspector licenses. ASP.NET form with view state, so a scraper has to post the form. The agency says the data updates in real time.
 enabled: false

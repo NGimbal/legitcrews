@@ -1,0 +1,20 @@
+id: ma-dcamm-certified-contractors
+name: "DCAMM certified public construction contractors"
+records: licenses
+trades:
+  - public-work
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - construction-trades
+url: "https://dcamm.gob2g.com/FrontEnd/searchcertifieddirectory.asp"
+parent_url: "https://www.mass.gov/lists/contractors-standing-with-dcamm"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Searchable directory of Prime, Small Prime, Sub-Bidder, and Joint Venture contractors certified by DCAMM for public building construction projects over $150,000 under M.G.L. c. 149, s. 44D. Requires selecting at least one certification type and passing reCAPTCHA; results can be downloaded to Excel via the Download Results to Excel button."
+enabled: false

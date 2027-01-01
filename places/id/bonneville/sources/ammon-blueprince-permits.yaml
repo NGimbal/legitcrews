@@ -1,0 +1,24 @@
+id: id-bonneville-ammon-blueprince-permits
+name: City of Ammon BluePrince Permit Portal
+records: permits
+trades:
+  - construction-trades
+  - electrical
+  - gas
+  - general
+  - hvac
+  - plumbing
+  - roofing
+url: https://www.blueprinceportal.com/login
+parent_url: https://cityofammon.us/services/building-permits/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. BluePrince (CityView) online permitting portal used
+  by the City of Ammon for residential and commercial building, electrical,
+  plumbing, mechanical, demolition, and right-of-way permits and inspections.
+  Account login is required (self-registration available); no anonymous public
+  permit search is exposed on the login page.
+enabled: false

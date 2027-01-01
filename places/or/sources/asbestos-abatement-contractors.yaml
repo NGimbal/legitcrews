@@ -1,0 +1,12 @@
+id: or-asbestos-abatement-contractors
+name: "DEQ licensed asbestos abatement contractors"
+records: licenses
+trades:
+  - construction-trades
+url: "https://www.oregon.gov/deq/hazards-and-cleanup/pages/asbestos-abatement-contractors.aspx"
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Searchable table of 88 currently licensed Oregon DEQ asbestos abatement contractors (last updated October 2026) with company name, address, city, state, zip, phone and email, plus browser-side Excel and PDF export buttons."
+enabled: false

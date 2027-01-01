@@ -1,0 +1,19 @@
+id: ma-suffolk-boston-building-permits
+name: Analyze Boston approved building permits
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - gas
+  - fire-protection
+  - low-voltage
+url: https://data.boston.gov/api/3/action/datastore_search?resource_id=6ddcd912-32a0-43df-9908-63574f8c7e77&limit=1000
+parent_url: https://data.boston.gov/dataset/approved-building-permits
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Analyze Boston CKAN DataStore API (resource_id 6ddcd912-32a0-43df-9908-63574f8c7e77), also available as a full CSV upload via package_show (the CSV filename rotates on daily reload, so the CKAN DataStore API or datastore_search_sql is the stable endpoint). 673,700 rows on December 29, 2026, updated daily (accrual_periodicity R/P1D), covering permits issued from 2009 through December 29, 2026. Published under Open Data Commons PDDL. Fields include permitnumber, worktype, permittypedescr, description, comments, applicant, declared_valuation, total_fees, issued_date, expiration_date, status, occupancytype, sq_feet, address, city, state, zip, ward, property_id, parcel_id, y_latitude, and x_longitude. Permit types cover Short Form Building, Long Form/Alteration, Erect/New Construction, Foundation, Amendment to a Long Form, Electrical, Electrical Low Voltage, Electrical Fire Alarms, Electrical Temporary Service, Plumbing, Gas, Certificate of Occupancy, and Use of Premises. The applicant field holds the contractor or applicant name; no separate license number column is published."
+enabled: false

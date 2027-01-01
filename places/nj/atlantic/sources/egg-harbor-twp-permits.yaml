@@ -1,0 +1,13 @@
+id: nj-atlantic-egg-harbor-twp-permits
+name: Egg Harbor Township building permits (SDL Portal)
+records: permits
+trades:
+  - contractor
+url: https://www.sdlportal.com/towns/nj/atlantic/eggharbortwp/search?st=permit
+parent_url: https://www.ehtnj.gov/departments/planning___development/building_inspections.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Spatial Data Logic (SDL Portal) for Egg Harbor Township, Atlantic County's largest municipality. The town portal homepage (https://www.sdlportal.com/towns/nj/atlantic/eggharbortwp) loads publicly with Quick Links to Find a Permit and Request an Inspection Online, but the permit search URL redirects to /login requiring a free citizen account. No CAPTCHA observed on the landing/login page; verify post-login permit fields (contractor name, license number, dates) and SDL terms before enabling."
+enabled: false

@@ -1,0 +1,20 @@
+id: nc-wake-building-permits-api
+name: Wake County Building Permits (ArcGIS FeatureServer)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - roofing
+  - construction-trades
+url: https://services1.arcgis.com/a7CWfuGP5ZnLYE7I/arcgis/rest/services/BuildingPermits/FeatureServer/0
+parent_url: https://data.wakegov.com/
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026 via ArcGIS REST API (owner WakeCountyGovernment). No login or CAPTCHA. 166,912 records as of Dec 30, 2026; latest ISSUE_DATE Dec 29, 2026; maxRecordCount 2000 (paginates via resultOffset/OBJECTID). Covers unincorporated Wake County and contract towns (Knightdale, Rolesville, Wendell, Zebulon) via DISTRICT field. Key fields: PERMIT_NUMBER, PMPERMITID, PERMIT_TYPE, WORK_CLASS, PERMIT_STATUS, APPLICATION_DATE, ISSUE_DATE, FINALED_DATE, EXPIRATION_DATE, MAILING_ADDRESS, MAILING_CITY, MAILING_POSTAL_CODE, DISTRICT, SQUARE_FEET, VALUATION, TOTAL_FEE_AMOUNT, CONTRACTOR, LINK, PIN. CONTRACTOR field is currently null across published rows, but LINK points directly to each permit's EnerGov Self-Service URL."
+enabled: false

@@ -1,10 +1,14 @@
 id: la-plumbing-licenses
-name: Plumbing licenses
+name: "State Plumbing Board public roster"
+records: licenses
 trades:
   - plumbing
-url: https://www.spbla.com/
+  - gas
+url: "https://public.spbla.com/"
+parent_url: "https://spbla.com/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Free searchable roster of 8,977 active entries covering apprentice, journeyman, tradesman, and master plumbers, natural gas fitters, medical gas installers, and water supply protection specialists. Shows license number, company, individual name, phone, parish, address, and license type. Footer states the roster is for verifying licensing status only and all other use is prohibited. Under Act 908 of 2026, plumbing licensing transfers from SPBLA to LSLBC on January 1, 2027."
 enabled: false

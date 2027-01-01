@@ -1,0 +1,13 @@
+id: ks-asbestos-contractors
+name: "Licensed asbestos abatement contractors"
+records: licenses
+trades:
+  - construction-trades
+url: "https://www.kdhe.ks.gov/DocumentCenter/View/470/Kansas-Licensed-Asbestos-Abatement-Contractors-PDF"
+parent_url: "https://www.kdhe.ks.gov/240/Asbestos-Resources-Forms"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. PDF roster published by the Kansas Department of Health and Environment (KDHE) Bureau of Air. Columns: Name, Address, City, State, and Phone Number."
+enabled: false

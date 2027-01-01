@@ -1,0 +1,22 @@
+id: pa-bradford-towanda-building-permits
+name: Towanda Borough iWorQ Building & Zoning Permit Search
+records: permits
+trades: [contractor, general, electrical, plumbing, hvac, roofing, home-improvement]
+url: https://towandapa.portal.iworq.net/TOWANDA/permits/600
+parent_url: https://towandapa.portal.iworq.net/portalhome/towandapa
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Firecrawl. Live iWorQ Citizen Portal for Towanda
+  Borough, PA; no login required to search existing permits, but Google reCAPTCHA
+  verification is required before submitting queries. Searchable by Permit #,
+  Permit Date (Start/End Date), Applicant Name, Business Name, Contractor Type,
+  and Contact Name. Results table displays Permit #, Date, Permit Type,
+  Residential/Commercial, Applicant Name, Business Name, Business Address,
+  Business Phone, and a View detail link (inspection scheduling requires an
+  applicant Access Code). Covers residential, commercial, zoning, and sign
+  permits in Towanda Borough; Towanda's contractor registration application is on
+  the same iWorQ portal but has no public contractor roster lookup.
+enabled: false

@@ -1,11 +1,13 @@
 id: co-electricians-and-plumbers
-name: Electricians and plumbers
+name: "Electricians and plumbers"
+records: licenses
 trades:
   - electrical
   - plumbing
-url: https://apps2.colorado.gov/dora/licensing/lookup/licenselookup.aspx
+url: "https://apps2.colorado.gov/dora/licensing/lookup/licenselookup.aspx"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Real-time Division of Professions and Occupations lookup for individual and business credentials, including electrical contractors (EC), master/journeyman/residential wiremen, electrical apprentices, plumbing contractors (PC), master/journeyman/residential plumbers, plumbing apprentices, and water conditioning contractors/installers/principals. Protected by FormShield CAPTCHA and explicitly says it is for individual searches only, not web crawling; points bulk users to the Colorado Information Marketplace dataset (7s5z-vewr) or GenerateRoster.aspx."
 enabled: false

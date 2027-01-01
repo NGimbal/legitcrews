@@ -1,0 +1,17 @@
+id: pa-delaware-middletown-govwell-permits
+name: Middletown Township GovWell Permitting and Licensing Portal
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - contractor
+url: https://app.govwell.com/middletown-township-pa
+parent_url: https://middletowndelcopa.gov/planning
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. GovWell online portal launched by Middletown Township (Delaware County) in October 2026 for all Building Permits, Contractor Registrations and Licenses, Engineering Permits and Zoning applications (electronic-only). Requires a GovWell account to apply and track records; no unauthenticated public permit search or bulk export is exposed on the landing page."
+enabled: false

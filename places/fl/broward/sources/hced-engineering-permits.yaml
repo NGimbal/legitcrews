@@ -1,0 +1,14 @@
+id: fl-broward-hced-engineering-permits
+name: HCED POSSE Engineering & Right-of-Way Permits
+records: permits
+trades:
+  - contractor
+  - public-work
+url: https://bcgishub.broward.org/posse/rest/services/HCED/HCEDPossePermitsRef/FeatureServer/4
+parent_url: https://bcgishub.broward.org/posse/rest/services/HCED?f=pjson
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened on December 29, 2026. Public ArcGIS REST FeatureServer (layer 4, HCEDPossePermits, maxRecordCount 2000, supports JSON/GeoJSON/CSV export) published by Broward County Highway Construction & Engineering Division (HCED) from POSSE and updated daily at 5:00 AM. 7,505 records with issue dates up to December 22, 2026. Covers countywide right-of-way, driveway, paving, utility/telephone, force main, and miscellaneous engineering permits across Broward municipalities and BMSD. Key fields: PERMITNUM, PERMITTYPE, FISTATUS, PERMITTEE, OWNER, QUALIFIER, ENG_ARCH, ISSUEDATE, DURATION, JOBADDRESS, LOCATION, CITY, ZIPCODE, WORKDESCRIPTION, PROJECTNAME, and POSSELINK."
+enabled: false

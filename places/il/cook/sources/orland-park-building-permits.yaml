@@ -1,0 +1,22 @@
+id: il-cook-orland-park-building-permits
+name: Village of Orland Park Civic Access Permit Search
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://tylerss.orlandpark.org/energov_prod/selfservice#/search
+parent_url: https://www.orlandpark.org/departments/development-services/permits-licenses-inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies EnerGov Civic Access SPA for the
+  Village of Orland Park. Public Information search page loads without login or
+  CAPTCHA and exposes Filter Results and Export Options controls. Needs
+  browser/network inspection of underlying search endpoints and contractor
+  fields on permit records before enabling.
+enabled: false

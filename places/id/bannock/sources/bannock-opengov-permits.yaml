@@ -1,0 +1,26 @@
+id: id-bannock-opengov-permits
+name: Bannock County OpenGov Public Permit Search
+records: permits
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - roofing
+  - light-commercial
+  - construction-trades
+url: https://bannockcountyid.portal.opengov.com/search
+parent_url: https://www.bannockcounty.gov/planningo/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. OpenGov (ViewPoint Cloud) SPA
+  (bannockcountyid.viewpointcloud.com redirects here); /search ("Search for
+  public records") loads without login and queries ViewPoint Cloud GraphQL
+  endpoints (search.viewpointcloud.com/graphql, records.viewpointcloud.com/graphql).
+  Page configuration includes reCAPTCHA and Cloudflare Turnstile site keys.
+  Covers unincorporated Bannock County (and Inkom) building and zoning permits;
+  electrical, plumbing, and HVAC permits are issued by Idaho DOPL. Verify in a
+  browser whether results expose contractor names and license numbers.
+enabled: false

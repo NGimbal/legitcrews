@@ -1,0 +1,21 @@
+id: md-montgomery-wssc-plumbing-licenses
+name: WSSC Water Plumber and Gasfitter Licensee Search
+records: licenses
+trades:
+  - plumbing
+  - gas
+url: https://my.wsscwater.com/PermitsOnWeb/home.faces
+parent_url: https://www.wsscwater.com/findplumber
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. WSSC Water PermitsOnWeb JSF/JavaFaces portal covering
+  Montgomery and Prince George's counties (exempt from Maryland State Board of
+  Plumbing). Public lookup without login or CAPTCHA via Find a Plumber and
+  Licensee tabs, plus a bulk "Download All Registered Firms to Find a Plumber"
+  link; requires JSF viewstate/session handling for automated queries. Also
+  searchable via WSSC EnerGov Civic Access at
+  https://permits.wsscwater.com/energov_prod/civic-access-public/public-records.
+enabled: false

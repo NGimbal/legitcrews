@@ -1,0 +1,20 @@
+id: oh-stark-louisville-registered-contractors
+name: City of Louisville Registered Contractors
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+  - landscaping
+  - construction-trades
+url: https://www.louisvilleohio.gov/DocumentCenter/View/961/2026-City-Registered-Contractors
+parent_url: https://www.louisvilleohio.gov/219/Permits-Contractor-Registration
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public 7-page PDF roster (2026 list, no login or CAPTCHA) containing ~275 rows across Concrete/Asphalt, Demolition, Electrical, Fence/Deck, Fire Protection/Suppression, Food Truck (filter out non-construction rows), General, HVAC, Landscaping/Masonry, Plumbing, Roofing/Siding, and Tapping/Excavation. Clean 4-column table: Contractor Name, Contractor Type, Telephone, and City. Scraper should check parent_url annually for the next year's DocumentCenter link."
+enabled: false

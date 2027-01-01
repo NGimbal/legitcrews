@@ -1,0 +1,14 @@
+id: fl-pasco-new-port-richey-permits
+name: New Port Richey EnerGov Building Permits Search
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://cityofnewportricheyfl-energovweb.tylerhost.net/apps/selfservice#/search
+parent_url: https://cityofnewportrichey.org/Business/Development/Building-Division
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of New Port Richey Tyler EnerGov Citizen Self Service ('Citizen Access Portal') public record search; no login or CAPTCHA required. Covers municipal building permits, plans, inspections and licenses within New Port Richey city limits and includes Filter Results and Export Options in the EnerGov web interface (SPA backed by Tyler EnerGov REST search API). New Port Richey uses Pasco County's contractor licensing system rather than maintaining a separate municipal trade license registry."
+enabled: false

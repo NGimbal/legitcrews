@@ -1,0 +1,12 @@
+id: ar-landscape-contractors
+name: Arkansas Department of Agriculture landscape contractor directory
+records: licenses
+trades:
+  - landscaping
+url: "https://agriculture.arkansas.gov/crops-industry/regulatory-services/nursery-licensing/"
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Official Arkansas Department of Agriculture Nursery Licensing page hosting the Landscape Contractor Directory, Nursery Dealer Directory, and Nurseryman Directory. Directory content appears dynamically embedded; verify underlying table or export URL in a browser before scraping."
+enabled: false

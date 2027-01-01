@@ -1,0 +1,22 @@
+id: tx-collin-county-energov-permits
+name: Collin County Citizen Self-Service Permit Portal
+records: permits
+trades:
+  - general
+  - fire-protection
+  - light-commercial
+  - construction-trades
+url: https://collincountytx-energovweb.tylerhost.net/apps/selfservice#/search
+parent_url: https://www.collincountytx.gov/services/engineering/development-services
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self-Service (CSS)
+  Angular portal for unincorporated Collin County Development Services (development
+  permits, OSSF/septic, health) and Fire Marshal commercial building and fire
+  permits (launched November 1, 2023). Public #/search route loads with HTTP 200
+  and no CAPTCHA; county does not maintain a separate contractor registration
+  roster.
+enabled: false

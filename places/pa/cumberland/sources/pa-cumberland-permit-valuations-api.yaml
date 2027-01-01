@@ -1,0 +1,23 @@
+id: pa-cumberland-permit-valuations-api
+name: Cumberland County Building Permit Valuation Actuals (ArcGIS REST API)
+records: permits
+trades:
+  - contractor
+  - general
+  - home-improvement
+url: https://gis.ccpa.net/arcgiswebadaptor/rest/services/Property_Assessment/Building_Permit_Valuations_Actual/FeatureServer/19
+parent_url: https://open-data-ccpa.hub.arcgis.com/
+format: api
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public ArcGIS Server 11.3 REST table
+  (sde.Property_BuildingPermitValuationActuals) tracking assessed valuation
+  changes from building permits from 2000 to present across Cumberland County.
+  No login or CAPTCHA required; supports JSON, GeoJSON, and CSV queries with
+  pagination (maxRecordCount: 2000). Verified 71,977 rows. Fields: ObjectID,
+  PID, PERMIT_TYPE, Type_Description, MONTH_NAME, DeltaAssessed, REM_PIN,
+  MUNICIPALITY_NAME, MUNI_CODE, Valuation_Date, REAL_DATE, Property_Type,
+  DeltaAssessedBIGINT. Does not include contractor names or license numbers.
+enabled: false

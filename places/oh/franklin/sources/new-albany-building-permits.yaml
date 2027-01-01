@@ -1,0 +1,18 @@
+id: oh-franklin-new-albany-building-permits
+name: City of New Albany Building Permits (Accela)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - hvac
+  - construction-trades
+url: "https://aca-prod.accela.com/ALBANYOH/Default.aspx"
+parent_url: "https://newalbanyohio.org/planning-application-submittal-process/"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Accela Citizen Access portal for the City of New Albany (launched November 2026), accessible anonymously without login or CAPTCHA. Exposes 'Building -> Search Applications', Planning, Engineering, and Property Information lookup for residential and commercial building permits (plumbing inspections are handled by Franklin County Public Health)."
+enabled: false

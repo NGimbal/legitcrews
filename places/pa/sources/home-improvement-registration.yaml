@@ -1,10 +1,16 @@
 id: pa-home-improvement-registration
-name: Home improvement registration
+name: "Home improvement contractor search"
+records: licenses
 trades:
   - home-improvement
-url: https://hicsearch.attorneygeneral.gov/
+  - roofing
+  - landscaping
+  - handyman
+url: "https://hicsearch.attorneygeneral.gov/"
+parent_url: "https://www.attorneygeneral.gov/businesses-and-organizations/home-improvement-contractor-registration/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: seen
+checked: opened
+notes: "Opened December 29, 2026. Official Office of Attorney General lookup for active Pennsylvania Home Improvement Contractor (HICPA) registrations. Search by registration number (PA#), business name, primary applicant, zip, phone or type of work. Results table shows businessId, business name, registration number, expiration date, address, city, state, zip, phone and type of work, and supports downloading search results as an .xlsx Excel file. Shows active registrations only; footer states reuse requires Press Office permission."
 enabled: false

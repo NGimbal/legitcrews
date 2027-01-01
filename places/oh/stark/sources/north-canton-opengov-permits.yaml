@@ -1,0 +1,18 @@
+id: oh-stark-north-canton-opengov-permits
+name: City of North Canton OpenGov Building Permits
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://northcantonoh.portal.opengov.com/search
+parent_url: https://northcantonohio.gov/467/Building-and-Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Public OpenGov (ViewPoint Cloud) citizen portal search (no login required to search; site config includes reCAPTCHA and Turnstile keys for forms/auth). Supports searching public records by Locations (address) or Records (record number) via GraphQL backend (search.viewpointcloud.com/graphql and records.viewpointcloud.com/graphql). Verify whether public record detail pages expose contractor name and registration number before enabling."
+enabled: false

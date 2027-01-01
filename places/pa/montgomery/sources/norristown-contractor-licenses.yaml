@@ -1,0 +1,25 @@
+id: pa-montgomery-norristown-contractor-licenses
+name: Municipality of Norristown Licensed Contractors List (PDF)
+records: licenses
+trades:
+  - contractor
+  - general
+  - plumbing
+  - electrical
+  - hvac
+  - fire-protection
+url: https://www.norristown.gov/DocumentCenter/View/5024/Norristown-Licensed-Contractors-List-as-of-March-2026
+parent_url: https://norristown.gov/181/Building-Construction
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Direct 9-page public PDF from Norristown Department
+  of Buildings & Code Enforcement (Last Updated 03/11/2026), no login or
+  CAPTCHA. Contains ~297 entries across 8 categories: Residential Contractor,
+  General Contractor (non-residential), Construction Manager, Demolition
+  Contractor, Master Mechanical, Master Electrician, Master Plumber, and Fire
+  Safety. Columns: Company, Name, Address (City/State/ZIP), Phone, and Lic.
+  Number. Check DocumentCenter for newer dated PDF editions on future runs.
+enabled: false

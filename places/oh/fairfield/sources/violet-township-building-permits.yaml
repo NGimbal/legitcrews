@@ -1,0 +1,18 @@
+id: oh-fairfield-violet-township-building-permits
+name: Violet Township OpenGov Building Permits
+records: permits
+trades:
+  - general
+  - electrical
+  - hvac
+  - gas
+  - roofing
+  - construction-trades
+url: https://violetoh.portal.opengov.com/search
+parent_url: https://violet.oh.us/159/Building-Department
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. OpenGov (ViewPoint Cloud) public record search portal for Violet Township Building Department (no login required to search Locations or Records; uses ViewPoint Cloud GraphQL backend with reCAPTCHA/Turnstile configured on storefront). Covers residential and commercial building permits, electrical, HVAC/gas piping, solar PV, pools, commercial roofing, zoning, and historical permits; records include permit number, type, status, dates, address, and contractor."
+enabled: false

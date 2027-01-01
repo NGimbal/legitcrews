@@ -1,0 +1,22 @@
+id: pa-luzerne-forty-fort-building-permits
+name: Forty Fort Borough Building Permits (iWorQ)
+records: permits
+trades:
+  - contractor
+  - general
+  - roofing
+url: https://fortyfort.portal.iworq.net/FORTYFORT/permits/600
+parent_url: https://fortyfort.portal.iworq.net/portalhome/fortyfort
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. iWorQ public permit listing and detail pages for
+  Forty Fort Borough; no login or CAPTCHA required to browse the paginated
+  permit table (newest permit #2227 dated 12/30/2026) or open individual
+  permit records. Verified detail page fields: Permit Number, Permit Date,
+  Permit Type, Permitted Work Address, Commercial/Residential, Applicant Name,
+  Owner/Lessee/Contractor/Design Professional/Utility role flag, Contractors
+  section, Parcel #, and itemized Fees.
+enabled: false

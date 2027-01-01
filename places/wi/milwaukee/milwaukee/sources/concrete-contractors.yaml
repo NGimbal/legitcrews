@@ -1,0 +1,13 @@
+id: wi-milwaukee-milwaukee-concrete-contractors
+name: DNS licensed concrete contractors
+records: licenses
+trades:
+  - construction-trades
+url: https://city.milwaukee.gov/ImageLibrary/Groups/dnsAuthors/permits/pdfs/ConcreteLicenseList1.pdf
+parent_url: https://city.milwaukee.gov/DNS/permits/LicensedContractors
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "PDF roster published by Milwaukee DNS Development Center. Opened December 29, 2026: 4 pages, ~175 licensed concrete contractor entries. Columns: Business Name, License Type (Concrete Contractor), Address Line 1, City, Last Name, First Name, E-mail."
+enabled: false

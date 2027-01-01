@@ -1,0 +1,19 @@
+id: tx-denton-city-open-data-permits
+name: City of Denton Building Safety Yearly Permit Report (Open Data)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+url: "https://data.cityofdenton.com/dataset/building-safety-yearly-permits"
+parent_url: "https://www.cityofdenton.com/237/Permits-Licenses"
+format: csv
+schedule: weekly
+access: unchecked
+checked: seen
+notes: "Seen December 30, 2026 via City of Denton Permits & Licenses page and web index. CKAN Open Data portal (`data.cityofdenton.com`) hosting nightly-updated yearly permit reports plus monthly (`building-inspections-monthly-permit-report`) and weekly (`building-inspections-weekly-permit-report`) CSV/XLSX files with CKAN Datastore enabled through 2026. Automated scrape returned HTTP 403 (`Checking your browser` anti-bot interstitial); verify direct API or manual download access before enabling."
+enabled: false

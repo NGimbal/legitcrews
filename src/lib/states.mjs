@@ -6,6 +6,7 @@ export const states = {
   ca: { name: 'California', fips: '06', divisions: 'counties' },
   co: { name: 'Colorado', fips: '08', divisions: 'counties' },
   ct: { name: 'Connecticut', fips: '09', divisions: 'counties' },
+  dc: { name: 'District of Columbia', fips: '11', divisions: 'wards' },
   de: { name: 'Delaware', fips: '10', divisions: 'counties' },
   fl: { name: 'Florida', fips: '12', divisions: 'counties' },
   ga: { name: 'Georgia', fips: '13', divisions: 'counties' },

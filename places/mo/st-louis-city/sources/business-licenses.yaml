@@ -1,0 +1,14 @@
+id: mo-st-louis-city-business-licenses
+name: St. Louis Business License Search
+records: licenses
+trades:
+  - contractor
+  - general
+url: https://www.stlouis-mo.gov/government/departments/license/business-license-search.cfm
+parent_url: https://www.stlouis-mo.gov/government/departments/license/business-license-info/Construction-Contracting-Business.cfm
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public search portal operated by the Office of the License Collector for current-year Graduated Business Licenses (GBL), including Construction Industry Contractor GBLs. Updated nightly; licenses run June 1 to May 31. Searchable by partial business name, address, or parcel ID; covers GBLs only (Building Division trade licenses are not included)."
+enabled: false

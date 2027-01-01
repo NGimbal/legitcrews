@@ -1,0 +1,18 @@
+id: tx-denton-flower-mound-registered-contractors-roster
+name: Town of Flower Mound Registered Contractors Roster (SharePoint)
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+url: "https://tofmtx-my.sharepoint.com/:x:/g/personal/emily_chapman_flowermound_gov/ERhq1Gl4irhOjbYI0fJr4yABsr12Nub0rjtpkwqnZaLAGA?e=Y1wIPX"
+parent_url: "https://www.flowermound.gov/794/Registered-Contractors"
+format: document
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Publicly viewable Microsoft SharePoint Excel workbook (`REG CONTRACTORS ONGOING.xlsx`, worksheet `CURRENT REG CONTRACTORS`) linked from Flower Mound Building Inspections; no login or CAPTCHA required to view. Updated monthly and covers Chapter 14 registered building, electrical, gas, mechanical, and plumbing contractors."
+enabled: false

@@ -1,0 +1,16 @@
+id: co-denver-commercial-construction-permits
+name: CPD commercial construction permits (ArcGIS)
+records: permits
+trades:
+  - general
+  - contractor
+  - light-commercial
+  - construction-trades
+url: https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_DEV_COMMERCIALCONSTPERMIT_P/FeatureServer/317
+parent_url: https://opendata-geospatialdenver.hub.arcgis.com/datasets/commercial-construction-permits
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "ArcGIS FeatureServer layer DEV_COMMERCIALCONSTPERMIT_P (ID 317), opened December 29, 2026. 43,710 rows covering COMMCON permits issued after June 7, 2015, extracted daily from Accela. Key fields: PERMIT_NUM, DATE_ISSUED, DATE_RECEIVED, FINAL_DATE, CANCEL, ADDRESS, LOCATION, CLASS, UNITS, VALUATION, PERMIT_FEE, CONTRACTOR_NAME, LOG_NUM, CO_REQUIRED, DATE_CO_ISSUED, SCHEDNUM, and NEIGHBORHOOD. maxRecordCount is 2000; supports pagination (resultOffset/resultRecordCount) and JSON/GeoJSON/PBF queries, plus CSV download via the ArcGIS Hub catalog page."
+enabled: false

@@ -1,0 +1,17 @@
+id: ks-johnson-unincorporated-building-permits
+name: Unincorporated Johnson County Online Permitting (MGOconnect)
+records: permits
+trades:
+  - contractor
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+url: https://www.jocogov.org/department/building-codes/online-permitting
+parent_url: https://www.jocogov.org/department/building-codes
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Johnson County Building Codes online permitting page for unincorporated Johnson County, linking to the MGOconnect customer portal (https://www.mgoconnect.org/cp/portal), required for all county building and trade permit applications since January 1, 2020 (checked December 29, 2026). Account login is required to submit or track permits; no public bulk permit export is published."
+enabled: false

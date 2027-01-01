@@ -1,0 +1,12 @@
+id: co-fire-suppression-contractors
+name: "Registered fire suppression system contractors"
+records: licenses
+trades:
+  - fire-protection
+url: "https://dfpc.colorado.gov/fire-suppression-system-contractors"
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Division of Fire Prevention and Control (DFPC) page hosting five downloadable PDF lists (on Google Drive) of registered fire suppression system contractors: Commercial/Civil/Residential, Backflow, Underground, Residential Only, and Premanufactured. Registrations expire December 31 annually under 8 CCR 1507-11."
+enabled: false

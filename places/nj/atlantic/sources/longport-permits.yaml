@@ -1,0 +1,13 @@
+id: nj-atlantic-longport-permits
+name: Longport Borough building permits (SDL Portal)
+records: permits
+trades:
+  - contractor
+url: https://www.sdlportal.com/towns/nj/atlantic/longport
+parent_url: https://help.govpilot.com/nj-portal/towns/atlantic
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Spatial Data Logic (SDL Portal) for Longport Borough. Redirects to /login requiring a free SDL citizen portal account; no CAPTCHA observed on the login page. Verify post-login permit search fields (contractor name, license number, dates) and SDL terms before enabling."
+enabled: false

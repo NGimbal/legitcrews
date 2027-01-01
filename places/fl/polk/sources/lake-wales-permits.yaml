@@ -1,0 +1,14 @@
+id: fl-polk-lake-wales-permits
+name: City of Lake Wales Building Department Online Portal
+records: permits
+trades:
+  - contractor
+  - construction-trades
+url: https://secure.lakewalesfl.gov/permits/
+parent_url: https://www.lakewalesfl.gov/241/Building-Division
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Custom online portal for City of Lake Wales Development Services / Building Division. Public Permit/Parcel Info section requires no login or CAPTCHA and supports Permit Number Search (#corePermitByNumber) and Parcel Address Search (#coreParcelByAddress). Contractor application and inspection functions require an enrolled contractor login."
+enabled: false

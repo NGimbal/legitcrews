@@ -1,0 +1,12 @@
+id: ga-manufactured-housing-search
+name: "Manufactured housing licensed companies and installers"
+records: licenses
+trades:
+  - registered-installer
+url: "https://oci.georgia.gov/inspections-permits-plans/manufactured-housing/search-companies"
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Office of Insurance and Safety Fire Commissioner page linking to the OCI Citizenserve portal (installationID=360) for currently licensed manufactured housing manufacturers, retailers, and installers. Only active licensed companies are listed. Citizenserve enforces a browser verification check on automated requests."
+enabled: false

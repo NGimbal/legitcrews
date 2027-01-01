@@ -1,0 +1,16 @@
+id: ks-johnson-overland-park-building-permits
+name: Overland Park Building Permit Report (ArcGIS API)
+records: permits
+trades:
+  - contractor
+  - electrical
+  - hvac
+  - plumbing
+url: https://maps.opkansas.org/mapping/rest/services/MixedInfo/Building_Permit_Report/MapServer/0/query?where=1%3D1&outFields=*&f=json
+parent_url: https://www.opkansas.gov/195/Permits-Licenses-and-Inspections
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "City of Overland Park ArcGIS MapServer REST API (layer 0, Building Permit Report). Checked December 29, 2026: 14,878 records with IssueDate through December 28, 2026; covers the past two full years plus current year-to-date of BLD cases with status Issued, TCO, or Complete/Finaled. maxRecordCount is 2,000 (supports resultOffset pagination and orderByFields). Key fields: CaseNumber, PermitType, WorkClass, Description, Project, PermitStatus, ReportPermitType, ApplyDate, IssueDate, ExpireDate, LastInspectionDate, FinalizedDate, SquareFeet, NumberUnits, Valuation, TotalFeeAmount, MainParcelNumber, MainAddressLine1, MainAddressLine2, Longitude, Latitude. Does not include contractor names or expired/voided permits."
+enabled: false

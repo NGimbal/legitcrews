@@ -1,0 +1,16 @@
+id: in-marion-indianapolis-licensed-contractors
+name: BNS monthly licensed contractor lists
+records: licenses
+trades:
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - construction-trades
+url: https://www.indy.gov/activity/licensed-contractors
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Index page links five monthly PDF directories (updated the first Monday of each month; December 1, 2026 files checked): General Contractors (222 pages, ~4,200 rows), Electrical (34 pages, grouped by class e.g. Electrical Master), HVAC (26 pages, grouped by class e.g. HVAC Air Conditioning Class A and Air Conditioning B & Refrigeration), Plumbing (22 pages, state-licensed plumbing contractors registered with the city), and Wrecking (2 pages, grouped by class e.g. Wrecking Class A). Each PDF has five columns: Company Name, Contact/Qualifying Person, Address, Phone, and Expiration Date. PDF links use rotating Graphassets IDs on us-east-1-indy.graphassets.com, so fetch this index page first to resolve current file URLs. Covers the Consolidated City of Indianapolis; excludes Beech Grove, Lawrence, Southport, and Speedway."
+enabled: false

@@ -1,0 +1,23 @@
+id: mo-cole-monthly-permits-pdf
+name: Cole County Monthly Building Permits Issued PDF
+records: permits
+trades:
+  - general
+  - contractor
+url: https://www.colecounty.org/DocumentCenter/View/1664/Monthly-Permits-for-Website
+parent_url: https://www.colecounty.org/280/Building-Permits
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Stable CivicPlus DocumentCenter PDF URL ("Monthly
+  List of Permits Issued by Cole County Public Works") updated monthly, no
+  login or CAPTCHA required. Clean 7-column table: Record #, Record Type
+  (Residential Building Permit, Addition Permit, Remodel Building Permit,
+  Accessory Structure Building Permit, etc.), Principal Use, Date Submitted,
+  Address, Owner Name, and Applicant Name (often the contractor or homeowner;
+  no license number column). November 2026 issue contained 13 permits on 1 page
+  covering unincorporated Cole County (including Jefferson City, Lohman,
+  Henley, and Russellville addresses).
+enabled: false

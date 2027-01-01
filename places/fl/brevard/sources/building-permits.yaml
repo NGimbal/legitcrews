@@ -1,0 +1,30 @@
+id: fl-brevard-building-permits
+name: Brevard County BASS Building Permit Search (2003–Present)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - gas
+  - fire-protection
+  - low-voltage
+  - construction-trades
+  - contractor
+url: https://aca-prod.accela.com/BREVARD/Cap/CapHome.aspx?module=Building&TabName=HOME
+parent_url: https://www.brevardfl.gov/PlanningAndDevelopment/BuildingPermits/PermitSearch
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Accela Citizen Access portal (Brevard's Advanced
+  Service Site / BASS) covering unincorporated Brevard County building permits
+  from 2003 to present (plus Town of Grant-Valkaria prior to September 17, 2018).
+  No login or CAPTCHA required to search. Searchable by Account Number,
+  Application Number, Contractor License Number, Contractor Last Name, Contractor
+  Business Name, Street No./Direction/Name/Type/Unit, and Start/End Date
+  (mm/dd/yyyy). Records include permit status, inspections, contractor details,
+  and most attachments.
+enabled: false

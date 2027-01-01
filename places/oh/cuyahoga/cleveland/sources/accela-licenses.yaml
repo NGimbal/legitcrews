@@ -1,0 +1,18 @@
+id: oh-cuyahoga-cleveland-accela-licenses
+name: Accela Citizen Access license search
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://aca-prod.accela.com/COC/Cap/CapHome.aspx?module=Licenses&TabName=Home
+parent_url: https://coc-prod-publicportal.accela.com/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "City of Cleveland Accela Citizen Access public Licenses search page, opened December 29, 2026. Accessible without signing in (unlike /COC/Default.aspx which redirects to Accela SSO login). Supports live search by License Number, Type, Start/End Date, First/Last name, Name of Business, Business License #, Street address and Parcel No."
+enabled: false

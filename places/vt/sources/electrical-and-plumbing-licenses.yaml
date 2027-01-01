@@ -1,11 +1,18 @@
 id: vt-electrical-and-plumbing-licenses
-name: Electrical and plumbing licenses
+name: "Division of Fire Safety active trade licenses"
+records: licenses
 trades:
   - electrical
   - plumbing
-url: https://firesafety.vermont.gov/
-format: portal
+  - gas
+  - hvac
+  - fire-protection
+  - construction-trades
+url: "https://data.vermont.gov/api/v3/views/cy8e-89cz/export.csv"
+parent_url: "https://data.vermont.gov/Government/DFS-Licensing-MasterList/cy8e-89cz"
+format: csv
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026 via data.vermont.gov catalog and Socrata API. About 11,600 active rows, updated daily (last updated December 29, 2026) under the Open Data Commons Open Database License (ODbL 1.0). Covers active Division of Fire Safety licensees: electricians (master, journeyman, Type-S specialist), plumbers (master, journeyman, P1–P3 specialist), propane and natural gas installers, oil burner installers, TQP fire protection and chimney/generator certifications (T1–T8), elevator mechanics/inspectors and boiler inspectors. Ten columns: last_name, first_name, street_address, city, state, zip_code, license_number, license_exp_date, type_desc, level_desc. Also queryable as JSON at https://data.vermont.gov/resource/cy8e-89cz.json."
 enabled: false

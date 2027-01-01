@@ -1,0 +1,30 @@
+id: fl-bay-building-permits
+name: Bay County Public Permit Search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - gas
+  - fire-protection
+  - low-voltage
+  - construction-trades
+url: https://portal.baycountyfl.gov/Permit/Locator
+parent_url: https://www.baycountyfl.gov/155/Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Bay County Building Safety Division CityView Portal.
+  Gated by a BotDetect ASP.NET image CAPTCHA (BotDetectCaptcha.ashx), and per
+  county search instructions (DocumentCenter/View/17698), searching by Owner Name
+  or Contractor Name additionally requires signing in as a registered portal
+  user. Public searches after CAPTCHA support application number, address,
+  parcel number, and permit type prefixes (PRSF, PRCB, PREL, PRPL, PRMH, PRRF,
+  PRPO, PRGS, PRAL, PRFS). Prefer the county monthly/annual permit report PDFs
+  for automated ingestion without CAPTCHA.
+enabled: false

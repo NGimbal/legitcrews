@@ -1,0 +1,24 @@
+id: wy-laramie-cheyenne-trade-licenses
+name: Cheyenne OpenGov contractor license search
+records: licenses
+trades:
+  - general
+  - light-commercial
+  - home-improvement
+  - electrical
+  - low-voltage
+  - plumbing
+  - hvac
+  - gas
+  - roofing
+  - fire-protection
+  - handyman
+  - construction-trades
+url: https://cheyennewy.portal.opengov.com/search#record
+parent_url: https://www.cheyennecity.org/Your-Government/Departments/Compliance-Department/Building-Permitting-Licensing
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. OpenGov (Viewpoint Cloud) public records search for City of Cheyenne Building Safety Division contractor and individual licenses (Class A, B, R, C1/C2, D and F), which transitioned 100% online on June 12, 2025. Searchable via the Records tab (#record) in the browser storefront, backed by Viewpoint Cloud GraphQL services (search.viewpointcloud.com/graphql and records.viewpointcloud.com/graphql). No bulk CSV, API feed or downloadable active-contractor roster is published on cheyennecity.org or the CLCGISC GIS portal."
+enabled: false

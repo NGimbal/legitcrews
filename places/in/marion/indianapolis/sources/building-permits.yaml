@@ -1,0 +1,18 @@
+id: in-marion-indianapolis-building-permits
+name: Accela Citizen Access building and trade permits
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - hvac
+  - plumbing
+  - construction-trades
+url: https://aca-prod.accela.com/INDY/Cap/CapHome.aspx?module=Permits
+parent_url: https://www.indy.gov/activity/apply-for-permits-online
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Accela Citizen Access (ACA) public search for Permits and Contractors; no account required. Covers Structural, Electrical, Heating & Cooling, Plumbing, Wrecking, Improvement Location, Drainage, Driveway, Flood, Master, Right of Way, Sewer Connection/Construction, Sign, and Street Construction permits, plus notifications and self-certification tags. Searchable by Case Number, Case Type, Project Name, Start/End Date, License Type/Number, Name of Business, Street Address, and Parcel No. Open Indy (data.indy.gov) does not currently expose a public building permits table (a legacy Building Use and Square Footage Details dataset is removed/private)."
+enabled: false

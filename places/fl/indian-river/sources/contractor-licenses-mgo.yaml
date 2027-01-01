@@ -1,0 +1,20 @@
+id: fl-indian-river-contractor-licenses-mgo
+name: Indian River County / Vero Beach Contractor Search (MGO Connect)
+records: licenses
+trades:
+  - general
+  - roofing
+  - plumbing
+  - hvac
+  - electrical
+  - construction-trades
+  - contractor
+url: https://www.mgoconnect.org/cp?JID=228&page=custom-reports
+parent_url: https://www.indianriver.gov/services/community_development/building_division/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Official Contractors Search link from the Indian River County Building Division (covers unincorporated Indian River County and City of Vero Beach; MGO Connect JID=228). Angular SPA redirects to https://www.mgoconnect.org/cp/login, requiring a free MGO Connect customer portal account login to access custom reports (no CAPTCHA observed on login page). Covers state-certified and locally licensed contractors registered with the county.
+enabled: false

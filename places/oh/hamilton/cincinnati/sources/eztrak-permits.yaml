@@ -1,0 +1,18 @@
+id: oh-hamilton-cincinnati-eztrak-permits
+name: CAGIS OPAL ezTrak permit and record search
+records: permits
+trades:
+  - contractor
+  - general
+  - plumbing
+  - hvac
+  - fire-protection
+  - construction-trades
+url: https://cagis.hamilton-co.org/opal/ezTrakSearch.aspx
+parent_url: https://eztrak.cagis.org/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public ASP.NET WebForms record search hosted by CAGIS OPAL covering City of Cincinnati and Hamilton County permits, projects, inspection results, and code enforcement records. Supports searching by street address or permit/case number without signing in. Individual permit detail links from the Open Data Cincinnati uhjb-xac9 dataset resolve to cagis.hamilton-co.org/opal/apd.aspx?QSPerm=<permitnum>."
+enabled: false

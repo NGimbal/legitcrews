@@ -1,0 +1,24 @@
+id: co-jefferson-westminster-contractors
+name: City of Westminster Contractor Search (eTRAKiT)
+records: licenses
+trades:
+  - general
+  - hvac
+  - roofing
+  - electrical
+  - plumbing
+  - construction-trades
+url: https://develop.cityofwestminster.us/etrakit/Search/aec.aspx
+parent_url: https://www.westminsterco.gov/621/Building
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. CentralSquare eTRAKiT contractor search (AEC lookup)
+  accessible publicly without login or CAPTCHA. Supports Search By, Search
+  Operator, and Search Value fields. Covers Westminster general (Class A1/A2/A3),
+  roofing (Class F), mechanical (Class G1/G2), multi-class (Class M), specialty
+  (Class S), and registered state-licensed plumbing (Class B) and electrical
+  (Class C) contractors. Westminster spans Jefferson and Adams counties.
+enabled: false

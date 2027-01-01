@@ -1,12 +1,15 @@
 id: tx-license-data
-name: State license data
+name: "TDLR All Licenses (Texas Open Data Portal)"
+records: licenses
 trades:
   - electrical
   - hvac
-url: https://data.texas.gov/d/7358-krk7
+  - construction-trades
+url: "https://data.texas.gov/api/v3/views/7358-krk7/export.csv"
+parent_url: "https://data.texas.gov/dataset/TDLR-All-Licenses/7358-krk7"
 format: csv
 schedule: weekly
 access: unchecked
-checked: seen
-notes: Covers every trade the department licenses
+checked: opened
+notes: "Opened parent dataset page December 29, 2026 (last updated December 23, 2026). Socrata dataset 7358-krk7 (~1.01M rows, 18 columns) mirroring TDLR's main licensing database, including Electrical Contractors, Master/Journeyman/Apprentice Electricians, Air Conditioning Contractors, A/C Technicians, Elevator Contractors and Boiler Inspectors. Columns include license_type, license_number, business_county, business_name, business address/phone, license_expiration_date_mmddccyy, owner_name, mailing address/county, owner_telephone and license_subtype. Does not include TDLR Versa-hosted trades such as mold remediation or residential solar retailers; use TDLR's direct CSV downloads for those."
 enabled: false

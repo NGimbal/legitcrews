@@ -1,10 +1,15 @@
 id: il-roofing-licenses
-name: Roofing licenses
+name: IDFPR license lookup
+records: licenses
 trades:
   - roofing
+  - low-voltage
+  - state-occupations
 url: https://online-dfpr.micropact.com/lookup/licenselookup.aspx
+parent_url: https://idfpr.illinois.gov/checklicense.html
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. Official IDFPR Division of Professional Regulation single-license lookup, updated daily per the parent page. Covers roofing contractors, private alarm contractors and other IDFPR professions. Searchable by license type, status, license number, legal business name, DBA, person name, city, state, county and ZIP; protected by a FormShield image/audio CAPTCHA. Use the bulk open-data CSV (il-idfpr-professional-licensing) for automated collection."
 enabled: false

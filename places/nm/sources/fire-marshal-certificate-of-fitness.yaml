@@ -1,0 +1,14 @@
+id: nm-fire-marshal-certificate-of-fitness
+name: "State Fire Marshal Certificate of Fitness holders"
+records: licenses
+trades:
+  - fire-protection
+  - low-voltage
+url: "https://www.dhsem.nm.gov/wp-content/uploads/2026/08/2025-2026-website-list_aug-26.xlsx"
+parent_url: "https://www.dhsem.nm.gov/state-fire-marshal/code-enforcement/"
+format: document
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Free downloadable Excel workbook (.xlsx, updated August 2026, linked via https://www.dhsem.nm.gov/2025-2026-website-list_aug-26/ from the Fire Code Enforcement page) listing vendors holding a New Mexico State Fire Marshal Certificate of Fitness under 10.25.2 NMAC. Columns: Vendor Name, C of F #, Alarm, Sprinkler, Fire Pump, Chem, Damper Mechanical, Dampers Electrical, Fire Ext., Phone Number, Email Address, Address, City/State/Zip."
+enabled: false

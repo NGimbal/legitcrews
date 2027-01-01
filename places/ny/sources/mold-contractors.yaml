@@ -2,10 +2,11 @@ id: ny-statewide-mold-contractors
 name: Mold contractors
 trades:
   - mold
-url: https://catalog.data.gov/dataset/mold-contractor-licenses-four-year-window
-format: csv
+url: https://data.ny.gov/resource/ikqx-ispy.json
+parent_url: https://data.ny.gov/d/ikqx-ispy
+format: api
 schedule: weekly
-access: unchecked
-checked: seen
-notes: State-issued license
-enabled: false
+access: allowed
+checked: opened
+notes: State-issued NY DOL Mold Contractor Licenses (four-year window, ~2,574 rows on data.ny.gov ikqx-ispy). Fields include license_number, license_type, business_name, address, city, state, zip_code, phone, issued_date, expiration_date, license_status. Verified robots.txt and Socrata JSON API on December 30, 2026.
+enabled: true

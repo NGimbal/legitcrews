@@ -1,0 +1,17 @@
+id: mo-cass-belton-contractors
+name: City of Belton Contractor Directory Search (eTRAKiT AEC)
+records: licenses
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://belt.csqrcloud.com/community-etrakit/Search/aec.aspx
+parent_url: https://belt.csqrcloud.com/community-etrakit/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. CentralSquare eTRAKiT public Search Contractors (AEC) page for the City of Belton, MO. No login or CAPTCHA required (Search By, Search Operator, Search Value form). Because Belton's portal home page directs contractors to apply under Business Licenses rather than AEC, verify record overlap with Search/license2.aspx before enabling.
+enabled: false

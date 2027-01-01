@@ -1,0 +1,24 @@
+id: tx-taylor-abilene-mygov-commercial-permits
+name: City of Abilene Commercial Permits (MyGov PDF)
+records: permits
+trades:
+  - general
+  - contractor
+  - light-commercial
+  - construction-trades
+url: https://public.mygov.us/tx_abilene/downloadReport?moduleName=pi&id=365
+parent_url: https://public.mygov.us/tx_abilene/templates?module=reports
+format: pdf
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via firecrawl_scrape. Direct PDF download
+  ("Commercial Permits") from City of Abilene MyGov Reports with no login or
+  CAPTCHA (30 pages, ~182 commercial permit rows, last generated 12/28/2026).
+  Includes TEMPLATE NAME, PERMIT NUMBER, PERMIT TITLE, PERMIT DESCRIPTION,
+  PROJECT ADDRESS, COORDINATES, PERMIT ISSUED DATE TIME, PROJECT VALUATION,
+  PROJECT SQUARE FEET, and DECLARED VALUE. Does not list contractor names or
+  license numbers (cross-reference with TCADBuildingPermitsWithProjInfo.xlsx or
+  MyGov Address Lookup). Review MyGov Terms of Service before enabling.
+enabled: false

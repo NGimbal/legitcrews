@@ -17,6 +17,19 @@ offices:
   - name: Canisteo
     topic: permits
     url: "https://www.villageofcanisteo.gov/departments/codes/building_permit_application.php"
+photos:
+  - file: ./photo-1.jpg
+    alt: "Steuben County Courthouse, Corning, New York. Built 1903. Architect: J. Foster Warner."
+    author: "Kenneth C. Zirkel"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source_url: "https://commons.wikimedia.org/wiki/File:Steuben_County_Courthouse,_Corning,_New_York.jpg"
+  - file: ./photo-2.jpg
+    alt: "Farmland in rural Steuben County, New York"
+    author: "Marduk"
+    license: "CC0"
+    license_url: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    source_url: "https://commons.wikimedia.org/wiki/File:Rural_Stebuen_County_New_York.jpg"
 ---
 
 We found no countywide contractor license in Steuben County. Local governments set their own rules, and Hornell licenses trades.

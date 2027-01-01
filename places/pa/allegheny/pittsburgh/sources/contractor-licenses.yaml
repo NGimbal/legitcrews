@@ -1,0 +1,14 @@
+id: pa-allegheny-pittsburgh-contractor-licenses
+name: PLI licensed contractors
+records: licenses
+trades:
+  - general
+  - contractor
+url: https://data.wprdc.org/datastore/dump/7e195511-5219-4d16-84f7-f34a2aedf5b4
+parent_url: https://data.wprdc.org/dataset/business-contractors-trades
+format: csv
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "WPRDC CKAN CSV dump (resource 7e195511-5219-4d16-84f7-f34a2aedf5b4), also queryable via the CKAN datastore_search API. 5,688 rows on December 29, 2026 (1,199 Active, 4,442 Expired, 43 Closed, 2 Suspended, 2 Revoked), with issue dates through December 18, 2026; published weekly. License types are General Contractor (5,399) and Sign Contractor (289). Fields are license_number, license_type_name, naics_code, business_name, license_state, initial_issue_date, most_recent_issue_date, effective_date and expiration_date. Filter on license_state = Active for current licensees."
+enabled: false

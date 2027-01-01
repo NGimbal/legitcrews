@@ -1,0 +1,23 @@
+id: pa-luzerne-pittston-building-permits
+name: City of Pittston Building & UCC Permits (iWorQ)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://pittstoncity.portal.iworq.net/PITTSTON/permits/600
+parent_url: https://pittstoncity.portal.iworq.net/portalhome/pittston
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. iWorQ public permit search portal for the City of
+  Pittston covering UCC building, zoning, and pave cut permits. No login
+  required; search form (search-form-captcha) supports searching by field and
+  Start Date / End Date range with CAPTCHA protection on submit. Verify in a
+  live browser what fields (including contractor name and license status) are
+  exposed in permit detail views.
+enabled: false

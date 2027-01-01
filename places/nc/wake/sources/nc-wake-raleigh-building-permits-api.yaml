@@ -1,0 +1,15 @@
+id: nc-wake-raleigh-building-permits-api
+name: City of Raleigh Building Permits (ArcGIS FeatureServer)
+records: permits
+trades:
+  - general
+  - roofing
+  - construction-trades
+url: https://services.arcgis.com/v400IkDOw1ad7Yad/arcgis/rest/services/Building_Permits/FeatureServer/0
+parent_url: https://data-ral.opendata.arcgis.com/
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026 via ArcGIS REST API (Open Data Raleigh, org v400IkDOw1ad7Yad). No login or CAPTCHA. 185,717 records as of Dec 30, 2026; updated daily (latest issueddate Dec 29, 2026); maxRecordCount 2000. Key fields: permitnum, permittype, permittypemapped, workclass, permitclass, applieddate, issueddate, coissueddate, expiresdate, statuscurrent, estprojectcost, fee, originaladdress1, originalcity, originalzip, pin, jurisdiction, contractorcompanyname, contractordba, contractoraddress1, contractorcity, contractorstate, contractorzip, contractorphone, contractoremail, contractorlicnum, statelicnum, parcelownername. contractorcompanyname is populated on current 2026 permits; contractorlicnum/statelicnum are populated primarily on legacy records."
+enabled: false

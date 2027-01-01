@@ -1,0 +1,14 @@
+id: tx-bexar-govpilot-ossf-permits
+name: Bexar County OSSF Septic Permit Status Map (GovPilot)
+records: permits
+trades:
+  - plumbing
+  - contractor
+url: https://map.govpilot.com/map/TX/bexarcountytx
+parent_url: https://www.bexar.org/3218/On-Site-Sewage-Facilities
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Interactive GovPilot GIS map linked from Bexar County Environmental Services for checking On-Site Sewage Facility (OSSF / septic) permit status across Bexar County without login or CAPTCHA. Map-driven interface; formal copies of historical OSSF permit records are requested via Bexar County's GovQA open records portal."
+enabled: false

@@ -1,0 +1,17 @@
+id: sc-beaufort-hilton-head-business-licenses
+name: Town of Hilton Head Island Business License Search (ProgressiveCloud)
+records: licenses
+trades: [contractor, general, electrical, plumbing, hvac, roofing, landscaping, construction-trades]
+url: https://hiltonheadisland.progressivecloud.net/websearch/
+parent_url: https://hiltonheadislandsc.gov/business/business_license/index.php
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 from the Town of Hilton Head Island Business License page ("Looking
+  for a Business?"). Runs on Progressive Solutions WebSearch and covers active Town of Hilton
+  Head Island business licenses (May 1–April 30 license year), including contractors and
+  irrigation installers operating in town limits. No login or CAPTCHA required; supports searching
+  by business name or business address with wildcard matching and configurable results per page.
+enabled: false

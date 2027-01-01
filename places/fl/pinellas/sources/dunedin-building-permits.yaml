@@ -1,0 +1,20 @@
+id: fl-pinellas-dunedin-building-permits
+name: Dunedin Citizen Self Service (Building Permits)
+records: permits
+trades:
+  - construction-trades
+  - electrical
+  - fire-protection
+  - gas
+  - general
+  - hvac
+  - plumbing
+  - roofing
+url: https://cityofdunedinfl-energovweb.tylerhost.net/apps/civic-access-public/public-records
+parent_url: https://www.dunedin.gov/City-Services/Business-Development/Building-Codes-Permits-Construction/Permits-Inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Tyler Technologies Enterprise Permitting and Licensing (EnerGov) Civic Access public records portal for the City of Dunedin. Public search loads without login or CAPTCHA (JavaScript SPA) with keyword search, Advanced filters, and an Export button for permit records."
+enabled: false

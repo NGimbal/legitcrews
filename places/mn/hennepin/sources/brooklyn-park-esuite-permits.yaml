@@ -1,0 +1,25 @@
+id: mn-hennepin-brooklyn-park-esuite-permits
+name: Brooklyn Park eSuite Permits Public Search
+records: permits
+trades:
+  - general
+  - home-improvement
+  - roofing
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - construction-trades
+url: https://nwesuite.brooklynpark.org/esuite.permits/welcomepage.aspx
+parent_url: https://www.brooklynpark.org/permits-and-licenses/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. New World eSuite Permits portal with Public Information Search
+  (no login or CAPTCHA required on the search form). Searchable by Permit Type dropdown,
+  Permit Number, or Service Address for Brooklyn Park residential and commercial property
+  permit history.
+enabled: false

@@ -1,0 +1,25 @@
+id: nj-middlesex-highland-park-building-permits
+name: Highland Park Borough Building Permit Search (SDL Portal)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - roofing
+url: https://www.sdlportal.com/towns/nj/middlesex/highlandpark/search?st=permit
+parent_url: https://www.sdlportal.com/towns/nj/middlesex/highlandpark
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Spatial Data Logic (SDL Portal) public permit search
+  for Highland Park Borough. Accessible without login and with no CAPTCHA.
+  Supports Simple Search (permit/control number via pn:/cn: prefixes or street
+  address) and Advanced Search (Block/Lot, Street Name, keywords, permit issued
+  dates, and user groups). Verify whether permit detail pages include contractor
+  name and license number before enabling.
+enabled: false

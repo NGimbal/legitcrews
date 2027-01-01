@@ -1,0 +1,17 @@
+id: ar-benton-siloam-springs-bsa-permits
+name: Siloam Springs BS&A Online Building Permit Search
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=3182
+parent_url: https://bsaonline.com/?uid=3182
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Siloam Springs BS&A Online Building Department Record Search (uid=3182). Publicly accessible without login or CAPTCHA; searchable by Record Number, Name, Address, or Parcel Number (online permit applications are disabled, but public record search is live). Subject to BS&A Online Terms of Use."
+enabled: false

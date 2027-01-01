@@ -1,0 +1,18 @@
+id: mn-st-louis-duluth-tree-service-contractors
+name: City of Duluth Licensed Tree Service Contractors
+records: licenses
+trades:
+  - landscaping
+url: https://duluthmn.gov/parks/natural-resources/urban-forestry/
+parent_url: https://duluthmn.gov/city-clerk/licenses-permits/business-licensing/
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public HTML page maintained by Duluth Parks &
+  Recreation (Urban Forestry) with no login or CAPTCHA. Under the "Tree
+  Service Contractors" heading, publishes a bulleted roster of contractors
+  licensed under Duluth City Code Chapter 35, Section 35-27.1 (10 businesses
+  listed as of March 31, 2026). Fields: business name and phone number.
+enabled: false

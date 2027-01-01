@@ -1,0 +1,25 @@
+id: mn-washington-forest-lake-bsa-permits
+name: Forest Lake BS&A Online Building Department Record Search
+records: permits
+trades:
+  - general
+  - home-improvement
+  - contractor
+  - construction-trades
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - fire-protection
+url: https://bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=2789
+parent_url: https://www.forestlakemn.gov/167/Building
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. BS&A Online municipal portal for the City of Forest Lake
+  (uid=2789). Public Building Department Record Search works without login or CAPTCHA and
+  supports searching by Record Number, Name, Address, or Parcel Number for permit and
+  inspection history. Subject to BS&A Online Terms of Use.
+enabled: false

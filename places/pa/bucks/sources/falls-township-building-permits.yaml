@@ -1,0 +1,24 @@
+id: pa-bucks-falls-township-building-permits
+name: Falls Township Building Permits (BS&A Online)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://www.bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=2853
+parent_url: https://www.fallstwp.com/departments/code-enforcement-zoning/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. BS&A Online (uid=2853) Building Department Record
+  Search for Falls Township. No login required for public search; searchable by
+  Record Number, Name, Address, or Parcel Number (also accessible via
+  MunicipalityHome?uid=2853 with Detailed Record Search and Rental Property
+  Search). Page displays a BS&A Online Terms of Use notice; verify Terms of Use
+  and whether contractor names/license numbers appear on individual permit
+  detail pages before enabling scraping.
+enabled: false

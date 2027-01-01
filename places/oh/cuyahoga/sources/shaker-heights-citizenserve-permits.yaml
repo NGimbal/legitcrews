@@ -1,0 +1,23 @@
+id: oh-cuyahoga-shaker-heights-citizenserve-permits
+name: Shaker Heights Building Permits & Contractor Portal (Citizenserve)
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - landscaping
+  - construction-trades
+url: https://www.citizenserve.com/Portal/?installationid=324
+parent_url: https://www.shakerheightsoh.gov/473/Building-Permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: seen
+notes: >-
+  Seen December 30, 2026 linked from Shaker Heights Building Permits and Contractor License
+  pages (Citizenserve installationid=324). Used for residential/commercial building permits
+  and annual contractor licenses; check public search reports and Citizenserve browser
+  verification in an interactive session before enabling.
+enabled: false

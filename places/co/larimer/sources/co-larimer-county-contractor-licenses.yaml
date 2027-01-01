@@ -1,0 +1,17 @@
+id: co-larimer-county-contractor-licenses
+name: Larimer County licensed building contractors search (EnerGov)
+records: licenses
+trades:
+  - general
+  - hvac
+  - gas
+  - roofing
+  - construction-trades
+url: https://onlineportal.larimer.org/EnerGov_Prod/SelfService#/search
+parent_url: https://www.larimer.gov/building/contractor-licensing
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. Tyler EnerGov Citizen Self Service (LarimerCOProd) Angular SPA for unincorporated Larimer County; the legacy /CitizenAccess/Site/ProfLicense/Search link redirects to /selfservice#/home and public search is at /SelfService#/search. No login or CAPTCHA required for public search, with Filter Results and Export Options in the UI. Covers Class A/B/C general contractors, mechanical, gas pipers, roofers, and specialized trades (electricians and plumbers are state-licensed by DORA).
+enabled: false

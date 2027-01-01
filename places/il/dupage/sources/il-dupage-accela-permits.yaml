@@ -1,0 +1,26 @@
+id: il-dupage-accela-permits
+name: DuPage County Accela Building Permit Search
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - hvac
+  - plumbing
+  - roofing
+  - fire-protection
+  - construction-trades
+url: https://aca-prod.accela.com/DUPAGE/Cap/CapHome.aspx?module=Building&TabName=Building
+parent_url: https://aca-prod.accela.com/DUPAGE/Welcome.aspx
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. DuPage County Accela Citizen Access Building module
+  public search accessible without login or CAPTCHA. Searchable by Record
+  Number, Record Type, Project Name, Start/End Date, Licensed Professional
+  (Type, Number, Name, Business Name), Site Address, Parcel Number, and Contact
+  Information. Covers unincorporated DuPage County permits and links permits to
+  registered contractors.
+enabled: false

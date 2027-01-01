@@ -1,0 +1,14 @@
+id: wa-electrical-and-manufactured-home-permits
+name: L&I Electrical and Manufactured Home Permit Search
+records: permits
+trades:
+  - electrical
+  - registered-installer
+url: https://secure.lni.wa.gov/epispub/frmPermitSearchMain.aspx
+parent_url: https://www.lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Public L&I permit and inspection lookup covering state-issued Electrical permits (everywhere outside 25 self-permitting cities and Tacoma Power's service area) and Manufactured/Mobile Home alteration permits. Covers permits purchased on or after January 1, 2020 (earlier permits are not online). Searchable by permit number, purchase date range, contractor license number, contractor name, UBI, property owner name, site address, city, and county."
+enabled: false

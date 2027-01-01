@@ -1,0 +1,13 @@
+id: ms-factory-built-homes-search
+name: Factory-built homes licensing search
+records: licenses
+trades:
+  - registered-installer
+url: https://www.mid.ms.gov/sfmo/fbh/
+parent_url: https://www.mid.ms.gov/mississippi-insurance-department/licensing-search/
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. State Fire Marshal (Mississippi Insurance Department) page embedding the Factory-Built Homes Licensing Search covering licensed modular home contractors, independent installer/transporters, dealers/retailers, developers, and HUD or modular manufacturers. No bulk download link is offered on the page."
+enabled: false

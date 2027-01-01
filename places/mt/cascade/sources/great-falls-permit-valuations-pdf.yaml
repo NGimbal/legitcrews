@@ -1,0 +1,18 @@
+id: mt-cascade-great-falls-permit-valuations-pdf
+name: City of Great Falls Building Permit Statistics & Valuation Listings
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://greatfallsmt.gov/626/Building-Permit-Statistics
+parent_url: https://www.greatfallsmt.gov/627/Building-Division
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Index page publishes downloadable CivicPlus DocumentCenter PDFs with no login or CAPTCHA required, including itemized Combined Permit Fee Listings for 2025 (DocumentCenter/View/8566/2025-Permit-Valuations) and 2026 (DocumentCenter/View/15007/2026-Current-Permit-Valuations, directly opened and verified) updated monthly, plus annual summary totals back to 2011. Itemized tables contain Permit Number (e.g., BLDC-*, BLDR-*, CO-*), Valuation, Square Footage, Issued Date, Issued To (Contractor: <name> or Owner: <name>), Street Address, Permit Amount (Total/Paid/Due), and Description across commercial/residential building, roofing, electrical, plumbing, mechanical, and occupancy permits. Contractor names are listed, but state license numbers are not printed in the PDF."
+enabled: false

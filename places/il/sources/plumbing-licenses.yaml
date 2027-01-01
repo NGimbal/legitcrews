@@ -1,10 +1,13 @@
 id: il-plumbing-licenses
-name: Plumbing licenses
+name: IDPH plumbing license verification
+records: licenses
 trades:
   - plumbing
-url: https://dph.illinois.gov/
+url: https://ildohplmprod.glsuite.us/GLSuiteWeb/Clients/ILDOHPLM/PUBLIC/Verification/Plumber_License_Verification.aspx
+parent_url: https://dph.illinois.gov/topics-services/environmental-health-protection/plumbing.html
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: seen
+notes: "Parent IDPH plumbing page opened December 29, 2026; direct request to the GL Suite verification portal returned HTTP 403 from Azure WAF. Per IDPH, covers active state-licensed plumbers, apprentice plumbers, plumbing contractors and lawn irrigation contractors (Chicago licenses its own plumbers under 225 ILCS 320/16). No bulk CSV download was found on the IDPH plumbing page or Illinois Open Data."
 enabled: false

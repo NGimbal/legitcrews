@@ -1,0 +1,22 @@
+id: tx-bexar-universal-city-smartgov-permits
+name: City of Universal City SmartGov permit search
+records: permits
+trades:
+  - construction-trades
+  - contractor
+  - general
+  - home-improvement
+  - electrical
+  - hvac
+  - plumbing
+  - gas
+  - fire-protection
+  - landscaping
+url: https://ci-universalcity-tx.smartgovcommunity.com/ApplicationPublic/ApplicationSearchAdvanced
+parent_url: https://ci-universalcity-tx.smartgovcommunity.com/Public/Home
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Granicus SmartGov public Advanced Search for City of Universal City building, trade and contractor registration applications; no login or CAPTCHA required on the search form. Searchable by Application Number, Type, Child Licenses, Process Status, Submitted On, Issued On, Finaled On, Site Address, Site City, Site Zip and Parcel Number."
+enabled: false

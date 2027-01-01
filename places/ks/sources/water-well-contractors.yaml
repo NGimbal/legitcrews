@@ -1,0 +1,13 @@
+id: ks-water-well-contractors
+name: "Licensed water well contractors"
+records: licenses
+trades:
+  - construction-trades
+url: "https://www.kdhe.ks.gov/DocumentCenter/View/26989/Kansas-Licensed-Water-Well-Contractors-Sorted-by-City-PDF"
+parent_url: "https://www.kdhe.ks.gov/2045/Map-of-Well-Contractors-Services"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. PDF exported from Excel by the KDHE Water Well Program (active July 1, 2026 - June 30, 2027, as of December 21, 2026). Columns: KDHE WW Contractor License #, Full Name, KDHE Designated Person, Address, City, State, Zip, Phone, and Email. Parent page notes K.S.A. 45-230 restrictions on commercial solicitation."
+enabled: false

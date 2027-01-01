@@ -1,0 +1,22 @@
+id: nj-middlesex-north-brunswick-building-permits
+name: North Brunswick Township Citizen Portal (SDL Portal)
+records: permits
+trades:
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - roofing
+url: https://www.sdlportal.com/towns/nj/middlesex/northbrunswicktwp
+parent_url: https://www.northbrunswicknj.gov/203/Building-Permits
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Spatial Data Logic (SDL Portal) for North Brunswick
+  Township. Redirects to Citizen Portal Login (/login?redirect=...) and requires
+  a free SDL account to access permit status and inspection scheduling.
+enabled: false

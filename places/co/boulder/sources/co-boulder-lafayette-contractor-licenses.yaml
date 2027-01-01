@@ -1,0 +1,23 @@
+id: co-boulder-lafayette-contractor-licenses
+name: City of Lafayette GovBuilt Registered Licensees Portal
+records: licenses
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+  - construction-trades
+url: https://lafayetteco.govbuilt.com/
+parent_url: https://www.lafayetteco.gov/363/Contractor-License-Information
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Lafayette GovBuilt portal (replaced MyGov,
+  which retires at the end of December 2026). Landing page confirms unregistered
+  users can search registered licensees without logging in; no CAPTCHA on
+  landing page. Exact public search sub-route and output fields need browser
+  inspection before enabling an automated scraper.
+enabled: false

@@ -1,0 +1,20 @@
+id: oh-hamilton-cincinnati-building-permits-contacts
+name: Open Data Cincinnati building permits contacts
+records: permits
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - fire-protection
+  - construction-trades
+url: https://data.cincinnati-oh.gov/resource/vmk6-gy84.json
+parent_url: https://data.cincinnati-oh.gov/Growing-Economic-Opportunities/Cincinnati-Building-Permits-Contacts/vmk6-gy84
+format: api
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Socrata SODA API on Open Data Cincinnati (Public Domain, updated daily; data last updated December 29, 2026). About 444,000 rows covering private and public contractor, subcontractor, and other contacts on building permits applied for since January 2012 across 9 columns: number_key (joins to permitnum in uhjb-xac9), name, relationship, address_1, address_2, address_3, address_4, zip, and applied_date. Filter relationship to contractor roles (CONTRACTOR, BC PLG, BC CONTR, BC HVAC, HVAC CONTR, PLUMBER, BC ELEC, BC DEMO, BC SUPPR, BC HOME, BC ELEV, WRECKING, BC ALRM) and drop non-contractor roles such as ADDRESSEE, OWNER, PRMRYCNTCT, INTERESTED, BUSINESS, WLKTHRUPLE, and APPLICANT."
+enabled: false

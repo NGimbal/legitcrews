@@ -1,0 +1,23 @@
+id: pa-montgomery-lower-merion-building-permits
+name: Lower Merion Township Online Permitting Portal (TRAISR)
+records: permits
+trades:
+  - contractor
+  - general
+  - plumbing
+  - electrical
+  - hvac
+  - roofing
+url: https://portal.traisr.com/landing.aspx?OrganizationId=493
+parent_url: https://www.lowermerion.org/departments/building-and-planning-department/building-division/online-permitting-portal
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. TRAISR Citizens Portal for Lower Merion Township
+  (OrganizationId=493) covering residential building, demolition, roofing,
+  solar, electrical, plumbing, HVAC, and zoning permits. Shows "Search For An
+  Existing Permit or Rental License Application" with a "Sign in to continue"
+  gate, requiring an authenticated TRAISR account to query permit records.
+enabled: false

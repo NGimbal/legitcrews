@@ -1,0 +1,21 @@
+id: md-montgomery-gaithersburg-permits
+name: City of Gaithersburg Online Permit & License Records
+records: permits
+trades:
+  - general
+  - contractor
+  - electrical
+  - hvac
+  - fire-protection
+url: https://ppl.gaithersburgmd.gov/energovappsprod/civic-access-public/public-records
+parent_url: https://www.gaithersburgmd.gov/services/permitting-inspections
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. City of Gaithersburg Tyler Technologies EnerGov
+  Civic Access portal ("Search Records"). Public keyword and advanced search
+  with Export button for building, electrical, mechanical, and site permits
+  within incorporated Gaithersburg city limits; no login or CAPTCHA required.
+enabled: false

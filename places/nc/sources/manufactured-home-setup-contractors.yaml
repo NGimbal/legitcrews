@@ -1,0 +1,12 @@
+id: nc-manufactured-home-setup-contractors
+name: "Manufactured building and set-up contractors"
+trades:
+  - registered-installer
+url: "https://apps.ncdoi.net/f?p=119:40"
+parent_url: "https://www.ncosfm.gov/manufactured-bldg/mbd-licensee-lookup"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Oracle APEX licensee lookup for the Office of State Fire Marshal Manufactured Building Division covering manufactured home set-up contractors, dealers, manufacturers and salespersons. Search by license type, status, license number, name, employer, city, state or county."
+enabled: false

@@ -1,0 +1,26 @@
+id: id-bonneville-cityworks-permits
+name: Bonneville County Cityworks Online Permit Portal
+records: permits
+trades:
+  - construction-trades
+  - electrical
+  - general
+  - hvac
+  - plumbing
+  - registered-installer
+url: https://app06.cityworksonline.com/CLIENT_BonnevilleCoID-public/login
+parent_url: https://bonneville-county-planning-and-zoning-bonneville.hub.arcgis.com/
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Cityworks PublicAccess v7.10.1 portal for
+  unincorporated Bonneville County residential and commercial building, solar,
+  manufactured home, HVAC, electrical, and plumbing permits (Bonneville County
+  assumed electrical and plumbing permitting and inspections from Idaho DOPL on
+  January 20, 2026). Account login is required; no anonymous public permit
+  search is exposed on the login page. Bonneville County's ArcGIS Online org
+  lists a Permits MapServer at gis.bonnevillecountyidaho.gov, but that hostname
+  did not resolve publicly during verification.
+enabled: false

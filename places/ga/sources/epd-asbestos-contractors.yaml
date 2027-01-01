@@ -1,0 +1,13 @@
+id: ga-epd-asbestos-contractors
+name: "EPD licensed asbestos abatement contractors"
+records: licenses
+trades:
+  - construction-trades
+url: "https://epd.georgia.gov/document/document/georgia-licensed-asbestos-abatement-firms/download"
+parent_url: "https://epd.georgia.gov/asbestos-contractors-and-training-providers"
+format: pdf
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened parent page December 29, 2026. Free downloadable PDF (~220 KB, revised August 2026) listing Georgia EPD-licensed asbestos abatement contractor firms. EPD notes the directory is updated periodically rather than in real time."
+enabled: false

@@ -1,12 +1,15 @@
 id: nc-plumbing-heating-and-fire-sprinkler-contractors
-name: Plumbing, heating and fire sprinkler contractors
+name: "Plumbing, heating and fire sprinkler contractors"
 trades:
   - plumbing
   - hvac
+  - gas
   - fire-protection
-url: https://nclicensing.org/
+url: "https://public.nclicensing.org/Public/Search"
+parent_url: "https://nclicensing.org/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: unverified
+checked: opened
+notes: "Opened December 29, 2026. ARLS public license search for the State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors. Covers Plumbing Class I and II, Restricted Limited Plumbing, Heating Groups 1, 2 and 3, Fuel Piping, and Fire Sprinkler Installation and Inspection contractors and technicians. Paid bulk roster ordering is also offered on the same portal."
 enabled: false

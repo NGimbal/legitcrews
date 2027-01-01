@@ -1,0 +1,18 @@
+id: sc-beaufort-county-business-licenses
+name: Beaufort County Citizen Self Service — Business Licenses (EnerGov)
+records: licenses
+trades: [contractor, general, electrical, plumbing, hvac, roofing, construction-trades]
+url: https://beaufortcountysc-energovpub.tylerhost.net/apps/SelfService#/search
+parent_url: https://www.beaufortcountysc.gov/business-services/index.html
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026 via Beaufort County Business Services and Building Services links.
+  Runs on Tyler Technologies EnerGov Citizen Self Service (BeaufortCountySCProd) with a dedicated
+  public "License" search module covering unincorporated Beaufort County business licenses
+  (including contractors). No login or CAPTCHA required to search; sortable by License Number,
+  Company Name, Applied Date, and Address, with built-in Export (first 1,000 results per export,
+  10,000-result search limit).
+enabled: false

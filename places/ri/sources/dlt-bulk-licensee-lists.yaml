@@ -1,0 +1,19 @@
+id: ri-dlt-bulk-licensee-lists
+name: "DLT bulk professional licensee lists"
+records: licenses
+trades:
+  - electrical
+  - plumbing
+  - hvac
+  - gas
+  - fire-protection
+  - low-voltage
+  - construction-trades
+url: "https://www.ri.gov/DLT/bulklicense/"
+parent_url: "https://dlt.ri.gov/regulation-and-safety/professional-regulation"
+format: portal
+schedule: manual
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026, along with information.php and sample.txt. Paid public record service ($50 per occupation) producing pipe-delimited (.txt) files available for 24 hours after purchase. Available lists: Electricians, Electrician Corporations, Hoisting Engineers, Limited Hoisting Engineers, Plumbers, Irrigators, Sprinklerfitters, Mechanical Licenses, Telecommunications, and Telecommunications Corporations. Includes all licensees regardless of status. Columns: last name, first name, middle initial, company name, address, city, state, zip, phone, email, and up to four license type/number/current-status groups."
+enabled: false

@@ -1,0 +1,24 @@
+id: mn-washington-hugo-bsa-permits
+name: Hugo BS&A Online Building Department Record Search
+records: permits
+trades:
+  - general
+  - home-improvement
+  - contractor
+  - construction-trades
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://bsaonline.com/SiteSearch/BuildingDepartmentRecordSearch?uid=3394
+parent_url: https://www.ci.hugo.mn.us/building_permits
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. BS&A Online municipal portal for the City of Hugo (uid=3394).
+  Public Building Department Record Search works without login or CAPTCHA and supports
+  searching by Record Number, Name, Address, or Parcel Number for residential and commercial
+  building permit history. Subject to BS&A Online Terms of Use.
+enabled: false

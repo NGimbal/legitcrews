@@ -1,0 +1,12 @@
+id: ca-orange-costa-mesa-building-permits
+name: City of Costa Mesa — TESSA (Tyler EnerGov Self-Service)
+records: permits
+trades: [general, electrical, plumbing, hvac, roofing, fire-protection, construction-trades]
+url: "https://permits.costamesaca.gov/EnerGov_Prod/SelfService#/home"
+parent_url: "https://costamesaca.gov/government/departments-and-divisions/community-development/building-safety/permit-types-submittal-requirements/building-permits"
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. City of Costa Mesa TESSA portal (Tyler EnerGov Citizen Self Service) covering building, electrical, mechanical, plumbing, reroof, and demolition permits. SPA frontend; confirm public search route and any WAF/bot-protection rules before enabling automated scraping."
+enabled: false

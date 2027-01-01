@@ -1,0 +1,16 @@
+id: ia-building-code-plan-review
+name: State building code plan review lookup
+records: permits
+trades:
+  - general
+  - fire-protection
+  - low-voltage
+  - construction-trades
+url: https://iowa.imagetrendlicense.com/lms/public/portal#/lookup
+parent_url: https://dial.iowa.gov/licenses/building/plan-review
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. DIAL ImageTrend public lookup for state Building Code Bureau architectural, fire alarm, and fire sprinkler/suppression plan reviews. Required statewide for state-owned, state-funded, healthcare, assisted living, adult day, and elder group home projects, and for K-12, college, child care, correctional, and gaming projects outside approved local code enforcement jurisdictions."
+enabled: false

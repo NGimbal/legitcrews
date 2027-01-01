@@ -1,0 +1,19 @@
+id: co-jefferson-westminster-solar-permits-api
+name: City of Westminster Solar Permits MapServer API
+records: permits
+trades:
+  - electrical
+  - construction-trades
+url: https://maps.cityofwestminster.us/server/rest/services/Permitting/SolarPermits/MapServer/0
+parent_url: https://www.westminsterco.gov/621/Building
+format: api
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public ArcGIS MapServer REST endpoint (no login, no
+  CAPTCHA; supports JSON/GeoJSON/PBF queries; maxRecordCount 1000) with 5,683
+  solar permit records. Fields include PermitID, Address, KiloWatt, Valuation,
+  Work_Descr, IssueDate, County, BUILDINGTYPE, ACTIVE, and ReInstall. Does not
+  include contractor name or contractor license number.
+enabled: false

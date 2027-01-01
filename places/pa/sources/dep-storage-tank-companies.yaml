@@ -1,0 +1,12 @@
+id: pa-dep-storage-tank-companies
+name: "DEP storage tank certified companies"
+records: licenses
+trades:
+  - construction-trades
+url: "https://www.pa.gov/agencies/dep/programs-and-services/land/storage-tanks/installer-and-inspector-certification"
+format: web-page
+schedule: monthly
+access: unchecked
+checked: opened
+notes: "Opened December 29, 2026. Department of Environmental Protection certification page for aboveground and underground storage tank installers and inspectors under Act 32 of 1989. Links to an SSRS report viewer (updated daily, searchable by DEP region, county and certification category, with export options) and a PDF list of revoked certifications."
+enabled: false

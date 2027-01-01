@@ -1,0 +1,14 @@
+id: tx-travis-county-mgo-permits
+name: Travis County TNR development permits (MGO Connect)
+records: permits
+trades:
+  - general
+  - contractor
+url: https://www.mgoconnect.org/cp?JID=125
+parent_url: https://www.traviscountytx.gov/tnr/development-services/permitting-center
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: Opened December 30, 2026. MyGovernmentOnline (MGO Connect) Customer Portal for Travis County Transportation and Natural Resources (Jurisdiction ID 125), covering unincorporated development permits, residential/commercial site development, driveway/ROW permits and OSSF septic permits. Navigating to /cp/search redirects to the state/jurisdiction home selector or account login; no CAPTCHA observed on landing page. Pre-2014 TNR permit records are hosted separately via TNR Open Records.
+enabled: false

@@ -1,0 +1,25 @@
+id: pa-cumberland-lemoyne-permits
+name: Lemoyne Borough Permit Search (iWorQ)
+records: permits
+trades:
+  - contractor
+  - general
+  - home-improvement
+  - electrical
+  - plumbing
+  - hvac
+  - roofing
+url: https://lemoynepa.portal.iworq.net/lemoyne/permits/600
+parent_url: https://lemoynepa.portal.iworq.net/portalhome/lemoynepa
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Public iWorQ permit search portal for Lemoyne
+  Borough. No login or CAPTCHA required on the search form; supports search by
+  permit number and Start Date / End Date range. Results table columns:
+  Permit #, Date, Parcel Address, Permit Type, Status, and View link. Verify
+  whether individual permit detail views include contractor name and license
+  number before enabling.
+enabled: false

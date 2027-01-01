@@ -1,0 +1,17 @@
+id: ar-benton-county-iworq-permits
+name: Benton County iWorQ Building Permits Portal
+records: permits
+trades:
+  - contractor
+  - general
+  - electrical
+  - plumbing
+  - hvac
+url: https://bentoncountyar.portal.iworq.net/BENTONCOUNTYAR/permits/600
+parent_url: https://bentoncountyar.gov/building-safety/permits/
+format: portal
+schedule: weekly
+access: unchecked
+checked: opened
+notes: "Opened December 30, 2026. Unincorporated Benton County iWorQ public permit table with no login and no CAPTCHA. Table columns include Primary Contractor, Benton County Permit #, Division, Permit Type, Project Address, City/State/Zip, Applicant Name, Permit Issue Date, Status, and detail links (/BENTONCOUNTYAR/permit/600/<id>) exposing work description, trade-specific applicant names, contractor name and trade, parcel number, and fees. Benton County is transitioning new permitting to MGO Connect (mgoconnect.org) on January 4, 2027, so verify whether new permits continue appearing here after cutover."
+enabled: false

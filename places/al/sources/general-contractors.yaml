@@ -1,10 +1,15 @@
 id: al-general-contractors
-name: General contractors
+name: "General contractors"
+records: licenses
 trades:
   - general
-url: https://genconbd.alabama.gov/
+  - light-commercial
+  - public-work
+url: "https://licensesearch.alabama.gov/genconbd"
+parent_url: "https://genconbd.alabama.gov/consumers/"
 format: portal
 schedule: weekly
 access: unchecked
-checked: seen
+checked: opened
+notes: "Opened December 29, 2026. Searchable DataTables roster of 11,340 commercial general contractors, subcontractors (S- prefix) and inactive licensees (IA- prefix) with name, license number, city, state, specialty, phone number and detail links. Includes a direct full-roster CSV export button."
 enabled: false

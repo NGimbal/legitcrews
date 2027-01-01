@@ -1,0 +1,22 @@
+id: tx-collin-prosper-contractor-registrations
+name: Prosper Citizen Self-Service Registered Contractors Search
+records: licenses
+trades:
+  - general
+  - contractor
+  - electrical
+  - hvac
+  - plumbing
+  - construction-trades
+url: https://prospertx-energovweb.tylerhost.net/apps/SelfService#/home
+parent_url: https://prospertx.gov/332/Building-Inspections
+format: portal
+schedule: monthly
+access: unchecked
+checked: opened
+notes: >-
+  Opened December 30, 2026. Tyler Technologies EnerGov Citizen Self-Service (CSS)
+  portal for Town of Prosper contractor registrations. Town FAQs confirm residents
+  can look up registered contractors through CSS; verify whether contractor search
+  is available anonymously or requires a free CSS account login.
+enabled: false
