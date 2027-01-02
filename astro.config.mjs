@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config'
 
 export default defineConfig({
-  site: 'https://legitcrews.com',
+  site: 'https://crewlegit.com',
   trailingSlash: 'always',
   build: { inlineStylesheets: 'never' },
 })

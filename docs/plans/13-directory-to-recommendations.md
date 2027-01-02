@@ -11,6 +11,8 @@ The longer-term goal is to answer “Which contractors should I call for this pa
 | **Long term — recommendations** | Describe a job and receive a short, explained list of options. | A separate product decision and a successful evaluation for that market and kind of work. |
 | **After recommendations launch — feedback** | Optionally report whether a suggestion helped. | Consent and a retention policy before collecting reports, then enough reliable outcomes before changing ranking. |
 
+[Plan 14](14-paid-search-pilot.md) proposes one exception to this order: a private matching test for NYC plumbing.
+
 The directory has its own release criteria. No stage requires launching all seven scores, completing national coverage or starting the next stage on a fixed date.
 
 ## Build the directory

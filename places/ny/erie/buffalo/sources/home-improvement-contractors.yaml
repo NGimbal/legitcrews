@@ -1,0 +1,12 @@
+id: ny-erie-buffalo-home-improvement-contractors
+name: Licensed Home Improvement Contractors (City of Buffalo)
+trades:
+  - home-improvement
+url: https://data.buffalony.gov/resource/82ax-y94t.json
+parent_url: https://data.buffalony.gov/d/82ax-y94t
+format: api
+schedule: weekly
+access: allowed
+checked: opened
+notes: Live Open Data Buffalo Socrata feed of licensed Home Improvement Contractors with expiration dates, applicants, and daytime phones.
+enabled: true

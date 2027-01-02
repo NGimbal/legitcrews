@@ -6,7 +6,12 @@
  * and generates a ranked Coverage Gap Matrix feeding back into Loop 0.
  * Persists every audit snapshot into `integrity_audits`.
  */
+import { readFileSync } from 'node:fs'
+import { resolve } from 'node:path'
 import { openDb, uuid } from './db.mjs'
+import { countiesIn, slug } from '../../src/lib/maps.mjs'
+
+const ROOT = resolve(import.meta.dirname, '../..')
 
 const AGGREGATOR_DOMAINS = [
   'yelp.com', 'bbb.org', 'linkedin.com', 'facebook.com', 'instagram.com',
@@ -98,7 +103,79 @@ function run() {
     addFinding('info', 'coverage_gap_no_permits', `${licNoPermitGaps.length} high-volume licensed jurisdictions have 0 local permits`, { jurisdictions: licNoPermitGaps })
   }
 
-  // 7. Summary KPIs
+  // 7. Coverage Scorecard (4 Pillars: Permit->License, Projects w/o Contractors, Unlicensed Active Holders, Geographic County Coverage)
+  const permitCoverage = db.prepare(`
+    SELECT p.jurisdiction_path, p.source_id, COUNT(*) total,
+      SUM(CASE WHEN p.is_owner_builder = 1 THEN 1 ELSE 0 END) owner_builder,
+      SUM(CASE WHEN p.is_owner_builder = 0 AND p.business_id IS NULL THEN 1 ELSE 0 END) no_contractor,
+      SUM(CASE WHEN p.is_owner_builder = 0 AND p.business_id IS NOT NULL THEN 1 ELSE 0 END) with_contractor,
+      SUM(CASE WHEN p.is_owner_builder = 0 AND b.license_count > 0 THEN 1 ELSE 0 END) with_licensed_biz
+    FROM permits p
+    LEFT JOIN businesses b ON b.id = p.business_id
+    GROUP BY p.jurisdiction_path, p.source_id
+    ORDER BY p.jurisdiction_path, p.source_id
+  `).all().map(r => {
+    const nonOwner = r.total - r.owner_builder
+    return {
+      ...r,
+      non_owner: nonOwner,
+      contractor_pct: nonOwner > 0 ? Number(((r.with_contractor / nonOwner) * 100).toFixed(1)) : 0,
+      licensed_biz_pct: nonOwner > 0 ? Number(((r.with_licensed_biz / nonOwner) * 100).toFixed(1)) : 0,
+    }
+  })
+
+  const projectCoverage = db.prepare(`
+    SELECT pr.jurisdiction_path, COUNT(*) total_projects,
+      SUM(CASE WHEN EXISTS (SELECT 1 FROM project_participants pp WHERE pp.project_id = pr.id) THEN 1 ELSE 0 END) with_contractor,
+      SUM(CASE WHEN NOT EXISTS (SELECT 1 FROM project_participants pp WHERE pp.project_id = pr.id) THEN 1 ELSE 0 END) zero_contractors
+    FROM projects pr
+    GROUP BY pr.jurisdiction_path
+    ORDER BY pr.jurisdiction_path
+  `).all().map(r => ({
+    ...r,
+    coverage_pct: r.total_projects > 0 ? Number(((r.with_contractor / r.total_projects) * 100).toFixed(1)) : 0,
+  }))
+
+  const unlicensedActiveHolders = db.prepare(`
+    SELECT p.jurisdiction_path,
+      COUNT(DISTINCT b.id) active_permit_holders,
+      SUM(CASE WHEN b.license_count = 0 THEN 1 ELSE 0 END) unlicensed_holders
+    FROM (SELECT DISTINCT business_id, jurisdiction_path FROM permits WHERE business_id IS NOT NULL) p
+    JOIN businesses b ON b.id = p.business_id
+    WHERE b.permit_count >= 3
+    GROUP BY p.jurisdiction_path
+    ORDER BY p.jurisdiction_path
+  `).all().map(r => ({
+    ...r,
+    unlicensed_pct: r.active_permit_holders > 0 ? Number(((r.unlicensed_holders / r.active_permit_holders) * 100).toFixed(1)) : 0,
+  }))
+
+  let geoCoverage = []
+  try {
+    const placeCounts = JSON.parse(readFileSync(resolve(ROOT, 'places/counts.json'), 'utf8')).places || {}
+    for (const st of ['ny', 'dc']) {
+      const counties = countiesIn(st).map(c => {
+        const path = st === 'dc' ? 'dc' : `${st}/${slug(c.name)}`
+        return { name: c.label, path, businesses: placeCounts[path]?.businesses || 0 }
+      })
+      const zero = counties.filter(c => c.businesses === 0)
+      const thin = counties.filter(c => c.businesses > 0 && c.businesses < 25)
+      const strong = counties.filter(c => c.businesses >= 25)
+      const statePool = db.prepare(`SELECT COUNT(DISTINCT business_id) c FROM business_service_areas WHERE jurisdiction_path = ? AND basis = 'state_license'`).get(st).c
+      geoCoverage.push({
+        state: st.toUpperCase(),
+        total_counties: counties.length,
+        strong_counties: strong.length,
+        thin_counties: thin.length,
+        zero_local_counties: zero.length,
+        zero_county_names: zero.map(c => c.name),
+        statewide_pool: statePool,
+        effective_coverage_pct: Number((((counties.length - (statePool > 0 ? 0 : zero.length)) / Math.max(1, counties.length)) * 100).toFixed(1)),
+      })
+    }
+  } catch {}
+
+  // 8. Summary KPIs
   const summary = {
     businesses: bizCount,
     indexable: db.prepare(`SELECT COUNT(*) c FROM businesses WHERE is_indexable = 1`).get().c,
@@ -112,6 +189,12 @@ function run() {
     confirmed_project_permits: db.prepare(`SELECT COUNT(*) c FROM project_permits WHERE decision = 'confirmed'`).get().c,
     candidate_sources: db.prepare(`SELECT COUNT(*) c FROM source_candidates WHERE status = 'discovered'`).get().c,
     permit_sources: permitStats,
+    coverage_scorecard: {
+      permit_coverage: permitCoverage,
+      project_coverage: projectCoverage,
+      unlicensed_active_holders: unlicensedActiveHolders,
+      geographic_coverage: geoCoverage,
+    },
   }
 
   const status = hardFail ? 'fail' : hasWarn ? 'warn' : 'pass'

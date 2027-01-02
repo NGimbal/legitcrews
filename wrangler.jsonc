@@ -1,6 +1,12 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "legitcrews",
+  "workers_dev": true,
+  "preview_urls": true,
+  "routes": [
+    { "pattern": "crewlegit.com", "custom_domain": true },
+    { "pattern": "www.crewlegit.com", "custom_domain": true }
+  ],
   "main": "worker/index.js",
   "compatibility_date": "2026-12-29",
   "assets": {
@@ -8,7 +14,7 @@
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/search*", "/businesses*", "/ops*", "/resources/jobs", "/api/*", "/film/*", "/sitemap-businesses.xml"]
+    "run_worker_first": ["/", "/search*", "/businesses*", "/ops*", "/resources/jobs", "/api/*", "/film/*", "/sitemap-businesses.xml"]
   },
   "d1_databases": [
     {
@@ -18,6 +24,11 @@
       "migrations_dir": "migrations"
     }
   ],
+  // Counts requests per visitor. See worker/limits.js.
+  "durable_objects": {
+    "bindings": [{ "name": "RATE_COUNTER", "class_name": "RateCounter" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["RateCounter"] }],
   "triggers": {
     "crons": ["0 6 * * *"]
   }

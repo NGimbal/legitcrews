@@ -52,4 +52,4 @@ Google says you don't need special AI files or AI-only markup to appear in its s
 
 Ask ChatGPT, Claude and Gemini the question your customer would ask, such as "Who should I call for a boiler repair in Mount Kisco?" Write down the names and the sources. Run the same question next month, because the answers change.
 
-LegitCrews builds your business's verified track record for free and writes it so AI assistants can read it. We're starting between Westchester County and Woodstock. [Email us your company name and license number](mailto:hello@legitcrews.com?subject=My%20crew%27s%20record), and we'll tell you when your track record is ready to check.
+LegitCrews builds your business's verified track record for free and writes it so AI assistants can read it. We're starting between Westchester County and Woodstock. [Email us your company name and license number](mailto:hello@crewlegit.com?subject=My%20crew%27s%20record), and we'll tell you when your track record is ready to check.

@@ -33,7 +33,7 @@ You keep the rights to the information and photos you send. You allow us to publ
 
 ## Corrections
 
-Email [hello@legitcrews.com](mailto:hello@legitcrews.com) to correct a record or ask us to remove personal information. Tell us which record is wrong and send proof if you have some.
+Email [hello@crewlegit.com](mailto:hello@crewlegit.com) to correct a record or ask us to remove personal information. Tell us which record is wrong and send proof if you have some.
 
 ## Our responsibility
 

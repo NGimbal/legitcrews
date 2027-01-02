@@ -1,0 +1,12 @@
+id: ny-erie-buffalo-light-commercial-contractors
+name: Licensed Light Commercial Contractors (City of Buffalo)
+trades:
+  - general
+url: https://data.buffalony.gov/resource/ix2a-ut7n.json
+parent_url: https://data.buffalony.gov/d/ix2a-ut7n
+format: api
+schedule: weekly
+access: allowed
+checked: opened
+notes: Live Open Data Buffalo Socrata feed of licensed Light Commercial Contractors with expiration dates, applicants, and daytime phones.
+enabled: true

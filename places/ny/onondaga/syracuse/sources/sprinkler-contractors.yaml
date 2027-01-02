@@ -1,0 +1,11 @@
+id: ny-onondaga-syracuse-sprinkler-contractors
+name: Licensed Sprinkler Contractors
+trades:
+  - fire-protection
+url: https://syr.gov/Departments/Central-Permit-Office/Licensed-Sprinkler-Contractors
+format: web-page
+schedule: monthly
+access: allowed
+checked: opened
+notes: City of Syracuse Central Permit Office official HTML directory of Class T licensed Fire Suppression (Water) sprinkler contractors with license numbers, master names, addresses, and phones.
+enabled: true

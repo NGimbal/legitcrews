@@ -1,10 +1,10 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "places": {
   "dc": {
-   "businesses": 14108,
-   "licenses": 11984,
-   "permits": 23652,
+   "businesses": 14107,
+   "licenses": 11987,
+   "permits": 23650,
    "trades": {
     "general": 8379,
     "electrical": 2525,
@@ -16,7 +16,7 @@
     "roofing": 259,
     "excavation": 158,
     "fire-protection": 121,
-    "elevator": 119,
+    "elevator": 120,
     "low-voltage": 115,
     "public-work": 108,
     "construction-trades": 11,
@@ -24,28 +24,28 @@
    }
   },
   "ny": {
-   "businesses": 97015,
-   "licenses": 85760,
+   "businesses": 97334,
+   "licenses": 88793,
    "permits": 225870,
    "trades": {
-    "home-improvement": 27402,
-    "general": 20769,
+    "home-improvement": 27403,
+    "general": 20780,
     "construction-trades": 16301,
     "public-work": 15550,
-    "electrical": 6447,
-    "plumbing": 5263,
-    "elevator": 4466,
-    "hvac": 2493,
+    "electrical": 7625,
+    "plumbing": 5271,
+    "elevator": 4807,
+    "hvac": 2618,
     "home-inspection": 2213,
     "mold": 2161,
-    "fire-protection": 711,
+    "fire-protection": 740,
     "demolition": 50,
     "low-voltage": 6
    }
   },
   "ny/albany": {
-   "businesses": 989,
-   "licenses": 1143,
+   "businesses": 992,
+   "licenses": 1163,
    "permits": 101,
    "trades": {
     "public-work": 530,
@@ -55,12 +55,14 @@
     "home-improvement": 71,
     "home-inspection": 45,
     "general": 9,
-    "construction-trades": 6
+    "construction-trades": 6,
+    "elevator": 4,
+    "hvac": 1
    }
   },
   "ny/albany/albany": {
    "businesses": 579,
-   "licenses": 709,
+   "licenses": 725,
    "permits": 95,
    "trades": {
     "public-work": 195,
@@ -70,7 +72,9 @@
     "home-inspection": 45,
     "mold": 34,
     "general": 7,
-    "construction-trades": 4
+    "construction-trades": 4,
+    "elevator": 1,
+    "hvac": 1
    }
   },
   "ny/allegany": {
@@ -79,38 +83,41 @@
    "permits": 0,
    "trades": {
     "home-inspection": 2
-   }
+   },
+   "statewide": 21992
   },
   "ny/bronx": {
-   "businesses": 31364,
-   "licenses": 41191,
+   "businesses": 31365,
+   "licenses": 42661,
    "permits": 186070,
    "trades": {
-    "home-improvement": 14017,
+    "home-improvement": 14018,
     "general": 9707,
     "construction-trades": 7280,
+    "electrical": 2655,
     "public-work": 2059,
-    "electrical": 1614,
     "plumbing": 1174,
     "hvac": 1163,
     "mold": 349,
-    "fire-protection": 307,
+    "fire-protection": 308,
+    "elevator": 206,
     "demolition": 50,
-    "elevator": 50,
     "home-inspection": 33
    }
   },
   "ny/broome": {
-   "businesses": 407,
-   "licenses": 426,
+   "businesses": 412,
+   "licenses": 433,
    "permits": 6,
    "trades": {
     "public-work": 359,
     "home-inspection": 25,
     "mold": 20,
     "home-improvement": 7,
+    "electrical": 4,
     "general": 4,
-    "electrical": 3,
+    "hvac": 4,
+    "fire-protection": 1,
     "plumbing": 1
    }
   },
@@ -136,7 +143,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 9
-   }
+   },
+   "statewide": 21992
   },
   "ny/cattaraugus/olean": {
    "businesses": 9,
@@ -144,7 +152,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 9
-   }
+   },
+   "statewide": 21992
   },
   "ny/cayuga": {
    "businesses": 7,
@@ -152,7 +161,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 7
-   }
+   },
+   "statewide": 21992
   },
   "ny/cayuga/auburn": {
    "businesses": 7,
@@ -160,40 +170,42 @@
    "permits": 0,
    "trades": {
     "home-inspection": 7
-   }
+   },
+   "statewide": 21992
   },
   "ny/chautauqua": {
    "businesses": 238,
-   "licenses": 245,
+   "licenses": 247,
    "permits": 12,
    "trades": {
     "public-work": 132,
     "electrical": 87,
     "home-inspection": 15,
     "mold": 6,
-    "elevator": 1
+    "elevator": 3
    }
   },
   "ny/chautauqua/jamestown": {
    "businesses": 137,
-   "licenses": 141,
+   "licenses": 143,
    "permits": 12,
    "trades": {
     "electrical": 87,
     "public-work": 34,
     "home-inspection": 15,
-    "mold": 2,
-    "elevator": 1
+    "elevator": 3,
+    "mold": 2
    }
   },
   "ny/chemung": {
-   "businesses": 57,
-   "licenses": 57,
+   "businesses": 58,
+   "licenses": 58,
    "permits": 0,
    "trades": {
     "public-work": 39,
     "home-inspection": 16,
-    "mold": 2
+    "mold": 2,
+    "hvac": 1
    }
   },
   "ny/chenango": {
@@ -202,7 +214,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 9
-   }
+   },
+   "statewide": 21992
   },
   "ny/chenango/norwich": {
    "businesses": 9,
@@ -210,7 +223,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 9
-   }
+   },
+   "statewide": 21992
   },
   "ny/clinton": {
    "businesses": 154,
@@ -229,7 +243,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 15
-   }
+   },
+   "statewide": 21992
   },
   "ny/cortland": {
    "businesses": 5,
@@ -237,7 +252,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 5
-   }
+   },
+   "statewide": 21992
   },
   "ny/cortland/cortland": {
    "businesses": 5,
@@ -245,7 +261,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 5
-   }
+   },
+   "statewide": 21992
   },
   "ny/delaware": {
    "businesses": 9,
@@ -253,11 +270,12 @@
    "permits": 0,
    "trades": {
     "home-inspection": 9
-   }
+   },
+   "statewide": 21992
   },
   "ny/dutchess": {
-   "businesses": 739,
-   "licenses": 892,
+   "businesses": 743,
+   "licenses": 898,
    "permits": 379,
    "trades": {
     "public-work": 409,
@@ -269,6 +287,7 @@
     "general": 33,
     "construction-trades": 16,
     "hvac": 15,
+    "elevator": 5,
     "fire-protection": 3
    }
   },
@@ -287,7 +306,7 @@
   },
   "ny/dutchess/poughkeepsie": {
    "businesses": 190,
-   "licenses": 214,
+   "licenses": 215,
    "permits": 100,
    "trades": {
     "public-work": 71,
@@ -297,33 +316,34 @@
     "home-improvement": 14,
     "hvac": 3,
     "plumbing": 3,
+    "elevator": 1,
     "general": 1
    }
   },
   "ny/erie": {
-   "businesses": 5287,
-   "licenses": 3701,
+   "businesses": 5304,
+   "licenses": 4713,
    "permits": 21161,
    "trades": {
-    "general": 1012,
+    "general": 1023,
     "home-improvement": 975,
     "public-work": 866,
     "plumbing": 833,
-    "electrical": 519,
+    "electrical": 521,
     "home-inspection": 111,
     "mold": 71,
     "construction-trades": 48,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 27,
+    "hvac": 9,
+    "fire-protection": 7
    }
   },
   "ny/erie/akron": {
-   "businesses": 4679,
-   "licenses": 3071,
+   "businesses": 4690,
+   "licenses": 4072,
    "permits": 21158,
    "trades": {
-    "general": 1010,
+    "general": 1021,
     "home-improvement": 974,
     "plumbing": 833,
     "electrical": 518,
@@ -331,17 +351,17 @@
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 25,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 23,
+    "hvac": 9,
+    "fire-protection": 4
    }
   },
   "ny/erie/alden": {
-   "businesses": 4679,
-   "licenses": 3071,
+   "businesses": 4690,
+   "licenses": 4072,
    "permits": 21158,
    "trades": {
-    "general": 1010,
+    "general": 1021,
     "home-improvement": 974,
     "plumbing": 833,
     "electrical": 518,
@@ -349,17 +369,17 @@
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 25,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 23,
+    "hvac": 9,
+    "fire-protection": 4
    }
   },
   "ny/erie/amherst": {
-   "businesses": 4689,
-   "licenses": 3081,
+   "businesses": 4700,
+   "licenses": 4082,
    "permits": 21158,
    "trades": {
-    "general": 1010,
+    "general": 1021,
     "home-improvement": 974,
     "plumbing": 833,
     "electrical": 518,
@@ -367,17 +387,17 @@
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 25,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 23,
+    "hvac": 9,
+    "fire-protection": 4
    }
   },
   "ny/erie/blasdell": {
-   "businesses": 4679,
-   "licenses": 3071,
+   "businesses": 4690,
+   "licenses": 4072,
    "permits": 21158,
    "trades": {
-    "general": 1010,
+    "general": 1021,
     "home-improvement": 974,
     "plumbing": 833,
     "electrical": 518,
@@ -385,35 +405,35 @@
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 25,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 23,
+    "hvac": 9,
+    "fire-protection": 4
    }
   },
   "ny/erie/buffalo": {
-   "businesses": 4805,
-   "licenses": 3204,
+   "businesses": 4820,
+   "licenses": 4213,
    "permits": 21158,
    "trades": {
-    "general": 1011,
+    "general": 1022,
     "home-improvement": 974,
     "plumbing": 833,
-    "electrical": 519,
+    "electrical": 520,
     "public-work": 404,
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 43,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 25,
+    "hvac": 9,
+    "fire-protection": 7
    }
   },
   "ny/erie/cheektowaga": {
-   "businesses": 4706,
-   "licenses": 3098,
+   "businesses": 4717,
+   "licenses": 4100,
    "permits": 21158,
    "trades": {
-    "general": 1010,
+    "general": 1021,
     "home-improvement": 975,
     "plumbing": 833,
     "electrical": 518,
@@ -421,17 +441,17 @@
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 26,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 24,
+    "hvac": 9,
+    "fire-protection": 4
    }
   },
   "ny/erie/clarence": {
-   "businesses": 4679,
-   "licenses": 3071,
+   "businesses": 4690,
+   "licenses": 4072,
    "permits": 21158,
    "trades": {
-    "general": 1010,
+    "general": 1021,
     "home-improvement": 974,
     "plumbing": 833,
     "electrical": 518,
@@ -439,17 +459,17 @@
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 25,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 23,
+    "hvac": 9,
+    "fire-protection": 4
    }
   },
   "ny/erie/depew": {
-   "businesses": 4679,
-   "licenses": 3071,
+   "businesses": 4690,
+   "licenses": 4072,
    "permits": 21158,
    "trades": {
-    "general": 1010,
+    "general": 1021,
     "home-improvement": 974,
     "plumbing": 833,
     "electrical": 518,
@@ -457,17 +477,17 @@
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 25,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 23,
+    "hvac": 9,
+    "fire-protection": 4
    }
   },
   "ny/erie/elma": {
-   "businesses": 4679,
-   "licenses": 3071,
+   "businesses": 4690,
+   "licenses": 4072,
    "permits": 21158,
    "trades": {
-    "general": 1010,
+    "general": 1021,
     "home-improvement": 974,
     "plumbing": 833,
     "electrical": 518,
@@ -475,17 +495,17 @@
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 25,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 23,
+    "hvac": 9,
+    "fire-protection": 4
    }
   },
   "ny/erie/evans": {
-   "businesses": 4679,
-   "licenses": 3071,
+   "businesses": 4690,
+   "licenses": 4072,
    "permits": 21158,
    "trades": {
-    "general": 1010,
+    "general": 1021,
     "home-improvement": 974,
     "plumbing": 833,
     "electrical": 518,
@@ -493,17 +513,17 @@
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 25,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 23,
+    "hvac": 9,
+    "fire-protection": 4
    }
   },
   "ny/erie/grand-island": {
-   "businesses": 4679,
-   "licenses": 3071,
+   "businesses": 4690,
+   "licenses": 4072,
    "permits": 21158,
    "trades": {
-    "general": 1010,
+    "general": 1021,
     "home-improvement": 974,
     "plumbing": 833,
     "electrical": 518,
@@ -511,17 +531,17 @@
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 25,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 23,
+    "hvac": 9,
+    "fire-protection": 4
    }
   },
   "ny/erie/kenmore": {
-   "businesses": 4679,
-   "licenses": 3071,
+   "businesses": 4690,
+   "licenses": 4072,
    "permits": 21158,
    "trades": {
-    "general": 1010,
+    "general": 1021,
     "home-improvement": 974,
     "plumbing": 833,
     "electrical": 518,
@@ -529,17 +549,17 @@
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 25,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 23,
+    "hvac": 9,
+    "fire-protection": 4
    }
   },
   "ny/erie/lackawanna": {
-   "businesses": 4688,
-   "licenses": 3082,
+   "businesses": 4699,
+   "licenses": 4083,
    "permits": 21158,
    "trades": {
-    "general": 1010,
+    "general": 1021,
     "home-improvement": 974,
     "plumbing": 833,
     "electrical": 518,
@@ -547,17 +567,17 @@
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 28,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 23,
+    "hvac": 9,
+    "fire-protection": 4
    }
   },
   "ny/erie/orchard-park": {
-   "businesses": 4705,
-   "licenses": 3099,
+   "businesses": 4716,
+   "licenses": 4100,
    "permits": 21158,
    "trades": {
-    "general": 1010,
+    "general": 1021,
     "home-improvement": 974,
     "plumbing": 833,
     "electrical": 518,
@@ -565,35 +585,35 @@
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 31,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 23,
+    "hvac": 9,
+    "fire-protection": 4
    }
   },
   "ny/erie/tonawanda-city": {
-   "businesses": 4715,
-   "licenses": 3108,
+   "businesses": 4728,
+   "licenses": 4111,
    "permits": 21158,
    "trades": {
-    "general": 1010,
+    "general": 1021,
     "home-improvement": 974,
     "plumbing": 833,
-    "electrical": 518,
+    "electrical": 519,
     "public-work": 328,
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 27,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 24,
+    "hvac": 9,
+    "fire-protection": 4
    }
   },
   "ny/erie/tonawanda-town": {
-   "businesses": 4679,
-   "licenses": 3071,
+   "businesses": 4690,
+   "licenses": 4072,
    "permits": 21158,
    "trades": {
-    "general": 1010,
+    "general": 1021,
     "home-improvement": 974,
     "plumbing": 833,
     "electrical": 518,
@@ -601,17 +621,17 @@
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 25,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 23,
+    "hvac": 9,
+    "fire-protection": 4
    }
   },
   "ny/erie/west-seneca": {
-   "businesses": 4706,
-   "licenses": 3100,
+   "businesses": 4717,
+   "licenses": 4101,
    "permits": 21158,
    "trades": {
-    "general": 1010,
+    "general": 1021,
     "home-improvement": 974,
     "plumbing": 833,
     "electrical": 518,
@@ -619,17 +639,17 @@
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 29,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 23,
+    "hvac": 9,
+    "fire-protection": 4
    }
   },
   "ny/erie/williamsville": {
-   "businesses": 4679,
-   "licenses": 3071,
+   "businesses": 4690,
+   "licenses": 4072,
    "permits": 21158,
    "trades": {
-    "general": 1010,
+    "general": 1021,
     "home-improvement": 974,
     "plumbing": 833,
     "electrical": 518,
@@ -637,9 +657,9 @@
     "home-inspection": 111,
     "construction-trades": 48,
     "mold": 25,
-    "elevator": 12,
-    "hvac": 5,
-    "fire-protection": 2
+    "elevator": 23,
+    "hvac": 9,
+    "fire-protection": 4
    }
   },
   "ny/essex": {
@@ -648,7 +668,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 3
-   }
+   },
+   "statewide": 21992
   },
   "ny/franklin": {
    "businesses": 4,
@@ -656,7 +677,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 4
-   }
+   },
+   "statewide": 21992
   },
   "ny/fulton": {
    "businesses": 21,
@@ -665,7 +687,8 @@
    "trades": {
     "plumbing": 11,
     "home-inspection": 10
-   }
+   },
+   "statewide": 21992
   },
   "ny/fulton/gloversville": {
    "businesses": 21,
@@ -674,7 +697,8 @@
    "trades": {
     "plumbing": 11,
     "home-inspection": 10
-   }
+   },
+   "statewide": 21992
   },
   "ny/genesee": {
    "businesses": 7,
@@ -682,7 +706,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 7
-   }
+   },
+   "statewide": 21992
   },
   "ny/genesee/batavia": {
    "businesses": 7,
@@ -690,7 +715,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 7
-   }
+   },
+   "statewide": 21992
   },
   "ny/greene": {
    "businesses": 274,
@@ -706,13 +732,21 @@
     "mold": 1
    }
   },
+  "ny/hamilton": {
+   "businesses": 0,
+   "licenses": 0,
+   "permits": 0,
+   "trades": {},
+   "statewide": 21992
+  },
   "ny/herkimer": {
    "businesses": 9,
    "licenses": 9,
    "permits": 0,
    "trades": {
     "home-inspection": 9
-   }
+   },
+   "statewide": 21992
   },
   "ny/herkimer/ilion": {
    "businesses": 9,
@@ -720,48 +754,52 @@
    "permits": 0,
    "trades": {
     "home-inspection": 9
-   }
+   },
+   "statewide": 21992
   },
   "ny/jefferson": {
-   "businesses": 291,
-   "licenses": 304,
+   "businesses": 293,
+   "licenses": 308,
    "permits": 1,
    "trades": {
     "public-work": 249,
     "home-inspection": 19,
     "plumbing": 19,
     "mold": 10,
-    "home-improvement": 1
+    "electrical": 2,
+    "home-improvement": 1,
+    "hvac": 1
    }
   },
   "ny/jefferson/watertown": {
-   "businesses": 90,
-   "licenses": 93,
+   "businesses": 91,
+   "licenses": 94,
    "permits": 1,
    "trades": {
     "public-work": 51,
     "home-inspection": 19,
     "plumbing": 19,
-    "mold": 3
+    "mold": 3,
+    "hvac": 1
    }
   },
   "ny/kings": {
-   "businesses": 31426,
-   "licenses": 41253,
+   "businesses": 31427,
+   "licenses": 42723,
    "permits": 186069,
    "trades": {
-    "home-improvement": 14017,
+    "home-improvement": 14018,
     "general": 9709,
     "construction-trades": 7282,
+    "electrical": 2655,
     "public-work": 2059,
-    "electrical": 1614,
     "plumbing": 1174,
     "hvac": 1163,
     "mold": 349,
-    "fire-protection": 307,
+    "fire-protection": 308,
+    "elevator": 206,
     "home-inspection": 95,
-    "demolition": 50,
-    "elevator": 50
+    "demolition": 50
    }
   },
   "ny/lewis": {
@@ -770,7 +808,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 1
-   }
+   },
+   "statewide": 21992
   },
   "ny/livingston": {
    "businesses": 7,
@@ -778,7 +817,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 7
-   }
+   },
+   "statewide": 21992
   },
   "ny/madison": {
    "businesses": 7,
@@ -786,23 +826,25 @@
    "permits": 0,
    "trades": {
     "home-inspection": 7
-   }
+   },
+   "statewide": 21992
   },
   "ny/monroe": {
-   "businesses": 1143,
-   "licenses": 1193,
+   "businesses": 1153,
+   "licenses": 1222,
    "permits": 78,
    "trades": {
     "public-work": 1008,
     "mold": 98,
     "home-inspection": 50,
+    "electrical": 11,
+    "hvac": 6,
+    "elevator": 5,
+    "fire-protection": 5,
     "general": 4,
     "home-improvement": 4,
     "construction-trades": 2,
-    "hvac": 2,
-    "plumbing": 2,
-    "electrical": 1,
-    "elevator": 1
+    "plumbing": 2
    }
   },
   "ny/monroe/henrietta": {
@@ -826,19 +868,20 @@
    }
   },
   "ny/monroe/rochester": {
-   "businesses": 480,
-   "licenses": 514,
+   "businesses": 486,
+   "licenses": 532,
    "permits": 65,
    "trades": {
     "public-work": 387,
     "mold": 53,
     "home-inspection": 49,
+    "electrical": 5,
+    "fire-protection": 5,
+    "elevator": 4,
     "general": 3,
+    "hvac": 3,
     "home-improvement": 2,
-    "hvac": 2,
     "construction-trades": 1,
-    "electrical": 1,
-    "elevator": 1,
     "plumbing": 1
    }
   },
@@ -848,7 +891,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 5
-   }
+   },
+   "statewide": 21992
   },
   "ny/montgomery/amsterdam": {
    "businesses": 5,
@@ -856,15 +900,16 @@
    "permits": 0,
    "trades": {
     "home-inspection": 5
-   }
+   },
+   "statewide": 21992
   },
   "ny/nassau": {
-   "businesses": 10589,
-   "licenses": 14298,
+   "businesses": 10596,
+   "licenses": 14339,
    "permits": 8500,
    "trades": {
     "home-improvement": 8372,
-    "electrical": 1610,
+    "electrical": 1618,
     "plumbing": 1468,
     "general": 1179,
     "public-work": 1169,
@@ -873,16 +918,17 @@
     "home-inspection": 278,
     "mold": 237,
     "fire-protection": 186,
+    "elevator": 14,
     "demolition": 6
    }
   },
   "ny/nassau/east-hills": {
    "businesses": 8517,
-   "licenses": 11655,
+   "licenses": 11671,
    "permits": 6457,
    "trades": {
     "home-improvement": 7607,
-    "electrical": 1578,
+    "electrical": 1579,
     "plumbing": 1429,
     "hvac": 807,
     "general": 767,
@@ -891,16 +937,17 @@
     "fire-protection": 180,
     "mold": 95,
     "construction-trades": 90,
-    "demolition": 5
+    "demolition": 5,
+    "elevator": 5
    }
   },
   "ny/nassau/glen-cove": {
    "businesses": 8517,
-   "licenses": 11655,
+   "licenses": 11671,
    "permits": 6457,
    "trades": {
     "home-improvement": 7607,
-    "electrical": 1578,
+    "electrical": 1579,
     "plumbing": 1429,
     "hvac": 807,
     "general": 767,
@@ -909,16 +956,17 @@
     "fire-protection": 180,
     "mold": 95,
     "construction-trades": 90,
-    "demolition": 5
+    "demolition": 5,
+    "elevator": 5
    }
   },
   "ny/nassau/hempstead": {
    "businesses": 8566,
-   "licenses": 11712,
+   "licenses": 11728,
    "permits": 6540,
    "trades": {
     "home-improvement": 7634,
-    "electrical": 1578,
+    "electrical": 1579,
     "plumbing": 1429,
     "hvac": 807,
     "general": 779,
@@ -927,16 +975,17 @@
     "fire-protection": 180,
     "mold": 99,
     "construction-trades": 92,
-    "demolition": 5
+    "demolition": 5,
+    "elevator": 5
    }
   },
   "ny/nassau/long-beach": {
    "businesses": 8543,
-   "licenses": 11685,
+   "licenses": 11701,
    "permits": 6461,
    "trades": {
     "home-improvement": 7617,
-    "electrical": 1579,
+    "electrical": 1580,
     "plumbing": 1429,
     "hvac": 807,
     "general": 773,
@@ -945,50 +994,51 @@
     "fire-protection": 180,
     "mold": 98,
     "construction-trades": 91,
-    "demolition": 5
+    "demolition": 5,
+    "elevator": 5
    }
   },
   "ny/new-york": {
-   "businesses": 31357,
-   "licenses": 41185,
+   "businesses": 31358,
+   "licenses": 42655,
    "permits": 186069,
    "trades": {
-    "home-improvement": 14017,
+    "home-improvement": 14018,
     "general": 9708,
     "construction-trades": 7280,
+    "electrical": 2655,
     "public-work": 2059,
-    "electrical": 1614,
     "plumbing": 1174,
     "hvac": 1163,
     "mold": 350,
-    "fire-protection": 307,
+    "fire-protection": 308,
+    "elevator": 206,
     "demolition": 50,
-    "elevator": 50,
     "home-inspection": 26
    }
   },
   "ny/new-york-city": {
-   "businesses": 51603,
-   "licenses": 43789,
+   "businesses": 51649,
+   "licenses": 45322,
    "permits": 186394,
    "trades": {
     "general": 18768,
     "construction-trades": 16094,
-    "home-improvement": 14233,
+    "home-improvement": 14234,
     "public-work": 3585,
-    "electrical": 2286,
+    "electrical": 3327,
     "plumbing": 1932,
     "hvac": 1282,
     "mold": 745,
-    "fire-protection": 583,
-    "elevator": 170,
+    "fire-protection": 584,
+    "elevator": 377,
     "demolition": 50,
     "home-inspection": 36
    }
   },
   "ny/niagara": {
-   "businesses": 215,
-   "licenses": 247,
+   "businesses": 217,
+   "licenses": 275,
    "permits": 2494,
    "trades": {
     "public-work": 143,
@@ -996,14 +1046,15 @@
     "general": 26,
     "home-improvement": 26,
     "mold": 13,
+    "electrical": 12,
     "plumbing": 12,
-    "electrical": 11,
+    "elevator": 3,
     "fire-protection": 1
    }
   },
   "ny/niagara/lockport": {
    "businesses": 79,
-   "licenses": 105,
+   "licenses": 131,
    "permits": 2481,
    "trades": {
     "home-inspection": 29,
@@ -1012,13 +1063,14 @@
     "public-work": 16,
     "plumbing": 12,
     "electrical": 11,
+    "elevator": 2,
     "mold": 2,
     "fire-protection": 1
    }
   },
   "ny/niagara/niagara-falls": {
    "businesses": 110,
-   "licenses": 140,
+   "licenses": 166,
    "permits": 2489,
    "trades": {
     "public-work": 42,
@@ -1028,12 +1080,13 @@
     "plumbing": 12,
     "electrical": 11,
     "mold": 8,
+    "elevator": 2,
     "fire-protection": 1
    }
   },
   "ny/niagara/north-tonawanda": {
    "businesses": 79,
-   "licenses": 105,
+   "licenses": 131,
    "permits": 2481,
    "trades": {
     "home-inspection": 29,
@@ -1042,39 +1095,44 @@
     "public-work": 16,
     "plumbing": 12,
     "electrical": 11,
+    "elevator": 2,
     "mold": 2,
     "fire-protection": 1
    }
   },
   "ny/oneida": {
-   "businesses": 540,
-   "licenses": 564,
+   "businesses": 550,
+   "licenses": 583,
    "permits": 49,
    "trades": {
     "public-work": 373,
-    "electrical": 85,
+    "electrical": 90,
     "home-inspection": 33,
     "plumbing": 27,
     "mold": 24,
     "home-improvement": 6,
-    "general": 3
+    "hvac": 5,
+    "elevator": 3,
+    "general": 3,
+    "fire-protection": 2
    }
   },
   "ny/oneida/rome": {
-   "businesses": 170,
-   "licenses": 176,
+   "businesses": 171,
+   "licenses": 179,
    "permits": 5,
    "trades": {
     "electrical": 84,
     "home-inspection": 33,
     "plumbing": 27,
     "public-work": 27,
+    "fire-protection": 2,
     "mold": 2
    }
   },
   "ny/oneida/utica": {
-   "businesses": 198,
-   "licenses": 203,
+   "businesses": 200,
+   "licenses": 206,
    "permits": 15,
    "trades": {
     "electrical": 84,
@@ -1083,41 +1141,44 @@
     "plumbing": 27,
     "general": 2,
     "home-improvement": 2,
+    "hvac": 2,
     "mold": 1
    }
   },
   "ny/onondaga": {
-   "businesses": 6712,
-   "licenses": 1823,
-   "permits": 21248,
+   "businesses": 6919,
+   "licenses": 2337,
+   "permits": 21329,
    "trades": {
-    "public-work": 1030,
-    "hvac": 243,
-    "electrical": 188,
-    "plumbing": 86,
-    "mold": 59,
-    "home-improvement": 41,
+    "public-work": 1057,
+    "hvac": 370,
+    "electrical": 338,
+    "plumbing": 96,
+    "mold": 60,
+    "home-improvement": 42,
+    "general": 40,
     "home-inspection": 39,
-    "general": 38,
-    "construction-trades": 6,
-    "elevator": 1
+    "fire-protection": 29,
+    "elevator": 11,
+    "construction-trades": 7
    }
   },
   "ny/onondaga/syracuse": {
-   "businesses": 6040,
-   "licenses": 1136,
-   "permits": 21245,
+   "businesses": 6253,
+   "licenses": 1655,
+   "permits": 21326,
    "trades": {
-    "public-work": 389,
-    "hvac": 243,
-    "electrical": 187,
-    "plumbing": 85,
-    "home-improvement": 41,
+    "public-work": 421,
+    "hvac": 370,
+    "electrical": 338,
+    "plumbing": 95,
+    "home-improvement": 42,
     "home-inspection": 39,
-    "general": 34,
-    "mold": 28,
-    "construction-trades": 6,
-    "elevator": 1
+    "general": 36,
+    "fire-protection": 29,
+    "mold": 29,
+    "elevator": 10,
+    "construction-trades": 7
    }
   },
   "ny/ontario": {
@@ -1127,11 +1188,12 @@
    "trades": {
     "home-inspection": 5,
     "mold": 1
-   }
+   },
+   "statewide": 21992
   },
   "ny/orange": {
-   "businesses": 434,
-   "licenses": 506,
+   "businesses": 436,
+   "licenses": 509,
    "permits": 14,
    "trades": {
     "public-work": 171,
@@ -1141,14 +1203,14 @@
     "construction-trades": 38,
     "mold": 28,
     "general": 18,
-    "electrical": 10,
+    "electrical": 11,
     "hvac": 10,
-    "elevator": 1
+    "elevator": 2
    }
   },
   "ny/orange/middletown": {
-   "businesses": 242,
-   "licenses": 267,
+   "businesses": 243,
+   "licenses": 269,
    "permits": 0,
    "trades": {
     "home-inspection": 77,
@@ -1160,7 +1222,7 @@
     "electrical": 4,
     "general": 3,
     "hvac": 3,
-    "elevator": 1
+    "elevator": 2
    }
   },
   "ny/orange/newburgh": {
@@ -1202,7 +1264,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 6
-   }
+   },
+   "statewide": 21992
   },
   "ny/oswego": {
    "businesses": 7,
@@ -1210,7 +1273,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 7
-   }
+   },
+   "statewide": 21992
   },
   "ny/oswego/fulton": {
    "businesses": 7,
@@ -1218,7 +1282,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 7
-   }
+   },
+   "statewide": 21992
   },
   "ny/oswego/oswego": {
    "businesses": 7,
@@ -1226,7 +1291,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 7
-   }
+   },
+   "statewide": 21992
   },
   "ny/otsego": {
    "businesses": 7,
@@ -1234,7 +1300,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 7
-   }
+   },
+   "statewide": 21992
   },
   "ny/otsego/oneonta": {
    "businesses": 7,
@@ -1242,52 +1309,54 @@
    "permits": 0,
    "trades": {
     "home-inspection": 7
-   }
+   },
+   "statewide": 21992
   },
   "ny/putnam": {
    "businesses": 3089,
-   "licenses": 4720,
+   "licenses": 4739,
    "permits": 1471,
    "trades": {
     "home-improvement": 2402,
-    "electrical": 366,
+    "electrical": 367,
     "plumbing": 276,
     "public-work": 233,
     "hvac": 155,
     "general": 114,
     "home-inspection": 36,
     "mold": 35,
+    "fire-protection": 14,
     "construction-trades": 13,
-    "fire-protection": 12,
-    "low-voltage": 6
+    "low-voltage": 6,
+    "elevator": 1
    }
   },
   "ny/queens": {
-   "businesses": 31479,
-   "licenses": 41310,
+   "businesses": 31480,
+   "licenses": 42780,
    "permits": 186070,
    "trades": {
-    "home-improvement": 14017,
+    "home-improvement": 14018,
     "general": 9709,
     "construction-trades": 7285,
+    "electrical": 2655,
     "public-work": 2059,
-    "electrical": 1614,
     "plumbing": 1174,
     "hvac": 1163,
     "mold": 349,
-    "fire-protection": 307,
+    "fire-protection": 308,
+    "elevator": 207,
     "home-inspection": 148,
-    "elevator": 51,
     "demolition": 50
    }
   },
   "ny/rensselaer": {
-   "businesses": 793,
-   "licenses": 909,
+   "businesses": 795,
+   "licenses": 913,
    "permits": 131,
    "trades": {
     "public-work": 368,
-    "electrical": 318,
+    "electrical": 320,
     "plumbing": 74,
     "mold": 53,
     "home-inspection": 27,
@@ -1299,11 +1368,11 @@
    }
   },
   "ny/rensselaer/troy": {
-   "businesses": 475,
-   "licenses": 568,
+   "businesses": 476,
+   "licenses": 571,
    "permits": 121,
    "trades": {
-    "electrical": 315,
+    "electrical": 316,
     "public-work": 95,
     "plumbing": 64,
     "home-inspection": 25,
@@ -1314,27 +1383,27 @@
    }
   },
   "ny/richmond": {
-   "businesses": 31419,
-   "licenses": 41248,
+   "businesses": 31420,
+   "licenses": 42718,
    "permits": 186069,
    "trades": {
-    "home-improvement": 14017,
+    "home-improvement": 14018,
     "general": 9707,
     "construction-trades": 7281,
+    "electrical": 2655,
     "public-work": 2059,
-    "electrical": 1614,
     "plumbing": 1174,
     "hvac": 1163,
     "mold": 349,
-    "fire-protection": 307,
+    "fire-protection": 308,
+    "elevator": 207,
     "home-inspection": 88,
-    "elevator": 51,
     "demolition": 50
    }
   },
   "ny/rockland": {
-   "businesses": 3484,
-   "licenses": 5275,
+   "businesses": 3486,
+   "licenses": 5314,
    "permits": 3427,
    "trades": {
     "home-improvement": 2570,
@@ -1342,17 +1411,18 @@
     "public-work": 510,
     "plumbing": 442,
     "hvac": 416,
-    "electrical": 251,
+    "electrical": 252,
     "mold": 104,
     "construction-trades": 86,
     "home-inspection": 53,
-    "fire-protection": 36,
+    "fire-protection": 37,
+    "elevator": 6,
     "low-voltage": 1
    }
   },
   "ny/saratoga": {
-   "businesses": 303,
-   "licenses": 327,
+   "businesses": 306,
+   "licenses": 330,
    "permits": 0,
    "trades": {
     "public-work": 230,
@@ -1361,6 +1431,7 @@
     "electrical": 6,
     "home-improvement": 5,
     "construction-trades": 3,
+    "elevator": 3,
     "general": 3,
     "plumbing": 2
    }
@@ -1374,8 +1445,8 @@
    }
   },
   "ny/schenectady": {
-   "businesses": 303,
-   "licenses": 347,
+   "businesses": 306,
+   "licenses": 351,
    "permits": 59,
    "trades": {
     "public-work": 128,
@@ -1383,14 +1454,15 @@
     "plumbing": 55,
     "mold": 26,
     "home-inspection": 24,
+    "elevator": 4,
     "general": 4,
     "home-improvement": 4,
     "hvac": 1
    }
   },
   "ny/schenectady/schenectady": {
-   "businesses": 269,
-   "licenses": 311,
+   "businesses": 272,
+   "licenses": 315,
    "permits": 59,
    "trades": {
     "public-work": 101,
@@ -1398,6 +1470,7 @@
     "plumbing": 55,
     "home-inspection": 24,
     "mold": 23,
+    "elevator": 4,
     "general": 2,
     "home-improvement": 2,
     "hvac": 1
@@ -1409,7 +1482,15 @@
    "permits": 0,
    "trades": {
     "home-inspection": 10
-   }
+   },
+   "statewide": 21992
+  },
+  "ny/schuyler": {
+   "businesses": 0,
+   "licenses": 0,
+   "permits": 0,
+   "trades": {},
+   "statewide": 21992
   },
   "ny/seneca": {
    "businesses": 1,
@@ -1417,7 +1498,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 1
-   }
+   },
+   "statewide": 21992
   },
   "ny/st-lawrence": {
    "businesses": 13,
@@ -1425,7 +1507,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 13
-   }
+   },
+   "statewide": 21992
   },
   "ny/steuben": {
    "businesses": 4,
@@ -1433,7 +1516,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 4
-   }
+   },
+   "statewide": 21992
   },
   "ny/steuben/hornell": {
    "businesses": 4,
@@ -1441,24 +1525,25 @@
    "permits": 0,
    "trades": {
     "home-inspection": 4
-   }
+   },
+   "statewide": 21992
   },
   "ny/suffolk": {
-   "businesses": 5912,
-   "licenses": 7059,
+   "businesses": 5919,
+   "licenses": 7087,
    "permits": 1818,
    "trades": {
     "home-improvement": 3476,
     "public-work": 1691,
-    "electrical": 520,
+    "electrical": 525,
     "plumbing": 484,
-    "hvac": 367,
+    "hvac": 368,
     "home-inspection": 360,
     "general": 347,
     "mold": 315,
     "construction-trades": 246,
     "fire-protection": 77,
-    "elevator": 1
+    "elevator": 13
    }
   },
   "ny/suffolk/east-hampton": {
@@ -1513,8 +1598,8 @@
    }
   },
   "ny/sullivan": {
-   "businesses": 356,
-   "licenses": 371,
+   "businesses": 357,
+   "licenses": 372,
    "permits": 26,
    "trades": {
     "electrical": 251,
@@ -1525,7 +1610,8 @@
     "construction-trades": 5,
     "mold": 5,
     "hvac": 2,
-    "plumbing": 2
+    "plumbing": 2,
+    "elevator": 1
    }
   },
   "ny/tioga": {
@@ -1534,11 +1620,12 @@
    "permits": 0,
    "trades": {
     "home-inspection": 4
-   }
+   },
+   "statewide": 21992
   },
   "ny/tompkins": {
-   "businesses": 209,
-   "licenses": 221,
+   "businesses": 210,
+   "licenses": 222,
    "permits": 7,
    "trades": {
     "public-work": 191,
@@ -1547,6 +1634,7 @@
     "home-improvement": 2,
     "construction-trades": 1,
     "electrical": 1,
+    "elevator": 1,
     "general": 1,
     "plumbing": 1
    }
@@ -1557,11 +1645,12 @@
    "permits": 0,
    "trades": {
     "home-inspection": 8
-   }
+   },
+   "statewide": 21992
   },
   "ny/ulster": {
-   "businesses": 289,
-   "licenses": 342,
+   "businesses": 290,
+   "licenses": 343,
    "permits": 30,
    "trades": {
     "public-work": 147,
@@ -1573,6 +1662,7 @@
     "plumbing": 6,
     "hvac": 5,
     "construction-trades": 4,
+    "elevator": 1,
     "fire-protection": 1
    }
   },
@@ -1599,7 +1689,8 @@
    "trades": {
     "home-inspection": 12,
     "mold": 1
-   }
+   },
+   "statewide": 21992
   },
   "ny/warren/glens-falls": {
    "businesses": 12,
@@ -1608,7 +1699,8 @@
    "trades": {
     "home-inspection": 12,
     "mold": 1
-   }
+   },
+   "statewide": 21992
   },
   "ny/washington": {
    "businesses": 4,
@@ -1616,7 +1708,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 4
-   }
+   },
+   "statewide": 21992
   },
   "ny/wayne": {
    "businesses": 6,
@@ -1624,44 +1717,45 @@
    "permits": 0,
    "trades": {
     "home-inspection": 6
-   }
+   },
+   "statewide": 21992
   },
   "ny/westchester": {
-   "businesses": 7030,
-   "licenses": 10507,
+   "businesses": 7035,
+   "licenses": 10617,
    "permits": 9469,
    "trades": {
     "home-improvement": 4151,
-    "electrical": 1120,
+    "electrical": 1124,
     "public-work": 1012,
     "plumbing": 993,
     "general": 655,
     "construction-trades": 256,
     "mold": 191,
-    "hvac": 167,
+    "hvac": 168,
     "home-inspection": 154,
     "fire-protection": 26,
-    "elevator": 7,
+    "elevator": 17,
     "demolition": 1,
     "low-voltage": 1
    }
   },
   "ny/westchester/yonkers": {
    "businesses": 5723,
-   "licenses": 8863,
+   "licenses": 8958,
    "permits": 8617,
    "trades": {
     "home-improvement": 3659,
-    "electrical": 1102,
+    "electrical": 1103,
     "plumbing": 961,
     "public-work": 507,
     "general": 384,
     "home-inspection": 154,
-    "hvac": 141,
+    "hvac": 142,
     "mold": 93,
     "construction-trades": 86,
     "fire-protection": 22,
-    "elevator": 7,
+    "elevator": 9,
     "demolition": 1,
     "low-voltage": 1
    }
@@ -1672,7 +1766,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 1
-   }
+   },
+   "statewide": 21992
   },
   "ny/yates": {
    "businesses": 6,
@@ -1680,7 +1775,8 @@
    "permits": 0,
    "trades": {
     "home-inspection": 6
-   }
+   },
+   "statewide": 21992
   }
  }
 }

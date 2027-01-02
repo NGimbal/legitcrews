@@ -5,7 +5,7 @@ trades:
 url: https://www.syr.gov/files/sharedassets/public/v/3/departments/codes/documents/electrical-contractor-list.pdf
 format: pdf
 schedule: monthly
-access: unchecked
+access: allowed
 checked: opened
 notes: No date. 176 rows with license number, address and phone
-enabled: false
+enabled: true

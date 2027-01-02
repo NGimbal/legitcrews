@@ -1,0 +1,12 @@
+id: ny-erie-buffalo-general-contractors
+name: Licensed General Contractors (City of Buffalo)
+trades:
+  - general
+url: https://data.buffalony.gov/resource/xvzf-25bu.json
+parent_url: https://data.buffalony.gov/d/xvzf-25bu
+format: api
+schedule: weekly
+access: allowed
+checked: opened
+notes: Live Open Data Buffalo Socrata feed of licensed General Contractors with expiration dates, applicants, and daytime phones.
+enabled: true

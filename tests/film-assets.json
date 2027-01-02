@@ -1,0 +1,50 @@
+{
+  "woodstock": {
+    "crew.webp": "b3222fc7d3b3030b57e21394e30e3ec4c9b48c2e029ba2e5f9c79980ee415739",
+    "doors.webp": "573ccc421d8ce12d6820f71d0d006473fe95143a3f2d9b87c7e8d4d0caa917cf",
+    "mark.webp": "316eeec422ce3ce1c056673a4dae1ec3f7d67bfc194922328dbe465169a32441",
+    "storm.webp": "bd418065c58c7d745ce45ebfbe1c24c0777807007b652b810f11e92e14389888",
+    "tangent-1080.mp4": "d713fc51685a15648e2fa62703ee28de06bc2beba1a7fb4933f52c731037e9bd",
+    "tangent-1440.mp4": "e637783f57295bcd6c0b8e33c69aae4c3bbfd6c3ca08083cd27d6cea6e23decd",
+    "tangent.mp4": "329c54d2a447b933dd978879ea55deb56e45114ccfd2059f8adda20f474fecdc",
+    "town.webp": "45accbb80a237e0c29de6447ecec858bb7412006337e1c341560964a808fdf82",
+    "van-wide.webp": "2cb58ac8c7c17561492b10387c66f1034c2f43f7716afcc29b009b3efe50e53a",
+    "van.webp": "6f3942b76d3fa3d47caa39f12e172ae6824ac345f336898905e4a019edebd95a"
+  },
+  "dc": {
+    "crew.webp": "683b982a985aa8465afd6a8ebbaf192240880aaf403ef4e59ebed8ddb5387253",
+    "doors.webp": "9b5b747f6e7f1703bc7bf9e3b2658ddf46facf8518de9a70609c2faa49c4302d",
+    "mark.webp": "316eeec422ce3ce1c056673a4dae1ec3f7d67bfc194922328dbe465169a32441",
+    "storm.webp": "2766ef3dff8ae210883ad8bd1ca27c89257d4292b55db4478aa6389b53f39b5e",
+    "tangent-1080.mp4": "3ca16ddb98da5e4d1c4c53cf2571744eec125a453a380167e1f1aca60f0d6c65",
+    "tangent-1440.mp4": "48a06ded39f907db21ef50ac88d005b873ca05aaea7acdb1e2047e03cf8ba709",
+    "tangent.mp4": "39ab42daac38c4de49b219d5daea744c1b948ba27fa091e771ffa53374f8ece5",
+    "town.webp": "6913e457038e193ad79de00f5c5065d6124c7eadf794cf2162d952efcf6c3bb3",
+    "van-wide.webp": "5df20347d413b560df566571df4d562e1a0b7faaeacff14ee4d597d03049894a",
+    "van.webp": "a3a2f20a07061d92f3d444a6a70339411e3eecbc1c07e758230cf0b602c52f33"
+  },
+  "buffalo": {
+    "crew.webp": "66e36cde8d798e6d08c64f97aa37d691d1ca668478febcd14a9764b7d594394c",
+    "doors.webp": "91a0e744fe59bd3806e1b4645bab52287bcaf1a26bb5239839ad46758bfaaa88",
+    "mark.webp": "316eeec422ce3ce1c056673a4dae1ec3f7d67bfc194922328dbe465169a32441",
+    "storm.webp": "f27f5b5dd03bc9a2a8936ba2fa5703a335799e7f12debad03faa5c6afd53bf9a",
+    "tangent-1080.mp4": "365679c50168c9105ad2f87d9f31bd76c0bb42ee64cbf4de5f51adff0e382a5b",
+    "tangent-1440.mp4": "7c8e4ef3ad2e504cd5c3220c5e795897a2210ff3051cb9b6edb47a245a3cfa9e",
+    "tangent.mp4": "86146c11f6434dfa4e671bead5f5ca83d3c4c1dc7a125c90ae91852fa46fd702",
+    "town.webp": "b9d6e3c5730b9a0067214307900142166e6f3e6f30d2355ecd68f2aab99002dd",
+    "van-wide.webp": "3898143578901cd9cb58891c8c6cda3d45a9b08b6d1ee92a7fcdad8ff7356d30",
+    "van.webp": "c06ec00f71fab63cbf07c77e565888604d1e06a9f553b43b9981c97132b6a528"
+  },
+  "nyc": {
+    "crew.webp": "e2965ae03d6a2558a59311cb46c36afe7b41cde0b3f04e4d63bb0d2b04212bd0",
+    "doors.webp": "40d4006b4b1fecb9d744784fe34e5dd91f6e486ca0656a0f7de80a08e557b470",
+    "mark.webp": "316eeec422ce3ce1c056673a4dae1ec3f7d67bfc194922328dbe465169a32441",
+    "storm.webp": "2b8a7c2e23d08032d76db266b05002cec753ff52b50824393a59ac7278a747ce",
+    "tangent-1080.mp4": "8acb36528a8d1e94f97550beeda356dd7a0b874f9e3f0ad939e410d83b583ec2",
+    "tangent-1440.mp4": "fc657d7dd3b13a884ccbca29d34589580205968c8ccb165dfcc8f68ca28ccb9f",
+    "tangent.mp4": "5791e11e1ae66b278cb7c763625c9279d5fdb85fc2df559cedb074bb6031fc24",
+    "town.webp": "3309b5a1f576e197541bd4e9394a36e598ebf8c8c3082dbd22a3fcd4415a1187",
+    "van-wide.webp": "28af21ea956196f77b1593e7b3a9ababe6896280aa30c42018be76775367baec",
+    "van.webp": "17a599ae223bdae08c13587870a552c3a38b4f5cb52a9195db2ce6000e99c2dd"
+  }
+}

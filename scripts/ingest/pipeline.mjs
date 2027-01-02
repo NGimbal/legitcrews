@@ -339,7 +339,11 @@ export function ingestNormalizedPermits(db, {
         nonOwner++
         if (r.licenseNumber) {
           const nl = normalizeLicense(r.licenseNumber)
-          const hit = nl ? stmts.findLic.get(nl, jurisdictionPath, jurisdictionPath.split('/')[0]) : null
+          const nlStripped = nl ? nl.replace(/^0+/, '') : ''
+          let hit = nl ? stmts.findLic.get(nl, jurisdictionPath, jurisdictionPath.split('/')[0]) : null
+          if (!hit && nlStripped && nlStripped !== nl) {
+            hit = stmts.findLic.get(nlStripped, jurisdictionPath, jurisdictionPath.split('/')[0])
+          }
           if (hit) {
             licId = hit.id
             contactId = hit.contact_id

@@ -1,0 +1,12 @@
+id: ny-erie-buffalo-handyman-contractors
+name: Licensed Handyman Contractors (City of Buffalo)
+trades:
+  - home-improvement
+url: https://data.buffalony.gov/resource/42hm-qgrm.json
+parent_url: https://data.buffalony.gov/d/42hm-qgrm
+format: api
+schedule: weekly
+access: allowed
+checked: opened
+notes: Live Open Data Buffalo Socrata feed of licensed Handyman Contractors with expiration dates, applicants, and daytime phones.
+enabled: true

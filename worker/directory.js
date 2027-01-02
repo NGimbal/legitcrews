@@ -271,9 +271,24 @@ export async function queryDirectory(db, filters, { limit = 25, offset = 0, now 
       conds.push(`(jurisdiction_path = ? AND basis IN ('local_license', 'permit_activity', 'website_claim'))`)
       placeParams.push(wider)
     }
+    // Statewide-licensed contractors serve every county and municipality in their state.
+    if (parts.length >= 2) {
+      conds.push(`(jurisdiction_path = ? AND basis = 'state_license')`)
+      placeParams.push(parts[0])
+    }
     ctes.push(`area AS MATERIALIZED (
-      SELECT business_id, MIN(basis) AS service_basis FROM business_service_areas
-      WHERE ${conds.join(' OR ')} GROUP BY business_id
+      SELECT business_id,
+             CASE
+               WHEN MAX(CASE WHEN basis = 'permit_activity' THEN 1 ELSE 0 END) = 1 THEN 'permit_activity'
+               WHEN MAX(CASE WHEN basis = 'local_license' THEN 1 ELSE 0 END) = 1 THEN 'local_license'
+               WHEN MAX(CASE WHEN basis = 'hq_location' THEN 1 ELSE 0 END) = 1 THEN 'hq_location'
+               WHEN MAX(CASE WHEN basis = 'website_claim' THEN 1 ELSE 0 END) = 1 THEN 'website_claim'
+               ELSE 'state_license'
+             END AS service_basis,
+             MAX(CASE WHEN basis != 'state_license' THEN 1 ELSE 0 END) AS is_local_area
+      FROM business_service_areas
+      WHERE ${conds.join(' OR ')}
+      GROUP BY business_id
     )`)
     cteParams.push(...placeParams)
     joins.push('JOIN area a ON a.business_id = b.id')
@@ -315,6 +330,7 @@ export async function queryDirectory(db, filters, { limit = 25, offset = 0, now 
     order.push(`(b.normalized_name = ? OR EXISTS (SELECT 1 FROM licenses l WHERE l.business_id = b.id AND l.normalized_license_number = ?)) DESC`)
     orderParams.push(normalizeName(q), q.toUpperCase().replace(/[^A-Z0-9]/g, ''))
   }
+  if (place && sort === 'permits') order.push('a.is_local_area DESC')
   if (sort === 'match' && fts) order.push('f.score ASC')
   if (sort === 'newest') order.push('r.latest_on DESC')
   if (sort === 'value-high') order.push('m.median_value DESC')

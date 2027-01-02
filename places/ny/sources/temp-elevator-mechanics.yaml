@@ -1,0 +1,12 @@
+id: ny-statewide-temp-elevator-mechanics
+name: NYSDOL Temporary Elevator Mechanics Licenses
+trades:
+  - construction-trades
+url: https://data.ny.gov/resource/f2ea-9n3x.json
+parent_url: https://data.ny.gov/d/f2ea-9n3x
+format: api
+schedule: monthly
+access: allowed
+checked: opened
+notes: Live NY Open Data Socrata feed of NYSDOL Temporary Elevator Mechanics licenses statewide.
+enabled: true

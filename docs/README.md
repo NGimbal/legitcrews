@@ -9,6 +9,10 @@ Start with [Plan 13 — From contractor directory to project recommendations](pl
 3. Keep results accurate with [continual ingestion](plans/05-continual-ingestion-architecture.md) and [market expansion](plans/06-50-state-30-day-efficiency-plan.md). Track directory quality by place and trade alongside volume.
 4. Use the [locality launch checklist](launches/README.md) and [launch record template](launches/template.md) for each new place and trade. Revisit the same record when coverage changes.
 
+## Proposed pilot
+
+[Plan 14 — Paid search pilot: NYC plumbing](plans/14-paid-search-pilot.md) proposes one private matching search, then credits and MCP access if GCs find it useful. It also covers rate limits, masked fields and other abuse controls.
+
 ## Later comparisons and recommendations
 
 [Plan 09 — Seven scores for choosing a contractor](plans/09-contractor-scores.md) describes possible comparisons. Scores, project briefs and personalized shortlists are outside the initial directory release.

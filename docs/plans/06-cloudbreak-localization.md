@@ -1,6 +1,6 @@
 # Cloudbreak by state
 
-**Status · On hold for revisions to the New York film.** Take 06 is the working reference. Start localization only after the revised film has been approved as the master. Until then, leave the renderer, state artwork, website and routing alone.
+**Status · Cloudbreak 08 published January 1, 2027.** The [release record](../launches/cloudbreak-08.md) documents the approved films, launch checks and live routing. The original state rollout proposal below provides background. Production uses city editions for Buffalo and New York City, a District of Columbia edition, and Woodstock for all other visitors.
 
 The goal is for someone to recognize a familiar landscape during the descent, before they can read the van. Render each 12-second film offline. When someone visits the homepage, serve one finished film and the matching fictional crew record.
 
@@ -25,11 +25,11 @@ Complete this table once for the approved revision. Each edition should referenc
 
 | Item | Approved value |
 | --- | --- |
-| Decision, reviewer and date | Pending |
-| Take ID, master file and checksum | Pending |
-| Source package location, revision and tool versions | Pending |
-| Camera, timing, grade and render settings | Pending |
-| Review board and QA reports | Pending |
+| Decision, reviewer and date | Approved for production by the campaign owner on January 1, 2027 |
+| Take ID, master file and checksum | Cloudbreak 08, Woodstock · Excelsior Painters.mp4 · SHA-256 `cc9116811fe659f9ba9f501a521f282a58fceef05883471037508fd9c3a1ee81` |
+| Source package location, revision and tool versions | [Local source, tools and rebuild instructions](../../animation/localities-v8/README.md) |
+| Camera, timing, grade and render settings | Take 06 camera and Bloodshot timeline, 1440 square, 288 frames at 24 fps, contact at F252 |
+| Review board and QA reports | [Local review player](../../animation/localities-v8/review/index.html) and [frame checks](../../animation/localities-v8/review/revision-checks.json) |
 
 ## 2. Choose the next state
 

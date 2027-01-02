@@ -2,12 +2,14 @@
 layout: ../layouts/Document.astro
 title: "Privacy"
 description: "What LegitCrews collects, where contractor facts come from and how to correct them."
-updated: 2026-12-29
+updated: 2027-01-01
 ---
 
 ## When you visit
 
 This website sets no cookies and runs no analytics or ad trackers. Our hosting provider, Cloudflare, processes technical data such as your IP address to deliver the pages and block abuse.
+
+We use Cloudflare’s approximate country, state, city and ZIP code to choose a film and fictional example for the homepage. You can switch films below the video. Your choice stays in the page address. We do not save your IP address or location for this feature.
 
 ## When you email us
 
@@ -21,4 +23,4 @@ Some public records list a home address or personal phone number. Email us if on
 
 ## Your choices
 
-Email [hello@legitcrews.com](mailto:hello@legitcrews.com) to see, correct or delete personal information we hold about you.
+Email [hello@crewlegit.com](mailto:hello@crewlegit.com) to see, correct or delete personal information we hold about you.

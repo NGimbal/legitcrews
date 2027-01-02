@@ -1,0 +1,14 @@
+---
+import Homepage from '../../components/Homepage.astro'
+import { fallback, films, homePath } from '../../lib/films.mjs'
+
+export function getStaticPaths() {
+  return (Object.keys(films) as (keyof typeof films)[])
+    .filter(edition => edition !== fallback)
+    .map(edition => ({
+      params: { home: homePath(edition).slice('/film/'.length, -1) },
+      props: { edition },
+    }))
+}
+---
+<Homepage edition={Astro.props.edition} />

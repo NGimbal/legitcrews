@@ -1,0 +1,101 @@
+---
+import GuideList from '../components/GuideList.astro'
+import Site from '../layouts/Site.astro'
+import { films, mediaPath } from '../lib/films.mjs'
+
+interface Props { edition: keyof typeof films }
+const { edition } = Astro.props
+const film = films[edition]
+const media = mediaPath(edition)
+---
+
+<Site canonicalPath="/" title="LegitCrews: your business's verified track record, built for AI visibility" description="We check your trade business against public records for free and show where every fact came from, so AI assistants and the people who hire you can read it.">
+<section class="hero">
+<video class="hero-film" data-film={edition} autoplay muted loop playsinline preload="metadata" poster={media + '/storm.webp'} width="1440" height="1440" aria-label={film.alt}>
+<source media="(max-width: 720px) and (prefers-reduced-motion: no-preference)" src={media + '/tangent.mp4'} type="video/mp4">
+<source media="(prefers-reduced-motion: no-preference)" src={media + '/tangent-1440.mp4'} type='video/mp4; codecs="av01.0.08M.08"'>
+<source media="(prefers-reduced-motion: no-preference)" src={media + '/tangent-1080.mp4'} type="video/mp4">
+</video>
+<img class="hero-still" src={media + '/van-wide.webp'} alt={`The ${film.crew} van turns through a sunlit intersection in ${film.label} as a sticker follows.`} width="1440" height="1440">
+<div class="wrap hero-text">
+<h1>Your business's verified track record, built for AI visibility</h1>
+<p class="lede">People ask AI who to hire. We check your work history against public records and write it up so AI assistants can read it. It’s free. <a href={`/search/?place=${film.place}`}>Explore contractor records in {film.market}</a>.</p>
+<p class="hero-actions"><a class="button" href="mailto:hello@crewlegit.com?subject=Early%20access">Email us for early access</a><a href="#record">See an example track record</a></p>
+</div>
+</section>
+
+<div class="wrap film-choice">
+<nav aria-label="Choose a film">
+<button data-film-control type="button" hidden>Play film</button>
+<strong>Film location</strong>
+{Object.entries(films).map(([id, item]) => <a href={`/?film=${id}`} aria-current={id === edition ? 'true' : undefined}>{item.label}</a>)}
+</nav>
+<details>
+<summary>Film credits</summary>
+<p>Cloudbreak · {film.label}. Geography from <a href="https://www.usgs.gov/3d-elevation-program">USGS 3DEP</a>, Mapzen Terrain Tiles and <a href="https://openfreemap.org/">OpenFreeMap</a> © <a href="https://openmaptiles.org/">OpenMapTiles</a>. Data from <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> (ODbL).</p>
+</details>
+</div>
+<script is:inline src="/js/film.js" defer></script>
+
+<section class="proof" id="record">
+<div class="wrap">
+<div class="proof-head">
+<h2>Every fact shows its source</h2>
+<p>We don't ask anyone to take your word for it, or ours. We made up {film.crew}, the crew in the film, to show how your track record could look. All the details below are fictional.</p>
+</div>
+<article class="sample" aria-label="Example track record">
+<div class="sample-side">
+<img src={media + '/van.webp'} alt={`The ${film.crew} van seen from the side.`} width="900" height="900" loading="lazy">
+<div class="sample-id">
+<p class="sample-kind">Example</p>
+<h3>{film.crew}</h3>
+<p>{film.intro}</p>
+<p class="sample-status"><span class="sticker">Licensed</span> <span>Example status</span></p>
+</div>
+</div>
+<div class="sample-facts">
+<h4 class="verified"><svg class="pennant" viewBox="6 5 20 23" aria-hidden="true"><path fill="#ff6fa3" d="M7 6h18v21l-9-6-9 6z"/><path fill="none" stroke="#10312b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m12.6 13.2 2.6 2.6 4.4-4.9"/></svg><span>Checked against public records</span></h4>
+<dl>
+<div><dt>License</dt><dd>{film.license} <span class="src">{film.authority}</span></dd></div>
+<div><dt>History</dt><dd>First licensed in {film.since} <span class="src">License record</span></dd></div>
+<div><dt>Name</dt><dd>{film.crew} <span class="src">Matches the license record and their website</span></dd></div>
+<div><dt>Phone</dt><dd>{film.phone} <span class="src">Matches the license record and their website</span></dd></div>
+<div><dt>Trade</dt><dd>{film.trade} <span class="src">License record</span></dd></div>
+<div><dt>Base</dt><dd>{film.base} <span class="src">License record</span></dd></div>
+</dl>
+<h4>Added by the crew</h4>
+<dl>
+<div><dt>Work</dt><dd>{film.work}</dd></div>
+<div><dt>Areas</dt><dd>{film.area}</dd></div>
+<div><dt>Crew</dt><dd>{film.team}</dd></div>
+</dl>
+</div>
+</article>
+</div>
+</section>
+
+<section class="wrap ways">
+<h2>Your track record works for you</h2>
+<div class="ways-grid">
+<div class="way"><img src={media + '/crew.webp'} alt="" width="900" height="900" loading="lazy"><h3>You earned it, so show it</h3><p>We pull your licenses and permits together in one place. You check the facts, fix the mistakes and add the work you want to be known for. It costs nothing, and we'll never charge you to keep it.</p></div>
+<div class="way"><img src={media + '/town.webp'} alt="" width="900" height="900" loading="lazy"><h3>People can check you out</h3><p>They search by trade and town. They see your license, its status and the day we last checked, before they ever call you.</p></div>
+<div class="way"><img src={media + '/doors.webp'} alt="" width="900" height="900" loading="lazy"><h3>AI can read it</h3><p>We write your facts in plain words, each with its source and date, so an assistant can see what's true and say how it knows. Nobody can promise that AI will name you. We make sure it has something solid to go on.</p></div>
+</div>
+</section>
+
+<section class="start">
+<div class="wrap start-grid">
+<img src={media + '/mark.webp'} alt="The Legit Crews sticker, two hands making a heart, pressed onto a van door." width="900" height="900" loading="lazy">
+<div class="stack">
+<h2 class="shout">Get in early</h2>
+<p class="lede">Tell us your business name, your trade and your town. We'll write back when your area opens and your track record is ready to check.</p>
+<a class="button button-pop" href="mailto:hello@crewlegit.com?subject=Early%20access">Email us for early access</a>
+</div>
+</div>
+</section>
+
+<section class="wrap split">
+<h2>Guides</h2>
+<GuideList heading="h3" />
+</section>
+</Site>

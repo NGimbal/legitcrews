@@ -1,4 +1,4 @@
-import { esc, fmtDollars, fmtNum, fmtPhone, fmtTrade } from './format.js'
+import { esc, fmtDollars, fmtNum, fmtTrade } from './format.js'
 import { PROJECT_TYPES, SEGMENTS, SORTS, TRADES, filtersToQuery } from './directory.js'
 
 const VALUE_PRESETS = [
@@ -25,7 +25,7 @@ const options = (entries, selected) => entries.map(([v, label]) => `<option valu
  * @param result   queryDirectory() output, or null when the database is down
  * @param gap      permitCoverage() plus the wider search to offer, when a place's permits rarely name a crew
  */
-export function renderSearch({ filters, typed, inferred, literal, result, gap, page, pageSize, places, matchedPlaces }) {
+export function renderSearch({ filters, typed, inferred, literal, result, gap, page, pageSize, maxResults, places, matchedPlaces }) {
   const { q, place, trade, segment, projects, minValue, maxValue, unpriced, licensed, permits, sort } = filters
   const href = (overrides = {}, pageNo = 1) => {
     const qs = filtersToQuery({ ...filters, ...overrides }, { literal: literal ? 1 : '', page: pageNo > 1 ? pageNo : '' })
@@ -141,14 +141,15 @@ export function renderSearch({ filters, typed, inferred, literal, result, gap, p
 
     // Say "matching" whenever the count covers fewer permits than the crew's whole year.
     const narrowed = place || trade || projects.length
-    const totalPages = Math.max(1, Math.ceil(result.total / pageSize))
+    const totalPages = Math.max(1, Math.ceil(Math.min(result.total, maxResults) / pageSize))
     return `${head}${chips}${notes}
       <ul class="crews">${result.businesses.map(b => crewRow(b, narrowed)).join('')}</ul>
       ${totalPages > 1 ? `<nav class="pager" aria-label="Pages">
         ${page > 1 ? `<a href="${href({}, page - 1)}">← Previous</a>` : ''}
         <span class="date">Page ${fmtNum(page)} of ${fmtNum(totalPages)}</span>
         ${page < totalPages ? `<a href="${href({}, page + 1)}">Next →</a>` : ''}
-      </nav>` : ''}`
+      </nav>` : ''}
+      ${result.total > maxResults && page === totalPages ? `<p class="hint">We stop at the first ${maxResults} crews. Add a trade, place or project to narrow it down.</p>` : ''}`
   }
 }
 
@@ -159,11 +160,14 @@ function crewRow(b, narrowed) {
     : b.license_count
       ? '<span class="badge">License not active</span>'
       : '<span class="badge badge-soft">No license found yet</span>'
+  const coverage = b.service_basis === 'state_license'
+    ? '<span class="badge badge-soft">Statewide license</span>'
+    : ''
   const where = [b.city, b.state].filter(Boolean).join(', ')
   return `<li>
     <div class="crew-who">
       <h3><a href="/businesses/${esc(b.id)}/">${esc(b.legal_name)}</a></h3>
-      <p class="biz-meta">${license}${where ? `<span>${esc(where)}</span>` : ''}${b.primary_phone ? `<span>${esc(fmtPhone(b.primary_phone))}</span>` : ''}</p>
+      <p class="biz-meta">${license}${coverage}${where ? `<span>${esc(where)}</span>` : ''}</p>
       ${b.trades.length ? `<p class="crew-trades">${esc(b.trades.map(tradeLabel).join(', '))}</p>` : ''}
     </div>
     <dl class="crew-stats">

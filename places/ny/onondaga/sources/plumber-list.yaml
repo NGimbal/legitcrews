@@ -5,7 +5,7 @@ trades:
 url: https://onondaga.gov/wep/plumbingcontrol/plumbing-plumberlist/
 format: web-page
 schedule: monthly
-access: unchecked
+access: allowed
 checked: opened
 notes: Business name and phone only. Page says it was last updated January 2025
-enabled: false
+enabled: true

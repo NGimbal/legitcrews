@@ -4,9 +4,12 @@
  * and live D1 Business Profiles (/businesses/:id/) alongside static Astro assets.
  */
 
+import { homepage } from './home.js'
 import { handleJobsCallback } from './jobs.js'
+import { LIST_MAX_RESULTS, LIST_PAGE_SIZE, cachedSearch, publicListing, rateLimited } from './limits.js'
+import { requireOps } from './ops-auth.js'
 import { esc, fmtDate, fmtDollars, fmtNum, fmtPhone, fmtTrade, parseJson } from './format.js'
-import { MIN_REAL_VALUE, PROJECT_TYPES, isStopWord, parseFilters, permitCoverage, permitWindow, queryDirectory, tokenize } from './directory.js'
+import { MIN_REAL_VALUE, PROJECT_TYPES, filtersToQuery, isStopWord, parseFilters, permitCoverage, permitWindow, queryDirectory, tokenize } from './directory.js'
 import { siteFooter, siteHeader } from '../src/lib/chrome.mjs'
 import { renderSearch } from './search-page.js'
 
@@ -222,7 +225,7 @@ function layout({ title, description, cssHref, query = '', body, canonicalPath =
 <title>${esc(title)} | LegitCrews</title>
 <meta name="description" content="${esc(description)}">
 <meta name="robots" content="${esc(robots)}">
-<link rel="canonical" href="https://legitcrews.com${esc(canonicalPath)}">
+<link rel="canonical" href="https://crewlegit.com${esc(canonicalPath)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${esc(cssHref)}">
 </head>
@@ -245,97 +248,108 @@ const intParam = (sp, name, fallback, min, max) => {
   return Number.isNaN(n) ? fallback : Math.min(Math.max(n, min), max)
 }
 
-async function handleApiBusinesses(request, env) {
+async function handleApiBusinesses(request, env, ctx) {
   const sp = new URL(request.url).searchParams
   const filters = parseFilters(sp)
-  const limit = intParam(sp, 'limit', 12, 1, 50)
   const offset = intParam(sp, 'offset', 0, 0, 1e6)
-  try {
-    const data = await queryDirectory(env.DB, filters, { limit, offset })
-    return Response.json({ ...data, filters }, { headers: { 'Cache-Control': 'public, max-age=60' } })
-  } catch (err) {
-    return directoryDown(err)
+  if (offset >= LIST_MAX_RESULTS) {
+    return Response.json({ error: 'offset_too_deep', message: `Free lists stop at ${LIST_MAX_RESULTS} results. Add a filter to narrow your search.` }, { status: 400 })
   }
+  const limit = Math.min(intParam(sp, 'limit', LIST_PAGE_SIZE, 1, LIST_PAGE_SIZE), LIST_MAX_RESULTS - offset)
+  return cachedSearch(request, env, ctx, filtersToQuery(filters, { limit, offset }), { browserCache: 'public, max-age=60' }, async () => {
+    try {
+      const data = await queryDirectory(env.DB, filters, { limit, offset })
+      return Response.json({ ...data, businesses: data.businesses.map(publicListing), max_results: LIST_MAX_RESULTS, filters })
+    } catch (err) {
+      return directoryDown(err)
+    }
+  })
 }
 
-async function handleApiSearch(request, env) {
+async function handleApiSearch(request, env, ctx) {
   const filters = parseFilters(new URL(request.url).searchParams)
   const { q } = filters
   if (q.length < 2 && !filters.place) return Response.json({ places: [], businesses: [], total: 0 })
-  const placesIndex = await getPlacesIndex(env)
-  const intent = parseSearchIntent(q, placesIndex, filters.place, filters.trade)
-  try {
-    const biz = await queryDirectory(env.DB, { ...filters, q: intent.q, place: intent.place, trade: intent.trade }, { limit: 6 })
-    return Response.json({
-      places: q ? searchPlaces(placesIndex, q, 5) : [],
-      businesses: biz.businesses,
-      total: biz.total,
-      resolved: { place: intent.place || null, trade: intent.trade || null },
-    }, { headers: { 'Cache-Control': 'public, max-age=30' } })
-  } catch (err) {
-    return directoryDown(err)
-  }
+  return cachedSearch(request, env, ctx, filtersToQuery(filters), { browserCache: 'public, max-age=30' }, async () => {
+    const placesIndex = await getPlacesIndex(env)
+    const intent = parseSearchIntent(q, placesIndex, filters.place, filters.trade)
+    try {
+      const biz = await queryDirectory(env.DB, { ...filters, q: intent.q, place: intent.place, trade: intent.trade }, { limit: 6 })
+      return Response.json({
+        places: q ? searchPlaces(placesIndex, q, 5) : [],
+        businesses: biz.businesses.map(publicListing),
+        total: biz.total,
+        resolved: { place: intent.place || null, trade: intent.trade || null },
+      }, { headers: { 'Cache-Control': 'public, max-age=30' } })
+    } catch (err) {
+      return directoryDown(err)
+    }
+  })
 }
 
-async function handleSearchPage(request, env) {
+async function handleSearchPage(request, env, ctx) {
   const sp = new URL(request.url).searchParams
   const typedFilters = parseFilters(sp)
   const typed = typedFilters.q
   const literal = sp.get('literal') === '1'
-  const pageSize = 25
-  let page = intParam(sp, 'page', 1, 1, 40000)
+  const pageSize = LIST_PAGE_SIZE
+  let page = intParam(sp, 'page', 1, 1, LIST_MAX_RESULTS / LIST_PAGE_SIZE)
 
   const [cssHref, places] = await Promise.all([getCssHref(env), getPlacesIndex(env)])
-  const intent = literal
-    ? { q: typed, place: typedFilters.place, trade: typedFilters.trade, inferredPlace: false, inferredTrade: false }
-    : parseSearchIntent(typed, places, typedFilters.place, typedFilters.trade)
-  const filters = { ...typedFilters, q: intent.q, place: intent.place, trade: intent.trade }
+  const key = filtersToQuery(typedFilters, { literal: literal ? 1 : '', page, css: cssHref })
+  return cachedSearch(request, env, ctx, key, {}, async () => {
+    const intent = literal
+      ? { q: typed, place: typedFilters.place, trade: typedFilters.trade, inferredPlace: false, inferredTrade: false }
+      : parseSearchIntent(typed, places, typedFilters.place, typedFilters.trade)
+    const filters = { ...typedFilters, q: intent.q, place: intent.place, trade: intent.trade }
 
-  let result = null
-  try {
-    result = await queryDirectory(env.DB, filters, { limit: pageSize, offset: (page - 1) * pageSize })
-    const lastPage = Math.max(1, Math.ceil(result.total / pageSize))
-    if (page > lastPage) {
-      page = lastPage
-      result = await queryDirectory(env.DB, filters, { limit: pageSize, offset: (page - 1) * pageSize })
-    }
-  } catch (err) {
-    console.error('Directory query failed', err)
-  }
-
-  // A short list in one place can mean its permits don't name the crew. Say so, and count who we left out.
-  let gap = null
-  if (result && result.total < pageSize && filters.place && !filters.q && (filters.projects.length || filters.permits)) {
+    let result = null
     try {
-      const wider = { ...filters, projects: [], permits: false, minValue: null, maxValue: null, unpriced: false, licensed: true }
-      const [coverage, licensed] = await Promise.all([permitCoverage(env.DB, filters), queryDirectory(env.DB, wider, { limit: 1 })])
-      if (coverage.total >= 50 && coverage.licensed < coverage.total / 4 && licensed.total > result.total) gap = { ...coverage, wider, crews: licensed.total }
+      result = await queryDirectory(env.DB, filters, { limit: pageSize, offset: (page - 1) * pageSize })
+      const lastPage = Math.max(1, Math.ceil(result.total / pageSize))
+      if (page > lastPage) {
+        page = lastPage
+        result = await queryDirectory(env.DB, filters, { limit: pageSize, offset: (page - 1) * pageSize })
+      }
     } catch (err) {
-      console.error('Permit coverage check failed', err)
+      console.error('Directory query failed', err)
     }
-  }
 
-  const { heading, body } = renderSearch({
-    filters,
-    typed,
-    inferred: intent.inferredPlace || intent.inferredTrade,
-    literal,
-    result,
-    gap,
-    page,
-    pageSize,
-    places,
-    matchedPlaces: filters.place ? places.filter(p => p.path === filters.place) : typed ? searchPlaces(places, typed, 3) : [],
+    // A short list in one place can mean its permits don't name the crew. Say so, and count who we left out.
+    let gap = null
+    if (result && result.total < 25 && filters.place && !filters.q && (filters.projects.length || filters.permits)) {
+      try {
+        const wider = { ...filters, projects: [], permits: false, minValue: null, maxValue: null, unpriced: false, licensed: true }
+        const [coverage, licensed] = await Promise.all([permitCoverage(env.DB, filters), queryDirectory(env.DB, wider, { limit: 1 })])
+        if (coverage.total >= 50 && coverage.licensed < coverage.total / 4 && licensed.total > result.total) gap = { ...coverage, wider, crews: licensed.total }
+      } catch (err) {
+        console.error('Permit coverage check failed', err)
+      }
+    }
+
+    const { heading, body } = renderSearch({
+      filters,
+      typed,
+      inferred: intent.inferredPlace || intent.inferredTrade,
+      literal,
+      result,
+      gap,
+      page,
+      pageSize,
+      maxResults: LIST_MAX_RESULTS,
+      places,
+      matchedPlaces: filters.place ? places.filter(p => p.path === filters.place) : typed ? searchPlaces(places, typed, 3) : [],
+    })
+
+    return new Response(layout({
+      title: heading,
+      description: "Look up contractors by trade, place and project, and see the licenses they hold and the permits they've pulled.",
+      cssHref,
+      query: typed,
+      body,
+      canonicalPath: '/search/',
+    }), { status: result ? 200 : 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } })
   })
-
-  return new Response(layout({
-    title: heading,
-    description: "Look up contractors by trade, place and project, and see the licenses they hold and the permits they've pulled.",
-    cssHref,
-    query: typed,
-    body,
-    canonicalPath: '/search/',
-  }), { status: result ? 200 : 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } })
 }
 
 async function handleBusinessPage(request, env, bizId) {
@@ -394,7 +408,7 @@ async function handleBusinessPage(request, env, bizId) {
       GROUP BY project_type ORDER BY n DESC LIMIT 3
     `).bind(bizId, since, until).all(),
     env.DB.prepare(`
-      SELECT c.id, c.full_name, c.primary_phone, cbl.role, cbl.last_seen_at
+      SELECT c.id, c.full_name, cbl.role, cbl.last_seen_at
       FROM contact_business_links cbl
       JOIN contacts c ON c.id = cbl.contact_id
       WHERE cbl.business_id = ?
@@ -411,9 +425,10 @@ async function handleBusinessPage(request, env, bizId) {
       FROM claims cl
       JOIN observations o ON o.id = cl.observation_id
       LEFT JOIN sources s ON s.id = o.source_id
-      WHERE (cl.subject_type = 'business' AND cl.subject_id = ?)
+      WHERE cl.predicate <> 'email' AND (
+            (cl.subject_type = 'business' AND cl.subject_id = ?)
          OR (cl.subject_type = 'license' AND cl.subject_id IN (SELECT id FROM licenses WHERE business_id = ?))
-         OR (cl.subject_type = 'permit' AND cl.subject_id IN (SELECT id FROM permits WHERE business_id = ?))
+         OR (cl.subject_type = 'permit' AND cl.subject_id IN (SELECT id FROM permits WHERE business_id = ?)))
       ORDER BY cl.authority_rank DESC, cl.observed_at DESC
       LIMIT 40
     `).bind(bizId, bizId, bizId).all(),
@@ -431,6 +446,9 @@ async function handleBusinessPage(request, env, bizId) {
     `).bind(bizId, bizId, bizId).all().catch(() => ({ results: [] })),
   ])
 
+  // A person's record may carry their home address or own phone, so keep only the city.
+  if (biz.entity_kind === 'individual') biz.primary_phone = biz.hq_address = biz.zip = null
+
   const licenses = licRes.results || []
   const permits = permRes.results || []
   const rawContacts = contactRes.results || []
@@ -442,13 +460,15 @@ async function handleBusinessPage(request, env, bizId) {
       contactMap.set(key, { ...c, roles: c.role ? [c.role] : [] })
     } else {
       if (c.role && !prev.roles.includes(c.role)) prev.roles.push(c.role)
-      if (!prev.primary_phone && c.primary_phone) prev.primary_phone = c.primary_phone
       if (c.last_seen_at && (!prev.last_seen_at || c.last_seen_at > prev.last_seen_at)) prev.last_seen_at = c.last_seen_at
     }
   }
   const contacts = [...contactMap.values()]
   const areas = areaRes.results || []
-  const claims = claimsRes.results || []
+  // Only repeat the phone number the page already shows. Any other may be someone's own.
+  const shownPhone = String(biz.primary_phone || '').replace(/\D/g, '').slice(-10)
+  const claims = (claimsRes.results || []).filter(c => c.predicate !== 'email'
+    && (c.predicate !== 'phone' || (shownPhone && String(c.value_text || '').replace(/\D/g, '').slice(-10) === shownPhone)))
   const websites = webRes.results || []
   const profiles = profRes.results || []
   const affiliates = affilRes.results || []
@@ -528,7 +548,7 @@ async function handleBusinessPage(request, env, bizId) {
 
   const contactRows = contacts.map(c => `<li>
     <h3>${esc(c.full_name)}</h3>
-    <p class="biz-meta">${c.roles.map(r => `<span class="badge">${esc(fmtTrade(r))}</span>`).join(' ')}${c.primary_phone ? ` <span>${esc(fmtPhone(c.primary_phone))}</span>` : ''} <span class="date">Last seen ${esc(fmtDate(c.last_seen_at))}</span></p>
+    <p class="biz-meta">${c.roles.map(r => `<span class="badge">${esc(fmtTrade(r))}</span>`).join(' ')} <span class="date">Last seen ${esc(fmtDate(c.last_seen_at))}</span></p>
   </li>`).join('')
 
   const claimTableRows = claims.map(c => `<tr>
@@ -593,7 +613,7 @@ async function handleBusinessPage(request, env, bizId) {
         <div class="facts">
           <h2>Every fact shows its source</h2>
           ${primaryLicense ? `<details name="fact" id="fact-license" open><summary>License</summary><dl><dt>Number</dt><dd>${esc(primaryLicense.license_number)}</dd><dt>Status</dt><dd>${esc(primaryLicense.status || 'Recorded')}</dd><dt>Source</dt><dd>${esc(primaryLicense.source_name || primaryLicense.source_id)}</dd><dt>Checked</dt><dd>${esc(fmtDate(primaryLicense.last_verified_at))}</dd></dl></details>` : ''}
-          <details name="fact" id="fact-name"${!primaryLicense ? ' open' : ''}><summary>Business</summary><dl><dt>Legal name</dt><dd>${esc(biz.legal_name)}</dd>${synonyms.length ? `<dt>Also known as</dt><dd>${esc(synonyms.join(' · '))}</dd>` : ''}${segments.length ? `<dt>Work focus</dt><dd>${esc(segments.map(fmtTrade).join(' · '))}</dd>` : ''}${addrLine ? `<dt>Address</dt><dd>${esc(addrLine)}</dd>` : ''}${primaryWeb ? `<dt>Website</dt><dd><a href="${esc(primaryWeb.root_url)}" rel="noopener noreferrer" target="_blank">${esc(primaryWeb.domain)}</a>${primaryWeb.license_verified ? ' <span class="badge badge-ok">License verified</span>' : ''}</dd>` : (biz.primary_domain ? `<dt>Website</dt><dd><a href="https://${esc(biz.primary_domain)}" rel="noopener noreferrer" target="_blank">${esc(biz.primary_domain)}</a></dd>` : '')}${domainAgeText ? `<dt>Domain registered</dt><dd>${esc(domainAgeText)}${primaryWeb?.registrar ? ` · ${esc(primaryWeb.registrar)}` : ''}</dd>` : ''}${biz.primary_email ? `<dt>Email</dt><dd>${esc(biz.primary_email)}</dd>` : ''}</dl></details>
+          <details name="fact" id="fact-name"${!primaryLicense ? ' open' : ''}><summary>Business</summary><dl><dt>Legal name</dt><dd>${esc(biz.legal_name)}</dd>${synonyms.length ? `<dt>Also known as</dt><dd>${esc(synonyms.join(' · '))}</dd>` : ''}${segments.length ? `<dt>Work focus</dt><dd>${esc(segments.map(fmtTrade).join(' · '))}</dd>` : ''}${addrLine ? `<dt>Address</dt><dd>${esc(addrLine)}</dd>` : ''}${primaryWeb ? `<dt>Website</dt><dd><a href="${esc(primaryWeb.root_url)}" rel="noopener noreferrer" target="_blank">${esc(primaryWeb.domain)}</a>${primaryWeb.license_verified ? ' <span class="badge badge-ok">License verified</span>' : ''}</dd>` : (biz.primary_domain ? `<dt>Website</dt><dd><a href="https://${esc(biz.primary_domain)}" rel="noopener noreferrer" target="_blank">${esc(biz.primary_domain)}</a></dd>` : '')}${domainAgeText ? `<dt>Domain registered</dt><dd>${esc(domainAgeText)}${primaryWeb?.registrar ? ` · ${esc(primaryWeb.registrar)}` : ''}</dd>` : ''}</dl></details>
           ${biz.primary_phone ? `<details name="fact" id="fact-phone"><summary>Phone</summary><dl><dt>Number</dt><dd>${esc(fmtPhone(biz.primary_phone))}</dd><dt>Updated</dt><dd>${esc(fmtDate(biz.updated_at))}</dd></dl></details>` : ''}
           <details name="fact" id="fact-trade"><summary>Activity</summary><dl><dt>Licenses</dt><dd>${fmtNum(licenses.length)}</dd><dt>Permits, past 12 months</dt><dd>${fmtNum(permitTotal)}${permStats?.median_value ? ` · Median ${fmtDollars(permStats.median_value)}` : ''}${permStats?.max_value ? ` · Biggest ${fmtDollars(permStats.max_value)}` : ''}</dd>${topProjects.length ? `<dt>What they work on</dt><dd>${esc(topProjects.join(' · '))}</dd>` : ''}</dl></details>
         </div>
@@ -626,7 +646,7 @@ async function handleBusinessPage(request, env, bizId) {
 
     ${claims.length ? `<section class="wrap split"><h2>Sources</h2><div><p>We build every field above from single facts, and each fact links to the source page we saved.</p><details><summary>Show ${claims.length} facts</summary><table class="claims-table"><thead><tr><th>Fact</th><th>Value</th><th>Authority</th><th>Source</th><th>Observed</th></tr></thead><tbody>${claimTableRows}</tbody></table></details></div></section>` : ''}
 
-    <p class="wrap researched"><a href="/search/${primaryAreaPath ? `?place=${encodeURIComponent(primaryAreaPath)}` : ''}">← Back to ${primaryPlace ? esc(primaryPlace.label) : 'directory'}</a> · <a href="mailto:hello@legitcrews.com?subject=${encodeURIComponent(`Correction: ${biz.legal_name}`)}">Tell us about a mistake</a>.</p>
+    <p class="wrap researched"><a href="/search/${primaryAreaPath ? `?place=${encodeURIComponent(primaryAreaPath)}` : ''}">← Back to ${primaryPlace ? esc(primaryPlace.label) : 'directory'}</a> · <a href="mailto:hello@crewlegit.com?subject=${encodeURIComponent(`Correction: ${biz.legal_name}`)}">Tell us about a mistake</a>.</p>
   `
 
   return new Response(layout({
@@ -643,7 +663,7 @@ async function handleBusinessesSitemap(env) {
   const rows = await env.DB.prepare(`
     SELECT id, updated_at FROM businesses WHERE is_indexable = 1 ORDER BY permit_count DESC, license_count DESC LIMIT 50000
   `).all()
-  const urls = (rows.results || []).map(r => `<url><loc>https://legitcrews.com/businesses/${esc(r.id)}/</loc><lastmod>${esc(String(r.updated_at || '').slice(0, 10))}</lastmod></url>`).join('')
+  const urls = (rows.results || []).map(r => `<url><loc>https://crewlegit.com/businesses/${esc(r.id)}/</loc><lastmod>${esc(String(r.updated_at || '').slice(0, 10))}</lastmod></url>`).join('')
   return new Response(
     `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`,
     { headers: { 'Content-Type': 'application/xml; charset=utf-8', 'Cache-Control': 'public, max-age=3600' } }
@@ -789,7 +809,7 @@ async function runDailyIncrementalSync(env) {
       await env.DB.prepare(`INSERT INTO ingest_runs (id, source_id, started_at, status) VALUES (?, ?, ?, 'running')`)
         .bind(runId, f.sourceId, started).run()
 
-      const res = await fetch(f.url, { headers: { 'User-Agent': 'LegitCrewsCron/1.0 (hello@legitcrews.com)' } })
+      const res = await fetch(f.url, { headers: { 'User-Agent': 'LegitCrewsCron/1.0 (hello@crewlegit.com)' } })
       if (!res.ok) throw new Error(`HTTP ${res.status}`)
       const raw = await res.json()
       const parsed = f.parse(raw).filter(p => p.num)
@@ -847,7 +867,7 @@ async function handleApiOpsStatus(env) {
     env.DB.prepare(`SELECT id, source_id, started_at, finished_at, status, extractions_count, claims_count, error_message FROM ingest_runs ORDER BY started_at DESC LIMIT 30`).all(),
     env.DB.prepare(`SELECT id, jurisdiction_path, name, records, schedule, lifecycle_status, adapter_type, last_watermark, consecutive_failures, last_error FROM sources WHERE adapter_type IS NOT NULL OR consecutive_failures > 0 ORDER BY jurisdiction_path, records`).all(),
     env.DB.prepare(`SELECT * FROM source_coverage ORDER BY jurisdiction_path, records`).all(),
-    env.DB.prepare(`SELECT id, jurisdiction_path, host_platform, records_guess, title, url, last_modified_remote, status, discovered_at FROM source_candidates ORDER BY status ASC, jurisdiction_path ASC, title ASC LIMIT 80`).all(),
+    env.DB.prepare(`SELECT id, jurisdiction_path, host_platform, records_guess, title, url, last_modified_remote, status, impact_score, impact_rationale, discovered_at FROM source_candidates ORDER BY impact_score DESC, status ASC, jurisdiction_path ASC, title ASC LIMIT 80`).all(),
     env.DB.prepare(`SELECT id, scope, status, summary_json, findings_json, created_at FROM integrity_audits ORDER BY created_at DESC LIMIT 5`).all(),
   ])
   return Response.json({
@@ -892,16 +912,53 @@ async function handleOpsPage(env) {
     <td style="text-align:right">${c.license_match_rate != null ? `${(c.license_match_rate * 100).toFixed(1)}%` : '—'}</td>
   </tr>`).join('')
 
+  const scoreBadge = n => {
+    const v = Number(n || 0)
+    const c = v >= 70 ? '#166534' : v >= 40 ? '#854d0e' : '#52525b'
+    const bg = v >= 70 ? '#dcfce7' : v >= 40 ? '#fef9c3' : '#f4f4f5'
+    return `<span style="display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:700;color:${c};background:${bg}">${v}</span>`
+  }
+
   const candRows = data.source_candidates.map(c => `<tr>
+    <td style="text-align:center">${scoreBadge(c.impact_score)}</td>
     <td>${badge(c.status)}</td>
     <td><code>${esc(c.jurisdiction_path)}</code></td>
     <td>${esc(c.records_guess)}</td>
     <td><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a></td>
-    <td>${esc(c.host_platform)}</td>
+    <td style="font-size:12px;color:#3f3f46">${esc(c.impact_rationale || '—')}</td>
     <td>${esc(c.last_modified_remote || '—')}</td>
   </tr>`).join('')
 
   const findingRows = (audit?.findings || []).map(f => `<li>${badge(f.severity)} <strong>${esc(f.code)}</strong>: ${esc(f.message)}</li>`).join('')
+  const sc = s.coverage_scorecard || {}
+  const scPermRows = (sc.permit_coverage || []).map(r => `<tr>
+    <td><code>${esc(r.source_id)}</code></td>
+    <td style="text-align:right">${Number(r.total || 0).toLocaleString('en-US')}</td>
+    <td style="text-align:right">${Number(r.no_contractor || 0).toLocaleString('en-US')}</td>
+    <td style="text-align:right">${r.contractor_pct}%</td>
+    <td style="text-align:right"><strong>${r.licensed_biz_pct}%</strong></td>
+  </tr>`).join('')
+  const scProjRows = (sc.project_coverage || []).map(r => `<tr>
+    <td><code>${esc(r.jurisdiction_path)}</code></td>
+    <td style="text-align:right">${Number(r.total_projects || 0).toLocaleString('en-US')}</td>
+    <td style="text-align:right">${Number(r.with_contractor || 0).toLocaleString('en-US')}</td>
+    <td style="text-align:right">${Number(r.zero_contractors || 0).toLocaleString('en-US')}</td>
+    <td style="text-align:right"><strong>${r.coverage_pct}%</strong></td>
+  </tr>`).join('')
+  const scUnlicRows = (sc.unlicensed_active_holders || []).map(r => `<tr>
+    <td><code>${esc(r.jurisdiction_path)}</code></td>
+    <td style="text-align:right">${Number(r.active_permit_holders || 0).toLocaleString('en-US')}</td>
+    <td style="text-align:right">${Number(r.unlicensed_holders || 0).toLocaleString('en-US')}</td>
+    <td style="text-align:right"><strong>${r.unlicensed_pct}%</strong></td>
+  </tr>`).join('')
+  const scGeoRows = (sc.geographic_coverage || []).map(r => `<tr>
+    <td><strong>${esc(r.state)}</strong></td>
+    <td style="text-align:right">${r.strong_counties} / ${r.total_counties}</td>
+    <td style="text-align:right">${r.thin_counties}</td>
+    <td style="text-align:right">${r.zero_local_counties}${r.zero_county_names?.length ? ` (${esc(r.zero_county_names.join(', '))})` : ''}</td>
+    <td style="text-align:right">${Number(r.statewide_pool || 0).toLocaleString('en-US')}</td>
+    <td style="text-align:right"><strong>${r.effective_coverage_pct}%</strong></td>
+  </tr>`).join('')
 
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title>LegitCrews Ops — Jobs, Source Catalog & Integrity</title>
@@ -912,7 +969,7 @@ async function handleOpsPage(env) {
     .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:16px 0}
     .card{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:14px}
     .card small{color:#6b7280;display:block;font-size:12px} .card strong{font-size:22px}
-    table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e5e7eb;border-radius:8px;overflow:hidden;font-size:13px}
+    table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e5e7eb;border-radius:8px;overflow:hidden;font-size:13px;margin-bottom:16px}
     th,td{padding:8px 10px;border-bottom:1px solid #f3f4f6;text-align:left;vertical-align:top}
     th{background:#f3f4f6;font-weight:600} code{font-size:12px;background:#f3f4f6;padding:1px 5px;border-radius:4px}
     a{color:#1d4ed8;text-decoration:none} a:hover{text-decoration:underline}
@@ -929,38 +986,60 @@ async function handleOpsPage(env) {
     <div class="card"><small>Discovered Candidates</small><strong>${Number(data.source_candidates.length || 0).toLocaleString('en-US')}</strong></div>
   </div>
   ${findingRows ? `<h2>Latest Integrity Audit Findings (${esc(String(audit.created_at || '').slice(0, 19))})</h2><ul style="line-height:1.7">${findingRows}</ul>` : ''}
+  ${scGeoRows ? `<h2>Coverage Scorecard — Geographic &amp; County Coverage</h2>
+  <table><thead><tr><th>State</th><th>Strong (&ge;25 local)</th><th>Thin (1–24)</th><th>Zero Local</th><th>Statewide Pool</th><th>Effective Coverage</th></tr></thead><tbody>${scGeoRows}</tbody></table>` : ''}
+  ${scPermRows ? `<h2>Coverage Scorecard — Permit &rarr; Contractor &amp; License Attribution</h2>
+  <table><thead><tr><th>Permit Source</th><th>Total Permits</th><th>No Contractor</th><th>With Contractor</th><th>With Licensed Biz</th></tr></thead><tbody>${scPermRows}</tbody></table>` : ''}
+  ${scProjRows ? `<h2>Coverage Scorecard — Projects Without Contractors</h2>
+  <table><thead><tr><th>Jurisdiction</th><th>Projects</th><th>With Contractor</th><th>Zero Contractors</th><th>Coverage</th></tr></thead><tbody>${scProjRows}</tbody></table>` : ''}
+  ${scUnlicRows ? `<h2>Coverage Scorecard — Active Permit Holders (&ge;3 Permits) Without Licenses</h2>
+  <table><thead><tr><th>Jurisdiction</th><th>Active Permit Holders</th><th>Unlicensed Holders</th><th>Unlicensed %</th></tr></thead><tbody>${scUnlicRows}</tbody></table>` : ''}
   <h2>Source Coverage &amp; Watermarks</h2>
   <table><thead><tr><th>Jurisdiction</th><th>Source</th><th>Kind</th><th>Rows</th><th>Date Window</th><th>Window</th><th>Match Rate</th></tr></thead><tbody>${covRows}</tbody></table>
   <h2>Recent Async Job Runs (ingest_runs)</h2>
   <table><thead><tr><th>Source</th><th>Status</th><th>Started (UTC)</th><th>Rows</th><th>Error</th></tr></thead><tbody>${runRows}</tbody></table>
-  <h2>Auto-Discovered Source Candidates (Loop 0 Queue)</h2>
-  <table><thead><tr><th>Status</th><th>Jurisdiction</th><th>Kind</th><th>Dataset / Layer</th><th>Platform</th><th>Updated</th></tr></thead><tbody>${candRows}</tbody></table>
+  <h2>Auto-Discovered Source Candidates (Ranked by Coverage Scorecard Impact)</h2>
+  <table><thead><tr><th>Impact</th><th>Status</th><th>Jurisdiction</th><th>Kind</th><th>Dataset / Layer</th><th>Scorecard Rationale</th><th>Updated</th></tr></thead><tbody>${candRows}</tbody></table>
   </body></html>`
   return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' } })
 }
 
+export { RateCounter } from './limits.js'
+
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url)
     const path = url.pathname
 
+    if (path === '/' && (request.method === 'GET' || request.method === 'HEAD')) return homepage(request, env)
     if (path.startsWith('/film/')) return handleFilm(request, env)
     if (path === '/sitemap-businesses.xml') return handleBusinessesSitemap(env)
     if (path === '/resources/jobs') return handleJobsCallback(request, env)
+    if (/^\/(api\/)?ops(\/|$)/.test(path)) {
+      const denied = await requireOps(request, env)
+      if (denied) return denied
+    }
+    const limited = await rateLimited(request, env, path)
+    if (limited) return limited
+
     if (path === '/ops' || path === '/ops/') return handleOpsPage(env)
     if (path === '/api/ops/status') return handleApiOpsStatus(env)
     if (path === '/api/ops/run-daily' && request.method === 'POST') {
-      if (env.OPS_TOKEN && request.headers.get('Authorization') !== `Bearer ${env.OPS_TOKEN}`) {
-        return Response.json({ error: 'Unauthorized' }, { status: 401 })
-      }
       return Response.json(await runDailyIncrementalSync(env), { headers: { 'Cache-Control': 'no-store' } })
     }
-    if (path === '/api/businesses') return handleApiBusinesses(request, env)
-    if (path === '/api/search') return handleApiSearch(request, env)
-    if (path === '/search' || path === '/search/') return handleSearchPage(request, env)
+    if (path === '/api/businesses') return handleApiBusinesses(request, env, ctx)
+    if (path === '/api/search') return handleApiSearch(request, env, ctx)
+    if (path === '/search' || path === '/search/') return handleSearchPage(request, env, ctx)
 
     const bizMatch = path.match(/^\/businesses\/([^/]+)\/?$/)
-    if (bizMatch) return handleBusinessPage(request, env, decodeURIComponent(bizMatch[1]))
+    if (bizMatch) {
+      try {
+        return await handleBusinessPage(request, env, decodeURIComponent(bizMatch[1]))
+      } catch (err) {
+        console.error('Company page failed', err)
+        return new Response("We can't load this page right now. Give it a minute and try again.", { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Retry-After': '30', 'Cache-Control': 'no-store' } })
+      }
+    }
 
     return env.ASSETS.fetch(request)
   },

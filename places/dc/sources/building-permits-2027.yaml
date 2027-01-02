@@ -1,0 +1,17 @@
+id: dc-building-permits-2027
+name: DC Building Permits 2027 (Open Data DC)
+records: permits
+trades:
+  - general
+  - electrical
+  - plumbing
+  - hvac
+  - construction-trades
+url: https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/FeatureServer/19
+parent_url: https://opendata.dc.gov
+format: api
+schedule: weekly
+access: allowed
+checked: opened
+notes: Live Open Data DC ArcGIS FeatureServer for 2027 DC DOB building permits, wired into the daily Cloudflare Worker incremental sync.
+enabled: true

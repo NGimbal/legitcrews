@@ -40,13 +40,23 @@ npm run deploy
 
 `npm run preview` serves the built site through Cloudflare's local server.
 
-The first deploy gives you a `workers.dev` address. Add `legitcrews.com` to Cloudflare, then connect it to the Worker under Settings, Domains & Routes.
+The `legitcrews` Worker serves [crewlegit.com](https://crewlegit.com/) and [www.crewlegit.com](https://www.crewlegit.com/). The custom domains are configured in `wrangler.jsonc`. Keep the root domain as the canonical URL for pages and sitemaps.
 
 `package.json` pins `@astrojs/astro2tsx` to 0.1.5 because 0.1.6 breaks `npm run check`. Remove the pin after a fixed release.
 
+## Ops access
+
+`/ops` and `/api/ops/*` stay locked until you set a token. Use a long random value:
+
+```sh
+openssl rand -hex 32
+npx wrangler secret put OPS_TOKEN
+```
+
+In a browser, sign in with any username and the token as the password. To start an import, send `Authorization: Bearer <token>`. For local work, put `OPS_TOKEN` in `.dev.vars`.
+
 ## Before launch
 
-- Register legitcrews.com.
-- Set up the hello@legitcrews.com mailbox. Every contact link uses it.
+- Set up the hello@crewlegit.com mailbox. Every contact link uses it.
 - Have a lawyer review `terms.html` and `privacy.html`, and add the legal company name.
-- Submit `https://legitcrews.com/sitemap.xml` in Google Search Console.
+- Submit `https://crewlegit.com/sitemap.xml` in Google Search Console.

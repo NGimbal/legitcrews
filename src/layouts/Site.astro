@@ -7,10 +7,11 @@ interface Props {
   description: string
   hidden?: boolean
   article?: Date
+  canonicalPath?: string
 }
 
 const { title, description, hidden, article } = Astro.props
-const url = new URL(Astro.url.pathname, Astro.site).href
+const url = new URL(Astro.props.canonicalPath ?? Astro.url.pathname, Astro.site).href
 const pageTitle = title.startsWith('LegitCrews') ? title : `${title} | LegitCrews`
 const organization = { '@type': 'Organization', name: 'LegitCrews', url: Astro.site }
 const date = article?.toISOString().slice(0, 10)

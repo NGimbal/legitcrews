@@ -1,0 +1,12 @@
+id: ny-statewide-elevator-contractors
+name: NYSDOL Elevator Contractor Licenses
+trades:
+  - construction-trades
+url: https://data.ny.gov/resource/jrac-r9vc.json
+parent_url: https://data.ny.gov/d/jrac-r9vc
+format: api
+schedule: weekly
+access: allowed
+checked: opened
+notes: Live NY Open Data Socrata feed of NYSDOL-licensed Elevator Contractor businesses statewide with license numbers, addresses, phones, and expiration dates.
+enabled: true

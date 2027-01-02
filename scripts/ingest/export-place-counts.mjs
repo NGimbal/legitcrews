@@ -30,6 +30,7 @@ function run() {
   // Group business_ids by exact jurisdiction_path and basis
   const byExact = new Map()
   const byCountyLocal = new Map()
+  const byStatewide = new Map()
   for (const r of db.prepare(`SELECT business_id, jurisdiction_path, basis FROM business_service_areas`).all()) {
     let set = byExact.get(r.jurisdiction_path)
     if (!set) { set = new Set(); byExact.set(r.jurisdiction_path, set) }
@@ -38,6 +39,11 @@ function run() {
       let cset = byCountyLocal.get(r.jurisdiction_path)
       if (!cset) { cset = new Set(); byCountyLocal.set(r.jurisdiction_path, cset) }
       cset.add(r.business_id)
+    }
+    if (r.basis === 'state_license') {
+      let sset = byStatewide.get(r.jurisdiction_path)
+      if (!sset) { sset = new Set(); byStatewide.set(r.jurisdiction_path, sset) }
+      sset.add(r.business_id)
     }
   }
 
@@ -73,7 +79,8 @@ function run() {
       if (nycSet) for (const id of nycSet) matchedBiz.add(id)
     }
 
-    if (matchedBiz.size === 0) continue
+    const statePool = parts.length >= 2 ? (byStatewide.get(parts[0])?.size || 0) : 0
+    if (matchedBiz.size === 0 && statePool === 0) continue
 
     let licenses = 0
     let permits = 0
@@ -91,7 +98,9 @@ function run() {
     const trades = Object.fromEntries(
       [...tradeMap.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
     )
-    counts[place] = { businesses: matchedBiz.size, licenses, permits, trades }
+    const entry = { businesses: matchedBiz.size, licenses, permits, trades }
+    if (statePool > 0 && matchedBiz.size < 25) entry.statewide = statePool
+    counts[place] = entry
   }
 
   const payload = {

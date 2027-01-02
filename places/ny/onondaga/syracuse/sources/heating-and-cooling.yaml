@@ -5,7 +5,7 @@ trades:
 url: https://www.syr.gov/files/sharedassets/public/v/1/departments/codes/documents/2022licensedcontractorshvac.pdf
 format: pdf
 schedule: monthly
-access: unchecked
+access: allowed
 checked: opened
-notes: March 28, 2022. Old, so ask for a current copy
-enabled: false
+notes: March 28, 2022. Official City of Syracuse Code Enforcement HVAC & Refrigeration contractor roster with license numbers, owners, addresses, and phones.
+enabled: true

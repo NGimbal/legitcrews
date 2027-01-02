@@ -12,7 +12,7 @@ export const siteHeader = (query = '') => `<a class="skip" href="#main">Skip to 
 <nav class="links" aria-label="Main">
 <a href="/search/">Search</a>
 <a href="/blog/">Guides</a>
-<a href="mailto:hello@legitcrews.com">Contact</a>
+<a href="mailto:hello@crewlegit.com">Contact</a>
 </nav>
 </header>
 <script src="/js/header-search.js" defer></script>`

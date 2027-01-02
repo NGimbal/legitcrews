@@ -16,7 +16,10 @@ const d1 = { prepare: sql => ({ bind: (...args) => ({ all: async () => ({ result
 function business(id, { name = id, licenses = 0, trades = [], areas = [] } = {}) {
   db.prepare(`INSERT INTO businesses (id, legal_name, normalized_name, trades_json, license_count, active_license_count, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, '', '')`)
     .run(id, name, name.toLowerCase(), JSON.stringify(trades), licenses, licenses)
-  for (const a of areas) db.prepare(`INSERT INTO business_service_areas (business_id, jurisdiction_path, basis, last_verified_at) VALUES (?, ?, 'permit_activity', '')`).run(id, a)
+  for (const a of areas) {
+    const [jp, basis] = Array.isArray(a) ? a : [a, 'permit_activity']
+    db.prepare(`INSERT INTO business_service_areas (business_id, jurisdiction_path, basis, last_verified_at) VALUES (?, ?, ?, '')`).run(id, jp, basis)
+  }
   db.prepare(`INSERT INTO businesses_fts (business_id, legal_name) VALUES (?, ?)`).run(id, name)
 }
 let seq = 0
@@ -86,6 +89,15 @@ test('project, trade and place narrow which permits count', async () => {
   assert.equal((await one('trade=electrical', 'licensed-3')).recent_permit_count, 1)
   assert.equal((await one('place=ny/erie/buffalo', 'licensed-3')).recent_permit_count, 2)
   assert.deepEqual((await search('place=ny/kings')).businesses.map(b => [b.id, b.recent_permit_count]), [['licensed-3', 1]])
+})
+
+test('counties with zero local crews fall back to statewide-licensed crews, and local crews rank first', async () => {
+  business('statewide-ny', { licenses: 1, name: 'statewide inspector', areas: [['ny', 'state_license']] })
+  const emptyCounty = await search('place=ny/schuyler')
+  assert.deepEqual(emptyCounty.businesses.map(b => [b.id, b.service_basis]), [['statewide-ny', 'state_license']])
+  const erie = await search('place=ny/erie')
+  assert.equal(erie.businesses[0].service_basis !== 'state_license', true)
+  assert.equal(erie.businesses.at(-1).id, 'statewide-ny')
 })
 
 test('record filters drop crews without the record', async () => {

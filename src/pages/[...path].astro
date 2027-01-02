@@ -35,7 +35,7 @@ const counties = countyLinks(place)
 const resources = [...new Set([place, licensing, getPlace(place.state)].flatMap(source => source.resources))]
 const [market] = Object.values(import.meta.glob<any>('../../places/market.json', { eager: true, import: 'default' }))
 const [countsFile] = Object.values(import.meta.glob<any>('../../places/counts.json', { eager: true, import: 'default' }))
-const countFor = (path: string): { businesses: number, licenses: number, permits: number, trades?: Record<string, number> } | null => countsFile?.places?.[path] ?? null
+const countFor = (path: string): { businesses: number, licenses: number, permits: number, statewide?: number, trades?: Record<string, number> } | null => countsFile?.places?.[path] ?? null
 const placeCount = countFor(place.path)
 const tradeBreakdown = placeCount?.trades ? Object.entries(placeCount.trades) : []
 const fmtTrade = (t: string) => t.replace(/-/g, ' ').replace(/^\w/, c => c.toUpperCase())
@@ -85,9 +85,16 @@ const photos = place.photos ?? (place.photo ? [place.photo] : [])
 <h1>{title}</h1>
 {placeCount && (
   <div class="place-count-bar">
-    <span class="place-count-stat"><strong>{placeCount.businesses.toLocaleString('en-US')}</strong> checked pros</span>
-    {placeCount.licenses > 0 && <span class="place-count-stat"><strong>{placeCount.licenses.toLocaleString('en-US')}</strong> licenses</span>}
-    {placeCount.permits > 0 && <span class="place-count-stat"><strong>{placeCount.permits.toLocaleString('en-US')}</strong> permits</span>}
+    {placeCount.businesses > 0 ? (
+      <>
+        <span class="place-count-stat"><strong>{placeCount.businesses.toLocaleString('en-US')}</strong> checked pros</span>
+        {placeCount.licenses > 0 && <span class="place-count-stat"><strong>{placeCount.licenses.toLocaleString('en-US')}</strong> licenses</span>}
+        {placeCount.permits > 0 && <span class="place-count-stat"><strong>{placeCount.permits.toLocaleString('en-US')}</strong> permits</span>}
+        {placeCount.statewide ? <span class="place-count-stat">+ <strong>{placeCount.statewide.toLocaleString('en-US')}</strong> statewide-licensed</span> : null}
+      </>
+    ) : placeCount.statewide ? (
+      <span class="place-count-stat"><strong>{placeCount.statewide.toLocaleString('en-US')}</strong> statewide-licensed pros serve this area</span>
+    ) : null}
     <a class="place-count-cta" href={`/search/?place=${encodeURIComponent(place.path)}`}>Search {place.place} pros →</a>
   </div>
 )}
@@ -120,6 +127,6 @@ const photos = place.photos ?? (place.photo ? [place.photo] : [])
 {insights && <Section title={isState ? 'State housing market' : 'Local housing market'}><Fragment set:html={insights} /></Section>}
 {resources.length > 0 && <Section title="Check before you hire"><ul class="posts">{resources.map(resource => <li><h3><a href={resource.url}>{resource.name}</a></h3><p>{resource.description}</p></li>)}</ul></Section>}
 {counties.length > 0 && <Section title={isState ? `All ${counties.length} ${states[place.state].divisions}` : 'Nearby'}><ul class="county-links">{counties.map(county => { const cc = countFor(county.path); return <li><a href={`/${county.path}/`}>{county.place}</a>{cc && <span class="county-count"> ({cc.businesses.toLocaleString('en-US')})</span>}</li> })}</ul></Section>}
-<p class="wrap researched">{place.researched && `Researched ${longDate(place.researched)}. `}<a href={`mailto:hello@legitcrews.com?subject=${encodeURIComponent(`Correction: ${place.place}`)}`}>Tell us about a mistake</a>.</p>
+<p class="wrap researched">{place.researched && `Researched ${longDate(place.researched)}. `}<a href={`mailto:hello@crewlegit.com?subject=${encodeURIComponent(`Correction: ${place.place}`)}`}>Tell us about a mistake</a>.</p>
 <script is:inline src="/js/place.js" defer></script>
 </Site>

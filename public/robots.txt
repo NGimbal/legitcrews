@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://legitcrews.com/sitemap.xml
+Sitemap: https://crewlegit.com/sitemap.xml

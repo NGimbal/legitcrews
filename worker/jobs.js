@@ -200,7 +200,7 @@ async function runPermitFeed(env, feed) {
   await env.DB.prepare(`INSERT INTO ingest_runs (id, source_id, started_at, status) VALUES (?, ?, ?, 'running')`)
     .bind(runId, feed.sourceId, now).run()
   try {
-    const res = await fetch(feed.buildUrl(since), { headers: { 'User-Agent': 'LegitCrewsJobs/1.0 (hello@legitcrews.com)' } })
+    const res = await fetch(feed.buildUrl(since), { headers: { 'User-Agent': 'LegitCrewsJobs/1.0 (hello@crewlegit.com)' } })
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
     const parsed = feed.parse(await res.json()).filter(p => p.num)
     let maxDate = null
