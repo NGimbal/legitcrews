@@ -8,6 +8,7 @@
     "deploy": "npm run check && npm test && wrangler deploy",
     "build": "astro build",
     "market": "node scripts/market.mjs",
+    "og": "node scripts/og/build.mjs",
     "db:migrate:local": "wrangler d1 migrations apply legitcrews --local",
     "db:migrate:remote": "wrangler d1 migrations apply legitcrews --remote",
     "ingest:ny": "node scripts/ingest/run-ny.mjs",

@@ -7,6 +7,7 @@ import { longDate } from '../lib/format'
 import { marketInsights } from '../lib/insights.mjs'
 import { formatNames, tradeList } from '../lib/labels'
 import { placeMap, stateMap } from '../lib/maps.mjs'
+import { placeCard } from '../lib/og.mjs'
 import { capitalize, countyLinks, getPlace, localitiesInCounty, localitiesOf, marketKey, officesFor, parentsOf, places, sourcesFor, stateName, titleFor, type Place } from '../lib/places'
 import { states } from '../lib/states.mjs'
 
@@ -58,7 +59,7 @@ const pageDescription = placeCount
 const photos = place.photos ?? (place.photo ? [place.photo] : [])
 ---
 
-<Site {title} description={pageDescription} hidden={!place.reviewed}>
+<Site {title} card={placeCard(place.path)} description={pageDescription} hidden={!place.reviewed}>
 {photos.length > 0 && (
   <figure class="wrap bento-hero">
     <div class="bento" data-count={photos.length}>

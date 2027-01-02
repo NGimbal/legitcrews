@@ -11,6 +11,7 @@ import { requireOps } from './ops-auth.js'
 import { esc, fmtDate, fmtDollars, fmtNum, fmtPhone, fmtTrade, parseJson } from './format.js'
 import { MIN_REAL_VALUE, PROJECT_TYPES, filtersToQuery, isStopWord, parseFilters, permitCoverage, permitWindow, queryDirectory, tokenize } from './directory.js'
 import { siteFooter, siteHeader } from '../src/lib/chrome.mjs'
+import { ogImageTags, placeCard } from '../src/lib/og.mjs'
 import { renderSearch } from './search-page.js'
 
 let cachedCssHref = null
@@ -216,7 +217,7 @@ function searchPlaces(places, q, limit = 8) {
   return [...hits.values()].sort((a, b) => b.score - a.score || (b.businesses || 0) - (a.businesses || 0) || a.label.localeCompare(b.label)).slice(0, limit)
 }
 
-function layout({ title, description, cssHref, query = '', body, canonicalPath = '/search/', robots = 'noindex, follow' }) {
+function layout({ title, description, cssHref, query = '', body, canonicalPath = '/search/', robots = 'noindex, follow', card = 'search' }) {
   return `<!doctype html>
 <html lang="en-US">
 <head>
@@ -226,6 +227,12 @@ function layout({ title, description, cssHref, query = '', body, canonicalPath =
 <meta name="description" content="${esc(description)}">
 <meta name="robots" content="${esc(robots)}">
 <link rel="canonical" href="https://crewlegit.com${esc(canonicalPath)}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:url" content="https://crewlegit.com${esc(canonicalPath)}">
+<meta property="og:site_name" content="LegitCrews">
+<meta property="og:type" content="website">
+${ogImageTags(card)}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${esc(cssHref)}">
 </head>
@@ -348,6 +355,7 @@ async function handleSearchPage(request, env, ctx) {
       query: typed,
       body,
       canonicalPath: '/search/',
+      card: filters.place && placeCard(filters.place) !== 'places' ? placeCard(filters.place) : 'search',
     }), { status: result ? 200 : 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } })
   })
 }
@@ -655,6 +663,7 @@ async function handleBusinessPage(request, env, bizId) {
     cssHref,
     body,
     canonicalPath: `/businesses/${biz.id}/`,
+    card: 'company',
     robots: biz.is_indexable ? 'index, follow' : 'noindex, follow',
   }), { headers: { 'Content-Type': 'text/html; charset=utf-8' } })
 }

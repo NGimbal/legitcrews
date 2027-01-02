@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content'
 import Site from '../../layouts/Site.astro'
 import { longDate } from '../../lib/format'
+import { cards } from '../../lib/og.mjs'
 
 export async function getStaticPaths() {
   return (await getCollection('guides')).map(guide => ({ params: { id: guide.id }, props: { guide } }))
@@ -12,7 +13,7 @@ const { title, description, updated } = guide.data
 const { Content } = await render(guide)
 ---
 
-<Site {title} {description} article={updated}>
+<Site {title} card={Object.hasOwn(cards, guide.id) ? guide.id : 'guides'} {description} article={updated}>
 <article class="page">
 <h1>{title}</h1>
 <p class="date">{longDate(updated)}</p>

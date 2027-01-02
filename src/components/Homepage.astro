@@ -9,7 +9,7 @@ const film = films[edition]
 const media = mediaPath(edition)
 ---
 
-<Site canonicalPath="/" title="LegitCrews: your business's verified track record, built for AI visibility" description="We check your trade business against public records for free and show where every fact came from, so AI assistants and the people who hire you can read it.">
+<Site canonicalPath="/" card={`home-${edition}`} title="LegitCrews: your business's verified track record, built for AI visibility" description="We check your trade business against public records for free and show where every fact came from, so AI assistants and the people who hire you can read it.">
 <section class="hero">
 <video class="hero-film" data-film={edition} autoplay muted loop playsinline preload="metadata" poster={media + '/storm.webp'} width="1440" height="1440" aria-label={film.alt}>
 <source media="(max-width: 720px) and (prefers-reduced-motion: no-preference)" src={media + '/tangent.mp4'} type="video/mp4">
