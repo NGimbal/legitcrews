@@ -1,5 +1,5 @@
 /**
- * LegitCrews Cloudflare Worker
+ * crewlegit Cloudflare Worker
  * Sub-20ms FTS5 + Geographic Service-Area Search (/search/, /api/search, /api/businesses)
  * and live D1 Business Profiles (/businesses/:id/) alongside static Astro assets.
  */
@@ -11,7 +11,7 @@ import { requireOps } from './ops-auth.js'
 import { esc, fmtDate, fmtDollars, fmtNum, fmtPhone, fmtTrade, parseJson } from './format.js'
 import { MIN_REAL_VALUE, PROJECT_TYPES, filtersToQuery, isStopWord, parseFilters, permitCoverage, permitWindow, queryDirectory, tokenize } from './directory.js'
 import { siteFooter, siteHeader } from '../src/lib/chrome.mjs'
-import { ogImageTags, placeCard } from '../src/lib/og.mjs'
+import { OG_DIR, ogImageTags, placeCard } from '../src/lib/og.mjs'
 import { renderSearch } from './search-page.js'
 
 let cachedCssHref = null
@@ -223,14 +223,14 @@ function layout({ title, description, cssHref, query = '', body, canonicalPath =
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(title)} | LegitCrews</title>
+<title>${esc(title)} | crewlegit</title>
 <meta name="description" content="${esc(description)}">
 <meta name="robots" content="${esc(robots)}">
 <link rel="canonical" href="https://crewlegit.com${esc(canonicalPath)}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="https://crewlegit.com${esc(canonicalPath)}">
-<meta property="og:site_name" content="LegitCrews">
+<meta property="og:site_name" content="crewlegit">
 <meta property="og:type" content="website">
 ${ogImageTags(card)}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -303,7 +303,7 @@ async function handleSearchPage(request, env, ctx) {
   let page = intParam(sp, 'page', 1, 1, LIST_MAX_RESULTS / LIST_PAGE_SIZE)
 
   const [cssHref, places] = await Promise.all([getCssHref(env), getPlacesIndex(env)])
-  const key = filtersToQuery(typedFilters, { literal: literal ? 1 : '', page, css: cssHref })
+  const key = filtersToQuery(typedFilters, { literal: literal ? 1 : '', page, css: cssHref, og: OG_DIR })
   return cachedSearch(request, env, ctx, key, {}, async () => {
     const intent = literal
       ? { q: typed, place: typedFilters.place, trade: typedFilters.trade, inferredPlace: false, inferredTrade: false }
@@ -370,7 +370,7 @@ async function handleBusinessPage(request, env, bizId) {
   if (!biz) {
     return new Response(layout({
       title: "We couldn't find that business",
-      description: "We couldn't find this business on LegitCrews.",
+      description: "We couldn't find this business on crewlegit.",
       cssHref,
       body: `<div class="wrap page-wide"><h1>We couldn't find that business</h1><p class="lede">We couldn't find a contractor record with that ID. Try searching the <a href="/search/">directory</a>.</p></div>`,
       canonicalPath: `/businesses/${bizId}/`,
@@ -970,7 +970,7 @@ async function handleOpsPage(env) {
   </tr>`).join('')
 
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>LegitCrews Ops — Jobs, Source Catalog & Integrity</title>
+  <title>crewlegit Ops — Jobs, Source Catalog & Integrity</title>
   <meta name="robots" content="noindex, nofollow">
   <style>
     body{font-family:system-ui,-apple-system,sans-serif;max-width:1180px;margin:0 auto;padding:24px;color:#111827;background:#f9fafb}
@@ -983,7 +983,7 @@ async function handleOpsPage(env) {
     th{background:#f3f4f6;font-weight:600} code{font-size:12px;background:#f3f4f6;padding:1px 5px;border-radius:4px}
     a{color:#1d4ed8;text-decoration:none} a:hover{text-decoration:underline}
   </style></head><body>
-  <h1>LegitCrews Ops — Continuous Ingestion &amp; Catalog</h1>
+  <h1>crewlegit Ops — Continuous Ingestion &amp; Catalog</h1>
   <p style="color:#4b5563;margin:0 0 16px">Cloudflare Workers + D1 live state · Audit: ${audit ? badge(audit.status) : badge('none')} · <a href="/api/ops/status">JSON API</a> · <a href="/">Home</a></p>
   <div class="grid">
     <div class="card"><small>Businesses</small><strong>${Number(s.businesses || 0).toLocaleString('en-US')}</strong></div>

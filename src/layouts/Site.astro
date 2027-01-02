@@ -14,8 +14,8 @@ interface Props {
 
 const { title, description, hidden, article, card = 'search' } = Astro.props
 const url = new URL(Astro.props.canonicalPath ?? Astro.url.pathname, Astro.site).href
-const pageTitle = title.startsWith('LegitCrews') ? title : `${title} | LegitCrews`
-const organization = { '@type': 'Organization', name: 'LegitCrews', url: Astro.site }
+const pageTitle = title.startsWith('crewlegit') ? title : `${title} | crewlegit`
+const organization = { '@type': 'Organization', name: 'crewlegit', url: Astro.site }
 const date = article?.toISOString().slice(0, 10)
 ---
 
@@ -31,7 +31,7 @@ const date = article?.toISOString().slice(0, 10)
 <meta property="og:title" content={title}>
 <meta property="og:description" content={description}>
 <meta property="og:url" content={url}>
-<meta property="og:site_name" content="LegitCrews">
+<meta property="og:site_name" content="crewlegit">
 <meta property="og:type" content={article ? 'article' : 'website'}>
 <Fragment set:html={ogImageTags(card, Astro.site?.href)} />
 {article && <script is:inline type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: title, description, dateModified: date, mainEntityOfPage: url, author: organization, publisher: organization })} />}

@@ -82,7 +82,7 @@ test('the film range route still supports Safari probes, open ends, suffixes and
   const env = { ASSETS: { fetch: async () => new Response(bytes) } }
   for (const [range, status, header, body] of [['0-1', 206, '0-1/10', '01'], ['8-', 206, '8-9/10', '89'],
     ['-3', 206, '7-9/10', '789'], ['10-', 416, '*/10', '']]) {
-    const req = new Request('https://example.org/film/nyc/v8/tangent.mp4', { headers: { Range: 'bytes=' + range } })
+    const req = new Request('https://example.org' + mediaPath('nyc') + '/tangent.mp4', { headers: { Range: 'bytes=' + range } })
     const res = await worker.fetch(req, env)
     assert.equal(res.status, status)
     assert.equal(res.headers.get('Content-Range'), 'bytes ' + header)

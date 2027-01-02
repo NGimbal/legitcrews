@@ -31,7 +31,7 @@ p { font-weight: 700; font-size: 26px; }
 .crew img { height: 640px; top: 0; left: 0; filter: brightness(1.45) saturate(1.1); }
 .mark img { height: 760px; top: -75px; left: -64px; }
 </style><div class="say">${kind === 'mark' ? '<span></span>' : `<img class="logo" src="${pub}logo.webp">`}<h1>${text.replace('New York City', 'New\u00a0York\u00a0City').replace('Washington, DC', 'Washington,\u00a0DC').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/'/g, '’')}</h1><p>crewlegit.com</p></div>
-<div class="art ${kind}"><img src="${pub}film/${art}.webp"></div>`
+<div class="art ${kind}"><img src="${new URL(`.${art}.webp`, pub)}"></div>`
 }
 
 const names = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(cards)

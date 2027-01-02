@@ -47,3 +47,15 @@ test('every page has the same header', () => {
   assert.ok(home?.includes('data-global-search'))
   for (const file of pages) assert.equal(header(read(file)), home, file)
 })
+
+test('the logo, wordmarks and public page metadata use the same lowercase brand', () => {
+  for (const file of globSync('wordmark*.svg', { cwd: siteDir })) {
+    assert.match(read(file), /aria-label="crewlegit"><title>crewlegit<\/title>/, file)
+  }
+  for (const file of pages) {
+    const html = read(file)
+    assert.equal(html.match(/<img src="\/logo\.webp[^"]*" alt="crewlegit"/g)?.length, 2, file)
+    assert.match(html, /property="og:site_name" content="crewlegit"/, file)
+    assert.doesNotMatch(html, /\blegit ?crews\b/i, file)
+  }
+})

@@ -1,21 +1,21 @@
 ---
 layout: ../layouts/Document.astro
 title: "Terms of use"
-description: "The rules for using LegitCrews, its contractor records and its content."
-updated: 2026-12-29
+description: "The rules for using crewlegit, its contractor records and its content."
+updated: 2027-01-02
 ---
 
-These terms cover the LegitCrews website, contractor records and tools for AI agents. You accept them when you use LegitCrews.
+These terms cover the crewlegit website, contractor records and tools for AI agents. You accept them when you use crewlegit.
 
 ## What a record means
 
-A LegitCrews record collects facts from public sources and from the contractor. Each record will show the source of a key fact and the date we last checked. Sources can be wrong or out of date.
+A crewlegit record collects facts from public sources and from the contractor. Each record will show the source of a key fact and the date we last checked. Sources can be wrong or out of date.
 
 A record isn't a guarantee, an endorsement or a background check. Confirm the license, insurance and references yourself before you hire or pay anyone.
 
 ## Using our content and data
 
-You may read, link to and quote LegitCrews with credit. You may use an AI assistant or agent to look up contractors for your own work.
+You may read, link to and quote crewlegit with credit. You may use an AI assistant or agent to look up contractors for your own work.
 
 You may not:
 
@@ -37,7 +37,7 @@ Email [hello@crewlegit.com](mailto:hello@crewlegit.com) to correct a record or a
 
 ## Our responsibility
 
-We provide LegitCrews as is, without warranties. We aren't a party to any deal between you and a contractor. To the extent the law allows, we aren't liable for losses that come from using a record or from a contractor's work.
+We provide crewlegit as is, without warranties. We aren't a party to any deal between you and a contractor. To the extent the law allows, we aren't liable for losses that come from using a record or from a contractor's work.
 
 ## Changes and law
 

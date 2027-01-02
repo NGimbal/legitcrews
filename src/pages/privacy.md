@@ -1,8 +1,8 @@
 ---
 layout: ../layouts/Document.astro
 title: "Privacy"
-description: "What LegitCrews collects, where contractor facts come from and how to correct them."
-updated: 2027-01-01
+description: "What crewlegit collects, where contractor facts come from and how to correct them."
+updated: 2027-01-02
 ---
 
 ## When you visit

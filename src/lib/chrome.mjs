@@ -3,7 +3,7 @@ const escapeAttr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;')
 
 export const siteHeader = (query = '') => `<a class="skip" href="#main">Skip to content</a>
 <header class="bar">
-<a class="brand" href="/"><img src="/logo.webp" alt="LegitCrews" width="480" height="300"></a>
+<a class="brand" href="/"><img src="/logo.webp?v=9" alt="crewlegit" width="480" height="300"></a>
 <form class="global-search" action="/search/" method="get" role="search" data-global-search>
 <input type="search" name="q" value="${escapeAttr(query)}" placeholder="Search contractors, trades, licenses, or places…" aria-label="Search contractors, trades, licenses, or places" autocomplete="off">
 <button type="submit">Search</button>
@@ -19,7 +19,7 @@ export const siteHeader = (query = '') => `<a class="skip" href="#main">Skip to 
 
 export const siteFooter = `<footer class="site-foot">
 <div class="bar">
-<a class="brand" href="/"><img src="/logo.webp" alt="LegitCrews" width="480" height="300"></a>
+<a class="brand" href="/"><img src="/logo.webp?v=9" alt="crewlegit" width="480" height="300"></a>
 <nav class="links" aria-label="Footer">
 <a href="/search/">Search</a>
 <a href="/blog/">Guides</a>
