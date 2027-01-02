@@ -2,7 +2,7 @@
 
 Use this checklist when a new source, a refresh or a correction changes what visitors can find for a **place and trade**. Make two decisions separately. What can the directory claim today? Should this locality be featured in its state's Cloudbreak film?
 
-**Current status** — The homepage uses one Westchester film. State selection and the edition manifest are planned. Keep film production and routing on hold until the revised New York master is [approved](../plans/06-cloudbreak-localization.md#1-finish-the-example-first). Directory work can proceed independently.
+[Cloudbreak 09](cloudbreak-09.md) is live in Washington, DC, Buffalo and New York City. Woodstock is the default for everyone else.
 
 ## Start a launch record
 

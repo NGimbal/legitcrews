@@ -1,4 +1,4 @@
-# LegitCrews directory and product roadmap
+# crewlegit directory and product roadmap
 
 Start with [Plan 13 — From contractor directory to project recommendations](plans/13-directory-to-recommendations.md). **The current product is the directory.** Help people find the right company or individual, inspect a public record, contact a business and correct errors. Recommendations are a longer-term goal with their own evaluation and release decision.
 
@@ -36,7 +36,7 @@ Start with [Plan 13 — From contractor directory to project recommendations](pl
 
 ## Film and homepage
 
-[Cloudbreak by state](plans/06-cloudbreak-localization.md) covers art direction, offline rendering and homepage delivery. The [film decision](launches/README.md#3-decide-what-happens-to-the-film) explains when to reuse a state film or propose a new one. Localization is on hold until the revised New York film is approved.
+[Cloudbreak by state](plans/06-cloudbreak-localization.md) covers art direction, offline rendering and homepage delivery. The [film decision](launches/README.md#3-decide-what-happens-to-the-film) explains when to reuse a state film or propose a new one. See [Cloudbreak 09](launches/cloudbreak-09.md) for the live films, routing and release checks.
 
 ## Original source inventory
 

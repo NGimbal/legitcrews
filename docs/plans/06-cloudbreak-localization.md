@@ -1,6 +1,6 @@
 # Cloudbreak by state
 
-**Status · Cloudbreak 08 published January 1, 2027.** The [release record](../launches/cloudbreak-08.md) documents the approved films, launch checks and live routing. The original state rollout proposal below provides background. Production uses city editions for Buffalo and New York City, a District of Columbia edition, and Woodstock for all other visitors.
+**Status · Cloudbreak 09 published January 2, 2027.** The [release record](../launches/cloudbreak-09.md) documents the approved films, launch checks and live routing. The original state rollout proposal below provides background. Production uses city editions for Buffalo and New York City, a District of Columbia edition, and Woodstock for all other visitors.
 
 The goal is for someone to recognize a familiar landscape during the descent, before they can read the van. Render each 12-second film offline. When someone visits the homepage, serve one finished film and the matching fictional crew record.
 
@@ -25,11 +25,11 @@ Complete this table once for the approved revision. Each edition should referenc
 
 | Item | Approved value |
 | --- | --- |
-| Decision, reviewer and date | Approved for production by the campaign owner on January 1, 2027 |
-| Take ID, master file and checksum | Cloudbreak 08, Woodstock · Excelsior Painters.mp4 · SHA-256 `cc9116811fe659f9ba9f501a521f282a58fceef05883471037508fd9c3a1ee81` |
-| Source package location, revision and tool versions | [Local source, tools and rebuild instructions](../../animation/localities-v8/README.md) |
+| Decision, reviewer and date | Approved for production by the campaign owner on January 2, 2027 |
+| Take ID, master file and checksum | Cloudbreak 09, Woodstock · Excelsior Painters.mp4 · SHA-256 `e0a5886bda5a4d44bfc73590c4aad41630ff0c7ee0a8ffee1d4ce9b953b5f17c` |
+| Source package location, revision and tool versions | [Local source, tools and rebuild instructions](../../animation/localities-v9/README.md) |
 | Camera, timing, grade and render settings | Take 06 camera and Bloodshot timeline, 1440 square, 288 frames at 24 fps, contact at F252 |
-| Review board and QA reports | [Local review player](../../animation/localities-v8/review/index.html) and [frame checks](../../animation/localities-v8/review/revision-checks.json) |
+| Review board and QA reports | [Local review player](../../animation/localities-v9/review/index.html) and [frame checks](../../animation/localities-v9/review/revision-checks.json) |
 
 ## 2. Choose the next state
 
@@ -66,7 +66,7 @@ Collect local references and draw three frames in tldraw first. Show the first c
 3. **Package each edition.** Archive the master, settings, five-frame review grid and QA reports offline. Extend `deliver.sh` to produce the current 720, 1080 and 1440 square web encodes, a poster, a reduced-motion still, the matching homepage illustrations and accessible descriptions. Run continuity and Bloodshot picture checks on every encode. Review warnings in motion.
 4. **Publish complete sets only.** Generate a manifest mapping each enabled state to one version of its media and example record. Verify every file before enabling that state. Keep the crew clearly fictional and outside search and licensing data. Check the trade, town and issuing authority for consistency. Keep real service availability accurate regardless of which film plays.
 
-The current web videos total 13.8 MB per edition, about 69 MB for five and 690 MB for fifty, excluding stills and production files. Measure render time, disk use and review work on the first new edition to estimate the cost of each additional state.
+The three Cloudbreak 09 video files total about 22 MB per edition, or 87.9 MB across all four editions. Each browser downloads one format. Budget separately for stills and production files.
 
 ## 4. Select once per homepage request
 
